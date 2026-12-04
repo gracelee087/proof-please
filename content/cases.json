@@ -1,0 +1,530 @@
+{
+ "tactics": [
+  {
+   "id": "rush",
+   "name": "Rush",
+   "trick": "It hurries you so you share before you think.",
+   "counter": "Wait. True things are still true in ten minutes."
+  },
+  {
+   "id": "rage",
+   "name": "Rage bait",
+   "trick": "It makes you angry at a group of people.",
+   "counter": "Angry? Check first, share later."
+  },
+  {
+   "id": "expert",
+   "name": "Mystery expert",
+   "trick": "It says an expert agrees, but gives no name.",
+   "counter": "Ask who, and where they said it."
+  },
+  {
+   "id": "crowd",
+   "name": "Everybody says so",
+   "trick": "It counts shares as if they were proof.",
+   "counter": "Follow the copies. How many separate sources are left?"
+  },
+  {
+   "id": "recycled",
+   "name": "Old photo, new story",
+   "trick": "It puts a new date or place on an old picture.",
+   "counter": "Find where the picture appeared first."
+  },
+  {
+   "id": "ai-image",
+   "name": "AI image",
+   "trick": "It shows a scene that never happened.",
+   "counter": "Looking closely is not enough. Ask who took it, where and when."
+  },
+  {
+   "id": "ai-text",
+   "name": "AI text",
+   "trick": "It sounds smooth and lists sources that may not exist.",
+   "counter": "Open each source. No page, no proof."
+  },
+  {
+   "id": "cynic",
+   "name": "Trust nothing",
+   "trick": "It says everything is fake, so checking is pointless.",
+   "counter": "Some strange things are real. Checking works both ways."
+  }
+ ],
+ "cases": [
+  {
+   "id": "horns",
+   "nr": 1,
+   "title": "Phone Horns",
+   "district": "Neon School",
+   "rumor": "Phones are making teenagers grow horns!",
+   "brief": "The whole school is panicking. Trace the rumor to its start.",
+   "power": {
+    "id": "lens",
+    "name": "Source Lens",
+    "rule": "Open the study. What did they really measure, and who earns money from it?"
+   },
+   "nodes": [
+    {
+     "id": "h-post1",
+     "kind": "post",
+     "year": 2019,
+     "who": "@skulltruth",
+     "text": "Phones are giving kids HORNS! Share before they delete this!!",
+     "tactic": "rush",
+     "from": [
+      "h-wapo"
+     ]
+    },
+    {
+     "id": "h-post2",
+     "kind": "post",
+     "year": 2019,
+     "who": "@angry_uncle",
+     "text": "Horn generation. Lazy kids did this to themselves. Ban every phone!",
+     "tactic": "rage",
+     "from": [
+      "h-bbc"
+     ]
+    },
+    {
+     "id": "h-post3",
+     "kind": "post",
+     "year": 2019,
+     "who": "@dailywow",
+     "text": "A top doctor confirmed it. Trust me.",
+     "tactic": "expert",
+     "from": [
+      "h-post1"
+     ]
+    },
+    {
+     "id": "h-post4",
+     "kind": "post",
+     "year": 2026,
+     "who": "@newsbot_x",
+     "text": "[Picture of a teenager with huge horns] THE PHOTO THEY HIDE FROM YOU",
+     "tactic": "ai-image",
+     "from": [
+      "h-post1"
+     ]
+    },
+    {
+     "id": "h-wapo",
+     "kind": "news",
+     "year": 2019,
+     "who": "The Washington Post",
+     "text": "Its headline said horns are growing on young people's skulls, and that research suggests phone use is to blame.",
+     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
+     "via": "McGill University",
+     "from": [
+      "h-study"
+     ]
+    },
+    {
+     "id": "h-bbc",
+     "kind": "news",
+     "year": 2019,
+     "who": "BBC",
+     "text": "An earlier BBC story called the bump a “spike-like feature”. Not a horn.",
+     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
+     "via": "McGill University",
+     "from": [
+      "h-study"
+     ]
+    },
+    {
+     "id": "h-study",
+     "kind": "study",
+     "year": 2018,
+     "who": "Shahar and Sayers, Scientific Reports",
+     "text": "The study looked at neck X-rays of 1,200 people. All were taken at one clinic.",
+     "quote": "All radiographs were obtained by a trained radiographer, at a single chiropractic clinic",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820356/",
+     "from": []
+    },
+    {
+     "id": "h-money",
+     "kind": "clue",
+     "year": 2018,
+     "who": "The small print of the study",
+     "text": "One of the two authors sells posture advice and products.",
+     "quote": "David Shahar provides posture related services as a chiropractic clinician and posture related advice and products",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820356/",
+     "about": "h-study"
+    },
+    {
+     "id": "h-check",
+     "kind": "clue",
+     "year": 2019,
+     "who": "McGill University",
+     "text": "Fact-checkers read the study: nobody measured phone use.",
+     "quote": "Also, cell phone use was not measured. At all.",
+     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
+     "about": "h-study"
+    },
+    {
+     "id": "h-fix",
+     "kind": "clue",
+     "year": 2019,
+     "who": "Correction in Scientific Reports",
+     "text": "The authors changed their text. They now say the study cannot show that phones cause the bumps.",
+     "quote": "we are unable to draw direct causal links between EEOP formation and other issues such as poor posture and/or the use of mobile phones",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751171/",
+     "about": "h-study"
+    }
+   ],
+   "boss": {
+    "name": "The Horned Headline",
+    "rounds": [
+     {
+      "claim": "Scientists PROVED that phones grow horns!",
+      "card": "h-fix",
+      "why": "Even the authors say their study cannot show that."
+     },
+     {
+      "claim": "They checked how much each person used a phone!",
+      "card": "h-check",
+      "why": "They only had X-rays. Phone use was never measured."
+     },
+     {
+      "claim": "And nobody earns a cent from this story!",
+      "card": "h-money",
+      "why": "One author sells posture products. That does not make him wrong, but you should know it."
+     }
+    ]
+   },
+   "hoot": {
+    "says": "I read the study for you. They followed 1,200 teenagers and their phones.",
+    "card": "h-study",
+    "fix": "Wrong, HOOT! The people were 18 to 86 years old. The study had X-rays, not phone data."
+   },
+   "hype": {
+    "source": "The study cannot show that phones cause the bumps.",
+    "card": "h-fix",
+    "headlines": [
+     "Phones make teenagers grow horns",
+     "Skull bumps found, but study can't say phones cause them",
+     "Scientists prove phones deform your skull"
+    ],
+    "closest": 1
+   }
+  },
+  {
+   "id": "goldfish",
+   "nr": 2,
+   "title": "Goldfish Brain",
+   "district": "Arcade Harbor",
+   "rumor": "Your attention span is shorter than a goldfish's: 8 seconds!",
+   "brief": "Everybody quotes this number. Find the study behind it. If there is one.",
+   "power": {
+    "id": "trail",
+    "name": "Trail Vision",
+    "rule": "Count the starting points, not the copies."
+   },
+   "nodes": [
+    {
+     "id": "g-post1",
+     "kind": "post",
+     "year": 2015,
+     "who": "@brainfacts",
+     "text": "You: 8 seconds. Goldfish: 9 seconds. You just lost to a FISH.",
+     "tactic": "rage",
+     "from": [
+      "g-time"
+     ]
+    },
+    {
+     "id": "g-post2",
+     "kind": "post",
+     "year": 2019,
+     "who": "@study_hacks",
+     "text": "500 articles say it. 500 articles can't be wrong!",
+     "tactic": "crowd",
+     "from": [
+      "g-papers"
+     ]
+    },
+    {
+     "id": "g-post3",
+     "kind": "post",
+     "year": 2026,
+     "who": "@smart_ai_blog",
+     "text": "According to the Global Goldfish Institute (2014), attention fell by 33%.",
+     "tactic": "ai-text",
+     "from": [
+      "g-post1"
+     ]
+    },
+    {
+     "id": "g-time",
+     "kind": "news",
+     "year": 2015,
+     "who": "TIME",
+     "text": "“You Now Have a Shorter Attention Span Than a Goldfish.” It names a Microsoft report.",
+     "url": "https://law.temple.edu/aer/?p=3749",
+     "via": "Temple University",
+     "from": [
+      "g-ms"
+     ]
+    },
+    {
+     "id": "g-papers",
+     "kind": "news",
+     "year": 2015,
+     "who": "Big newspapers",
+     "text": "The Telegraph, the Guardian, USA Today and others printed the number too.",
+     "url": "https://www.bbc.com/news/health-38896790",
+     "via": "BBC, 2017",
+     "from": [
+      "g-ms"
+     ]
+    },
+    {
+     "id": "g-ms",
+     "kind": "report",
+     "year": 2015,
+     "who": "Microsoft Canada",
+     "text": "All the stories lead back to this one report. But the goldfish number is not from its own research.",
+     "quote": "All those references lead back to a 2015 report by the Consumer Insights team of Microsoft Canada",
+     "url": "https://www.bbc.com/news/health-38896790",
+     "via": "BBC, 2017",
+     "from": [
+      "g-sb"
+     ]
+    },
+    {
+     "id": "g-sb",
+     "kind": "site",
+     "year": 2015,
+     "who": "Statistic Brain, a website",
+     "text": "The report copied the number from this website. The website did not answer when reporters asked for proof.",
+     "url": "https://www.wsj.com/articles/is-your-attention-span-shorter-than-a-goldfishs-1487340000",
+     "via": "The Wall Street Journal, 2017",
+     "from": []
+    },
+    {
+     "id": "g-dead",
+     "kind": "clue",
+     "year": 2017,
+     "who": "BBC",
+     "text": "The website listed two sources. Reporters asked both. Neither could find any such research.",
+     "quote": "neither can find any record of research that backs up the stats",
+     "url": "https://www.bbc.com/news/health-38896790",
+     "about": "g-sb"
+    },
+    {
+     "id": "g-stable",
+     "kind": "clue",
+     "year": 2017,
+     "who": "Edward Vogel, psychologist",
+     "text": "He has measured students' attention for 20 years. It has stayed about the same.",
+     "quote": "It’s been remarkably stable across decades.",
+     "url": "https://www.wsj.com/articles/is-your-attention-span-shorter-than-a-goldfishs-1487340000",
+     "about": "g-ms"
+    },
+    {
+     "id": "g-fish",
+     "kind": "clue",
+     "year": 2017,
+     "who": "Felicity Huntingford, fish expert",
+     "text": "Goldfish learn and remember. Scientists even use them to study memory.",
+     "quote": "they've become a model system for studying the process of learning and the process of memory formation",
+     "url": "https://www.bbc.com/news/health-38896790",
+     "about": "g-sb"
+    }
+   ],
+   "boss": {
+    "name": "Professor Goldfish",
+    "rounds": [
+     {
+      "claim": "Hundreds of articles say it. That makes hundreds of proofs!",
+      "card": "g-ms",
+      "why": "They all copied one report. Many copies, one starting point."
+     },
+     {
+      "claim": "The website lists its sources, so it must be solid!",
+      "card": "g-dead",
+      "why": "A list of sources is not proof. Somebody has to open them."
+     },
+     {
+      "claim": "Besides, goldfish forget everything!",
+      "card": "g-fish",
+      "why": "Goldfish learn well. Even the fish part was wrong."
+     }
+    ]
+   },
+   "hoot": {
+    "says": "Easy! The number comes from Microsoft's own experiments.",
+    "card": "g-sb",
+    "fix": "Wrong, HOOT! Microsoft copied it from a website."
+   },
+   "hype": {
+    "source": "Students' attention has stayed about the same for 20 years.",
+    "card": "g-stable",
+    "headlines": [
+     "Your brain is now slower than a fish",
+     "Attention spans collapse because of phones",
+     "Students' attention has barely changed in 20 years"
+    ],
+    "closest": 2
+   }
+  },
+  {
+   "id": "shark",
+   "nr": 3,
+   "title": "Highway Shark",
+   "district": "Flood Street",
+   "rumor": "A shark is swimming down the flooded highway!",
+   "brief": "One of these shark stories is fake. One is not. Can you tell which?",
+   "power": {
+    "id": "rewind",
+    "name": "Rewind",
+    "rule": "Find the first time a picture appeared. And “we don't know yet” is a good answer."
+   },
+   "nodes": [
+    {
+     "id": "s-post1",
+     "kind": "post",
+     "year": 2017,
+     "who": "@storm_live",
+     "text": "HAPPENING NOW! Shark on our highway! Took this an hour ago!",
+     "tactic": "recycled",
+     "from": [
+      "s-fake"
+     ]
+    },
+    {
+     "id": "s-post2",
+     "kind": "post",
+     "year": 2022,
+     "who": "@wildvideos",
+     "text": "Same shark, new city! They are invading! RT RT RT",
+     "tactic": "rush",
+     "from": [
+      "s-fake"
+     ]
+    },
+    {
+     "id": "s-post3",
+     "kind": "post",
+     "year": 2026,
+     "who": "@metro_wow",
+     "text": "[Picture of a giant shark in a subway station] No words.",
+     "tactic": "ai-image",
+     "from": [
+      "s-post2"
+     ]
+    },
+    {
+     "id": "s-post4",
+     "kind": "post",
+     "year": 2022,
+     "who": "@nobodyfoolsme",
+     "text": "Every shark video is fake. Every single one. Don't even bother checking.",
+     "tactic": "cynic",
+     "from": [
+      "s-video"
+     ]
+    },
+    {
+     "id": "s-fake",
+     "kind": "photo",
+     "year": 2011,
+     "who": "The highway photo",
+     "text": "It first spread during a storm in 2011. It came back in later storms with new city names.",
+     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
+     "from": [
+      "s-shark",
+      "s-street"
+     ]
+    },
+    {
+     "id": "s-shark",
+     "kind": "photo",
+     "year": 2003,
+     "who": "Thomas P. Peschak, photographer",
+     "text": "The shark is real! But it was photographed at sea, near South Africa, in 2003.",
+     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
+     "from": []
+    },
+    {
+     "id": "s-street",
+     "kind": "photo",
+     "year": 2011,
+     "who": "A photo of a flooded street",
+     "text": "The street is real too. It is in Puerto Rico. No shark in sight.",
+     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
+     "from": []
+    },
+    {
+     "id": "s-video",
+     "kind": "video",
+     "year": 2022,
+     "who": "Dominic Cameratta, Fort Myers",
+     "text": "A different clip: a big fish in a flooded yard in Florida. He filmed it himself.",
+     "url": "https://www.wral.com/archive/20499483/",
+     "from": []
+    },
+    {
+     "id": "s-real",
+     "kind": "clue",
+     "year": 2022,
+     "who": "Associated Press",
+     "text": "Reporters talked to the man who filmed it and checked the file's hidden data. The video is real.",
+     "quote": "firsthand interviews and an analysis of the original clip's metadata",
+     "url": "https://www.wral.com/archive/20499483/",
+     "about": "s-video"
+    },
+    {
+     "id": "s-unsure",
+     "kind": "clue",
+     "year": 2022,
+     "who": "Fish experts",
+     "text": "Is it a shark or another big fish? The experts do not agree.",
+     "quote": "Experts disagree on whether it was a shark or a large fish.",
+     "url": "https://www.wral.com/archive/20499483/",
+     "about": "s-video"
+    }
+   ],
+   "boss": {
+    "name": "Sharkzilla.jpg",
+    "rounds": [
+     {
+      "claim": "This photo was taken TODAY, right here!",
+      "card": "s-fake",
+      "why": "It has been going around since 2011."
+     },
+     {
+      "claim": "Look at me! I am a real shark, so the photo is real!",
+      "card": "s-shark",
+      "why": "A real shark, a real street, a fake picture. Somebody joined two photos."
+     },
+     {
+      "claim": "Fine! Then ALL shark videos are fake!",
+      "card": "s-real",
+      "why": "The Fort Myers video is real. Checking can prove things true, too."
+     },
+     {
+      "claim": "Ha! So that one is 100% a shark!",
+      "card": "s-unsure",
+      "why": "The video is real, but experts disagree about the fish. Not sure yet is an honest answer."
+     }
+    ]
+   },
+   "hoot": {
+    "says": "I zoomed in. No strange pixels, so the highway photo is real.",
+    "card": "s-fake",
+    "fix": "Wrong, HOOT! A clean picture can still be fake. Find where it appeared first."
+   },
+   "hype": {
+    "source": "The video is real, but experts disagree on whether it shows a shark or another large fish.",
+    "card": "s-unsure",
+    "headlines": [
+     "Real flood video shows a big fish, maybe a shark",
+     "Shark invades flooded neighbourhood",
+     "Flood shark video is a total fake"
+    ],
+    "closest": 0
+   }
+  }
+ ]
+}

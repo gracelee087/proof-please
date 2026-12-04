@@ -1,0 +1,58 @@
+@font-face { font-family: Pixelify; src: url(PixelifySans.ttf); font-weight: 400 700; }
+/* Our own digits and B C E G H T f: in Pixelify Sans a 5 looks like an S and a B like an 8. */
+@font-face { font-family: Pixelify; src: url(data:font/woff;base64,d09GRgABAAAAAARkAAoAAAAACwgAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAABPUy8yAAABZAAAADEAAABgRdhEZWNtYXAAAAG0AAAASwAAAFwBTgFaZ2x5ZgAAAigAAAGJAAAHxlwaGhFoZWFkAAAA9AAAADYAAAA2L9Ds8mhoZWEAAAEsAAAAIAAAACQF4wGBaG10eAAAAZgAAAAbAAAARiYPA/xsb2NhAAACAAAAACYAAAAmEjoQA21heHAAAAFMAAAAGAAAACAAIAA2bmFtZQAAA7QAAABaAAAAbMW98u5wb3N0AAAEEAAAAFMAAACAimT8hAABAAAAAQAA4pfex18PPPUAAwPoAAAAAOc4VNQAAAAA5zhU1AA8//ACDQJ6AAAAAwACAAAAAAAAeJxjYGRgYJ7x7wUDA5MXgw2DLRMvAyMDKhAEAF4vA2l4nGNgZGBgEGIwYeBlAAEmMIkEAAiGAFd4nGNgZrJmnMDAysDCQBgwInPs7e3tGRgYDBjSmGf8e8HAwDyDUQJNvQIDAwDTkgXDAAAAeJxj8mKwYfJisGGcAKFJwYxvITSDDQBdBAosAHicTcu9DUBgGADhx09EpTKIVkuEAcxgNyuYwFea6JV8GtdcrjiUqNCrFNm1DZ1WqTGaLTa7IwKDyWL9Op5IcUeKK858/3gBRokSnAAAAAAAAE0AewCvAN4BGAFNAYkBtwH/AjsCgwK+Au4DHANKA5ED4wAAeJy1VTtOxDAQHQetDFpWFJEVJAoUUVBQpLDS5RbbMo3PsBVn2AvsLah9ixyDjooyINv52fE4QQInsZMU8/zmPc/ALTTfn9khe4Mr4LCHO8ihgAd4hCd4hheoAPK6FLtairKWG9ZSXFjRnZEV2FXEfGZFdq/Uq1LkBMDNzthxsTPIayl49CnFBbXGfugRJbgBrknWHtsowsAOUbuLtXMyHhAncCyK6KPugveGnRBtksxSsRPF4iahHbAxohTSW8uRDzui1t2HRUNtIFuTvQkvpLUpc9zjM/miYW1XITp2oRHmt4NKspuwHB7tQzSInh8joAvfUZrFfScNN+cHM88z6Cu2XzltxFlL8fN4ETw9GedcN+U4xB04x/dg1CWx/yUPTaBvtfz+0zzMdY9p4UZEgcDgaaeF7h7e+1PUu9qsLeW2jfEXTrYVYRhEcFed3+PVeagCYewvU2w0K3Q69q/dwW1tWz8lVpZUJ4r1ocNqh5SONdUPqV7ZLLuj1Tb4a/aXcq9S8AOglMhNAAAAeJwtxsEJgzAAQNEXK0gRPPTQGTqBEziAZAMPGgJCIOr+xdJ3+Hy0RsEt6H+9NTq9h9A+BW+v/zcGn7mWsk055fOIa7r2pZpVRbGZZEl2OkSr5LJb1C8Lug9YAAB4nH3BiQGCUBBDwZ+seCtKJYRL7Of1X4MdONPc/htak1U6qNNRJ5110VU33fXQU71eemswo4mZzGwWs5rNfMxuvkXGIikyFZmLLEXWItsPjkMMZgA=); font-weight: 400 700; unicode-range: U+30-39, U+42, U+43, U+45, U+47, U+48, U+54, U+66; }
+
+:root { --night: #0d0b1e; --panel: #1b1838; --text: #f4f1ff; --cyan: #3df5e6; --pink: #ff4d8d; --yellow: #ffd34d; --red: #ff3344; --green: #5dff9b; }
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; overflow: hidden; background: #07060f; color: var(--text); font-family: Pixelify, monospace; font-variant-ligatures: none; touch-action: none; user-select: none; -webkit-user-select: none; }
+[hidden] { display: none !important; }
+
+/* 1u = one game pixel, so panels grow with the canvas */
+#stage { position: absolute; container-type: size; }
+#stage > canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+#game { image-rendering: pixelated; }
+#panel { --u: calc(100cqw / 480); position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(5 * var(--u)); font-size: calc(9 * var(--u)); line-height: 1.25; text-align: center; background: #0d0b1e; }
+#panel.clear { background: none; text-shadow: 0 0 calc(2 * var(--u)) var(--night), 0 0 calc(1 * var(--u)) var(--night); }
+
+#panel.clear .small { background: #0d0b1ed9; padding: calc(2 * var(--u)) calc(6 * var(--u)); }
+h1, h2 { font-weight: 500; }
+h1, h2 { font-weight: 500; }
+h1 { font-size: calc(20 * var(--u)); line-height: 1; color: var(--yellow); }
+h2 { font-size: calc(14 * var(--u)); line-height: 1.1; color: var(--cyan); }
+small, .small { font-size: calc(7.5 * var(--u)); color: #b9b3dd; }
+a { color: var(--cyan); }
+#panel button, #panel a.key { font: inherit; color: var(--text); background: var(--panel); border: calc(1.5 * var(--u)) solid #4b4590; padding: calc(4 * var(--u)) calc(10 * var(--u)); cursor: pointer; text-decoration: none; }
+#panel button:focus, #panel a:focus { outline: none; border-color: var(--yellow); color: var(--yellow); }
+#panel a:not(.key):focus { color: var(--yellow); }
+.row { display: flex; gap: calc(6 * var(--u)); align-items: center; justify-content: center; flex-wrap: wrap; }
+kbd { font: inherit; color: var(--night); background: var(--text); padding: 0 calc(3 * var(--u)); }
+
+.card { width: calc(270 * var(--u)); background: var(--panel); border: calc(2 * var(--u)) solid var(--green); padding: calc(10 * var(--u)); display: flex; flex-direction: column; gap: calc(5 * var(--u)); align-items: center; animation: flip .35s ease-out; }
+.card q { color: var(--green); font-size: calc(8 * var(--u)); }
+@keyframes flip { from { transform: perspective(600px) rotateY(90deg) scale(.7); } }
+
+.talk { width: calc(300 * var(--u)); background: var(--panel); border: calc(2 * var(--u)) solid var(--cyan); padding: calc(10 * var(--u)); display: flex; flex-direction: column; gap: calc(7 * var(--u)); align-items: center; }
+.bad { border-color: var(--red); } .good { border-color: var(--green); }
+
+.hand { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(4 * var(--u)); padding: 0 calc(6 * var(--u)); width: 100%; }
+#panel .hand button { padding: calc(4 * var(--u)); font-size: calc(7.5 * var(--u)); line-height: 1.15; display: flex; flex-direction: column; align-items: center; gap: calc(2 * var(--u)); }
+#panel .hand button:focus { background: #2c2760; color: var(--text); transform: translateY(calc(-2 * var(--u))); }
+.hand b { color: var(--yellow); font-weight: 500; }
+
+#panel.title { justify-content: flex-end; padding-bottom: calc(10 * var(--u)); }
+#panel.map { justify-content: flex-end; padding-bottom: calc(6 * var(--u)); }
+.districts { display: grid; grid-template-columns: repeat(3, 1fr); gap: calc(12 * var(--u)); position: absolute; left: calc(18 * var(--u)); right: calc(18 * var(--u)); top: calc(40 * var(--u)); height: calc(176 * var(--u)); }
+#panel .districts button { background: none; display: flex; flex-direction: column; justify-content: flex-end; align-items: stretch; padding: 0; border-color: var(--red); }
+#panel .districts button.clean { border-color: var(--green); }
+#panel .districts button:disabled { border-color: #35315e; cursor: default; }
+#panel .districts button:focus { border-color: var(--yellow); }
+.districts span { background: #0d0b1ee6; padding: calc(4 * var(--u)); }
+.sources { columns: 2; text-align: left; font-size: calc(7.5 * var(--u)); width: calc(400 * var(--u)); }
+.sources a { display: block; }
+
+#touch button { position: absolute; width: 17vmin; height: 17vmin; border-radius: 50%; border: 2px solid #ffffff55; background: #1b183888; color: var(--text); font: 600 3.2vmin Pixelify; }
+#touch button.on { background: #3df5e688; }
+#touch [data-key=left] { left: 3vmin; bottom: 5vmin; } #touch [data-key=right] { left: 23vmin; bottom: 5vmin; }
+#touch [data-key=jump] { right: 3vmin; bottom: 5vmin; } #touch [data-key=dash] { right: 23vmin; bottom: 5vmin; }
+#touch [data-key=scan] { right: 13vmin; bottom: 24vmin; }
+#touch [data-key=pause] { right: 2vmin; top: 2vmin; width: 10vmin; height: 10vmin; }

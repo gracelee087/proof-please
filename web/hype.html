@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Meter - Proof, Please!</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: Pixelify; src: url(PixelifySans.ttf); font-weight: 400 700; unicode-range: U+20-2F, U+3A-FFFF; } /* its 5 looks like an S, so digits use the next font */
+:root { --night: #0d0b1e; --panel: #1b1838; --text: #f4f1ff; --soft: #b9b3dd; --line: #4b4590; --cyan: #3df5e6; --teal: #1fa99f; --yellow: #ffd34d; --pink: #ff4d8d; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { min-height: 100dvh; background: var(--night); color: var(--text); font: 500 clamp(17px, 1.35vw, 26px)/1.35 Pixelify, Consolas, monospace; font-variant-ligatures: none; }
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; z-index: -1; filter: brightness(.45); }
+main { width: min(94vw, 62em); margin: 0 auto; padding: 1.2em 0 3em; }
+header { display: flex; align-items: center; gap: .8em; margin-bottom: 1em; }
+h1 { font-size: 2.6em; line-height: 1; color: var(--yellow); }
+header a { margin-left: auto; }
+h2 { font-size: 1.25em; color: var(--cyan); }
+a { color: var(--cyan); }
+form { display: grid; grid-template-columns: 1fr 1fr; gap: .8em; }
+label { color: var(--soft); }
+textarea { display: block; width: 100%; height: 4.6em; margin-top: .25em; resize: vertical; font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--cyan); padding: .55em .7em; }
+button { font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--line); padding: .35em .7em; cursor: pointer; }
+button:hover { border-color: var(--yellow); }
+form button { grid-column: 1 / -1; justify-self: start; color: var(--night); background: var(--yellow); border-color: var(--yellow); padding: .4em 1.6em; }
+button:disabled { opacity: .5; cursor: wait; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+#examples { display: flex; flex-wrap: wrap; align-items: center; gap: .5em; margin-top: .9em; font-size: .85em; }
+section { margin-top: 1.4em; padding: 1em 1.2em; background: var(--panel); border: 3px solid var(--line); }
+#meter { height: 1.5em; margin: .5em 0; background: #173d4a; }
+#meter i { display: block; height: 100%; width: 0; background: var(--cyan); transition: width .6s steps(12); }
+#number { font-size: 2.2em; line-height: 1; color: var(--yellow); }
+#note { color: var(--pink); margin-top: .4em; }
+.rule { color: var(--soft); margin-top: .4em; }
+.row { position: relative; display: grid; grid-template-columns: 8.5em 1fr; gap: .7em; align-items: center; padding: .28em 0; }
+.row span { text-align: right; color: var(--soft); }
+.bar { display: flex; align-items: center; gap: .5em; border-left: 1px solid var(--line); }
+.bar i { height: 22px; background: var(--teal); border-radius: 0 4px 4px 0; }
+.row:hover .bar i, .row:focus .bar i { background: #35c4b9; }
+.tip { display: none; position: absolute; right: 0; top: 0; padding: .2em .6em; background: var(--night); border: 2px solid var(--line); font-size: .85em; }
+.row:hover .tip, .row:focus .tip { display: block; }
+.small { margin-top: .7em; font-size: .85em; color: var(--soft); }
+@media (max-width: 700px) { h1 { font-size: 1.9em; } form { grid-template-columns: 1fr; } .row { grid-template-columns: 6em 1fr; } }
+</style>
+</head>
+<body>
+<canvas id="sky" width="480" height="270" aria-hidden="true"></canvas>
+<main>
+  <header><h1>Match Meter</h1><a href="./">Back to the game</a></header>
+  <form id="form">
+    <label>Headline or post<textarea id="news" maxlength="500" required></textarea></label>
+    <label>What the study says<textarea id="study" maxlength="500" required></textarea></label>
+    <button id="send">Compare</button>
+  </form>
+  <div id="examples">Try one:</div>
+
+  <section id="result" hidden aria-live="polite">
+    <p><b id="number"></b> <span id="verdict"></span></p>
+    <div id="meter"><i></i></div>
+    <p id="note"></p>
+    <p class="rule">This shows how alike the two meanings are. It does not know what is true.</p>
+    <p class="rule">It misses exaggeration. Check words like "may" and "proves" yourself.</p>
+  </section>
+
+  <section>
+    <h2>People do not always agree either</h2>
+    <p>Two people scored the same headline and study from 1 to 5. How far apart were they?</p>
+    <div id="chart" style="margin-top:.7em"></div>
+    <p class="small">3,604 pairs, many of them hard ones. In about 1 in 4 cases, the two people were 2 or more points apart.</p>
+    <p class="small">Do tweets or news stay closer to studies? This data cannot tell: the pairs were not picked at random.</p>
+    <p class="small">Data: <a href="https://huggingface.co/datasets/copenlu/spiced" target="_blank" rel="noopener">SPICED</a>, University of Copenhagen and University of Michigan.</p>
+  </section>
+</main>
+<script src="art.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const STUDY = "The study cannot show that phones cause the bumps.";
+const EXAMPLES = [
+  { name: "Fair headline", news: "Skull bumps found, but study can't say phones cause them", study: STUDY },
+  { name: "Wild headline", news: "Phones make teenagers grow horns", study: STUDY },
+  { name: "The trick it misses", news: "Eating chocolate is proven to give better memory in older adults.", study: "Eating chocolate may be linked to better memory in older adults.", note: 'Fooled! "May be linked" became "proven", and the meter did not notice.' },
+];
+// From content/hype_report.json, "finding": share of reader pairs, and the 95% range
+const GAPS = [["Same score", 34, "34 to 35"], ["1 point apart", 38, "38 to 39"], ["2 points", 19, "19 to 20"], ["3 points", 7, "6 to 7"], ["4 points", 1, "1"]];
+
+function el(tag, className, ...children) {
+  const e = document.createElement(tag);
+  e.className = className;
+  e.append(...children);
+  return e;
+}
+
+async function compare(note = "") {
+  $("send").disabled = true;
+  try {
+    const reply = await fetch("/api/hype", { method: "POST", body: JSON.stringify({ news: $("news").value, study: $("study").value }) });
+    const r = await reply.json();
+    if (!reply.ok) throw new Error(r.error);
+    $("number").textContent = r.score + " out of 100";
+    $("verdict").textContent = r.label;
+    $("note").textContent = note;
+    $("result").hidden = false;
+    $("meter").firstElementChild.style.width = r.score + "%";
+  } catch {
+    $("number").textContent = "The meter is not answering. Is the server running?";
+    $("verdict").textContent = $("note").textContent = "";
+    $("result").hidden = false;
+  }
+  $("send").disabled = false;
+}
+
+$("form").onsubmit = e => { e.preventDefault(); compare(); };
+for (const x of EXAMPLES) {
+  const b = el("button", "", x.name);
+  b.onclick = () => { $("news").value = x.news; $("study").value = x.study; compare(x.note); };
+  $("examples").append(b);
+}
+for (const [name, share, range] of GAPS) {
+  const bar = el("i", "");
+  bar.style.width = share * 2 + "%";
+  const row = el("div", "row", el("span", "", name), el("div", "bar", bar, el("b", "", share + "%")), el("div", "tip", `Likely range: ${range}%`));
+  row.tabIndex = 0;
+  $("chart").append(row);
+}
+Art.sky($("sky").getContext("2d"), "title", 0, 0, 0, 480, 270);
+</script>
+</body>
+</html>

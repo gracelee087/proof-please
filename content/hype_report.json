@@ -1,0 +1,210 @@
+{
+ "what_it_measures": "How similar the meaning of two texts is, on the 1 to 5 scale people used. Not whether something is true.",
+ "data": {
+  "source": "SPICED, https://huggingface.co/datasets/copenlu/spiced, MIT. Wright et al., EMNLP 2022, arXiv 2210.13001",
+  "pairs": 5994,
+  "pairs_scored_by_people": 3604,
+  "dropped_for_overlap_between_splits": 31
+ },
+ "model": "all-MiniLM-L6-v2, 8-bit, run with onnxruntime. Used as it is: it is the embedding baseline.",
+ "dev": {
+  "word overlap": {
+   "r": 0.459,
+   "mse": 0.781,
+   "pairs": 372
+  },
+  "small embedding (potion-base-8M)": {
+   "r": 0.557,
+   "mse": 0.687,
+   "pairs": 372
+  },
+  "embedding (all-MiniLM-L6-v2), no training": {
+   "r": 0.655,
+   "mse": 0.57,
+   "pairs": 372
+  }
+ },
+ "tried_and_dropped_on_dev": "Training the last two layers on SPICED, stopped after 3 of 5 rounds: r 0.67 instead of 0.65 (95% range of the gain -0.01 to 0.05) and a growing error. Adding word overlap: r 0.657. Neither is clearly better. Their code is not kept.",
+ "test": {
+  "word overlap": {
+   "r": 0.556,
+   "mse": 0.788,
+   "pairs": 414,
+   "r_range": [
+    0.476,
+    0.63
+   ]
+  },
+  "embedding (all-MiniLM-L6-v2), no training": {
+   "r": 0.744,
+   "mse": 0.513,
+   "pairs": 414,
+   "r_range": [
+    0.684,
+    0.793
+   ]
+  }
+ },
+ "test_gain_in_r_over_word_overlap_range": [
+  0.134,
+  0.243
+ ],
+ "test_mse_of_the_score_shown": 0.573,
+ "test_mse_if_we_always_guess_the_average": 1.132,
+ "scale": {
+  "similarity": [
+   0.05,
+   0.15,
+   0.25,
+   0.35,
+   0.45,
+   0.55,
+   0.65,
+   0.75,
+   0.85,
+   0.95,
+   1.0
+  ],
+  "score": [
+   1.06,
+   1.21,
+   1.3,
+   1.51,
+   2.21,
+   2.66,
+   3.06,
+   3.41,
+   3.97,
+   4.98,
+   5.0
+  ]
+ },
+ "game_headlines": [
+  {
+   "case": "horns",
+   "percents": [
+    20,
+    52,
+    35
+   ],
+   "closest": 1,
+   "closest_is_highest": true
+  },
+  {
+   "case": "goldfish",
+   "percents": [
+    5,
+    15,
+    77
+   ],
+   "closest": 2,
+   "closest_is_highest": true
+  },
+  {
+   "case": "shark",
+   "percents": [
+    62,
+    22,
+    57
+   ],
+   "closest": 0,
+   "closest_is_highest": true
+  }
+ ],
+ "exaggeration": {
+  "note": "Eight study sentences we wrote, each with a fair headline in new words and an exaggerated one that keeps the words of the study. A small check, not a benchmark. An easier first version, where the fair headline copied the study, gave 8 of 8, which mostly showed that copying scores high. The people who scored SPICED were told that a change in certainty can still be the same finding, so the data does not teach exaggeration.",
+  "exaggerated_scored_lower": 0,
+  "of": 8,
+  "percents": [
+   {
+    "fair": 62,
+    "exaggerated": 100
+   },
+   {
+    "fair": 48,
+    "exaggerated": 100
+   },
+   {
+    "fair": 43,
+    "exaggerated": 72
+   },
+   {
+    "fair": 60,
+    "exaggerated": 62
+   },
+   {
+    "fair": 52,
+    "exaggerated": 82
+   },
+   {
+    "fair": 43,
+    "exaggerated": 77
+   },
+   {
+    "fair": 60,
+    "exaggerated": 100
+   },
+   {
+    "fair": 43,
+    "exaggerated": 70
+   }
+  ]
+ },
+ "word_rule_for_exaggeration": {
+  "what": "A rule that warns when the headline uses sure words (proves, causes) and the study careful ones (may, linked). Tuned on 100 pairs, tested once on 563 (copenlu/scientific-exaggeration-detection).",
+  "test": {
+   "pairs": 563,
+   "really_exaggerated": 122,
+   "warnings": 30,
+   "right_warnings": 13,
+   "accuracy": 0.776,
+   "always_saying_no_accuracy": 0.783,
+   "gain_over_always_no_range": [
+    -0.027,
+    0.011
+   ],
+   "logistic_regression_accuracy": 0.714
+  },
+  "decision": "Left out: most of its warnings were wrong."
+ },
+ "finding": {
+  "question": "Do two people agree on whether a headline matches a study?",
+  "pairs": 3604,
+  "share_by_points_apart": [
+   0.344,
+   0.384,
+   0.194,
+   0.067,
+   0.011
+  ],
+  "range_by_points_apart": [
+   [
+    0.335,
+    0.354
+   ],
+   [
+    0.375,
+    0.393
+   ],
+   [
+    0.188,
+    0.2
+   ],
+   [
+    0.063,
+    0.071
+   ],
+   [
+    0.009,
+    0.013
+   ]
+  ],
+  "share_2_or_more_apart": 0.272,
+  "range_2_or_more_apart": [
+   0.264,
+   0.279
+  ],
+  "limits": "About the pairs in SPICED only, which were picked to cover everything from unlike to very alike, so they include many hard ones. The authors removed some unreliable readers and corrected some scores.",
+  "why_not_tweets_or_news": "The pairs were picked to fill equal steps of a model's similarity score, with a different model for tweets than for news. The average score of each group is a result of that choice, so it says nothing about whether tweets or news stay closer to studies."
+ }
+}

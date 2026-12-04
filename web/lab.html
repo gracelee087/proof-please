@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the Lab - Proof, Please!</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: Pixelify; src: url(PixelifySans.ttf); font-weight: 400 700; unicode-range: U+20-2F, U+3A-FFFF; } /* its 5 looks like an S, so digits use the next font */
+:root { --night: #0d0b1e; --panel: #1b1838; --text: #f4f1ff; --soft: #b9b3dd; --line: #4b4590; --cyan: #3df5e6; --pink: #ff4d8d; --yellow: #ffd34d; --red: #ff3344; --green: #5dff9b; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { min-height: 100dvh; background: var(--night); color: var(--text); font: 500 clamp(17px, 1.35vw, 26px)/1.35 Pixelify, Consolas, monospace; font-variant-ligatures: none; } /* its fi looks like an A */
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; z-index: -1; filter: brightness(.45); }
+main { width: min(94vw, 62em); margin: 0 auto; padding: 1.2em 0 3em; }
+header { display: flex; align-items: center; gap: .8em; margin-bottom: 1em; }
+h1 { font-size: 2.6em; line-height: 1; color: var(--yellow); }
+header a { margin-left: auto; }
+h2 { width: fit-content; background: var(--night); padding: 0 .4em; font-size: 1.1em; color: var(--cyan); margin: 1.4em 0 .5em; }
+a { color: var(--cyan); }
+canvas.icon { image-rendering: pixelated; flex: none; }
+form { display: flex; gap: .6em; }
+input { flex: 1; min-width: 0; font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--cyan); padding: .55em .7em; }
+input::placeholder { color: var(--soft); }
+button { font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--line); padding: .35em .7em; cursor: pointer; text-align: left; }
+button:hover { border-color: var(--yellow); }
+form button { color: var(--night); background: var(--yellow); border-color: var(--yellow); padding: 0 1.4em; }
+button:disabled { opacity: .5; cursor: wait; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+#examples { display: flex; flex-wrap: wrap; gap: .5em; margin-top: .7em; font-size: .85em; }
+#status { margin-top: 1.2em; font-size: 1.2em; color: var(--yellow); }
+#answer p { width: fit-content; max-width: 100%; margin-top: .5em; padding: .5em .8em; font-size: 1.25em; background: var(--panel); border-left: 6px solid var(--green); }
+#answer.unknown p { border-color: var(--yellow); }
+#map { overflow-x: auto; background: #0d0b1ecc; border: 3px solid var(--line); }
+#map > div { position: relative; margin: 0 auto; }
+#map svg { position: absolute; inset: 0; }
+#map path { fill: none; stroke: var(--cyan); stroke-width: 3; stroke-dasharray: 1; animation: thread 1.1s ease-out backwards; }
+#map path.CHECKS { stroke: var(--green); }
+@keyframes thread { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.node { position: absolute; width: 170px; height: 62px; display: flex; align-items: center; gap: 8px; padding: 4px 7px; overflow: hidden; background: var(--panel); border: 2px solid var(--line); font-size: 15px; line-height: 1.1; }
+.node span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.node small { display: block; color: var(--soft); font-size: 13px; }
+.node.origin { border-color: var(--yellow); } .node.post { border-color: var(--red); } .node.clue { border-color: var(--green); }
+.legend { display: flex; flex-wrap: wrap; gap: .3em 1.4em; font-size: .85em; padding: .3em .7em; background: var(--night); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17em), 1fr)); gap: .7em; }
+.card { display: flex; align-items: flex-start; gap: .7em; background: var(--panel); border: 3px solid var(--green); padding: .7em; font-size: .9em; }
+.card.post { border-color: var(--red); }
+.card b { display: block; color: var(--yellow); font-weight: 500; }
+.card q { display: block; margin: .3em 0; color: var(--green); }
+.card small { display: block; color: var(--pink); }
+.card a { display: block; width: fit-content; margin-top: .3em; }
+details { margin-top: 1.6em; background: #0d0b1ecc; border: 3px solid var(--line); padding: .5em .8em; font-size: .85em; }
+summary { cursor: pointer; }
+pre { margin-top: .6em; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.45 Consolas, monospace; color: var(--cyan); }
+@media (max-width: 600px) { h1 { font-size: 1.9em; } form { flex-direction: column; } form button { padding: .5em; text-align: center; } }
+@media (prefers-reduced-motion: reduce) { #map path { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="sky" width="480" height="270" aria-hidden="true"></canvas>
+<main>
+  <header><h1>Ask the Lab</h1><a href="./">Back to the game</a></header>
+  <form id="form">
+    <input id="question" maxlength="300" required aria-label="Your question" placeholder="Ask about the horns, the goldfish or the shark">
+    <button id="send">Ask</button>
+  </form>
+  <div id="examples"></div>
+  <p id="status" role="status"></p>
+  <section id="result" hidden>
+    <div id="answer" aria-live="polite"></div>
+    <div id="trail">
+      <h2>The trail in the graph</h2>
+      <div id="map"></div>
+      <p class="legend"><span style="color:var(--yellow)">Starting point</span><span style="color:var(--cyan)">Copied from</span><span style="color:var(--green)">Checked by</span><span style="color:var(--red)">Post made up for this game</span></p>
+    </div>
+    <div id="real"><h2>Sources</h2><div class="cards"></div></div>
+    <div id="posts"><h2>Rumor posts, made up for this game. Not evidence.</h2><div class="cards"></div></div>
+    <details><summary>How did it find this?</summary><div id="steps"></div></details>
+  </section>
+</main>
+<script src="art.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const EXAMPLES = [
+  "Do phones make teenagers grow horns?",
+  "What did the horn study really measure?",
+  "How many posts about the goldfish lead back to the same website?",
+  "Where did @smart_ai_blog get its goldfish number?",
+  "Who made the fake shark photo?",
+];
+
+function el(tag, className, ...children) {
+  const e = document.createElement(tag);
+  e.className = className;
+  e.append(...children.filter(Boolean));
+  return e;
+}
+
+function icon(name, scale) {
+  const { w, h } = Art.size(name), c = el("canvas", "icon");
+  c.width = w; c.height = h;
+  c.style.width = w * scale + "px";
+  Art.draw(c.getContext("2d"), name, "idle", 0, w / 2, h);
+  return c;
+}
+
+function card(s) {
+  const text = el("div", "", el("b", "", `${s.who}, ${s.year}`), s.text, s.quote && el("q", "", s.quote));
+  if (s.invented) text.append(el("small", "", "Made up for this game"));
+  if (s.url) {
+    const a = el("a", "", s.via ? `Read about it: ${s.via}` : "Open the source");
+    a.href = s.url; a.target = "_blank"; a.rel = "noopener";
+    text.append(a);
+  }
+  return el("div", "card " + s.kind, icon("card-" + s.kind, 2), text);
+}
+
+// Starting points stand on the left. Every copy or check is one column further right.
+function drawMap({ nodes, edges }) {
+  const W = 170, H = 62, GX = 46, GY = 14, byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+  const from = id => edges.filter(e => e.a === id).map(e => e.b);
+  const column = id => from(id).length ? 1 + Math.max(...from(id).map(column)) : 0;
+  const columns = [];
+  for (const n of nodes) (columns[n.col = column(n.id)] ||= []).push(n);
+  columns.forEach((list, x) => {
+    const parentRow = n => Math.min(...from(n.id).map(id => byId[id].row));
+    if (x) list.sort((a, b) => parentRow(a) - parentRow(b)); else list.sort((a, b) => a.id < b.id ? -1 : 1);
+    list.forEach((n, row) => Object.assign(n, { row, x: 14 + x * (W + GX), y: 14 + row * (H + GY) }));
+  });
+  const w = 28 + columns.length * (W + GX) - GX, h = 28 + Math.max(...columns.map(c => c.length)) * (H + GY) - GY;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("width", w); svg.setAttribute("height", h);
+  svg.innerHTML = edges.map(({ a, b, type }) => {
+    const p = byId[a], q = byId[b], x1 = p.x, y1 = p.y + H / 2, x2 = q.x + W, y2 = q.y + H / 2, m = x2 + GX / 2;
+    return `<path class="${type}" pathLength="1" style="animation-delay:${(columns.length - 1 - p.col) * .35}s" d="M${x1} ${y1}H${m}V${y2}H${x2}"/>`;
+  }).join("");
+  const box = el("div", "", svg, ...nodes.map(n => {
+    const e = el("div", `node ${n.kind} ${n.col ? "" : "origin"}`, icon("card-" + n.kind, 1), el("div", "", el("span", "", n.who), el("small", "", `${n.year}${n.invented ? ", made up" : ""}`)));
+    e.style.left = n.x + "px"; e.style.top = n.y + "px"; e.title = n.who;
+    return e;
+  }));
+  box.style.width = w + "px"; box.style.height = h + "px";
+  $("map").replaceChildren(box);
+}
+
+const post = async question => {
+  const r = await fetch("/api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question }) });
+  if (!r.ok) throw Error(r.status);
+  return r.json();
+};
+
+const busy = on => document.querySelectorAll("button").forEach(b => b.disabled = on);
+
+async function ask(question) {
+  $("question").value = question;
+  $("result").hidden = true;
+  $("status").textContent = "Following the threads...";
+  busy(true);
+  try {
+    show(await post(question));
+    $("status").textContent = "";
+  } catch {
+    $("status").textContent = "The Lab could not answer. Please try again.";
+  }
+  busy(false);
+}
+
+function show(r) {
+  $("answer").className = r.found ? "" : "unknown";
+  $("answer").replaceChildren(...r.answer.split("\n").filter(l => l.trim()).map(l => el("p", "", l)));
+  $("trail").hidden = !r.path.edges.length;
+  if (r.path.edges.length) drawMap(r.path);
+  for (const [id, invented] of [["real", false], ["posts", true]]) {
+    const list = r.sources.filter(s => s.invented === invented);
+    $(id).hidden = !list.length;
+    $(id).querySelector(".cards").replaceChildren(...list.map(card));
+  }
+  $("steps").replaceChildren(...r.steps.map(s => el("div", "", s.tool === "GraphRAG"
+    ? "GraphRAG: it searched the passages, then followed the graph from each hit ($hits)."
+    : "text2cypher: the AI wrote this query.", el("pre", "", s.cypher))));
+  document.querySelector("details").hidden = !r.steps.length;
+  $("result").hidden = false;
+}
+
+function off() {
+  $("status").textContent = "The Lab is off today. The game still works!";
+  $("form").hidden = $("examples").hidden = true;
+}
+
+document.querySelector("header").prepend(icon("terminal", 2));
+Art.sky($("sky").getContext("2d"), "title", 0, 0, 0, 480, 270);
+$("examples").append(...EXAMPLES.map(q => { const b = el("button", "", q); b.onclick = () => ask(q); return b; }));
+$("form").onsubmit = e => { e.preventDefault(); ask($("question").value); };
+post("").then(r => r.off && off(), off);
+</script>
+</body>
+</html>
