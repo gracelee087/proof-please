@@ -82,6 +82,8 @@ We wrote the questions ourselves, and Claude models graded the answers. So this 
 
 ## Sources and licences
 
+Our code is under the [MIT licence](LICENSE). The parts below keep their own licences.
+
 - [Relate](https://github.com/relatedb/relate), Apache 2.0
 - Titles and abstracts from [arXiv](https://arxiv.org) (CC0). Thank you to arXiv for use of its open access interoperability. Papers from [PubMed Central](https://pmc.ncbi.nlm.nih.gov), all CC BY. Authors, journals and citations from [OpenAlex](https://openalex.org) (CC0)
 - Full text, CC BY: [Remote Labor Index](https://arxiv.org/abs/2510.26787) (Mazeika et al., 2025) and [Breath-holding in COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC8200551/) (Messineo et al., 2021)
