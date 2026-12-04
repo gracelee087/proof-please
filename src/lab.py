@@ -8,6 +8,7 @@ import os
 import re
 import threading
 import time
+from contextlib import closing
 
 from dotenv import load_dotenv
 from hype import embed, model
@@ -93,7 +94,11 @@ def warm_up() -> None:
 
 
 def ask(question: str) -> dict:
-    conn = connect(read_only=True)
+    with closing(connect(read_only=True)) as conn:
+        return answer(conn, question)
+
+
+def answer(conn, question: str) -> dict:
     if not os.environ.get("ANTHROPIC_API_KEY") or not run(conn, "MATCH (p:Passage) RETURN p.id LIMIT 1"):  # no key, or an old graph
         return {"off": True}
     if not question.strip():  # the page asks this to see if the lab is on
@@ -149,7 +154,6 @@ def ask(question: str) -> dict:
     found = {r["id"]: r["card"] for r in rows}
     sources = [found[i] for i in dict.fromkeys(reply["sources"]) if i in found]
     trail = run(conn, TRAIL, ids=list(found)) + run(conn, SIDES, ids=list(found))
-    conn.close()
     return {"found": reply["found"], "answer": reply["answer"], "sources": sources,
             "path": {"nodes": list({n["id"]: n for r in trail for n in r["nodes"]}.values()),
                      "edges": list({(e["a"], e["b"]): e for r in trail for e in r["edges"]}.values())},

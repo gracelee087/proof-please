@@ -15,7 +15,7 @@ const save = { done: [], best: {}, run: null, mute: false, ...saved };
 const store = () => localStorage.setItem("proof2", JSON.stringify(save));
 const has = power => save.done.includes({ lens: "robots", trail: "breath", rewind: "brain" }[power]);
 const api = async (name, args = {}) => {
-  const r = await fetch(`api/${name}?${new URLSearchParams(args)}`);
+  const r = await fetch(`api/${name}?${new URLSearchParams(args)}`, { signal: AbortSignal.timeout(8000) });
   if (!r.ok) throw new Error(name);
   return r.json();
 };
@@ -85,6 +85,14 @@ function panelKey(e) {
       .sort(([, p], [, q]) => Math.abs(p.top - a.top) * 4 + Math.abs(p.left - a.left) - Math.abs(q.top - a.top) * 4 - Math.abs(q.left - a.left))[0];
     next?.[0].focus();
   } else (all[i] || all[0])?.click();
+}
+/** No answer from the server? The player can try again, or go on without it (null). */
+async function askServer(name, args) {
+  for (;;) {
+    try { return await api(name, args); } catch {
+      if (await panel(`<div class="talk bad"><p>The game server did not answer.</p></div><button value="again" autofocus>Try again</button><button>Go on without it</button>`) !== "again") return null;
+    }
+  }
 }
 const icon = (name, w = 24, h = 24, state = "idle") => `<canvas width="${w}" height="${h}" data-art="${name}" data-state="${state}" style="image-rendering:pixelated;width:calc(${w}*var(--u))"></canvas>`;
 const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`);
@@ -628,7 +636,8 @@ async function findSource() {
     if (!s.paper) { Sound.play(+i === s.answer ? "right" : "wrong"); note = s.results[i]; if (+i !== s.answer) continue; await panel(`<div class="talk good"><p>${esc(note)}</p></div><button autofocus>Ask them</button>`); return; }
     let found, id, journals = "";
     do {
-      try { found = (await api("papers", { shelf: lvl.kase.id, words: s.options[i], journals })).papers; } catch { return; }   // no library: just take the card
+      found = (await askServer("papers", { shelf: lvl.kase.id, words: s.options[i], journals }))?.papers;
+      if (!found) return;                             // no library: just take the card
       id = await panel(`<small>REAL STUDIES FOR “${esc(s.options[i].toUpperCase())}”</small><p>${journals && !found.some(p => p.id === s.paper) ? "Filters can hide the study you need!" : esc(s.pick)}</p><div class="papers">${found.map(p => `<button value="${p.id}">${esc(p.title)} <small>${p.year}${placeOf(p) && `, ${esc(placeOf(p))}`}</small></button>`).join("")}</div>
         <div class="row"><button value="filter">${journals ? "Show all studies" : "Only studies in journals"}</button><button value="back" data-esc>Not here. Try other words</button></div>`);
       if (id === "filter") journals = journals ? "" : "yes";
@@ -641,8 +650,8 @@ async function findSource() {
 
 /** Step 3: the record of the study, from the graph. */
 async function checkPaper(id) {
-  let p;
-  try { p = await api("paper", { id }); } catch { return; }
+  const p = await askServer("paper", { id });
+  if (!p) return;
   await panel(`<small>${stepName(3)}</small><h2>${esc(p.title)}</h2><div class="record"><b>Who?</b><span>${esc(p.author)}${p.authors > 1 ? ` and ${p.authors - 1} others` : ""}</span>
     <b>Where?</b><span>${p.journal ? `${esc(p.journal)}, ${p.year}. A journal, where other experts usually check a study first.` : `${esc(placeOf(p))}, ${p.year}. Anyone can read it there. We found no journal.`}</span>
     ${p.used_by.length ? `<b>Used by?</b><span>${p.used_by.map(esc).join("<br>")}</span>` : ""}</div><button autofocus>Read it</button>`);
@@ -655,8 +664,8 @@ async function questions(at) {
     if (q.at != at) continue;                         // no card: after the trace
     const card = k.nodes.find(n => n.id === q.card), help = at ? "" : k.nr === 1 ? `<p class="small">Your card says: ${esc(card.text)}</p>` : k.nr === 2 ? `<p class="small">Think of this card: ${esc(card.who)}</p>` : "";
     const answer = await panel(`<small>${q.step ? stepName(q.step) : at ? "THINK" : "YOU DECIDE"}</small><h2>${at ? esc(q.ask) : `“${esc(q.ask)}”`}</h2>${help}<div class="${q.options.join("").length > 70 ? "list" : "row"}">${q.options.map(o => `<button value="${esc(o)}">${esc(o)}</button>`).join("")}</div>`);
-    let r;
-    try { r = await api("judge", { case: k.id, nr: i, answer }); } catch { continue; }
+    const r = await askServer("judge", { case: k.id, nr: i, answer });
+    if (!r) continue;
     Sound.play(r.ok ? "right" : "wrong");
     if (r.ok) hero.hp = Math.min(5, hero.hp + 1);
     await panel(`<div class="talk ${r.ok ? "good" : "bad"}"><h2>${r.ok ? "Right!" : `Not quite: ${esc(r.answer)}`}</h2><p>${esc(r.why)}</p></div><button autofocus>Go on</button>`);
