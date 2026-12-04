@@ -4,5 +4,6 @@ __pycache__/
 *.pyc
 data/raw/
 data/*.rl*
+!data/proof.rl
 data/spiced/
 __pycache__/

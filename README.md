@@ -1,10 +1,12 @@
 # Proof, Please!
 
-A pixel action game for students aged about 12 to 18. You chase a rumor back to where it started, look for real studies, and beat the boss with evidence.
+A pixel action game where students aged about 12 to 18 beat rumors with real research. [Watch the demo (2 minutes)](https://youtu.be/-yWsXa6C8jI)
 
 ![The game](content/game_screenshot.png)
 
-Many students are told to "check the source", but nobody shows them how. This game teaches research in five steps:
+## Use case
+
+Many students are told to "check the source", but nobody shows them how. In this game they chase a rumor back to where it started, find real studies and beat the boss with evidence. They practise research in five steps:
 
 | Step | What you do in the game |
 |---|---|
@@ -18,25 +20,15 @@ The steps follow five learning objectives of the College Board's AP Seminar cour
 
 The three cases: "AI will replace everything humans do", "Hold your breath for 10 seconds to test for the virus", and "ChatGPT rots your brain". The posts that spread the rumors are made up and marked as made up. The studies and quotes are real.
 
-## Run it
+**The relationships that matter:** who copied from whom, who checked it, and which study refutes which claim.
 
-You need [uv](https://docs.astral.sh/uv/) and a browser.
+## How it uses Relate
 
-```
-uv sync
-uv run python src/build_game.py
-uv run python src/server.py
-```
+- **Mode:** single file, `data/proof.rl`
+- **Why this mode:** A teacher can run the game on one computer, offline, with no database server. The whole graph comes with the repository, and you can open the same file yourself.
+- **What the graph models:** rumors, the posts that spread them, the evidence, and 104 real studies. 351 nodes and 545 relationships.
 
-Open http://127.0.0.1:8000. Move with the arrow keys, jump with Space, dash with X, scan with C. The game works offline and needs no key.
-
-**Ask the Lab** (http://127.0.0.1:8000/lab.html) is a chatbot for teachers. It needs an Anthropic API key: copy `.env.example` to `.env` and put your key after `ANTHROPIC_API_KEY=`. It uses `claude-opus-5-5`. One answer costs about 3 US cents.
-
-![Ask the Lab](content/lab_screenshot.png)
-
-## What Relate does
-
-The whole game runs on one embedded Relate file, `data/proof.rl`. The relationships are the game:
+![Part of the graph](content/graph.png)
 
 ```
 (:Source {post})-[:COPIED_FROM]->(:Source)          who copied from whom
@@ -47,16 +39,47 @@ The whole game runs on one embedded Relate file, `data/proof.rl`. The relationsh
 (:Question)-[:TRAINS]->(:Step)                      what each question teaches
 ```
 
+The game asks the graph while you play:
+
 - **The trace:** a path query follows `COPIED_FROM` from a post to its starting points.
 - **The boss:** a card only hurts the boss if the graph has a `REFUTES` relationship to the claim.
 - **The paper search:** a vector index over the abstracts.
 - **Ask the Lab:** vector and full-text search, then the graph around each hit (GraphRAG). For counting and paths, Claude writes its own Cypher (text2cypher).
 
-Try this one. Which ideas do studies disagree about?
+## Setup and run
 
-```cypher
-MATCH (i:Idea) WHERE EXISTS { (:Paper)-[:SUPPORTS]->(i) } AND EXISTS { (:Paper)-[:REFUTES]->(i) } RETURN i.text
+You need [Git](https://git-scm.com), [uv](https://docs.astral.sh/uv/) and a browser.
+
 ```
+git clone https://github.com/gracelee087/proof-please
+cd proof-please
+uv sync
+uv run python src/server.py
+```
+
+Open http://127.0.0.1:8000. Move with the arrow keys, jump with Space, dash with X, scan with C. After the setup, the game works offline and needs no key.
+
+**Ask the Lab** (http://127.0.0.1:8000/lab.html) is a chatbot for teachers. It needs an Anthropic API key: copy `.env.example` to `.env`, put your key after `ANTHROPIC_API_KEY=` and start the server again. It uses `claude-opus-5-5`. One answer costs about 3 US cents.
+
+![Ask the Lab](content/lab_screenshot.png)
+
+## Where the data lives
+
+The graph is one file in this repository: [`data/proof.rl`](data/proof.rl). To look inside, [install the `relate` command](https://relatedb.ai/docs/get-started/install) and ask it something.
+
+Which cards beat the boss?
+
+```
+relate -d data/proof.rl --read-only --mode table "MATCH (card:Source)-[:REFUTES]->(claim:Claim) RETURN card.who AS card, claim.text AS claim"
+```
+
+Which ideas do studies disagree about?
+
+```
+relate -d data/proof.rl --read-only --mode table "MATCH (a:Paper)-[:SUPPORTS]->(i:Idea)<-[:REFUTES]-(b:Paper) RETURN i.text AS idea, count(DISTINCT a) AS studies_for, count(DISTINCT b) AS studies_against"
+```
+
+The graph is built from the files in `content/`. To build it again, stop the server and run `uv run python src/build_game.py`. This replaces `data/proof.rl`.
 
 ## How good is it?
 
