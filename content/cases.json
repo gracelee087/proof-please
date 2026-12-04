@@ -51,170 +51,260 @@
  ],
  "cases": [
   {
-   "id": "horns",
+   "id": "robots",
    "nr": 1,
-   "title": "Phone Horns",
+   "title": "Robots Take Over",
    "district": "Neon School",
-   "rumor": "Phones are making teenagers grow horns!",
-   "brief": "The whole school is panicking. Trace the rumor to its start.",
+   "rumor": "AI will replace everything humans do! Why study?",
+   "brief": "Half the school has stopped studying. What did scientists really test?",
+   "truth": "AI can do more and more jobs, but not all of them. Nobody knows yet how far it will go.",
    "power": {
     "id": "lens",
     "name": "Source Lens",
-    "rule": "Open the study. What did they really measure, and who earns money from it?"
+    "rule": "Guess or test? Find the study and ask what it really tested."
    },
    "nodes": [
     {
-     "id": "h-post1",
+     "id": "r-post1",
      "kind": "post",
-     "year": 2019,
-     "who": "@skulltruth",
-     "text": "Phones are giving kids HORNS! Share before they delete this!!",
+     "year": 2026,
+     "who": "@future_now",
+     "text": "AI takes EVERY job next year! Share before it's too late!!",
      "tactic": "rush",
      "from": [
-      "h-wapo"
+      "r-altman",
+      "r-hinton"
      ]
     },
     {
-     "id": "h-post2",
+     "id": "r-post2",
      "kind": "post",
-     "year": 2019,
-     "who": "@angry_uncle",
-     "text": "Horn generation. Lazy kids did this to themselves. Ban every phone!",
+     "year": 2026,
+     "who": "@school_is_over",
+     "text": "You still study? How dumb. Lazy teachers hide the truth from you!",
      "tactic": "rage",
      "from": [
-      "h-bbc"
+      "r-post1"
      ]
     },
     {
-     "id": "h-post3",
+     "id": "r-post3",
      "kind": "post",
-     "year": 2019,
+     "year": 2026,
      "who": "@dailywow",
-     "text": "A top doctor confirmed it. Trust me.",
+     "text": "A top scientist tested it. AI does everything you can. Trust me.",
      "tactic": "expert",
      "from": [
-      "h-post1"
+      "r-study"
      ]
     },
     {
-     "id": "h-post4",
+     "id": "r-post4",
      "kind": "post",
      "year": 2026,
      "who": "@newsbot_x",
-     "text": "[Picture of a teenager with huge horns] THE PHOTO THEY HIDE FROM YOU",
+     "text": "[Picture of robots in every classroom seat] IT HAS STARTED",
      "tactic": "ai-image",
      "from": [
-      "h-post1"
+      "r-post1"
      ]
     },
     {
-     "id": "h-wapo",
-     "kind": "news",
+     "id": "r-altman",
+     "kind": "quote",
      "year": 2019,
-     "who": "The Washington Post",
-     "text": "Its headline said horns are growing on young people's skulls, and that research suggests phone use is to blame.",
-     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
-     "via": "McGill University",
-     "from": [
-      "h-study"
-     ]
+     "who": "Sam Altman, head of OpenAI",
+     "text": "He said AI will probably replace most jobs. That was a guess about the future, not a test.",
+     "quote": "probably replace most of the jobs people do today",
+     "url": "https://time.com/article/2026/05/26/sam-altman-ai-job-losses-openAI-/",
+     "via": "TIME",
+     "from": [],
+     "person": {
+      "name": "Sam Altman",
+      "org": "OpenAI",
+      "kind": "AI company"
+     }
     },
     {
-     "id": "h-bbc",
-     "kind": "news",
-     "year": 2019,
-     "who": "BBC",
-     "text": "An earlier BBC story called the bump a “spike-like feature”. Not a horn.",
-     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
-     "via": "McGill University",
-     "from": [
-      "h-study"
-     ]
+     "id": "r-hinton",
+     "kind": "quote",
+     "year": 2016,
+     "who": "Geoffrey Hinton, professor",
+     "text": "He guessed that AI would beat X-ray doctors within five years. But demand for those doctors kept growing.",
+     "quote": "AI would outperform radiologists within five years",
+     "url": "https://www.hbs.edu/bigs/rhetoric-calming-on-ai-job-losses",
+     "via": "Harvard Business School",
+     "from": [],
+     "person": {
+      "name": "Geoffrey Hinton",
+      "org": "University of Toronto",
+      "kind": "university"
+     }
     },
     {
-     "id": "h-study",
+     "id": "r-study",
      "kind": "study",
-     "year": 2018,
-     "who": "Shahar and Sayers, Scientific Reports",
-     "text": "The study looked at neck X-rays of 1,200 people. All were taken at one clinic.",
-     "quote": "All radiographs were obtained by a trained radiographer, at a single chiropractic clinic",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820356/",
+     "year": 2025,
+     "who": "Remote Labor Index, 47 researchers",
+     "text": "They gave AI 240 real paid computer jobs. The best AI did only 2.5% as well as a person.",
+     "quote": "with the highest-performing agent achieving an automation rate of 2.5%",
+     "url": "https://arxiv.org/abs/2510.26787",
      "from": []
     },
     {
-     "id": "h-money",
+     "id": "r-update",
      "kind": "clue",
-     "year": 2018,
+     "year": 2026,
+     "who": "The same test, one year later",
+     "text": "The best AI now does 41.25% of the jobs as well as a person. That is a fast change. (Seen on 4 December 2026.)",
+     "url": "https://www.remotelabor.ai/",
+     "about": "r-study"
+    },
+    {
+     "id": "r-limits",
+     "kind": "clue",
+     "year": 2025,
      "who": "The small print of the study",
-     "text": "One of the two authors sells posture advice and products.",
-     "quote": "David Shahar provides posture related services as a chiropractic clinician and posture related advice and products",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5820356/",
-     "about": "h-study"
+     "text": "Some work was never tested: work with your hands, or work with customers.",
+     "quote": "we excluded work requiring physical labor",
+     "url": "https://arxiv.org/abs/2510.26787",
+     "about": "r-study"
     },
     {
-     "id": "h-check",
+     "id": "r-changed",
      "kind": "clue",
-     "year": 2019,
-     "who": "McGill University",
-     "text": "Fact-checkers read the study: nobody measured phone use.",
-     "quote": "Also, cell phone use was not measured. At all.",
-     "url": "https://www.mcgill.ca/oss/article/technology-pseudoscience/moral-panic-over-smartphones-takes-satanic-overtones",
-     "about": "h-study"
-    },
-    {
-     "id": "h-fix",
-     "kind": "clue",
-     "year": 2019,
-     "who": "Correction in Scientific Reports",
-     "text": "The authors changed their text. They now say the study cannot show that phones cause the bumps.",
-     "quote": "we are unable to draw direct causal links between EEOP formation and other issues such as poor posture and/or the use of mobile phones",
-     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6751171/",
-     "about": "h-study"
+     "year": 2026,
+     "who": "Sam Altman, seven years later",
+     "text": "He says AI has taken fewer office jobs than he expected.",
+     "quote": "delighted to be wrong",
+     "url": "https://time.com/article/2026/05/26/sam-altman-ai-job-losses-openAI-/",
+     "via": "TIME",
+     "about": "r-altman"
     }
    ],
    "boss": {
-    "name": "The Horned Headline",
+    "name": "The Doom Printer",
     "rounds": [
      {
-      "claim": "Scientists PROVED that phones grow horns!",
-      "card": "h-fix",
-      "why": "Even the authors say their study cannot show that."
+      "claim": "AI already does ALL human work!",
+      "cards": [
+       "r-study",
+       "r-update",
+       "r-limits"
+      ],
+      "why": "The best AI did fewer than half of the test jobs well. Other jobs were never tested."
      },
      {
-      "claim": "They checked how much each person used a phone!",
-      "card": "h-check",
-      "why": "They only had X-rays. Phone use was never measured."
+      "claim": "Famous people said it, so it MUST come true!",
+      "cards": [
+       "r-hinton",
+       "r-changed"
+      ],
+      "why": "Famous people guess wrong too. A guess is not a test."
      },
      {
-      "claim": "And nobody earns a cent from this story!",
-      "card": "h-money",
-      "why": "One author sells posture products. That does not make him wrong, but you should know it."
+      "claim": "Fine! Then AI is useless and nothing will change!",
+      "cards": [
+       "r-update"
+      ],
+      "why": "From 2.5% to 41.25% in about a year. It is changing fast."
      }
     ]
    },
    "hoot": {
-    "says": "I read the study for you. They followed 1,200 teenagers and their phones.",
-    "card": "h-study",
-    "fix": "Wrong, HOOT! The people were 18 to 86 years old. The study had X-rays, not phone data."
+    "says": "I read the study for you. The AI did almost all of the 240 jobs.",
+    "card": "r-study",
+    "fix": "Wrong, HOOT! The best AI did only 2.5% of the jobs as well as a person."
    },
    "hype": {
-    "source": "The study cannot show that phones cause the bumps.",
-    "card": "h-fix",
+    "source": "The best AI did 2.5% of the test jobs as well as a person.",
+    "card": "r-study",
     "headlines": [
-     "Phones make teenagers grow horns",
-     "Skull bumps found, but study can't say phones cause them",
-     "Scientists prove phones deform your skull"
+     "AI will replace all human workers",
+     "AI did only a few of the test jobs as well as people",
+     "Scientists say school is useless now"
     ],
     "closest": 1
-   }
+   },
+   "search": {
+    "card": "r-study",
+    "paper": "2510.26787",
+    "task": "Somebody tested AI on real jobs. Which words will find that study?",
+    "pick": "The test is called “Remote Labor Index”. Which one is it?",
+    "options": [
+     "robots destroy the world",
+     "AI agents automation of real remote work",
+     "why school is useless"
+    ]
+   },
+   "questions": [
+    {
+     "ask": "How far did this study go?",
+     "options": [
+      "Only an idea",
+      "A test with 240 jobs",
+      "Every job in the world"
+     ],
+     "card": "r-study",
+     "answer": "A test with 240 jobs",
+     "why": "It was a real test. But a test is smaller than the whole world.",
+     "at": "r-study"
+    },
+    {
+     "ask": "Who runs a company that sells AI?",
+     "options": [
+      "Sam Altman",
+      "Geoffrey Hinton",
+      "Both"
+     ],
+     "card": "r-altman",
+     "answer": "Sam Altman",
+     "why": "That does not make him wrong. But you should know it.",
+     "at": "r-changed"
+    },
+    {
+     "ask": "AI already does all human work.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "r-study",
+     "answer": "It is fake",
+     "why": "The test shows it: not even half of the jobs."
+    },
+    {
+     "ask": "AI can do more jobs than a year ago.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "r-update",
+     "answer": "Believe it",
+     "why": "The same test went from 2.5% to 41.25%."
+    },
+    {
+     "ask": "When I grow up, all jobs will be gone.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "r-changed",
+     "answer": "Nobody knows yet",
+     "why": "Nobody can test the future. Even experts change their guesses."
+    }
+   ]
   },
   {
-   "id": "goldfish",
+   "id": "breath",
    "nr": 2,
-   "title": "Goldfish Brain",
+   "title": "The 10-Second Test",
    "district": "Arcade Harbor",
-   "rumor": "Your attention span is shorter than a goldfish's: 8 seconds!",
-   "brief": "Everybody quotes this number. Find the study behind it. If there is one.",
+   "rumor": "Hold your breath for 10 seconds. If you can, you don't have the virus!",
+   "brief": "It is 2020. Everybody forwards this message. Who wrote it?",
+   "truth": "The breath test does not show if you have the virus.",
    "power": {
     "id": "trail",
     "name": "Trail Vision",
@@ -222,309 +312,443 @@
    },
    "nodes": [
     {
-     "id": "g-post1",
+     "id": "b-post1",
      "kind": "post",
-     "year": 2015,
-     "who": "@brainfacts",
-     "text": "You: 8 seconds. Goldfish: 9 seconds. You just lost to a FISH.",
+     "year": 2020,
+     "who": "@wake_up_people",
+     "text": "A FREE test, and they hide it from us! Aren't you angry?!",
      "tactic": "rage",
      "from": [
-      "g-time"
+      "b-stanford"
      ]
     },
     {
-     "id": "g-post2",
+     "id": "b-post2",
      "kind": "post",
-     "year": 2019,
-     "who": "@study_hacks",
-     "text": "500 articles say it. 500 articles can't be wrong!",
+     "year": 2020,
+     "who": "@family_group",
+     "text": "Everyone in my chats sent me this. They can't all be wrong!",
      "tactic": "crowd",
      "from": [
-      "g-papers"
+      "b-japan"
      ]
     },
     {
-     "id": "g-post3",
+     "id": "b-post3",
      "kind": "post",
      "year": 2026,
      "who": "@smart_ai_blog",
-     "text": "According to the Global Goldfish Institute (2014), attention fell by 33%.",
+     "text": "According to the World Breath Institute (2019), the test is 100% correct.",
      "tactic": "ai-text",
      "from": [
-      "g-post1"
+      "b-post1"
      ]
     },
     {
-     "id": "g-time",
-     "kind": "news",
-     "year": 2015,
-     "who": "TIME",
-     "text": "“You Now Have a Shorter Attention Span Than a Goldfish.” It names a Microsoft report.",
-     "url": "https://law.temple.edu/aer/?p=3749",
-     "via": "Temple University",
+     "id": "b-stanford",
+     "kind": "message",
+     "year": 2020,
+     "who": "The Stanford version",
+     "text": "This message says the test comes from somebody at Stanford Hospital. It gives no name.",
+     "quote": "an unnamed Stanford Hospital Board member",
+     "url": "https://www.yahoo.com/news/fact-check-holding-breath-10-174225340.html",
+     "via": "USA Today",
      "from": [
-      "g-ms"
+      "b-msg"
      ]
     },
     {
-     "id": "g-papers",
-     "kind": "news",
-     "year": 2015,
-     "who": "Big newspapers",
-     "text": "The Telegraph, the Guardian, USA Today and others printed the number too.",
-     "url": "https://www.bbc.com/news/health-38896790",
-     "via": "BBC, 2017",
+     "id": "b-japan",
+     "kind": "message",
+     "year": 2020,
+     "who": "The Japan version",
+     "text": "Same test, new expert. Now it comes from a doctor in Japan. Other posts say Taiwan.",
+     "quote": "a Japanese doctor or Taiwanese experts",
+     "url": "https://www.yahoo.com/news/fact-check-holding-breath-10-174225340.html",
+     "via": "USA Today",
      "from": [
-      "g-ms"
+      "b-msg"
      ]
     },
     {
-     "id": "g-ms",
-     "kind": "report",
-     "year": 2015,
-     "who": "Microsoft Canada",
-     "text": "All the stories lead back to this one report. But the goldfish number is not from its own research.",
-     "quote": "All those references lead back to a 2015 report by the Consumer Insights team of Microsoft Canada",
-     "url": "https://www.bbc.com/news/health-38896790",
-     "via": "BBC, 2017",
-     "from": [
-      "g-sb"
-     ]
-    },
-    {
-     "id": "g-sb",
-     "kind": "site",
-     "year": 2015,
-     "who": "Statistic Brain, a website",
-     "text": "The report copied the number from this website. The website did not answer when reporters asked for proof.",
-     "url": "https://www.wsj.com/articles/is-your-attention-span-shorter-than-a-goldfishs-1487340000",
-     "via": "The Wall Street Journal, 2017",
+     "id": "b-msg",
+     "kind": "message",
+     "year": 2020,
+     "who": "One chat message, writer unknown",
+     "text": "The same breath test, with a new expert each time. The fact-checks do not say who wrote it first.",
+     "url": "https://fullfact.org/online/coronavirus-water-breath-test-bad-advice/",
+     "via": "Full Fact",
      "from": []
     },
     {
-     "id": "g-dead",
+     "id": "b-study",
      "kind": "clue",
-     "year": 2017,
-     "who": "BBC",
-     "text": "The website listed two sources. Reporters asked both. Neither could find any such research.",
-     "quote": "neither can find any record of research that backs up the stats",
-     "url": "https://www.bbc.com/news/health-38896790",
-     "about": "g-sb"
+     "year": 2021,
+     "who": "A study in Critical Care",
+     "text": "50 people with COVID-19 held their breath. On average, they managed more than 40 seconds.",
+     "quote": "Patients with COVID-19 (N = 50) performed breath-holds",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8200551/",
+     "about": "b-msg"
     },
     {
-     "id": "g-stable",
+     "id": "b-notstan",
      "kind": "clue",
-     "year": 2017,
-     "who": "Edward Vogel, psychologist",
-     "text": "He has measured students' attention for 20 years. It has stayed about the same.",
-     "quote": "It’s been remarkably stable across decades.",
-     "url": "https://www.wsj.com/articles/is-your-attention-span-shorter-than-a-goldfishs-1487340000",
-     "about": "g-ms"
+     "year": 2020,
+     "who": "Stanford University",
+     "text": "Stanford answered: that message is not ours.",
+     "quote": "It is not from Stanford.",
+     "url": "https://www.yahoo.com/news/fact-check-holding-breath-10-174225340.html",
+     "via": "USA Today",
+     "about": "b-stanford"
     },
     {
-     "id": "g-fish",
+     "id": "b-younus",
      "kind": "clue",
-     "year": 2017,
-     "who": "Felicity Huntingford, fish expert",
-     "text": "Goldfish learn and remember. Scientists even use them to study memory.",
-     "quote": "they've become a model system for studying the process of learning and the process of memory formation",
-     "url": "https://www.bbc.com/news/health-38896790",
-     "about": "g-sb"
+     "year": 2020,
+     "who": "Dr. Faheem Younus, University of Maryland",
+     "text": "A doctor with a name: most young patients can hold their breath much longer.",
+     "quote": "Most young patients with coronavirus will be able to hold their breaths for much longer than 10 seconds.",
+     "url": "https://www.yahoo.com/news/fact-check-holding-breath-10-174225340.html",
+     "via": "USA Today",
+     "about": "b-msg"
+    },
+    {
+     "id": "b-fullfact",
+     "kind": "clue",
+     "year": 2020,
+     "who": "Full Fact, fact-checkers",
+     "text": "They looked for proof that the test works. They found none.",
+     "quote": "There is no evidence to suggest this test can show if you have the new coronavirus.",
+     "url": "https://fullfact.org/online/coronavirus-water-breath-test-bad-advice/",
+     "about": "b-msg"
     }
    ],
    "boss": {
-    "name": "Professor Goldfish",
+    "name": "Doctor Trust-Me",
     "rounds": [
      {
-      "claim": "Hundreds of articles say it. That makes hundreds of proofs!",
-      "card": "g-ms",
-      "why": "They all copied one report. Many copies, one starting point."
+      "claim": "My test comes from Stanford!",
+      "cards": [
+       "b-notstan"
+      ],
+      "why": "Stanford says it does not. Ask the place that is named."
      },
      {
-      "claim": "The website lists its sources, so it must be solid!",
-      "card": "g-dead",
-      "why": "A list of sources is not proof. Somebody has to open them."
+      "claim": "10 seconds without coughing? Then you are healthy!",
+      "cards": [
+       "b-study",
+       "b-younus",
+       "b-fullfact"
+      ],
+      "why": "People with the virus can do it too. So the test shows nothing."
      },
      {
-      "claim": "Besides, goldfish forget everything!",
-      "card": "g-fish",
-      "why": "Goldfish learn well. Even the fish part was wrong."
+      "claim": "So many different experts say it!",
+      "cards": [
+       "b-msg"
+      ],
+      "why": "One message with new names. Many experts, one text."
      }
     ]
    },
    "hoot": {
-    "says": "Easy! The number comes from Microsoft's own experiments.",
-    "card": "g-sb",
-    "fix": "Wrong, HOOT! Microsoft copied it from a website."
+    "says": "Good news! A real study tried breath-holding. So the 10-second test works.",
+    "card": "b-study",
+    "fix": "Wrong, HOOT! In that study, people WITH the virus held their breath for more than 40 seconds."
    },
    "hype": {
-    "source": "Students' attention has stayed about the same for 20 years.",
-    "card": "g-stable",
+    "source": "People with COVID-19 held their breath for more than 40 seconds.",
+    "card": "b-study",
     "headlines": [
-     "Your brain is now slower than a fish",
-     "Attention spans collapse because of phones",
-     "Students' attention has barely changed in 20 years"
+     "COVID-19 patients could hold their breath for over 40 seconds",
+     "A 10-second test finds the virus",
+     "Stanford doctors invent a free virus test"
     ],
-    "closest": 2
-   }
+    "closest": 0
+   },
+   "search": {
+    "card": "b-study",
+    "paper": "PMC8200551",
+    "task": "Did anybody test this on real patients? Which words will find the study?",
+    "pick": "Which study had patients HOLD THEIR BREATH?",
+    "options": [
+     "secret virus trick doctors hide",
+     "free test at home",
+     "breath-holding COVID-19 patients"
+    ]
+   },
+   "questions": [
+    {
+     "ask": "How far did this study go?",
+     "options": [
+      "Only an idea",
+      "A test with 50 patients",
+      "Everybody on Earth"
+     ],
+     "card": "b-study",
+     "answer": "A test with 50 patients",
+     "why": "A small test. It did not check the 10-second rule, but it shows that sick people can pass it.",
+     "at": "b-study"
+    },
+    {
+     "ask": "If you can hold your breath for 10 seconds, you don't have the virus.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "b-study",
+     "answer": "It is fake",
+     "why": "Patients with the virus held their breath for more than 40 seconds."
+    },
+    {
+     "ask": "The message is not from Stanford.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "b-notstan",
+     "answer": "Believe it",
+     "why": "Stanford said so itself."
+    },
+    {
+     "ask": "A real doctor wrote the first message.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "b-msg",
+     "answer": "Nobody knows yet",
+     "why": "The fact-checks do not say who wrote it first."
+    }
+   ]
   },
   {
-   "id": "shark",
+   "id": "fireworks",
    "nr": 3,
-   "title": "Highway Shark",
+   "title": "The Missing Fireworks",
    "district": "Flood Street",
-   "rumor": "A shark is swimming down the flooded highway!",
-   "brief": "One of these shark stories is fake. One is not. Can you tell which?",
+   "rumor": "Giant New Year's fireworks at the Brooklyn Bridge tonight!",
+   "brief": "It is New Year's Eve in New York. Crowds are waiting in the cold. Is there a show?",
+   "truth": "No fireworks were planned at the Brooklyn Bridge. A show in Prospect Park was.",
    "power": {
     "id": "rewind",
     "name": "Rewind",
-    "rule": "Find the first time a picture appeared. And “we don't know yet” is a good answer."
+    "rule": "Find out when a video was filmed. And “nobody knows yet” is a good answer."
    },
    "nodes": [
     {
-     "id": "s-post1",
+     "id": "f-post1",
      "kind": "post",
-     "year": 2017,
-     "who": "@storm_live",
-     "text": "HAPPENING NOW! Shark on our highway! Took this an hour ago!",
+     "year": 2025,
+     "who": "@nyc_secrets",
+     "text": "LOOK at this video! This is the Brooklyn Bridge show TONIGHT!",
      "tactic": "recycled",
      "from": [
-      "s-fake"
+      "f-july"
      ]
     },
     {
-     "id": "s-post2",
+     "id": "f-post2",
      "kind": "post",
-     "year": 2022,
-     "who": "@wildvideos",
-     "text": "Same shark, new city! They are invading! RT RT RT",
+     "year": 2025,
+     "who": "@party_alarm",
+     "text": "Only 2 hours left! Best free spot in the city! GO GO GO!",
      "tactic": "rush",
      "from": [
-      "s-fake"
+      "f-timeout"
      ]
     },
     {
-     "id": "s-post3",
+     "id": "f-post3",
      "kind": "post",
-     "year": 2026,
+     "year": 2025,
      "who": "@metro_wow",
-     "text": "[Picture of a giant shark in a subway station] No words.",
+     "text": "[Picture of a golden dragon of fire over the bridge] No words.",
      "tactic": "ai-image",
      "from": [
-      "s-post2"
+      "f-post1"
      ]
     },
     {
-     "id": "s-post4",
+     "id": "f-post4",
      "kind": "post",
-     "year": 2022,
+     "year": 2025,
      "who": "@nobodyfoolsme",
-     "text": "Every shark video is fake. Every single one. Don't even bother checking.",
+     "text": "Every fireworks post is fake. Every single one. Don't even check.",
      "tactic": "cynic",
      "from": [
-      "s-video"
+      "f-prospect"
      ]
     },
     {
-     "id": "s-fake",
-     "kind": "photo",
-     "year": 2011,
-     "who": "The highway photo",
-     "text": "It first spread during a storm in 2011. It came back in later storms with new city names.",
-     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
-     "from": [
-      "s-shark",
-      "s-street"
-     ]
-    },
-    {
-     "id": "s-shark",
-     "kind": "photo",
-     "year": 2003,
-     "who": "Thomas P. Peschak, photographer",
-     "text": "The shark is real! But it was photographed at sea, near South Africa, in 2003.",
-     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
+     "id": "f-timeout",
+     "kind": "site",
+     "year": 2025,
+     "who": "Time Out, a city guide",
+     "text": "Even this guide listed a free show at Brooklyn Bridge Park. Then it removed the mistake.",
+     "quote": "This article has been updated to remove an incorrect reference to free New Year's Eve fireworks at Brooklyn Bridge Park.",
+     "url": "https://www.timeout.com/newyork/news/where-to-watch-the-new-years-eve-fireworks-for-free-in-nyc-tonight-123125",
      "from": []
     },
     {
-     "id": "s-street",
-     "kind": "photo",
-     "year": 2011,
-     "who": "A photo of a flooded street",
-     "text": "The street is real too. It is in Puerto Rico. No shark in sight.",
-     "url": "https://en.wikipedia.org/wiki/Hurricane_Shark",
-     "from": []
-    },
-    {
-     "id": "s-video",
+     "id": "f-july",
      "kind": "video",
-     "year": 2022,
-     "who": "Dominic Cameratta, Fort Myers",
-     "text": "A different clip: a big fish in a flooded yard in Florida. He filmed it himself.",
-     "url": "https://www.wral.com/archive/20499483/",
+     "year": 2025,
+     "who": "The fireworks video",
+     "text": "It shows fireworks at the bridge. But not on New Year's Eve: it was filmed on a July 4th.",
+     "quote": "were actually from July 4th",
+     "url": "https://www.yahoo.com/news/articles/april-fools-december-hundreds-people-170042627.html",
+     "via": "Daily Dot",
      "from": []
     },
     {
-     "id": "s-real",
-     "kind": "clue",
-     "year": 2022,
-     "who": "Associated Press",
-     "text": "Reporters talked to the man who filmed it and checked the file's hidden data. The video is real.",
-     "quote": "firsthand interviews and an analysis of the original clip's metadata",
-     "url": "https://www.wral.com/archive/20499483/",
-     "about": "s-video"
+     "id": "f-prospect",
+     "kind": "site",
+     "year": 2025,
+     "who": "The Prospect Park plan",
+     "text": "A different show was planned in the same city, at midnight in Prospect Park.",
+     "quote": "followed by a full fireworks display at midnight",
+     "url": "https://www.timeout.com/newyork/news/where-to-watch-the-new-years-eve-fireworks-for-free-in-nyc-tonight-123125",
+     "via": "Time Out",
+     "from": []
     },
     {
-     "id": "s-unsure",
+     "id": "f-park",
      "kind": "clue",
-     "year": 2022,
-     "who": "Fish experts",
-     "text": "Is it a shark or another big fish? The experts do not agree.",
-     "quote": "Experts disagree on whether it was a shark or a large fish.",
-     "url": "https://www.wral.com/archive/20499483/",
-     "about": "s-video"
+     "year": 2026,
+     "who": "Brooklyn Bridge Park",
+     "text": "The people who run the park say a wrong post brought the crowd.",
+     "quote": "an inaccurate social media post led a crowd to gather in a specific area of the park",
+     "url": "https://ca.news.yahoo.com/crowd-showed-midnight-years-eve-235417409.html",
+     "via": "USA Today",
+     "about": "f-timeout"
+    },
+    {
+     "id": "f-tour",
+     "kind": "clue",
+     "year": 2026,
+     "who": "Marco Abbiati, tour company",
+     "text": "He works in New York and knew the videos. They were old.",
+     "quote": "Those videos were actually from July 4th.",
+     "url": "https://www.yahoo.com/news/articles/april-fools-december-hundreds-people-170042627.html",
+     "via": "Daily Dot",
+     "about": "f-july"
+    },
+    {
+     "id": "f-unsure",
+     "kind": "clue",
+     "year": 2026,
+     "who": "What the reports don't say",
+     "text": "Who posted it first? Did AI make some of the videos? The reports do not settle it.",
+     "url": "https://ca.news.yahoo.com/crowd-showed-midnight-years-eve-235417409.html",
+     "via": "USA Today",
+     "about": "f-july"
     }
    ],
    "boss": {
-    "name": "Sharkzilla.jpg",
+    "name": "Captain Countdown",
     "rounds": [
      {
-      "claim": "This photo was taken TODAY, right here!",
-      "card": "s-fake",
-      "why": "It has been going around since 2011."
+      "claim": "The biggest show ever, right here at the bridge!",
+      "cards": [
+       "f-park",
+       "f-timeout"
+      ],
+      "why": "No show was planned there. A wrong post brought the crowd."
      },
      {
-      "claim": "Look at me! I am a real shark, so the photo is real!",
-      "card": "s-shark",
-      "why": "A real shark, a real street, a fake picture. Somebody joined two photos."
+      "claim": "But look at my video! That is TONIGHT!",
+      "cards": [
+       "f-july",
+       "f-tour"
+      ],
+      "why": "It was filmed on a July 4th. An old video can tell a new lie."
      },
      {
-      "claim": "Fine! Then ALL shark videos are fake!",
-      "card": "s-real",
-      "why": "The Fort Myers video is real. Checking can prove things true, too."
+      "claim": "Fine! Then ALL fireworks posts are fake!",
+      "cards": [
+       "f-prospect"
+      ],
+      "why": "A show was planned in Prospect Park. Checking can prove things true, too."
      },
      {
-      "claim": "Ha! So that one is 100% a shark!",
-      "card": "s-unsure",
-      "why": "The video is real, but experts disagree about the fish. Not sure yet is an honest answer."
+      "claim": "Ha! So an AI started this rumor!",
+      "cards": [
+       "f-unsure"
+      ],
+      "why": "Maybe. Nobody has shown who posted it first. Not sure yet is an honest answer."
      }
     ]
    },
    "hoot": {
-    "says": "I zoomed in. No strange pixels, so the highway photo is real.",
-    "card": "s-fake",
-    "fix": "Wrong, HOOT! A clean picture can still be fake. Find where it appeared first."
+    "says": "That video is old. It was filmed on a July 4th, not tonight.",
+    "card": "f-july",
+    "fix": "HOOT was right this time! AI is not always wrong. That is why you check.",
+    "right": true
    },
    "hype": {
-    "source": "The video is real, but experts disagree on whether it shows a shark or another large fish.",
-    "card": "s-unsure",
+    "source": "A wrong social media post led a crowd to the park.",
+    "card": "f-park",
     "headlines": [
-     "Real flood video shows a big fish, maybe a shark",
-     "Shark invades flooded neighbourhood",
-     "Flood shark video is a total fake"
+     "City cancels the Brooklyn Bridge fireworks",
+     "Fireworks accident shocks New York",
+     "Wrong post online brings a crowd to the park"
     ],
-    "closest": 0
-   }
+    "closest": 2
+   },
+   "search": {
+    "card": "f-park",
+    "task": "No scientist studies one party. Where do you check if the show is real?",
+    "options": [
+     "The post with the most likes",
+     "The people who run the park",
+     "More videos of the bridge"
+    ],
+    "answer": 1,
+    "results": [
+     "Likes count how many people saw it. Not if it is true.",
+     "Good idea! They would know about a show in their own park.",
+     "More copies are not more proof."
+    ]
+   },
+   "questions": [
+    {
+     "ask": "A New Year's show was planned at the Brooklyn Bridge.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "f-park",
+     "answer": "It is fake",
+     "why": "The park says a wrong post brought the crowd."
+    },
+    {
+     "ask": "A New Year's show was planned in Prospect Park.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "f-prospect",
+     "answer": "Believe it",
+     "why": "The city guide lists the place, the host and the time."
+    },
+    {
+     "ask": "An AI started the rumor.",
+     "options": [
+      "Believe it",
+      "It is fake",
+      "Nobody knows yet"
+     ],
+     "card": "f-unsure",
+     "answer": "Nobody knows yet",
+     "why": "The reports do not say who posted it first."
+    }
+   ]
   }
  ]
 }

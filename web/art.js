@@ -12,7 +12,7 @@ const TAU = PI * 2;
 const rnd = n => { const v = sin(n * 127.1 + 3.7) * 43758.5453; return v - floor(v); };
 const canvas = (w, h) => Object.assign(document.createElement("canvas"), { width: w, height: h });
 
-const FONT = { A: "25755", B: "65656", C: "34443", D: "65556", E: "74647", F: "74644", G: "34553", H: "55755", I: "72227", J: "11152", K: "55655", L: "44447", M: "hrlhh", N: "9db99", O: "75557", P: "75744", Q: "75571", R: "65655", S: "34216", T: "72222", U: "55557", V: "55552", W: "hhlrh", X: "55255", Y: "55222", Z: "71247", 0: "75557", 1: "26227", 2: "61247", 3: "71317", 4: "55711", 5: "74616", 6: "34757", 7: "71122", 8: "75757", 9: "75716", "!": "22202", "?": "71202", ".": "00002", "-": "00700", "+": "02720", "%": "51245", " ": "00000" };
+const FONT = { A: "25755", B: "65656", C: "34443", D: "65556", E: "74647", F: "74644", G: "34553", H: "55755", I: "72227", J: "11152", K: "55655", L: "44447", M: "hrlhh", N: "9db99", O: "75557", P: "75744", Q: "75571", R: "65655", S: "34216", T: "72222", U: "55557", V: "55552", W: "hhlrh", X: "55255", Y: "55222", Z: "71247", 0: "75557", 1: "26227", 2: "61247", 3: "71317", 4: "55711", 5: "74616", 6: "34757", 7: "71122", 8: "75757", 9: "75716", "!": "22202", "?": "71202", ".": "00002", ":": "02020", "-": "00700", "+": "02720", "%": "51245", " ": "00000" };
 
 const WIDE = { M: 5, W: 5, N: 4 }, chW = ch => WIDE[ch] || 3;
 const textW = (s, k = 1) => [...s].reduce((a, ch) => a + chW(ch) + 1, -1) * k;
@@ -460,6 +460,120 @@ S["boss-shark"] = {
     if (lost) p.top(() => p.t("FILE NOT FOUND", -29, -80 - f % 2, YEL[1]));
   },
 };
+// A loud machine that prints its own scary headline.
+S["boss-robots"] = {
+  w: 96, h: 96, st: BOSS,
+  draw(p, s, f) {
+    const go = s === "attack", hit = s === "stunned", lost = s === "beaten", yell = s === "talk";
+    const up = lost ? -7 : [0, 1, 1, 2, 2, 1, 1, 0][f], sh = go ? f % 2 * 2 - 1 : 0, hx = sh + (hit ? f % 2 * 2 - 1 : lost ? 5 : 0), hy = -51 - up;
+    // tank tracks
+    for (const k of [-1, 1]) { p.q([[k * 19 - 15, -12], [k * 19 + 15, -12], [k * 19 + 18, -6], [k * 19 + 14, 0], [k * 19 - 14, 0], [k * 19 - 18, -6]], NGT[2]); for (let i = 0; i < 3; i++) { p.e(k * 19 - 10 + i * 10, -6, 4, 4, NGT[0]); p.b(k * 19 - 11 + i * 10, -7, 2, 2, WHT[2]); } for (let i = 0; i < 5; i++) p.b(k * 19 - 13 + (i * 6 + (lost ? 0 : f)) % 28, -1, 3, 1, WHT[2]); }
+    // body of the printer
+    p.b(-30, -46 - up, 60, 36 + up, VIO[2]); p.b(-30, -46 - up, 60, 3, VIO[0]); p.b(-30, -43 - up, 4, 32 + up, VIO[1]); p.b(-4, -50 - up, 8, 5, NGT[0]);
+    // arms
+    const ay = hit || lost ? -14 : go ? -66 + f % 2 * 4 : -34 - up + (yell ? f % 2 * 3 : 0);
+    p.limb(-30, -38 - up, -42, hit || lost ? -16 : go ? -60 : -24 - up, 6, 5, WHT[2]); p.ball(-42, hit || lost ? -16 : go ? -61 : -24 - up, 5, 5, RED); for (const k of [-1, 1]) p.l(-42 + k * 3, (hit || lost ? -16 : go ? -61 : -24 - up) + (go ? -5 : 5), -42 + k * 4, (hit || lost ? -16 : go ? -61 : -24 - up) + (go ? -9 : 9), 3, WHT[1]);
+    p.limb(30, -38 - up, 38, ay + 3, 6, 5, WHT[1]); p.q([[36, ay - 3], [47, ay - 10], [47, ay + 10], [36, ay + 3]], RED[1]); p.b(46, ay - 10, 2, 20, RED[0]); p.b(33, ay - 3, 4, 7, YEL[1]);
+    // head: an old screen with a siren
+    p.b(hx - 27, hy - 34, 54, 34, VIO[1]); p.b(hx - 27, hy - 34, 54, 2, VIO[0]); p.b(hx + 22, hy - 32, 5, 32, VIO[2]); p.b(hx - 27, hy - 3, 54, 3, VIO[2]);
+    for (const k of [-1, 1]) p.b(hx + k * 29 - 2, hy - 24, 4, 12, NGT[0]);
+    p.b(hx - 23, hy - 30, 44, 26, lost ? "#0b1c33" : go ? "#4a0622" : "#12092e"); for (let i = 0; i < 6; i++) p.b(hx - 23, hy - 29 + i * 4 + (lost ? 0 : f % 4), 44, 1, lost ? "#12304a" : go ? "#6b0a2e" : "#23124a");
+    const lit = !lost && (go || f % 4 < 2); p.b(hx - 7, hy - 36, 14, 2, NGT[0]); p.q([[hx - 5, hy - 36], [hx - 4, hy - 42], [hx + 4, hy - 42], [hx + 5, hy - 36]], lit ? RED[1] : RED[2]); p.b(hx - 3, hy - 41, 2, 4, lit ? "#fff" : RED[1]);
+    const face = go ? YEL[1] : RED[1];
+    if (lost) { p.t("PAPER", hx - 20, hy - 27, CYN[1], 2); p.t("JAM", hx - 12, hy - 15, CYN[1], 2); }
+    else if (hit) { for (const k of [-13, 7]) { p.l(hx + k - 1, hy - 25, hx + k + 5, hy - 19, 2, CYN[1]); p.l(hx + k + 5, hy - 25, hx + k - 1, hy - 19, 2, CYN[1]); } for (let i = 0; i < 12; i++) p.b(hx - 18 + i * 3, hy - 10 + (i + f) % 3, 3, 1, CYN[1]); }
+    else {
+      for (const k of [-1, 1]) { p.q([[hx - 1 + k * 18, hy - 28], [hx - 1 + k * 5, hy - 22], [hx - 1 + k * 6, hy - 18], [hx - 1 + k * 17, hy - 18]], face); p.b(hx - 2 + k * 11, hy - 22, 3, 4, "#fff"); }
+      for (let i = 0; i < 9; i++) { const h = go ? 8 - i % 2 * 3 : yell ? 2 + (i * 5 + f * 3) % 8 : 2 + (i + (f >> 1)) % 3; p.b(hx - 18 + i * 4, hy - 11 - h / 2, 3, h, face); }
+    }
+    // the headline, fresh from the printer
+    const py = -41 - up + (yell ? f % 2 : 0);
+    p.b(-36, py - 2, 72, 4, INK); p.q([[-34, py], [34, py], [34, py + 27], [28, py + 30], [20, py + 27], [10, py + 30], [0, py + 27], [-10, py + 30], [-20, py + 27], [-28, py + 30], [-34, py + 27]], PAP[1]); p.b(-34, py, 68, 2, PAP[2]);
+    p.t("ALL JOBS", -31, py + 3, INK, 2); p.t("GONE!", -20, py + 15, RED[1], 2);
+    if (lost) { p.l(-32, py + 25, 31, py + 4, 2, RED[1]); p.l(-32, py + 4, 31, py + 25, 2, RED[1]); }
+    if (go) p.top(() => { for (let i = 0; i < 3; i++) { p.c.globalAlpha = .9 - i * .25; const r = 7 + i * 5 + f; for (let a = -3; a <= 3; a++) p.b(51 + i * 5 - abs(a), ay + a * r / 3, 2, 2, i % 2 ? YEL[1] : RED[1]); } });
+    if (hit) dizzyBig(p, f, hy - 40);
+  },
+};
+
+const bigX = (p, x, y) => { p.l(x - 3, y - 3, x + 3, y + 3, 2, INK); p.l(x + 3, y - 3, x - 3, y + 3, 2, INK); };
+
+// A firework rocket with a clock face, always three seconds from a show that never starts.
+S["boss-fireworks"] = {
+  w: 96, h: 96, st: BOSS,
+  draw(p, s, f) {
+    const go = s === "attack", hit = s === "stunned", lost = s === "beaten", yell = s === "talk";
+    const up = lost ? -5 : hit ? 0 : [0, 1, 2, 3, 3, 2, 1, 0][f] + (go ? 3 : 0), sh = go || hit ? f % 2 * 2 - 1 : 0, cy = -46 - up;
+    // flame
+    if (!lost && !hit) for (const [x, w, k] of [[0, 9, 0], [-8, 5, 1], [8, 5, 2]]) { const y = -13 - up, h = min(12 + up, 8 + [0, 3, 1, 4][(f + k) % 4] + (go ? 5 : 0)); p.q([[x - w, y], [x + w, y], [x + f % 2, y + h]], ORG[1]); p.q([[x - w / 2, y], [x + w / 2, y], [x, y + h * .6]], YEL[0]); }
+    // fins
+    for (const k of [-1, 1]) { p.q([[k * 16 + sh, -38 - up], [k * 33 + sh, -20 - up], [k * 33 + sh, -6 - up], [k * 14 + sh, -15 - up]], k < 0 ? PNK[1] : PNK[2]); p.q([[k * 27 + sh, -26 - up], [k * 33 + sh, -20 - up], [k * 33 + sh, -6 - up], [k * 27 + sh, -9 - up]], YEL[1]); }
+    // far arm
+    const ly = hit || lost ? -20 : go ? -72 + f % 2 * 4 : -34 - up; p.limb(-18, -56 - up, -38, ly, 7, 5, BLU[2]); p.ball(-39, ly, 5, 5, WHT);
+    // paper tube with stripes
+    p.b(sh - 19, -70 - up, 38, 56, BLU[1]); for (let i = 0; i < 5; i++) p.q([[sh - 19, -62 - up + i * 13], [sh + 19, -70 - up + i * 13], [sh + 19, min(-14 - up, -64 - up + i * 13)], [sh - 19, min(-14 - up, -56 - up + i * 13)]], "#3868cf");
+    p.b(sh - 19, -70 - up, 3, 56, BLU[0]); p.b(sh + 13, -70 - up, 6, 56, BLU[2]); p.b(sh - 14, -14 - up, 28, 3, NGT[0]);
+    for (const k of [-1, 1]) { p.b(sh + k * 19 - 6, -67 - up, 12, 4, YEL[1]); for (let i = 0; i < 4; i++) p.b(sh + k * 19 - 6 + i * 3, -63 - up, 2, 4, YEL[2]); } // epaulettes
+    // nose cone worn as a captain's hat
+    p.q([[sh - 20, -73 - up], [sh + (lost ? 9 : 0), -96 - up + (lost ? 6 : 0)], [sh + 20, -73 - up]], "#fff"); p.q([[sh + 4, -73 - up], [sh + (lost ? 9 : 0), -96 - up + (lost ? 6 : 0)], [sh + 20, -73 - up]], WHT[2]);
+    p.b(sh - 21, -76 - up, 42, 6, "#1b2470"); p.b(sh - 21, -76 - up, 42, 1, YEL[1]); p.q([[sh - 4, -71 - up], [sh + 27, -71 - up], [sh + 24, -67 - up], [sh - 2, -68 - up]], INK); p.s(sh - 3, -83 - up, "...#.../..###../#######/.#####./.##.##.", YEL[2]);
+    // clock face
+    p.e(sh, cy, 19, 18, YEL[2]); p.e(sh, cy, 18, 17, YEL[1]); p.e(sh, cy, 15, 14, lost ? WHT[2] : "#fffdf2");
+    for (let i = 0; i < 12; i++) p.b(sh + cos(i * PI / 6) * 13 - .5, cy + sin(i * PI / 6) * 12 - .5, i % 3 ? 1 : 2, i % 3 ? 1 : 2, RED[2]);
+    for (const k of [-1, 1]) {
+      const ex = sh + 1 + k * 6;
+      if (hit || lost) bigX(p, ex, cy - 5); else { p.e(ex, cy - 4, 4, 4, go ? YEL[0] : "#cfe0ff"); p.b(ex, cy - 6, 2, 4, INK); p.l(ex - 4, cy - 8 - (k < 0 ? 1 : -1) * (go ? 2 : 1), ex + 4, cy - 8 + (k < 0 ? 1 : -1) * (go ? 2 : 1), 2, INK); }
+      p.l(sh + 1, cy + 1, sh + 1 + k * 9, cy + (lost ? 6 : go ? -1 : k > 0 ? 3 + (f >> 1) % 2 : 3), 2, INK); // the hands are his moustache
+    }
+    const m = go ? 7 : yell ? [2, 5, 3, 6, 2, 4][f] : 2; p.b(sh - 4, cy + 5, 10, m, "#5a0a24"); if (m > 3) { p.b(sh - 4, cy + 5, 10, 1, "#fff"); p.b(sh - 2, cy + 3 + m, 6, 2, PNK[1]); }
+    // countdown
+    p.b(sh - 12, -27 - up, 25, 10, INK); p.t("0:0" + (lost || hit ? 0 : 3 - floor(f / (s === "idle" ? 8 : 6) * 3)), sh - 7, -25 - up, lost ? WHT[2] : RED[1]);
+    // near arm with a sparkler
+    const ry = hit || lost ? -18 : go ? -68 : -42 - up - (yell ? f % 2 * 3 : 0); p.limb(18, -56 - up, 37, ry, -7, 5, BLU[0]); p.l(38, ry, 43, ry + (hit || lost ? 12 : -15), 2, WHT[2]); p.ball(38, ry, 5, 5, WHT);
+    if (!hit && !lost) p.top(() => { for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + f, r = 3 + (i * 3 + f * 2) % 6 + (go ? 3 : 0); p.b(43 + cos(a) * r, ry - 16 + sin(a) * r, i % 3 ? 1 : 2, i % 3 ? 1 : 2, [YEL[0], PNK[1], CYN[1]][i % 3]); } });
+    if (go) p.top(() => { for (let i = 0; i < 10; i++) { const a = PI + i / 9 * PI, r = 30 + f * 3; p.l(cos(a) * r, -66 + sin(a) * r * .9, cos(a) * (r + 4), -66 + sin(a) * (r + 4) * .9, 2, [YEL[1], PNK[1], CYN[1]][i % 3]); } });
+    if (lost) p.top(() => { p.t("PFFT...", -24, -108 - f % 2, YEL[1], 2); for (let i = 0; i < 4; i++) p.e(34 + i * 2, -88 - i * 5 - f, 3, 2, "#b9b3dd99"); });
+    if (hit) dizzyBig(p, f, -94);
+  },
+};
+
+// A "doctor" made of forwarded chat messages. There is nobody inside the coat.
+S["boss-breath"] = {
+  w: 96, h: 96, st: BOSS,
+  draw(p, s, f) {
+    const go = s === "attack", hit = s === "stunned", lost = s === "beaten", yell = s === "talk";
+    const up = lost ? -9 : [0, 1, 2, 2, 2, 1, 0, 0][f], hx = hit ? f % 2 * 2 - 1 : go ? 3 : 0, hy = -70 - up, puff = s === "idle" ? [0, 1, 2, 3, 3, 3, 2, 1][f] : 0;
+    for (const k of [-1, 1]) { p.l(k * 10, -14, k * 11, -4, 6, NGT[0]); p.b(k * 11 - 6, -4, 13, 4, INK); p.b(k * 11 - 6, -4, 13, 1, WHT[2]); }
+    // far arm with a phone
+    const ly = hit || lost ? -18 : go ? -60 : -38 - up; p.limb(-25, -48 - up, -39, ly, 7, 7, WHT[2]); p.b(-46, ly - 13, 12, 19, INK); p.b(-45, ly - 11, 10, 14, CYN[2]); p.b(-44, ly - 10, 6, 3, "#fff"); p.b(-41, ly - 5, 5, 3, PNK[1]); p.b(-43, ly, 6, 2, "#fff"); p.ball(-38, ly + 2, 3.5, 3.5, CYN);
+    // coat
+    p.q([[-24, -55 - up], [24, -55 - up], [31, -10], [-31, -10]], WHT[1]); p.q([[-24, -55 - up], [-17, -55 - up], [-21, -10], [-31, -10]], "#fff"); p.q([[19, -55 - up], [24, -55 - up], [31, -10], [23, -10]], WHT[2]);
+    // the messages inside
+    p.b(-19, -54 - up, 38, 42 + up, NGT[2]);
+    [["FWD FWD", VIO, -18], ["100% TRUE", PNK, -18], ["SEND!", CYN, -6], ["TRUST ME", VIO, -17]].forEach(([text, c, x], i) => { const y = -52 - up + i * (lost ? 8 : 10) + (f + i) % 4 * .3, w = textW(text) + 4; p.b(x, y, w, 8, c[c === CYN ? 1 : 2]); p.b(x, y, w, 1, c[0]); p.b(x + (i % 2 ? w - 3 : 0), y + 8, 3, 1, c[c === CYN ? 1 : 2]); p.t(text, x + 2, y + 2, c === CYN ? INK : "#fff"); });
+    // stethoscope
+    for (const k of [-1, 1]) p.l(k * 17, -57 - up, k * 23, -42 - up, 2, NGT[0]); p.l(23, -42 - up, 25, -26, 2, NGT[0]); p.ball(25, -24, 4, 4, YEL);
+    // head: one big chat bubble, holding its breath
+    const pink = hit || lost ? WHT[1] : ["#8ff0e6", "#a9c4f2", "#d49ae6", "#ff8ab8"][go ? 3 : puff], w = 23 + puff, top = hy - 14, low = hy + 13;
+    p.q([[hx - 16, low - 3], [hx - 3, low - 1], [hx - 18, low + 8]], pink);
+    p.e(hx, hy + 1, w, 15, WHT[2]); p.e(hx, hy - 1, w, 14, pink); for (const k of [-1, 1]) if (puff || go) p.e(hx + k * (w - 3), hy + 5, 5 + puff, 5 + puff / 2, pink);
+    for (const k of [-1, 1]) {
+      const ex = hx + 2 + k * 8;
+      if (hit || lost) bigX(p, ex, hy - 1); else { p.e(ex, hy - 1, 5, 5, WHT[2]); p.e(ex, hy - 1, 4, 4, "#fff"); p.b(ex + 1, hy - 2, 2, 4, INK); if (!puff) p.b(ex - 5, hy - 5, 10, 3, pink); p.l(ex - 5, hy - 5 + (go ? k * 2 : puff ? -2 : k), ex + 5, hy - 5 - (go ? k * 2 : puff ? 2 : k), 2, INK); }
+      if (puff || go) p.e(hx + k * (w - 3), hy + 6, 3 + puff / 2, 2.5, PNK[1]);
+    }
+    if (go) { p.e(hx + 3, hy + 7, 4, 4, INK); p.e(hx + 3, hy + 7, 2, 2, "#7a1238"); } else if (yell) { const m = [2, 6, 3, 7, 2, 5][f]; p.b(hx - 6, hy + 4, 18, m, "#5a0a24"); p.b(hx - 5, hy + 4, 16, 1, "#fff"); } else if (hit || lost) p.s(hx - 4, hy + 5, "..##..##../##..##..##", INK); else if (puff) p.b(hx + 1, hy + 8, 4, 2, "#8a2340"); else p.s(hx - 3, hy + 7, "..........#/#........##/.########..", INK);
+    if (!hit && !lost && !go) for (const k of [-1, 1]) p.q([[hx + 2, hy + 4], [hx + 2 + k * 9, hy + 3], [hx + 2 + k * 6, hy + 7], [hx + 2, hy + 6]], "#4a3f7a"); // a moustache to look serious
+    // head mirror
+    p.b(hx - w + 7, top + 3, w * 2 - 14, 3, NGT[0]); p.ball(hx + 2, top, 6, 6, WHT); p.e(hx + 2, top, 2, 2, INK);
+    // near arm
+    const ry = hit || lost ? -20 : go ? -54 : -32 - up - (yell ? f % 2 * 5 : 0); p.limb(25, -48 - up, 39, ry, -7, 7, WHT[1]); p.ball(40, ry, 4.5, 4.5, CYN); p.l(41, ry - 3, 43, ry - 9, 3, CYN[1]);
+    if (go) p.top(() => { for (let i = 0; i < 3; i++) { const x = hx + 25 + i * 8 + f * 2; p.c.globalAlpha = .9 - i * .2; p.b(x, hy + 4 + i * 2, 8, 2, "#fff"); p.b(x - 2, hy + 10 + i * 2, 6, 2, CYN[1]); } });
+    if (s === "idle" && puff > 2) p.top(() => { p.t("!", w + 5, hy - 12, YEL[1], 2); });
+    if (hit) dizzyBig(p, f, top - 7);
+    if (lost) p.top(() => p.t("MESSAGE DELETED", -31, top - 18 - f % 2, YEL[1]));
+  },
+};
 const CARDS = {
   news: [PNK, p => { p.b(-4, -15, 8, 3, INK); for (let i = 0; i < 3; i++) p.b(-4, -11 + i * 2, 8 - i % 2 * 2, 1, INK); }],
   study: [CYN, p => { p.b(-1, -15, 2, 4, INK); p.q([[-1, -12], [1, -12], [5, -5], [-5, -5]], INK); p.b(-2, -8, 4, 2, CYN[1]); }],
@@ -468,6 +582,8 @@ const CARDS = {
   photo: [GRN, p => { p.b(-5, -14, 10, 9, "#8fd4ff"); p.q([[-5, -5], [-1, -11], [2, -7], [3, -9], [5, -6], [5, -5]], GRN[2]); p.b(2, -13, 2, 2, YEL[1]); }],
   video: [ORG, p => { p.b(-5, -14, 10, 9, INK); p.s(-2, -13, "#..../###../#####/#####/###../#....", "#fff"); }],
   clue: [YEL, p => { p.e(-1, -11, 4, 4, INK); p.e(-1, -11, 2.5, 2.5, "#bff7ff"); p.l(2, -8, 5, -5, 2, INK); }],
+  message: [["#f3b8ff", "#cf5cf0", "#7a2aa0"], p => { p.b(-5, -15, 10, 8, INK); p.q([[1, -7], [5, -7], [5, -3]], INK); p.s(-4, -14, "....#../....##./#######/#...##./#...#..", "#fff"); }], // forwarded again and again
+  quote: [WHT, p => { for (const x of [-5, 1]) p.s(x, -14, "..##/.##./##../####/####/####", INK); p.b(-5, -6, 10, 1, WHT[2]); }],
   post: [RED, p => { p.b(-5, -14, 10, 6, INK); p.q([[-3, -8], [1, -8], [-3, -4]], INK); p.b(-3, -12, 2, 2, RED[1]); p.b(1, -12, 2, 2, RED[1]); }],
 };
 for (const [kind, [ramp, icon]] of Object.entries(CARDS)) S[`card-${kind}`] = {
@@ -569,6 +685,35 @@ const stars = (p, n, depth, seed) => { for (let i = 0; i < n; i++) p.b(rnd(seed 
 const cloud = (p, x0, y, w, col, hi) => { for (const x of [x0 - LW, x0, x0 + LW]) cloudAt(p, x, y, w, col, hi); };
 const cloudAt = (p, x, y, w, col, hi) => { for (let i = 0; i < 6; i++) p.e(x + i * w / 6, y - rnd(x + i) * w * .08, w * .14, w * .07 + rnd(i + x) * w * .05, hi); for (let i = 0; i < 6; i++) p.e(x + i * w / 6, y + 3 - rnd(x + i) * w * .08, w * .14, w * .07 + rnd(i + x) * w * .05, col); };
 
+// clinic: the same harbour with a clinic and giant phones instead of a chip shop and arcade machines
+const harbour = clinic => ({
+  sick: "#a81088", water: 184, tint: "#0b3350",
+  layers: [
+    [.02, p => { dusk(p.c, ["#060b2c", "#0a1f52", "#0c4478", "#117a94", "#3fc6ac", "#c8f0a8"], 196); stars(p, 110, 120, 8); for (let y = -17; y < 17; y++) for (let x = -17; x < 17; x++) if (hypot(x + .5, y + .5) < 17 && hypot(x - 7.5, y + 5.5) > 15) p.b(110 + x, 48 + y, 1, 1, "#f2fff0"); for (let k = 0; k < 3; k++) { p.c.globalAlpha = .16; for (let x = 0; x < LW; x += 2) p.b(x, 60 + k * 16 + sin(x / LW * TAU * 2 + k) * 14, 2, 12 - k * 2, k % 2 ? "#5dffb8" : "#3df5e6"); } p.c.globalAlpha = 1; }],
+    [.1, p => { for (let x = 0; x < LW; x += 2) p.b(x, 166 - 9 * sin(x / LW * TAU * 2) - 5 * sin(x / LW * TAU * 5), 2, 30, "#0f4f78"); for (let i = 0; i < 46; i++) p.b(rnd(i) * LW, 168 + rnd(i + 4) * 13, 1, 1, i % 2 ? "#ffe9a0" : "#9ffff4"); p.b(520, 122, 9, 62, "#d8f2f0"); p.b(526, 122, 3, 62, "#7fb5c4"); for (let i = 0; i < 4; i++) p.b(520, 130 + i * 14, 9, 6, "#e0446e"); p.b(517, 117, 15, 6, "#163a5e"); p.b(520, 110, 9, 8, "#fff3b0"); p.q([[518, 110], [524.5, 103], [531, 110]], "#e0446e"); }],
+    [.3, p => {
+      // pier, roller coaster and arcade halls
+      for (let x = 0; x < LW; x += 1) { const y = 138 - 26 * sin(x / LW * TAU * 3) - 12 * sin(x / LW * TAU * 5 + 1); p.b(x, y, 1, 2, "#ff7aa8"); if (x % 8 === 0) { p.b(x, y + 2, 1, 184 - y, "#1d3f72"); p.l(x, y + 12, x + 8, y + 24, 1, "#1d3f72"); } }
+      const F = ["#16265c", "#0f1b48", "#3a62b0"];
+      tower(p, 20, 184, 110, 46, F, ["#ff8ab0", "#ffd34d"], 3, { gap: 12, ww: 7, wh: 5, lit: .8 }); for (let i = 0; i < 10; i++) p.b(20 + i * 11, 164, 11, 5, i % 2 ? "#fff" : PNK[1]); sign(p, "ARCADE", 48, 124, PNK[1], 2);
+      tower(p, 170, 184, 74, 62, F, ["#9ffff4", "#b79cff"], 15, { gap: 10, ww: 5, wh: 6, lit: .7 }); sign(p, clinic ? "CLINIC" : "PLAY", clinic ? 178 : 188, 110, clinic ? GRN[1] : CYN[1], 2); if (clinic) { p.b(200, 93, 14, 14, "#fff"); p.b(205, 95, 4, 10, GRN[2]); p.b(202, 98, 10, 4, GRN[2]); }
+      p.e(330, 184, 42, 40, "#1c2f6e"); p.e(327, 182, 36, 34, "#2a4796"); p.b(285, 183, 90, 2, YEL[1]); for (let i = 0; i < 9; i++) p.b(293 + i * 9, 170 - 24 * sin(i / 8 * PI), 3, 3, i % 2 ? YEL[1] : PNK[1]); sign(p, clinic ? "PHONES" : "PRIZES", 316, 170, YEL[1]);
+      tower(p, 420, 184, 64, 40, F, ["#ffd34d", "#5dff9b"], 25, { gap: 12, ww: 7, wh: 6, lit: .8 }); for (let i = 0; i < 6; i++) p.b(420 + i * 11, 166, 11, 5, i % 2 ? "#fff" : CYN[2]); sign(p, clinic ? "PHARMACY" : "FISH + CHIPS", clinic ? 434 : 428, 133, ORG[1]);
+      tower(p, 570, 184, 50, 56, F, ["#ff8ab0", "#9ffff4"], 35, { gap: 10, ww: 5, wh: 6 }); sign(p, clinic ? "CHAT" : "1UP", clinic ? 576 : 580, 114, clinic ? PNK[1] : GRN[1], 2);
+      p.b(0, 182, LW, 4, "#4a3a5c"); p.b(0, 182, LW, 1, "#a87a78");
+    }, (p, t, rumor) => { // Ferris wheel
+      const x = 530, y = 122; for (let i = 0; i < 12; i++) { const a = i / 12 * TAU + t * .15, gx = x + 34 * cos(a), gy = y + 34 * sin(a); p.l(x, y, gx, gy, 1, "#3a62b0"); p.b(gx - 2, gy, 5, 4, rumor > .5 ? RED[i % 3] : [PNK[1], YEL[1], CYN[1]][i % 3]); } for (let i = 0; i < 40; i++) { const a = i / 40 * TAU; p.b(x + 34 * cos(a), y + 34 * sin(a), 1, 1, (i + floor(t * 6)) % 4 ? "#7aa4f0" : "#fff"); } p.l(x, y, x - 14, 182, 2, "#3a62b0"); p.l(x, y, x + 14, 182, 2, "#3a62b0"); p.e(x, y, 4, 4, YEL[1]);
+    }],
+    "water",
+    [.75, p => {
+      for (let x = 0; x < LW; x += 80) { p.b(x, 160, 3, 110, "#101a40"); p.b(x - 1, 158, 5, 3, "#2a4796"); for (let i = 0; i < 80; i += 1) { const y = 162 + 14 * sin(i / 80 * PI); p.b(x + i, y, 1, 1, "#101a40"); if (i % 10 === 5) { p.c.globalAlpha = .18; p.e(x + i + 1, y + 3, 5, 5, [YEL[1], PNK[1], CYN[1]][(i + x) / 5 % 3 | 0]); p.c.globalAlpha = 1; p.b(x + i, y + 1, 3, 3, [YEL[0], PNK[0], CYN[0]][(i + x) / 5 % 3 | 0]); } } }
+      for (const [x, c] of [[40, PNK], [292, CYN], [452, VIO]]) if (clinic) { p.b(x, 200, 30, 70, "#0d1030"); p.b(x, 200, 30, 1, c[1]); p.b(x, 200, 1, 70, c[1]); p.b(x + 3, 205, 24, 60, "#16265c"); p.b(x + 11, 202, 8, 1, c[1]); [[5, 14, WHT[2]], [10, 15, c[2]], [5, 10, WHT[2]], [13, 12, c[2]]].forEach(([dx, w, col], i) => { p.b(x + dx, 209 + i * 9, w, 6, col); p.b(x + dx + 2, 211 + i * 9, w - 5, 1, "#16265c"); }); p.c.globalAlpha = .1; p.e(x + 15, 226, 26, 26, c[1]); p.c.globalAlpha = 1; } else { p.b(x, 208, 28, 62, c[2]); p.b(x, 208, 3, 62, c[1]); p.b(x + 2, 202, 24, 8, c[1]); p.b(x + 4, 214, 20, 16, "#071b2b"); p.b(x + 7, 217, 4, 4, YEL[1]); p.b(x + 14, 222, 6, 3, GRN[1]); p.b(x + 2, 234, 24, 5, "#1b1838"); p.b(x + 6, 231, 2, 5, RED[1]); p.b(x + 16, 235, 3, 2, YEL[1]); p.c.globalAlpha = .1; p.e(x + 14, 222, 24, 22, c[1]); p.c.globalAlpha = 1; }
+      for (const x of [150, 390, 600]) { p.b(x, 232, 14, 38, "#1d2350"); p.b(x - 2, 230, 18, 5, "#2f3a7c"); p.b(x, 240, 14, 3, "#c9a36b"); p.b(x, 244, 14, 2, "#c9a36b"); }
+    }],
+  ],
+  live(p, W, t, cam) { for (let i = 0; i < 5; i++) { const x = mod(rnd(i) * 600 + t * (9 + i * 2) - cam * .15, W + 40) - 20, y = 60 + i * 13 + 5 * sin(t + i), w = sin(t * 6 + i) * 2; p.l(x - 4, y - w, x, y, 1, "#e8fbff"); p.l(x, y, x + 4, y - w, 1, "#e8fbff"); } for (let i = 0; i < 16; i++) { const x = mod(rnd(i + 9) * W - cam * .9, W), k = mod(rnd(i) * 90 + t * 12, 90); p.c.globalAlpha = .7 * (1 - k / 90); p.b(x + 3 * sin(t * 2 + i), 270 - k, 2, 2, "#b5fff6"); } p.c.globalAlpha = 1; },
+});
+
 // Each layer: [parallax speed, paint]. water: where the surface is; everything before it is mirrored.
 const PLACES = {
   horns: {
@@ -597,33 +742,6 @@ const PLACES = {
     ],
     live(p, W, t, cam) { for (let i = 0; i < 26; i++) { const s = 8 + i % 5 * 3, x = mod(rnd(i) * W + 30 * sin(t * .7 + i) - t * s - cam * (.6 + i % 3 * .2), W + 10) - 5, y = mod(rnd(i + 50) * 270 + t * s * 1.2, 280) - 5; p.b(x, y, sin(t * 4 + i) > 0 ? 2 : 1, sin(t * 4 + i) > 0 ? 1 : 2, i % 3 ? "#ff9cc2" : "#ffd9e6"); } },
   },
-  goldfish: {
-    sick: "#a81088", water: 184, tint: "#0b3350",
-    layers: [
-      [.02, p => { dusk(p.c, ["#060b2c", "#0a1f52", "#0c4478", "#117a94", "#3fc6ac", "#c8f0a8"], 196); stars(p, 110, 120, 8); for (let y = -17; y < 17; y++) for (let x = -17; x < 17; x++) if (hypot(x + .5, y + .5) < 17 && hypot(x - 7.5, y + 5.5) > 15) p.b(110 + x, 48 + y, 1, 1, "#f2fff0"); for (let k = 0; k < 3; k++) { p.c.globalAlpha = .16; for (let x = 0; x < LW; x += 2) p.b(x, 60 + k * 16 + sin(x / LW * TAU * 2 + k) * 14, 2, 12 - k * 2, k % 2 ? "#5dffb8" : "#3df5e6"); } p.c.globalAlpha = 1; }],
-      [.1, p => { for (let x = 0; x < LW; x += 2) p.b(x, 166 - 9 * sin(x / LW * TAU * 2) - 5 * sin(x / LW * TAU * 5), 2, 30, "#0f4f78"); for (let i = 0; i < 46; i++) p.b(rnd(i) * LW, 168 + rnd(i + 4) * 13, 1, 1, i % 2 ? "#ffe9a0" : "#9ffff4"); p.b(520, 122, 9, 62, "#d8f2f0"); p.b(526, 122, 3, 62, "#7fb5c4"); for (let i = 0; i < 4; i++) p.b(520, 130 + i * 14, 9, 6, "#e0446e"); p.b(517, 117, 15, 6, "#163a5e"); p.b(520, 110, 9, 8, "#fff3b0"); p.q([[518, 110], [524.5, 103], [531, 110]], "#e0446e"); }],
-      [.3, p => {
-        // pier, roller coaster and arcade halls
-        for (let x = 0; x < LW; x += 1) { const y = 138 - 26 * sin(x / LW * TAU * 3) - 12 * sin(x / LW * TAU * 5 + 1); p.b(x, y, 1, 2, "#ff7aa8"); if (x % 8 === 0) { p.b(x, y + 2, 1, 184 - y, "#1d3f72"); p.l(x, y + 12, x + 8, y + 24, 1, "#1d3f72"); } }
-        const F = ["#16265c", "#0f1b48", "#3a62b0"];
-        tower(p, 20, 184, 110, 46, F, ["#ff8ab0", "#ffd34d"], 3, { gap: 12, ww: 7, wh: 5, lit: .8 }); for (let i = 0; i < 10; i++) p.b(20 + i * 11, 164, 11, 5, i % 2 ? "#fff" : PNK[1]); sign(p, "ARCADE", 48, 124, PNK[1], 2);
-        tower(p, 170, 184, 74, 62, F, ["#9ffff4", "#b79cff"], 15, { gap: 10, ww: 5, wh: 6, lit: .7 }); sign(p, "PLAY", 188, 110, CYN[1], 2);
-        p.e(330, 184, 42, 40, "#1c2f6e"); p.e(327, 182, 36, 34, "#2a4796"); p.b(285, 183, 90, 2, YEL[1]); for (let i = 0; i < 9; i++) p.b(293 + i * 9, 170 - 24 * sin(i / 8 * PI), 3, 3, i % 2 ? YEL[1] : PNK[1]); sign(p, "PRIZES", 316, 170, YEL[1]);
-        tower(p, 420, 184, 64, 40, F, ["#ffd34d", "#5dff9b"], 25, { gap: 12, ww: 7, wh: 6, lit: .8 }); for (let i = 0; i < 6; i++) p.b(420 + i * 11, 166, 11, 5, i % 2 ? "#fff" : CYN[2]); sign(p, "FISH + CHIPS", 428, 133, ORG[1]);
-        tower(p, 570, 184, 50, 56, F, ["#ff8ab0", "#9ffff4"], 35, { gap: 10, ww: 5, wh: 6 }); sign(p, "1UP", 580, 114, GRN[1], 2);
-        p.b(0, 182, LW, 4, "#4a3a5c"); p.b(0, 182, LW, 1, "#a87a78");
-      }, (p, t, rumor) => { // Ferris wheel
-        const x = 530, y = 122; for (let i = 0; i < 12; i++) { const a = i / 12 * TAU + t * .15, gx = x + 34 * cos(a), gy = y + 34 * sin(a); p.l(x, y, gx, gy, 1, "#3a62b0"); p.b(gx - 2, gy, 5, 4, rumor > .5 ? RED[i % 3] : [PNK[1], YEL[1], CYN[1]][i % 3]); } for (let i = 0; i < 40; i++) { const a = i / 40 * TAU; p.b(x + 34 * cos(a), y + 34 * sin(a), 1, 1, (i + floor(t * 6)) % 4 ? "#7aa4f0" : "#fff"); } p.l(x, y, x - 14, 182, 2, "#3a62b0"); p.l(x, y, x + 14, 182, 2, "#3a62b0"); p.e(x, y, 4, 4, YEL[1]);
-      }],
-      "water",
-      [.75, p => {
-        for (let x = 0; x < LW; x += 80) { p.b(x, 160, 3, 110, "#101a40"); p.b(x - 1, 158, 5, 3, "#2a4796"); for (let i = 0; i < 80; i += 1) { const y = 162 + 14 * sin(i / 80 * PI); p.b(x + i, y, 1, 1, "#101a40"); if (i % 10 === 5) { p.c.globalAlpha = .18; p.e(x + i + 1, y + 3, 5, 5, [YEL[1], PNK[1], CYN[1]][(i + x) / 5 % 3 | 0]); p.c.globalAlpha = 1; p.b(x + i, y + 1, 3, 3, [YEL[0], PNK[0], CYN[0]][(i + x) / 5 % 3 | 0]); } } }
-        for (const [x, c] of [[40, PNK], [292, CYN], [452, VIO]]) { p.b(x, 208, 28, 62, c[2]); p.b(x, 208, 3, 62, c[1]); p.b(x + 2, 202, 24, 8, c[1]); p.b(x + 4, 214, 20, 16, "#071b2b"); p.b(x + 7, 217, 4, 4, YEL[1]); p.b(x + 14, 222, 6, 3, GRN[1]); p.b(x + 2, 234, 24, 5, "#1b1838"); p.b(x + 6, 231, 2, 5, RED[1]); p.b(x + 16, 235, 3, 2, YEL[1]); p.c.globalAlpha = .1; p.e(x + 14, 222, 24, 22, c[1]); p.c.globalAlpha = 1; }
-        for (const x of [150, 390, 600]) { p.b(x, 232, 14, 38, "#1d2350"); p.b(x - 2, 230, 18, 5, "#2f3a7c"); p.b(x, 240, 14, 3, "#c9a36b"); p.b(x, 244, 14, 2, "#c9a36b"); }
-      }],
-    ],
-    live(p, W, t, cam) { for (let i = 0; i < 5; i++) { const x = mod(rnd(i) * 600 + t * (9 + i * 2) - cam * .15, W + 40) - 20, y = 60 + i * 13 + 5 * sin(t + i), w = sin(t * 6 + i) * 2; p.l(x - 4, y - w, x, y, 1, "#e8fbff"); p.l(x, y, x + 4, y - w, 1, "#e8fbff"); } for (let i = 0; i < 16; i++) { const x = mod(rnd(i + 9) * W - cam * .9, W), k = mod(rnd(i) * 90 + t * 12, 90); p.c.globalAlpha = .7 * (1 - k / 90); p.b(x + 3 * sin(t * 2 + i), 270 - k, 2, 2, "#b5fff6"); } p.c.globalAlpha = 1; },
-  },
   shark: {
     sick: "#b83a10", water: 192, tint: "#12303a",
     layers: [
@@ -650,6 +768,36 @@ const PLACES = {
       for (let i = 0; i < 18; i++) { const k = mod(t * 2 + rnd(i), 1), x = mod(rnd(i + floor(t * 2 + rnd(i)) * 3) * W, W), y = 198 + rnd(i * 3) * 66; p.c.globalAlpha = .7 * (1 - k); p.b(x - k * 6, y, 2, 1, "#d8fbff"); p.b(x + k * 6, y, 2, 1, "#d8fbff"); if (k < .3) p.b(x, y - 3, 1, 2, "#d8fbff"); } p.c.globalAlpha = 1;
     },
   },
+  fireworks: {
+    sick: "#c83414", water: 196, tint: "#0c1c48",
+    layers: [
+      [.02, p => { dusk(p.c, ["#040820", "#08123a", "#10245c", "#234684", "#5579b0", "#b5cbe6"], 206); stars(p, 120, 120, 31); glow(p, 84, 46, 34, "#dce8ff", .06); p.e(84, 46, 15, 15, "#eef4ff"); p.e(79, 42, 4, 3, "#c5d4ee"); p.e(89, 51, 5, 4, "#c5d4ee"); cloud(p, 250, 60, 120, "#16306a", "#2c4e8c"); cloud(p, 500, 84, 150, "#1c3a78", "#3a609c"); }],
+      [.1, p => { row(p, 7, 200, 34, 92, 18, 40, ["#1b3468", "#152a58", "#3d6098"], ["#ffe6a8", "#9fc4ff"], { lit: .4, gap: 5, ww: 2, wh: 2 }); for (let x = 0; x < LW; x += 1) if (rnd(x) > .55) p.b(x, 198, 1, 2, "#dce8ff"); }],
+      [.24, p => { // a stone suspension bridge, all the way along
+        const ST = "#564c66", SD = "#3c3550", SL = "#8c809a", sag = u => 66 + 78 * (1 - (2 * u - 1) ** 2);
+        for (let x = 0; x < LW; x++) { const u = (x + 160) % 320 / 320, y = sag(u); if (x % 8 === 0) p.b(x, y, 1, 152 - y, "#6b7fa8"); p.b(x, y, 1, 2, "#c5d4ee"); if (x % 16 === 4) { p.c.globalAlpha = .16; p.e(x + 1, y, 4, 4, YEL[1]); p.c.globalAlpha = 1; p.b(x, y - 1, 2, 2, YEL[0]); } }
+        p.b(0, 152, LW, 7, "#2a2742"); p.b(0, 151, LW, 1, "#eef4ff"); for (let x = 0; x < LW; x += 8) { p.l(x, 159, x + 4, 154, 1, "#564c66"); p.l(x + 4, 154, x + 8, 159, 1, "#564c66"); } for (let x = 6; x < LW; x += 32) p.b(x, 149, 2, 2, x % 64 < 32 ? YEL[1] : RED[1]);
+        for (const x of [160, 480]) {
+          p.b(x - 23, 60, 46, 138, ST); p.b(x + 15, 60, 8, 138, SD); p.b(x - 23, 60, 1, 138, SL); p.b(x - 26, 56, 52, 6, SL); p.b(x - 26, 55, 52, 2, "#fff"); p.b(x - 26, 168, 52, 4, SL); p.b(x - 26, 190, 52, 8, SD);
+          for (let y = 66; y < 196; y += 6) for (let i = 0; i < 5; i++) p.b(x - 21 + i * 9 + y % 4 * 2, y, 5, 1, SD);
+          for (const k of [-10, 10]) { p.c.save(); p.c.globalCompositeOperation = "destination-out"; p.b(x + k - 6, 92, 12, 59, "#000"); p.q([[x + k - 6, 92], [x + k, 80], [x + k + 6, 92]], "#000"); p.c.restore(); p.b(x + k - 7, 92, 1, 59, SL); }
+        }
+      }],
+      "water",
+      [.72, p => {
+        for (let x = 0; x < LW; x += 40) { p.b(x, 222, 2, 48, "#10183a"); p.b(x - 1, 219, 4, 3, "#eef4ff"); } for (const y of [224, 236]) { p.b(0, y, LW, 2, "#10183a"); p.b(0, y - 1, LW, 1, "#8fa6cf"); }
+        for (const [x, k] of [[60, 1], [262, -1], [520, 1]]) { p.l(x, 268, x + 2, 206, 5, "#141030"); for (const [x0, y0, x1, y1, w] of [[1, 226, -17, 200, 3], [2, 216, 20, 188, 3], [-9, 212, -24, 208, 2], [12, 201, 26, 202, 2], [2, 208, -3, 180, 2], [-14, 204, -12, 188, 1], [17, 192, 14, 178, 1]]) { p.l(x + x0 * k, y0, x + x1 * k, y1, w, "#141030"); p.l(x + x0 * k, y0 - 2, x + x1 * k, y1 - 2, 1, "#dce8ff"); } }
+        for (const x of [150, 420, 610]) { lamp(p, x, 270, 80, YEL[1]); p.b(x - 5, 188, 12, 2, "#fff"); }
+        p.b(330, 206, 46, 64, "#3a1c3c"); p.b(330, 206, 2, 64, "#7a3a5c"); p.b(334, 218, 38, 20, "#ffb75c"); p.b(352, 218, 2, 20, "#3a1c3c"); for (let i = 0; i < 6; i++) p.b(327 + i * 9, 208, 9, 7, i % 2 ? "#fff" : PNK[1]); p.q([[325, 207], [330, 201], [376, 201], [381, 207]], "#eef4ff"); sign(p, "HOT COCOA", 333, 186, ORG[1]);
+      }],
+    ],
+    live(p, W, t, cam, rumor) {
+      // the fireworks exist only in the rumor: they fade as the district gets clean
+      if (rumor > .03) for (let i = 0; i < 4; i++) { const u = t * .45 + i / 4, k = mod(u, 1), id = floor(u) * 5 + i, x = mod(rnd(id) * W - cam * .02, W), y = 28 + rnd(id + 2) * 62, r = 6 + 30 * sqrt(k); p.c.globalAlpha = rumor * (1 - k); for (let a = 0; a < 16; a++) for (const q of [1, .7]) p.b(round((x + cos(a / 16 * TAU) * r * q) / 2) * 2, round((y + sin(a / 16 * TAU) * r * q + k * k * 10) / 2) * 2, k < .6 ? 3 : 2, k < .6 ? 3 : 2, [RED[1], YEL[1], PNK[1], CYN[1]][(id + (q < 1 ? 1 : 0)) % 4]); }
+      for (let i = 0; i < 70; i++) { const v = 14 + i % 4 * 9, d = i % 4 + 1; p.c.globalAlpha = .35 + d * .14; p.b(mod(rnd(i) * W + sin(t * .8 + i) * 8 - t * v * .4 - cam * d * .22, W), mod(rnd(i + 40) * 270 + t * v, 270), d > 3 ? 2 : 1, d > 3 ? 2 : 1, "#fff"); }
+      p.c.globalAlpha = 1;
+    },
+  },
   title: {
     sick: "#d01048",
     layers: [
@@ -664,6 +812,8 @@ const PLACES = {
     },
   },
 };
+PLACES.robots = PLACES.horns; // the same school
+PLACES.goldfish = harbour(false); PLACES.breath = harbour(true);
 const mod = (a, n) => ((a % n) + n) % n;
 
 const built = {};
@@ -713,7 +863,7 @@ function sky(ctx, id, camX, t, rumor, W, H) {
     }
   });
   if (id !== "title") { ctx.globalAlpha = .26; ctx.fillStyle = rumor > .5 ? "#14051a" : "#0b0a24"; ctx.fillRect(0, 130, W, 140); ctx.globalAlpha = .14; ctx.fillRect(0, 100, W, 30); ctx.globalAlpha = 1; } // quieter behind the players
-  place.live(p, W, t, camX);
+  place.live(p, W, t, camX, rumor);
   if (rumor > .05) {
     const beat = floor(t * 4);
     for (let k = 0; k < 12 * rumor; k++) { const x = rnd(beat + k * 9) * W, y = 20 + rnd(beat * 2 + k) * 170; ctx.globalAlpha = .55 * rumor; p.b(x, y, 4 + rnd(k) * 22, 2, k % 3 ? RED[1] : CYN[1]); }
@@ -722,17 +872,19 @@ function sky(ctx, id, camX, t, rumor, W, H) {
   ctx.restore();
 }
 // Tiles: top, body and accent colours of each district.
-const LOOK = { horns: ["#8662ff", "#231b52", "#17123c", "#ff4d8d"], goldfish: ["#e0a86e", "#4a3350", "#36253f", "#3df5e6"], shark: ["#8fb5b8", "#2b3d48", "#1f2e38", "#ffc46b"], title: ["#8662ff", "#2b2260", "#1e1848", "#3df5e6"] };
+const LOOK = { horns: ["#8662ff", "#231b52", "#17123c", "#ff4d8d"], goldfish: ["#e0a86e", "#4a3350", "#36253f", "#3df5e6"], shark: ["#8fb5b8", "#2b3d48", "#1f2e38", "#ffc46b"], fireworks: ["#c5d4ee", "#2f2c48", "#221f38", "#ffd34d"], title: ["#8662ff", "#2b2260", "#1e1848", "#3df5e6"] };
 const TILES = {
   fill(p, [top, mid, dark, acc], id) {
     p.b(0, 0, 16, 16, mid);
     if (id === "goldfish") { for (let y = 0; y < 16; y += 8) { p.b(0, y + 7, 16, 1, dark); p.b(y, y, 1, 7, dark); p.b(y + 3, y + 3, 5, 1, dark); } p.b(2, 2, 1, 1, top); }
+    else if (id === "fireworks") { p.b(0, 7, 16, 1, dark); p.b(0, 15, 16, 1, dark); p.b(5, 0, 1, 7, dark); p.b(12, 8, 1, 7, dark); p.b(6, 0, 10, 1, "#413d60"); p.b(0, 0, 5, 1, "#413d60"); p.b(0, 8, 12, 1, "#413d60"); p.b(13, 8, 3, 1, "#413d60"); }
     else if (id === "shark") { p.b(0, 7, 16, 1, dark); p.b(0, 15, 16, 1, dark); p.b(7, 0, 1, 8, dark); p.b(15, 8, 1, 8, dark); p.b(0, 0, 7, 1, "#385060"); p.b(8, 0, 8, 1, "#385060"); p.b(0, 8, 15, 1, "#385060"); p.b(3, 4, 2, 1, dark); }
     else { p.b(15, 0, 1, 16, dark); p.b(0, 15, 16, 1, dark); p.b(0, 0, 15, 1, "#2f2668"); p.b(0, 0, 1, 15, "#2f2668"); p.b(3, 3, 1, 1, dark); p.b(12, 3, 1, 1, dark); p.b(3, 12, 1, 1, dark); p.b(12, 12, 1, 1, dark); }
   },
   ground(p, look, id) {
     const [top, mid, dark, acc] = look; TILES.fill(p, look, id);
     if (id === "goldfish") { p.b(0, 0, 16, 5, "#b87a56"); p.b(0, 0, 16, 1, "#ffd9a0"); p.b(7, 1, 1, 4, "#7a4a48"); p.b(15, 1, 1, 4, "#7a4a48"); p.b(2, 2, 1, 1, "#7a4a48"); p.b(10, 2, 1, 1, "#7a4a48"); p.b(0, 5, 16, 2, dark); }
+    else if (id === "fireworks") { p.b(0, 0, 16, 4, "#dce8ff"); p.b(0, 0, 16, 1, "#fff"); p.b(0, 3, 3, 3, "#b5cbe6"); p.b(3, 4, 4, 1, "#b5cbe6"); p.b(7, 4, 5, 3, "#b5cbe6"); p.b(12, 4, 4, 1, "#b5cbe6"); }
     else if (id === "shark") { p.b(0, 0, 16, 5, "#587682"); p.b(0, 0, 16, 1, "#c8f0ea"); p.b(3, 2, 6, 1, "#8fb5b8"); p.b(11, 3, 3, 1, "#8fb5b8"); p.b(0, 5, 16, 2, dark); }
     else { p.b(0, 0, 16, 4, top); p.b(0, 0, 16, 1, "#d9c9ff"); p.b(0, 4, 16, 1, acc); p.b(0, 5, 16, 2, dark); }
   },
@@ -741,7 +893,9 @@ const TILES = {
   crate(p) { p.b(0, 0, 16, 16, INK); p.b(1, 1, 14, 14, "#c98b4e"); p.b(1, 1, 14, 1, "#f2c98a"); p.b(3, 3, 10, 10, "#8a5a3e"); p.l(4, 4, 12, 12, 2, "#c98b4e"); p.b(1, 14, 14, 1, "#8a5a3e"); p.b(2, 2, 1, 1, INK); p.b(13, 2, 1, 1, INK); p.b(2, 13, 1, 1, INK); p.b(13, 13, 1, 1, INK); },
   ghost(p, look, id, f) { p.c.globalAlpha = .8; p.b(0, 0, 16, 5, VIO[1]); p.b(0, 0, 16, 1, "#fff"); p.b(0, 4, 16, 2, VIO[2]); p.c.globalAlpha = 1; for (let i = 0; i < 3; i++) p.b(2 + i * 5, 2, f === i ? 4 : 3, 1, f === i ? "#fff" : VIO[0]); p.c.clearRect((f * 5 + 2) % 16, 0, 1, 6); p.c.globalAlpha = .5; p.b((f * 7) % 13, 7 + f, 3, 1, VIO[1]); p.b((f * 5 + 6) % 14, 9, 2, 1, VIO[0]); },
 };
+const SAME = { robots: "horns", breath: "goldfish" }; // districts that share their tiles
 function tile(ctx, id, kind, x, y, t) {
+  id = SAME[id] || id;
   const f = kind === "ghost" ? floor(t * 6) % 4 : 0, key = "tile" + id + kind + f;
   if (!kept[key]) { const cv = canvas(16, 16); TILES[kind](pen(cv.getContext("2d")), LOOK[id], id, f); kept[key] = cv; }
   ctx.drawImage(kept[key], round(x), round(y));

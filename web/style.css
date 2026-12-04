@@ -34,6 +34,9 @@ kbd { font: inherit; color: var(--night); background: var(--text); padding: 0 ca
 .talk { width: calc(300 * var(--u)); background: var(--panel); border: calc(2 * var(--u)) solid var(--cyan); padding: calc(10 * var(--u)); display: flex; flex-direction: column; gap: calc(7 * var(--u)); align-items: center; }
 .bad { border-color: var(--red); } .good { border-color: var(--green); }
 
+.papers { display: flex; flex-direction: column; gap: calc(4 * var(--u)); width: calc(400 * var(--u)); }
+#panel .papers button { font-size: calc(8.5 * var(--u)); }
+
 .hand { display: grid; grid-template-columns: repeat(4, 1fr); gap: calc(4 * var(--u)); padding: 0 calc(6 * var(--u)); width: 100%; }
 #panel .hand button { padding: calc(4 * var(--u)); font-size: calc(7.5 * var(--u)); line-height: 1.15; display: flex; flex-direction: column; align-items: center; gap: calc(2 * var(--u)); }
 #panel .hand button:focus { background: #2c2760; color: var(--text); transform: translateY(calc(-2 * var(--u))); }

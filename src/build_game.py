@@ -1,11 +1,12 @@
-"""Check the study quotes against the papers, then load the three game cases into the graph."""
+"""Check the study quotes against the papers, then load the three game cases and the paper library into the graph."""
 import json
 import re
 
+from hype import embed
 from store import ROOT, STORE, connect, run
 
 GAME = json.loads((ROOT / "content" / "cases.json").read_text(encoding="utf-8"))
-PAPERS = ("PMC5820356", "PMC6751171")  # both CC BY, saved as plain text in content/sources
+PAPERS = ("2510.26787", "PMC8200551")  # both CC BY, saved as plain text in content/sources
 
 
 def check_quotes() -> int:
@@ -38,11 +39,31 @@ def load(conn) -> None:
         for n in c["nodes"]:
             run(conn, "MATCH (a:Source {id: $id}) UNWIND $origins AS o MATCH (b:Source {id: o}) CREATE (a)-[:COPIED_FROM]->(b)", id=n["id"], origins=n.get("from", []))
             run(conn, "MATCH (a:Source {id: $id}), (b:Source {id: $about}) CREATE (a)-[:CHECKS]->(b)", id=n["id"], about=n.get("about"))
+            if n.get("person"):
+                run(conn, """
+                    MATCH (s:Source {id: $id}) MERGE (p:Person {name: $name}) MERGE (o:Org {name: $org, kind: $kind})
+                    MERGE (p)-[:WORKS_AT]->(o) CREATE (p)-[:SAID]->(s)""", id=n["id"], **n["person"])
         for i, r in enumerate(c["boss"]["rounds"]):
             run(conn, """
+                MATCH (c:Case {id: $case}) CREATE (k:Claim {id: $case + '-' + toString($i), nr: $i, text: $claim, why: $why})-[:MADE_IN]->(c)
+                WITH k MATCH (s:Source) WHERE s.id IN $cards CREATE (s)-[:REFUTES]->(k)""", case=c["id"], i=i, **r)
+        for i, q in enumerate(c["questions"]):
+            run(conn, """
                 MATCH (c:Case {id: $case}), (s:Source {id: $card})
-                CREATE (k:Claim {id: $case + '-' + toString($i), nr: $i, text: $claim, why: $why})-[:MADE_IN]->(c), (s)-[:REFUTES]->(k)""",
-                case=c["id"], i=i, card=r["card"], claim=r["claim"], why=r["why"])
+                CREATE (s)-[:ANSWERS {answer: $answer, why: $why}]->(:Question {id: $case + '-' + toString($i), text: $ask})-[:ASKED_IN]->(c)""",
+                case=c["id"], i=i, card=q["card"], answer=q["answer"], why=q["why"], ask=q["ask"])
+
+
+def load_papers(conn) -> None:
+    """The library for the paper search: every title and abstract becomes a vector."""
+    papers = json.loads((ROOT / "content" / "papers.json").read_text(encoding="utf-8"))
+    for start in range(0, len(papers), 32):
+        batch = papers[start:start + 32]
+        rows = [{**p, "vector": v.tolist()} for p, v in zip(batch, embed([f"{p['title']}. {p['abstract']}" for p in batch]))]
+        run(conn, """UNWIND $rows AS r
+            CREATE (:Paper {id: r.id, shelf: r.shelf, year: r.year, title: r.title, abstract: r.abstract, embedding: vector(r.vector, 384, FLOAT32)})""", rows=rows)
+    run(conn, """CREATE VECTOR INDEX paper_vector IF NOT EXISTS FOR (p:Paper) ON p.embedding
+        OPTIONS {indexConfig: {`vector.dimensions`: 384, `vector.similarity_function`: 'cosine'}}""")
 
 
 if __name__ == "__main__":
@@ -51,6 +72,7 @@ if __name__ == "__main__":
         old.unlink()
     conn = connect()
     load(conn)
+    load_papers(conn)
     for r in run(conn, "MATCH (n) RETURN labels(n)[0] AS label, count(*) AS n ORDER BY label"):
         print(r["label"], r["n"])
     for r in run(conn, "MATCH ()-[r]->() RETURN type(r) AS type, count(*) AS n ORDER BY type"):

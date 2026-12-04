@@ -10,10 +10,10 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), lerp = (a, b, k) => a + 
 const ease = k => (k = clamp(k, 0, 1)) * k * (3 - 2 * k);
 
 let DATA, time = 0, scene = "load", freeze = 0, shake = 0, slow = 1, wipe = null;
-const saved = JSON.parse(localStorage.getItem("proof") || "{}");
+const saved = JSON.parse(localStorage.getItem("proof2") || "{}");
 const save = { done: [], best: {}, run: null, mute: false, ...saved };
-const store = () => localStorage.setItem("proof", JSON.stringify(save));
-const has = power => save.done.includes({ lens: "horns", trail: "goldfish", rewind: "shark" }[power]);
+const store = () => localStorage.setItem("proof2", JSON.stringify(save));
+const has = power => save.done.includes({ lens: "robots", trail: "breath", rewind: "fireworks" }[power]);
 const api = async (name, args = {}) => {
   const r = await fetch(`api/${name}?${new URLSearchParams(args)}`);
   if (!r.ok) throw new Error(name);
@@ -75,6 +75,7 @@ function panelKey(e) {
   const all = [...box.querySelectorAll("button:not(:disabled), a")], k = CODES[e.code], i = all.indexOf(document.activeElement);
   if (!k && e.code !== "Enter") return;
   e.preventDefault();
+  if (e.repeat || performance.now() - openedAt < 350) return;   // a key still held from running must not move the choice
   if (k === "pause") return box.querySelector("[data-esc]")?.click();
   const dir = { ArrowLeft: -1, KeyA: -1, ArrowRight: 1, KeyD: 1, ArrowUp: "up", KeyW: "up", ArrowDown: "down", KeyS: "down" }[e.code];
   if (dir === 1 || dir === -1) all[(i + dir + all.length) % all.length]?.focus();
@@ -83,7 +84,7 @@ function panelKey(e) {
     const next = all.map(n => [n, n.getBoundingClientRect()]).filter(([, r]) => (r.top - a.top) * s > 4)
       .sort(([, p], [, q]) => Math.abs(p.top - a.top) * 4 + Math.abs(p.left - a.left) - Math.abs(q.top - a.top) * 4 - Math.abs(q.left - a.left))[0];
     next?.[0].focus();
-  } else if (!e.repeat) (all[i] || all[0])?.click();
+  } else (all[i] || all[0])?.click();
 }
 const icon = (name, w = 24, h = 24, state = "idle") => `<canvas width="${w}" height="${h}" data-art="${name}" data-state="${state}" style="image-rendering:pixelated;width:calc(${w}*var(--u))"></canvas>`;
 const esc = s => s.replace(/[&<>"]/g, c => `&#${c.charCodeAt()};`);
@@ -150,76 +151,76 @@ function build(kase) {
 
 const LEVELS = {
   // Case 1: a straight run over school roofs. Teaches every move.
-  horns: { w: 330, h: 22, row: 17, make(b) {
+  robots: { w: 330, h: 22, row: 17, make(b) {
     b.ground(0, 27, 17); b.put("student1", 7, 17); b.crate(14, 16); b.crate(18, 15, 2, 2); b.sparks(11, 16, 9, 3.4);
     b.hint(1, touch ? "Run with the arrows. Tap JUMP. Tap it again in the air!" : "Run with the arrow keys. Jump with SPACE. Press SPACE again in the air to jump twice!");
     b.ground(30, 18, 17); b.sparks(26, 15, 5, 1.5); b.plat(34, 14, 4); b.plat(39, 11, 5); b.sparks(39, 11, 5); b.mon("rush", 45, 17);
     b.ground(48, 6, 15); b.ground(54, 7, 20); b.crate(54, 18, 1, 2); b.sparks(53, 13, 9, 1);
     b.hint(49, `Too wide? Jump, then press ${touch ? "DASH" : "X"} in the air to dash.`);
-    b.ground(61, 6, 15); b.ground(67, 22, 17); b.post("h-post1", 82, 17); b.plat(75, 14, 5); b.card("h-wapo", 77, 14);
-    b.ground(89, 14, 15); b.gate(91, 15, ["h-post1", "h-wapo"]); b.put("checkpoint", 94, 15);
+    b.ground(61, 6, 15); b.ground(67, 22, 17); b.post("r-post1", 82, 17); b.plat(75, 14, 5); b.card("r-altman", 77, 14);
+    b.ground(89, 14, 15); b.gate(91, 15, ["r-post1", "r-altman"]); b.put("checkpoint", 94, 15);
 
     b.ground(103, 14, 18); b.spike(105, 17, 11); b.plat(104, 14, 3); b.plat(109, 12, 3); b.plat(113, 10, 3); b.sparks(105, 13, 8, 2);
-    b.ground(117, 12, 9); b.card("h-bbc", 120, 9); b.mon("rush", 126, 9);
-    b.ground(129, 20, 17); b.plat(130, 14, 3); b.plat(129, 11, 2); b.post("h-post2", 141, 17); b.sparks(133, 16, 6);
-    b.ground(149, 12, 15); b.gate(151, 15, ["h-post2", "h-bbc"]); b.put("checkpoint", 153, 15);
+    b.ground(117, 12, 9); b.card("r-hinton", 120, 9); b.mon("rush", 126, 9);
+    b.ground(129, 20, 17); b.plat(130, 14, 3); b.plat(129, 11, 2); b.post("r-post2", 141, 17); b.sparks(133, 16, 6);
+    b.ground(149, 12, 15); b.gate(151, 15, ["r-post2", "r-hinton"]); b.put("checkpoint", 153, 15);
 
     b.mon("ai-image", 158, 15, { look: "heart" });
     b.hint(154, `Not sure if something is real? Press ${touch ? "SCAN" : "C"} to scan it.`);
     b.ground(161, 12, 20); b.spike(161, 19, 12); b.lift(162, 15, 3, 7, 0, 5); b.sparks(163, 13, 9, 1);
-    b.ground(173, 28, 15); b.post("h-post3", 186, 12); b.crate(178, 14); b.plat(191, 12, 4); b.card("h-study", 193, 12); b.hoot(195); b.gate(199, 15, ["h-post3", "h-study", "hoot"]);
+    b.ground(173, 28, 15); b.post("r-post3", 186, 12); b.crate(178, 14); b.plat(191, 12, 4); b.card("r-study", 193, 12); b.hoot(195); b.gate(199, 15, ["r-post3", "r-study", "hoot"]);
 
     b.ground(201, 8, 15); b.put("checkpoint", 203, 15);
-    b.ground(209, 40, 17); b.spike(218, 16, 4); b.mon("rush", 230, 17); b.mon("rage", 241, 17); b.card("h-fix", 246, 17);
-    b.plat(211, 14, 6); b.plat(223, 13, 9); b.plat(236, 13, 8); b.card("h-check", 227, 13); b.mon("expert", 238, 9);
-    b.plat(217, 11, 5); b.plat(231, 10, 5); b.plat(241, 10, 6); b.card("h-money", 244, 10); b.sparks(217, 11, 5); b.sparks(231, 10, 5);
-    b.ground(249, 48, 15); b.post("h-post4", 253, 15, { look: "student2" }); b.gate(258, 15, ["h-post4", "h-fix", "h-check", "h-money"]);
+    b.ground(209, 40, 17); b.spike(218, 16, 4); b.mon("rush", 230, 17); b.mon("rage", 241, 17); b.card("r-update", 246, 17);
+    b.plat(211, 14, 6); b.plat(223, 13, 9); b.plat(236, 13, 8); b.card("r-limits", 227, 13); b.mon("expert", 238, 9);
+    b.plat(217, 11, 5); b.plat(231, 10, 5); b.plat(241, 10, 6); b.card("r-changed", 244, 10); b.sparks(217, 11, 5); b.sparks(231, 10, 5);
+    b.ground(249, 48, 15); b.post("r-post4", 253, 15, { look: "student2" }); b.gate(258, 15, ["r-post4", "r-update", "r-limits", "r-changed"]);
 
     b.put("checkpoint", 260, 15); b.hype(272, 15); b.gate(285, 15, ["hype"]); b.put("terminal", 290, 15); b.gate(294, 15, ["trace"]);
     b.ground(297, 33, 17); b.solid(328, 0, 2, 22); b.plat(301, 13, 4); b.plat(321, 13, 4); b.boss(298, 17);
   } },
 
   // Case 2: harbor towers. Goes up and down, with bumpers, boats and platforms that only a scan can show.
-  goldfish: { w: 320, h: 38, row: 30, water: 35, make(b) {
+  breath: { w: 320, h: 38, row: 30, water: 35, make(b) {
     b.ground(0, 16, 30); b.put("student2", 7, 30); b.solid(19, 30, 5, 3); b.sparks(16, 28, 9, 1); b.solid(27, 29, 5, 3);
     b.hint(24, "Your Source Lens finds hidden platforms. Scan, then jump.");
     b.lens(34, 28, 3); b.lens(39, 27, 3); b.sparks(34, 27, 7, 1);
-    b.ground(43, 24, 28); b.mon("rage", 49, 28); b.pad(55, 28); b.sparks(54, 21, 4); b.plat(53, 21, 6); b.plat(60, 19, 4); b.plat(64, 16, 3); b.plat(57, 14, 5); b.card("g-time", 59, 14); b.plat(63, 12, 3); b.sparks(60, 19, 4);
-    b.ground(67, 23, 11); b.post("g-post1", 79, 11); b.sparks(70, 10, 8); b.gate(87, 11, ["g-post1", "g-time"]);
+    b.ground(43, 24, 28); b.mon("rage", 49, 28); b.pad(55, 28); b.sparks(54, 21, 4); b.plat(53, 21, 6); b.plat(60, 19, 4); b.plat(64, 16, 3); b.plat(57, 14, 5); b.card("b-stanford", 59, 14); b.plat(63, 12, 3); b.sparks(60, 19, 4);
+    b.ground(67, 23, 11); b.post("b-post1", 79, 11); b.sparks(70, 10, 8); b.gate(87, 11, ["b-post1", "b-stanford"]);
 
     b.put("checkpoint", 88, 11); b.hint(86, "Some platforms are only words. Scan before you jump!");
     b.ghost(91, 10, 3); b.plat(91, 13, 3); b.ghost(96, 14, 3); b.plat(96, 11, 3); b.ghost(101, 9, 3); b.plat(101, 13, 3); b.sparks(91, 12, 12, 1);
-    b.solid(106, 14, 31, 3); b.card("g-papers", 109, 14); b.mon("ai-text", 103, 7);
-    b.post("g-post3", 121, 7, { slots: [[[113, 11], [120, 11], [127, 11]], [[116, 8], [124, 8]]] });
-    b.gate(133, 14, ["g-post3", "g-papers"]);
+    b.solid(106, 14, 31, 3); b.card("b-japan", 109, 14); b.mon("ai-text", 103, 7);
+    b.post("b-post3", 121, 7, { slots: [[[113, 11], [120, 11], [127, 11]], [[116, 8], [124, 8]]] });
+    b.gate(133, 14, ["b-post3", "b-japan"]);
 
     b.ground(137, 62, 30); b.put("checkpoint", 141, 30); b.sparks(138, 29, 5); b.mon("crowd", 151, 30);
-    b.lift(158, 29, 3, 0, -8, 5); b.plat(162, 21, 5); b.card("g-ms", 164, 21); b.sparks(162, 21, 5); b.crate(168, 28, 2, 2);
-    b.post("g-post2", 180, 30); b.plat(172, 27, 4); b.plat(177, 24, 4); b.card("g-sb", 179, 24); b.hoot(188); b.gate(194, 30, ["g-post2", "g-ms", "g-sb", "hoot"]);
+    b.lift(158, 29, 3, 0, -8, 5); b.plat(162, 21, 5); b.card("b-msg", 164, 21); b.sparks(162, 21, 5); b.crate(168, 28, 2, 2);
+    b.post("b-post2", 180, 30); b.plat(172, 27, 4); b.plat(177, 24, 4); b.card("b-study", 179, 24); b.hoot(188); b.gate(194, 30, ["b-post2", "b-msg", "b-study", "hoot"]);
 
-    b.put("checkpoint", 196, 30); b.solid(203, 33, 3, 1); b.pad(204, 33); b.sparks(205, 28, 6, 2); b.solid(212, 29, 6, 2); b.card("g-dead", 215, 29);
-    b.solid(221, 32, 3, 1); b.pad(222, 32); b.solid(228, 26, 9, 2); b.mon("rage", 234, 26); b.card("g-stable", 231, 26); b.sparks(228, 26, 8);
-    b.lens(239, 27, 3); b.lens(244, 29, 3); b.mon("ai-text", 243, 23); b.solid(249, 30, 8, 8); b.card("g-fish", 252, 30); b.gate(255, 30, ["g-dead", "g-stable", "g-fish"]);
+    b.put("checkpoint", 196, 30); b.solid(203, 33, 3, 1); b.pad(204, 33); b.sparks(205, 28, 6, 2); b.solid(212, 29, 6, 2); b.card("b-notstan", 215, 29);
+    b.solid(221, 32, 3, 1); b.pad(222, 32); b.solid(228, 26, 9, 2); b.mon("rage", 234, 26); b.card("b-younus", 231, 26); b.sparks(228, 26, 8);
+    b.lens(239, 27, 3); b.lens(244, 29, 3); b.mon("ai-text", 243, 23); b.solid(249, 30, 8, 8); b.card("b-fullfact", 252, 30); b.gate(255, 30, ["b-notstan", "b-younus", "b-fullfact"]);
 
     b.ground(257, 63, 30); b.put("checkpoint", 257, 30); b.hype(269, 30); b.gate(281, 30, ["hype"]); b.put("terminal", 284, 30); b.gate(287, 30, ["trace"]);
     b.solid(319, 0, 1, 38); b.plat(292, 26, 4); b.plat(312, 26, 4); b.boss(289, 30);
   } },
 
   // Case 3: a street in a storm. The tide rises, threads are rides, and something big is behind you.
-  shark: { w: 320, h: 24, row: 17, water: 23, tide: 5, make(b) {
+  fireworks: { w: 320, h: 24, row: 17, water: 23, tide: 5, make(b) {
     b.ground(0, 13, 17); b.put("student3", 7, 17); b.hint(8, "The water rises and falls. Get on the car roofs!");
-    b.ground(13, 31, 20); b.crate(18, 17, 3, 3); b.crate(26, 17, 4, 3); b.crate(36, 17, 3, 3); b.sparks(18, 15, 20, 2); b.plat(30, 14, 4); b.plat(27, 11, 3); b.card("s-shark", 28, 11); b.mon("ai-image", 37, 17, { look: "heart" });
-    b.ground(44, 24, 17); b.post("s-post2", 60, 17); b.sparks(48, 16, 8); b.ground(68, 8, 15); b.gate(70, 15, ["s-post2", "s-shark"]);
+    b.ground(13, 31, 20); b.crate(18, 17, 3, 3); b.crate(26, 17, 4, 3); b.crate(36, 17, 3, 3); b.sparks(18, 15, 20, 2); b.plat(30, 14, 4); b.plat(27, 11, 3); b.card("f-timeout", 28, 11); b.mon("ai-image", 37, 17, { look: "heart" });
+    b.ground(44, 24, 17); b.post("f-post2", 60, 17); b.sparks(48, 16, 8); b.ground(68, 8, 15); b.gate(70, 15, ["f-post2", "f-timeout"]);
 
     b.put("checkpoint", 72, 15); b.hint(71, "Trail Vision! Jump onto a thread and ride it.");
-    b.ride(76, 12.5, 93, 13); b.sparks(79, 12, 12); b.ground(94, 27, 17); b.post("s-post1", 106, 17, { homeX: 114 }); b.plat(100, 14, 4); b.plat(104, 11, 4); b.card("s-fake", 106, 11); b.hoot(109); b.gate(118, 17, ["s-post1", "s-fake", "hoot"]);
+    b.ride(76, 12.5, 93, 13); b.sparks(79, 12, 12); b.ground(94, 27, 17); b.post("f-post1", 106, 17, { homeX: 114 }); b.plat(100, 14, 4); b.plat(104, 11, 4); b.card("f-july", 106, 11); b.hoot(109); b.gate(118, 17, ["f-post1", "f-july", "hoot"]);
 
     b.put("checkpoint", 120, 17); b.ground(121, 11, 17); b.chase(126, 192); b.hint(120, "Uh, do not look behind you. RUN!");
     b.ground(135, 12, 17); b.crate(141, 15, 2, 2); b.sparks(137, 14, 8, 1); b.ground(147, 9, 15); b.plat(158, 13, 3); b.ground(163, 10, 17); b.spike(167, 16, 2); b.sparks(156, 12, 6, 1);
-    b.ride(174, 14, 186, 14.5); b.ground(187, 16, 17); b.card("s-street", 196, 17); b.gate(200, 17, ["s-street"]);
+    b.ride(174, 14, 186, 14.5); b.ground(187, 16, 17); b.card("f-park", 196, 17); b.gate(200, 17, ["f-park"]);
 
-    b.put("checkpoint", 202, 17); b.ground(203, 46, 17); b.card("s-video", 208, 17); b.mon("rush", 228, 17); b.post("s-post4", 219, 17); b.plat(212, 14, 4); b.lens(217, 12, 3); b.plat(222, 10, 5); b.card("s-real", 224, 10); b.crate(230, 15, 2, 2); b.spike(232, 16, 3);
-    b.mon("recycled", 238, 17, { homeX: 242 }); b.plat(236, 14, 4); b.lens(241, 12, 3); b.card("s-unsure", 242, 12); b.post("s-post3", 246, 17, { look: "checkpoint" }); b.gate(249, 17, ["s-post4", "s-post3", "s-video", "s-real", "s-unsure"]);
+    b.put("checkpoint", 202, 17); b.ground(203, 46, 17); b.card("f-prospect", 208, 17); b.mon("rush", 228, 17); b.post("f-post4", 219, 17); b.plat(212, 14, 4); b.lens(217, 12, 3); b.plat(222, 10, 5); b.card("f-tour", 224, 10); b.crate(230, 15, 2, 2); b.spike(232, 16, 3);
+    b.mon("recycled", 238, 17, { homeX: 242 }); b.plat(236, 14, 4); b.lens(241, 12, 3); b.card("f-unsure", 242, 12); b.post("f-post3", 246, 17, { look: "checkpoint" }); b.gate(249, 17, ["f-post4", "f-post3", "f-prospect", "f-tour", "f-unsure"]);
 
     b.ground(249, 71, 17); b.put("checkpoint", 252, 17); b.hype(265, 17); b.gate(278, 17, ["hype"]); b.put("terminal", 282, 17); b.gate(286, 17, ["trace"]); b.solid(319, 0, 1, 24); b.plat(292, 13, 4); b.plat(312, 13, 4); b.boss(289, 17);
   } }
@@ -293,6 +294,7 @@ function stepHero(dt) {
   }
 
   if (tap.dash > 0 && !h.dashCd && h.air && !h.stun && !h.win) {
+    if (boss?.open && !dir) h.face = Math.sign(boss.x - h.x) || 1;   // a stunned boss is easy to aim at
     tap.dash = 0; h.dash = .17; h.dashCd = .38; h.air = false; h.vy = 0; h.squash = -.25;
     Sound.play("dash"); burst(h.x - h.face * 8, h.y - 10, 8, C.cyan, 90, 2, 0);
   }
@@ -536,7 +538,7 @@ function strike(m) {                                   // the hero's dash, or a 
   if (m.open) {
     m.hp--; m.flash = .12; m.vx = dir * 90; jolt(m.hp > 0 ? .07 : .13, m.hp > 0 ? 5 : 9); Sound.play("hit");
     burst(m.x, m.y - 12, 14, C.yellow, 170); shock(m.x, m.y - 12, C.text, 22);
-    Object.assign(hero, { air: true, dashCd: 0, inv: Math.max(hero.inv, .35) });
+    Object.assign(hero, { air: true, dashCd: m.cool, inv: Math.max(hero.inv, .35) });   // no dash until it can be hit again, or a quick second dash flies right through
     if (hero.dash) { hero.dash = 0; hero.vx = -dir * 70; hero.vy = -180; hero.flung = true; }
     if (m.hp <= 0) beat(m); else AI[m.type].hit?.(m);
   } else {
@@ -600,8 +602,42 @@ const cardHtml = n => `<div class="card">${icon("card-" + n.kind, 24, 28)}<h2>${
 async function takeCard(t) {
   lvl.things = lvl.things.filter(x => x !== t);
   Sound.play("card"); burst(t.x, t.y - 10, 24, C.green); shock(t.x, t.y - 10, C.green, 40);
+  scene = "wait";                                     // the game stands still between the questions
+  if (lvl.kase.search.card === t.id) await findSource();
   await panel(`<small>SOURCE CARD FOUND</small>${cardHtml(t.node)}<button autofocus>Take it</button>`);
+  await questions(t.id);
+  scene = "play";
   collect(t.id, null);
+}
+
+/** Good search words bring up the right study. Bad ones do not. */
+async function findSource() {
+  const s = lvl.kase.search;
+  for (let note = s.task; ;) {
+    const i = await panel(`<small>FIND THE SOURCE</small><div class="talk"><p>${esc(note)}</p></div>${s.options.map((o, i) => `<button value="${i}">${esc(o)}</button>`).join("")}`);
+    if (!s.paper) { Sound.play(+i === s.answer ? "right" : "wrong"); note = s.results[i]; if (+i !== s.answer) continue; await panel(`<div class="talk good"><p>${esc(note)}</p></div><button autofocus>Ask them</button>`); return; }
+    let found;
+    try { found = (await api("papers", { shelf: lvl.kase.id, words: s.options[i] })).papers; } catch { return; }   // no library: just take the card
+    const id = await panel(`<small>REAL STUDIES FOR “${esc(s.options[i].toUpperCase())}”</small><p>${esc(s.pick)}</p><div class="papers">${found.map(p => `<button value="${p.id}">${esc(p.title)} <small>${p.year}</small></button>`).join("")}</div><button value="back" data-esc>Not here. Try other words</button>`);
+    Sound.play(id === s.paper ? "right" : "wrong");
+    if (id === s.paper) return;
+    note = id === "back" ? "Use words a scientist would use. What was tested, and how?" : "Not that one. Read the titles again, or try other words.";
+  }
+}
+
+/** Questions at a card, or after the trace. The help gets smaller from case to case. */
+async function questions(at) {
+  const k = lvl.kase;
+  for (const [i, q] of k.questions.entries()) {
+    if (q.at != at) continue;                         // no card: after the trace
+    const card = k.nodes.find(n => n.id === q.card), help = at ? "" : k.nr === 1 ? `<p class="small">Your card says: ${esc(card.text)}</p>` : k.nr === 2 ? `<p class="small">Think of this card: ${esc(card.who)}</p>` : "";
+    const answer = await panel(`<small>${at ? "THINK" : "YOU DECIDE"}</small><h2>${at ? esc(q.ask) : `“${esc(q.ask)}”`}</h2>${help}<div class="row">${q.options.map(o => `<button value="${esc(o)}">${esc(o)}</button>`).join("")}</div>`);
+    let r;
+    try { r = await api("judge", { case: k.id, nr: i, answer }); } catch { continue; }
+    Sound.play(r.ok ? "right" : "wrong");
+    if (r.ok) hero.hp = Math.min(5, hero.hp + 1);
+    await panel(`<div class="talk ${r.ok ? "good" : "bad"}"><h2>${r.ok ? "Right!" : `Not quite: ${esc(r.answer)}`}</h2><p>${esc(r.why)}</p></div><button autofocus>Go on</button>`);
+  }
 }
 
 async function hootMoment() {
@@ -609,10 +645,11 @@ async function hootMoment() {
   hoot.glitch = true; Sound.play("wrong");
   const pick = await panel(`<div class="talk bad">${icon("hoot", 16, 16, "glitch")}<h2>HOOT, your AI helper, says:</h2><p>“${esc(h.says)}”</p></div><div class="row"><button value="trust">TRUST</button><button value="check" autofocus>CHECK</button></div>`);
   if (pick === "check") await panel(`<small>YOU OPEN THE SOURCE</small>${cardHtml(card)}<button autofocus>So HOOT was...</button>`);
-  Sound.play(pick === "check" ? "right" : "wrong");
-  await panel(`<div class="talk ${pick === "check" ? "good" : "bad"}">${icon("hoot", 16, 16, "talk")}<h2>${pick === "check" ? "Good check! +1 heart" : "HOOT sounded so sure. -1 heart"}</h2><p>${esc(h.fix)}</p></div><button autofocus>Go on</button>`);
-  hero.hp = clamp(hero.hp + (pick === "check" ? 1 : -1), 1, 5); hoot.glitch = false;
-  say(pick === "check" ? "Thanks. I can sound sure and still be wrong." : "Sorry! Next time, check me too.");
+  const good = pick === "check" || h.right;
+  Sound.play(good ? "right" : "wrong");
+  await panel(`<div class="talk ${good ? "good" : "bad"}">${icon("hoot", 16, 16, "talk")}<h2>${pick === "check" ? "Good check! +1 heart" : h.right ? "Lucky! You did not check" : "HOOT sounded so sure. -1 heart"}</h2><p>${esc(h.fix)}</p></div><button autofocus>Go on</button>`);
+  hero.hp = clamp(hero.hp + (pick === "check" ? 1 : h.right ? 0 : -1), 1, 5); hoot.glitch = false;
+  say(h.right ? "See? Sometimes I am right. Checking tells you when." : pick === "check" ? "Thanks. I can sound sure and still be wrong." : "Sorry! Next time, check me too.");
   collect("hoot");
 }
 
@@ -817,7 +854,7 @@ const MOVES = {
     yield* wait(.6);
   }
 };
-const STYLE = { horns: ["stomp", "rain", "charge"], goldfish: ["bubbles", "swoop", "stomp"], shark: ["dive", "photos", "charge"] };
+const STYLE = { robots: ["stomp", "rain", "charge"], breath: ["bubbles", "swoop", "stomp"], fireworks: ["dive", "photos", "charge"] };
 
 function stepBoss(dt) {
   if (!boss) return;
@@ -888,7 +925,7 @@ async function caseClosed() {
   if (!save.best[k.id] || "SAB".indexOf(grade) < "SAB".indexOf(save.best[k.id])) save.best[k.id] = grade;
   save.run = null; store();
   const m = Math.floor(lvl.clock / 60), s = String(Math.floor(lvl.clock % 60)).padStart(2, "0");
-  await panel(`<h1>CASE CLOSED</h1><div class="row">${icon("student" + k.nr, 24, 32, "happy")}<div class="talk good"><small>NEW POWER</small><h2>${esc(k.power.name)}</h2><p>${esc(k.power.rule)}</p></div></div>
+  await panel(`<h1>CASE CLOSED</h1><p>${esc(k.truth)}</p><div class="row">${icon("student" + k.nr, 24, 32, "happy")}<div class="talk good"><small>NEW POWER</small><h2>${esc(k.power.name)}</h2><p>${esc(k.power.rule)}</p></div></div>
     <p>Grade ${grade} &nbsp; Time ${m}:${s} &nbsp; Sparks ${hero.sparks}</p><button autofocus>Back to the city</button>`);
   fadeTo(() => save.done.length === 3 && first ? ending() : cityMap());
 }
@@ -947,14 +984,15 @@ async function startTrace(back = endTrace) {
   const under = roots.length === 1 ? `Every thread ends at one ${by[roots[0]].kind}: ${by[roots[0]].who.split(",")[0]}, ${by[roots[0]].year}.`
     : Object.values(groups).map(g => `${n(g.posts, "post")} ${g.posts === 1 ? "leads" : "lead"} to ${n(g.r.length, by[g.r[0]].kind)}.`).join(" ");
 
+  const guess = back === endTrace && await panel(`<small>BEFORE YOU TRACE</small><h2>${n(posts.length, "post")} spread this rumor. How many starting points are there?</h2><div class="row">${[1, 2, 3, 4].map(i => `<button value="${i}">${i}</button>`).join("")}</div>`);
   const pic = document.createElement("canvas"); pic.width = lvl.w * T; pic.height = lvl.h * T;
   const c = pic.getContext("2d");
   for (let y = 0; y < lvl.h; y++) for (let x = 0; x < lvl.w; x++) drawTile(c, x, y);
-  tv = { t: 0, by, pos, seen, threads, roots, checks, end, z, pic, posts, under, back, keep: { ...cam }, hit: {}, sparks: [], cam: { x: 240, y: 135, z: 1 },
+  tv = { t: 0, by, pos, seen, threads, roots, checks, end, z, pic, posts, under, back, guess, keep: { ...cam }, hit: {}, sparks: [], cam: { x: 240, y: 135, z: 1 },
     big: `${n(posts.length, "post")}. ${n(roots.length, "starting point")}.`, year: Math.max(...posts.map(p => by[p].year)) };
   scene = "trace"; parts = []; pops = [];
 }
-function endTrace() { scene = "play"; collect("trace"); say("Now you have the whole trail. The boss is next!"); }
+async function endTrace() { scene = "wait"; await questions(); scene = "play"; collect("trace"); say("Now you have the whole trail. The boss is next!"); }
 
 /** Where a thread is after k hops, and how many hops it has made. */
 function onThread(th, k) {
@@ -1043,6 +1081,7 @@ function drawTrace() {
   const k = clamp((t - v.slam) / .18, 0, 1);
   ux.fillStyle = "#0d0b1ee8"; ux.fillRect(0, 222, W, 48); ux.fillStyle = C.yellow; ux.fillRect(0, 222, W * k, 1.5);
   ux.save(); ux.translate(W / 2, 244); ux.scale(3 - 2 * k, 3 - 2 * k); text(v.big, 0, 0, 23, C.yellow, "center"); ux.restore();
+  if (v.guess) text(`Your guess: ${v.guess}${+v.guess === v.roots.length ? ". Right!" : ""}`, W - 8, 236, 8, +v.guess === v.roots.length ? C.green : C.dim, "right");
   if (t > v.slam + .7) text(v.under, W / 2, 256, 8.5, C.text, "center");
   text("Posts are made up for this game. The sources are real.", 8, 267, 6.5, C.dim);
   if (t > v.slam + 3) text(touch ? "Tap to go on" : "SPACE to go on", W - 8, 267, 7, Math.sin(time * 5) > 0 ? C.cyan : C.dim, "right");
@@ -1066,7 +1105,7 @@ function drawPlay() {
   Art.sky(ctx, lvl.kase.id, cx, t, lvl.rumor, W, H);
   ctx.save(); ctx.translate(-cx, -cy);
 
-  // the boss is behind the ground, so the shark can dive into it
+  // the boss is behind the ground, so the rocket can dive into it
   if (boss && !boss.gone) Art.draw(ctx, "boss-" + lvl.kase.id, boss.look, t, boss.x + rnd(-1, 1) * (boss.jitter || 0), boss.y, { flip: boss.face < 0, flash: boss.flash > 0 });
   for (let y = Math.max(0, y0); y <= Math.min(lvl.h - 1, y0 + 17); y++) for (let x = Math.max(0, x0); x <= Math.min(lvl.w - 1, x0 + 30); x++) drawTile(ctx, x, y);
   for (const g of lvl.gates) if (near({ x: g.x * T })) {
@@ -1107,7 +1146,7 @@ function drawPlay() {
   const c = lvl.chase;
   if (c && c.x !== null) {                             // the wave, with something big in it
     for (let y = 0; y < H + 16; y += 4) { const e = c.x - 8 + Math.sin(y * .05 + t * 9) * 9 | 0; ctx.fillStyle = "#14508acc"; ctx.fillRect(cx - 20, cy + y, Math.max(0, e - cx + 20), 4); ctx.fillStyle = "#cfeeff"; ctx.fillRect(e, cy + y, 4 + Math.random() * 5, 4); }
-    Art.draw(ctx, "boss-shark", "attack", t, c.x - 42, h.y + 30 + Math.sin(t * 5) * 8, { scale: 1.3 });
+    Art.draw(ctx, "boss-fireworks", "attack", t, c.x - 42, h.y + 30 + Math.sin(t * 5) * 8, { scale: 1.3 });
   }
   const w = waterLine();
   if (w < cy + H) for (let x = cx - cx % 4 - 4; x < cx + W; x += 4) { const y = w + Math.sin(x * .05 + t * 2) * 2 | 0; ctx.fillStyle = "#123a7acc"; ctx.fillRect(x, y, 4, cy + H - y); ctx.fillStyle = C.cyan; ctx.fillRect(x, y, 4, 1); }
@@ -1156,9 +1195,9 @@ function drawHud(cx, cy) {
   for (let i = 0; i < 5; i++) Art.draw(ctx, "heart", "idle", hero.hp === 1 ? time * 3 : time, 14 + i * 15, 20, { alpha: i < hero.hp ? 1 : .2 });
   ctx.fillStyle = C.yellow; ctx.fillRect(9, 26, 4, 6); text(String(hero.sparks), 17, 32.5, 8, C.yellow);
 
-  // the rumor map fills in as you find things
+  // the rumor map fills in as you find things. Its lines stay secret until the trace.
   const { nodes, pos } = lvl.graph;
-  for (const n of nodes) for (const f of n.from || []) { ctx.strokeStyle = done.has(n.id) && done.has(f) ? C.cyan : "#4b4590"; ctx.beginPath(); ctx.moveTo(pos[n.id].x, pos[n.id].y); ctx.lineTo(pos[f].x, pos[f].y); ctx.stroke(); }
+  if (done.has("trace")) for (const n of nodes) for (const f of n.from || []) { ctx.strokeStyle = done.has(n.id) && done.has(f) ? C.cyan : "#4b4590"; ctx.beginPath(); ctx.moveTo(pos[n.id].x, pos[n.id].y); ctx.lineTo(pos[f].x, pos[f].y); ctx.stroke(); }
   for (const n of nodes) { ctx.fillStyle = !done.has(n.id) ? "#4b4590" : n.kind === "post" ? C.pink : n.kind === "clue" ? C.green : C.yellow; ctx.fillRect(pos[n.id].x - 2 | 0, pos[n.id].y - 2 | 0, 4, 4); }
 
   drawHype(cx, cy);
@@ -1294,7 +1333,7 @@ let last = 0, owed = 0;
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(.05, (now - last) / 1000); last = now; owed += dt;
-  if (box.hidden || scene !== "play") time += dt;      // the tide and the platforms wait while you read
+  if (scene !== "wait" && (box.hidden || scene !== "play")) time += dt;      // the tide and the platforms wait while you read
   for (; owed >= STEP; owed -= STEP) step(STEP);
   if (scene === "wait") return;
   ux.setTransform(ux.canvas.width / W, 0, 0, ux.canvas.height / H, 0, 0); ux.clearRect(0, 0, W, H);

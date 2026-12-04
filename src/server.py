@@ -24,11 +24,12 @@ def ask_graph(cypher: str, **params) -> list[dict]:
 
 
 def cases(**_) -> dict:
-    """What the game needs to draw a level. Boss answers stay in the graph."""
+    """What the game needs to draw a level. The answers stay in the graph."""
     out = []
     for c in GAME["cases"]:
         boss = {"name": c["boss"]["name"], "claims": [r["claim"] for r in c["boss"]["rounds"]]}
-        out.append({**{k: c[k] for k in ("id", "nr", "title", "district", "rumor", "brief", "power", "hoot", "hype")}, "boss": boss, "nodes": c["nodes"]})
+        out.append({**{k: c[k] for k in ("id", "nr", "title", "district", "rumor", "brief", "truth", "power", "hoot", "hype", "search")}, "boss": boss, "nodes": c["nodes"],
+                    "questions": [{k: q.get(k) for k in ("ask", "options", "card", "at")} for q in c["questions"]]})
     return {"cases": out, "tactics": GAME["tactics"]}
 
 
@@ -60,6 +61,21 @@ def check(case: str, round: str, card: str, **_) -> dict:
     return {"ok": bool(rows), "why": rows[0]["why"] if rows else ""}
 
 
+def judge(case: str, nr: str, answer: str, **_) -> dict:
+    """The evidence card knows the answer: it sits on the ANSWERS relationship."""
+    a = ask_graph("MATCH (:Source)-[a:ANSWERS]->(:Question {id: $id}) RETURN a.answer AS answer, a.why AS why", id=f"{case}-{nr}")[0]
+    return {"ok": a["answer"] == answer, **a}
+
+
+def papers(shelf: str, words: str, **_) -> dict:
+    """The papers whose meaning is closest to the search words."""
+    from hype import embed
+    return {"papers": ask_graph("""
+        MATCH (p:Paper) SEARCH p IN (VECTOR INDEX paper_vector FOR vector($vector, 384, FLOAT32) LIMIT 250) SCORE AS score
+        WITH p, score WHERE p.shelf = $shelf RETURN p.id AS id, p.year AS year, p.title AS title ORDER BY score DESC LIMIT 4""",
+        vector=embed([words])[0].tolist(), shelf=shelf)}
+
+
 def hype(news: str, study: str, **_) -> dict:
     from hype import score
     return score(news, study)
@@ -70,7 +86,7 @@ def ask(question: str, **_) -> dict:
     return answer(question[:500])
 
 
-GET = {"cases": cases, "trace": trace, "map": rumor_map, "check": check}
+GET = {"cases": cases, "trace": trace, "map": rumor_map, "check": check, "judge": judge, "papers": papers}
 POST = {"hype": hype, "ask": ask}
 
 

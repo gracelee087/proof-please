@@ -13,18 +13,15 @@ DIM = 256
 
 
 def paper_passages() -> list[dict]:
-    read = lambda name: (ROOT / "content" / "sources" / f"{name}.txt").read_text(encoding="utf-8")
-    study = read("PMC5820356")
-    study = study[study.index("Abstract Recently"):study.index(" References 1.")]
-    passages = [""]  # whole sentences, about 110 words each
-    for sentence in re.split(r"(?<=[.?!”]) (?=[A-Z“])", study):
-        if len(passages[-1].split()) >= 110:
-            passages.append("")
-        passages[-1] = f"{passages[-1]} {sentence}".strip()
-    # The correction quotes old and new wording: one passage per change, so the old text never stands alone.
-    fix = read("PMC6751171")
-    changes = re.split(r"(?<=”) (?=[A-Z])", fix[fix.index("This Article contained errors"):])
-    return [{"source": "h-study", "text": t} for t in passages] + [{"source": "h-fix", "text": t} for t in changes]
+    out = []
+    for source, name in (("r-study", "2510.26787"), ("b-study", "PMC8200551")):
+        passages = [""]  # whole sentences, about 110 words each
+        for sentence in re.split(r"(?<=[.?!”]) (?=[A-Z“])", (ROOT / "content" / "sources" / f"{name}.txt").read_text(encoding="utf-8")):
+            if len(passages[-1].split()) >= 110:
+                passages.append("")
+            passages[-1] = f"{passages[-1]} {sentence}".strip()
+        out += [{"source": source, "text": t} for t in passages]
+    return out
 
 
 def load(conn, model: StaticModel) -> int:
