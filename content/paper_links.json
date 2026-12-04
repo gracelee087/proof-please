@@ -1,0 +1,854 @@
+{
+ "2510.26787": {
+  "author": "Mantas Mazeika",
+  "authors": 47,
+  "journal": null,
+  "topic": "Artificial Intelligence Applications",
+  "cites": []
+ },
+ "2509.15510": {
+  "author": "Danqing Chen",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2507.08244"
+  ]
+ },
+ "2607.28798": {
+  "author": "Rafiazka Millanida Hilman",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2503.19159"
+  ]
+ },
+ "2304.09823": {
+  "author": "Lan Chen",
+  "authors": 6,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2511.16028": {
+  "author": "Shurui Cao",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.01157",
+   "2303.10130",
+   "2308.05201",
+   "2506.06576"
+  ]
+ },
+ "2308.05201": {
+  "author": "Jin Liu",
+  "authors": 5,
+  "journal": "Information Systems Research",
+  "topic": "Digital Economy and Work Transformation",
+  "cites": [
+   "2302.06590",
+   "2303.10130"
+  ]
+ },
+ "2510.23358": {
+  "author": "Sheri Osborn",
+  "authors": 5,
+  "journal": null,
+  "topic": "Ethics and Social Impacts of AI",
+  "cites": []
+ },
+ "2308.08776": {
+  "author": "Qin Chen",
+  "authors": 5,
+  "journal": "China Economic Review",
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2110.13317",
+   "2302.06590",
+   "2303.10130"
+  ]
+ },
+ "2604.06906": {
+  "author": "Rudra Jadhav",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2303.10130": {
+  "author": "Tyna Eloundou",
+  "authors": 4,
+  "journal": "Science",
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2110.13317",
+   "2302.06590",
+   "2303.01157"
+  ]
+ },
+ "2604.04464": {
+  "author": "Shuyao Gao",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.01157",
+   "2303.10130"
+  ]
+ },
+ "2511.12306": {
+  "author": "Darvin Yi",
+  "authors": 7,
+  "journal": null,
+  "topic": "Artificial Intelligence Applications",
+  "cites": [
+   "2510.26787"
+  ]
+ },
+ "2302.06590": {
+  "author": "Sida Peng",
+  "authors": 4,
+  "journal": null,
+  "topic": "Software Engineering Research",
+  "cites": []
+ },
+ "2608.04198": {
+  "author": "Guillermo Cruces",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2401.10956": {
+  "author": "Sida Peng",
+  "authors": 5,
+  "journal": null,
+  "topic": "Information Retrieval and Search Behavior",
+  "cites": [
+   "2302.06590"
+  ]
+ },
+ "2509.20353": {
+  "author": "Viktoria Gulliksen Stray",
+  "authors": 5,
+  "journal": null,
+  "topic": "Software Engineering Research",
+  "cites": [
+   "2302.06590"
+  ]
+ },
+ "2611.28377": {
+  "author": "Naim Bin Hasan",
+  "authors": 1,
+  "journal": null,
+  "topic": "Digital Economy and Work Transformation",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2311.07071": {
+  "author": "Kaichen Zhang",
+  "authors": 3,
+  "journal": null,
+  "topic": "Digital Platforms and Economics",
+  "cites": [
+   "2302.06590"
+  ]
+ },
+ "2403.01770": {
+  "author": "Voraprapa Nakavachara",
+  "authors": 3,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2404.06472": {
+  "author": "Pelin Özgül",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2409.20387": {
+  "author": "Ben Armstrong",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2503.19159": {
+  "author": "David Marguerit",
+  "authors": 1,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2611.34065": {
+  "author": "Balaraman Ravindran",
+  "authors": 4,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2605.00843": {
+  "author": "Diana Maria Popa",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2308.02624",
+   "2503.19159"
+  ]
+ },
+ "2507.11403": {
+  "author": "Munjung Kim",
+  "authors": 5,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2308.05201"
+  ]
+ },
+ "2606.12430": {
+  "author": "Davide Ghia",
+  "authors": 4,
+  "journal": null,
+  "topic": "Job Satisfaction and Organizational Behavior",
+  "cites": [
+   "2303.10130",
+   "2506.06576"
+  ]
+ },
+ "1706.06906": {
+  "author": "Toby Walsh",
+  "authors": 1,
+  "journal": "Machine Intelligence Research",
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2506.06576": {
+  "author": "Yijia Shao",
+  "authors": 7,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2409.20387"
+  ]
+ },
+ "2503.09637": {
+  "author": "William G. Resh",
+  "authors": 6,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2407.19204": {
+  "author": "Emilio Colombo",
+  "authors": 4,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2507.08244": {
+  "author": "Jacob Dominski",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2308.02624": {
+  "author": "Morgan R. Frank",
+  "authors": 3,
+  "journal": "PNAS Nexus",
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2110.13317": {
+  "author": "Benjamin Meindl",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2611.06888": {
+  "author": "Siyi Yu",
+  "authors": 1,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2506.06576"
+  ]
+ },
+ "2604.18849": {
+  "author": "Golo Henseke",
+  "authors": 1,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2303.01157": {
+  "author": "Edward W. Felten",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2605.02598": {
+  "author": "Philip Moreira Tomei",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2607.05404": {
+  "author": "Arul Murugan",
+  "authors": 4,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2510.13369": {
+  "author": "Jacob Schaal",
+  "authors": 1,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2604.00186": {
+  "author": "Ravish Gupta",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2605.23159": {
+  "author": "Fangyan Wang",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.01157",
+   "2303.10130"
+  ]
+ },
+ "2605.17086": {
+  "author": "Prashant Garg",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2605.02598"
+  ]
+ },
+ "2603.09209": {
+  "author": "Shuchen Meng",
+  "authors": 2,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2302.06590",
+   "2303.10130"
+  ]
+ },
+ "2510.25137": {
+  "author": "Ayush Chopra",
+  "authors": 10,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "2611.18168": {
+  "author": "Luca Mouchel",
+  "authors": 3,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": [
+   "2303.10130",
+   "2308.02624",
+   "2605.15474"
+  ]
+ },
+ "2605.15474": {
+  "author": "Luca Mouchel",
+  "authors": 3,
+  "journal": null,
+  "topic": "Ethics and Social Impacts of AI",
+  "cites": [
+   "2303.10130"
+  ]
+ },
+ "2601.13379": {
+  "author": "Paul S. Goldsmith-Pinkham",
+  "authors": 3,
+  "journal": null,
+  "topic": "Artificial Intelligence in Healthcare and Education",
+  "cites": []
+ },
+ "2106.07921": {
+  "author": "Niklas Muennighoff",
+  "authors": 1,
+  "journal": null,
+  "topic": "Artificial Intelligence in Healthcare and Education",
+  "cites": []
+ },
+ "2607.01253": {
+  "author": "Jan Beger",
+  "authors": 3,
+  "journal": "European Journal of Radiology Artificial Intelligence",
+  "topic": "Artificial Intelligence in Healthcare and Education",
+  "cites": []
+ },
+ "2301.10675": {
+  "author": "Qiren Liu",
+  "authors": 3,
+  "journal": "Economics Letters",
+  "topic": "Employment and Welfare Studies",
+  "cites": []
+ },
+ "2311.09255": {
+  "author": "David E. Bloom",
+  "authors": 4,
+  "journal": null,
+  "topic": "Labor market dynamics and wage inequality",
+  "cites": []
+ },
+ "PMC8200551": {
+  "author": "Ludovico Messineo",
+  "authors": 14,
+  "journal": "Critical Care",
+  "topic": "COVID-19 Clinical Research Studies",
+  "cites": []
+ },
+ "PMC11196736": {
+  "author": "Zhenzhen Xie",
+  "authors": 15,
+  "journal": "Scientific Reports",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": []
+ },
+ "PMC8745879": {
+  "author": "Yaroslava Longhitano",
+  "authors": 14,
+  "journal": "Journal of Clinical Medicine",
+  "topic": "Respiratory Support and Mechanisms",
+  "cites": []
+ },
+ "PMC8043202": {
+  "author": "Giorgia Giovannini",
+  "authors": 3,
+  "journal": "ACS Sensors",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": []
+ },
+ "PMC9247943": {
+  "author": "Cæcilie Leding",
+  "authors": 7,
+  "journal": "Scientific Reports",
+  "topic": "SARS-CoV-2 detection and testing",
+  "cites": [
+   "PMC8010128"
+  ]
+ },
+ "PMC10620812": {
+  "author": "Saurin R. Sutaria",
+  "authors": 14,
+  "journal": "Journal of Breath Research",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": []
+ },
+ "PMC8708149": {
+  "author": "Elettra Barberis",
+  "authors": 15,
+  "journal": "Metabolites",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": []
+ },
+ "PMC10040313": {
+  "author": "Gabriel Hirdman",
+  "authors": 7,
+  "journal": "Clinical Proteomics",
+  "topic": "SARS-CoV-2 detection and testing",
+  "cites": []
+ },
+ "PMC9512806": {
+  "author": "Andrzej Kwiatkowski",
+  "authors": 5,
+  "journal": "Scientific Reports",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": [
+   "PMC8043202"
+  ]
+ },
+ "PMC9028864": {
+  "author": "Tawsifur Rahman",
+  "authors": 15,
+  "journal": "Diagnostics",
+  "topic": "Phonocardiography and Auscultation Techniques",
+  "cites": []
+ },
+ "PMC8010128": {
+  "author": "Xiaoguang Li",
+  "authors": 19,
+  "journal": "Frontiers in Medicine",
+  "topic": "SARS-CoV-2 detection and testing",
+  "cites": []
+ },
+ "PMC9379872": {
+  "author": "Dian Kesumapramudya Nurputra",
+  "authors": 10,
+  "journal": "npj Digital Medicine",
+  "topic": "Advanced Chemical Sensor Technologies",
+  "cites": []
+ },
+ "PMC9138020": {
+  "author": "KC Santosh",
+  "authors": 4,
+  "journal": "PeerJ Computer Science",
+  "topic": "Phonocardiography and Auscultation Techniques",
+  "cites": []
+ },
+ "PMC8128875": {
+  "author": "Mingxi Cheng",
+  "authors": 4,
+  "journal": "Scientific Reports",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "PMC8043503": {
+  "author": "Mabrook S. Al-Rakhami",
+  "authors": 2,
+  "journal": "IEEE Access",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "PMC8652781": {
+  "author": "Dian van Huijstee",
+  "authors": 4,
+  "journal": "International Journal of Psychology",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "PMC8345771": {
+  "author": "Salman Bin Naeem",
+  "authors": 2,
+  "journal": "International Journal of Environmental Research and Public Health",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "PMC9114791": {
+  "author": "María Mercedes Ferreira Cáceres",
+  "authors": 13,
+  "journal": "AIMS Public Health",
+  "topic": "Misinformation and Its Impacts",
+  "cites": [
+   "PMC7147328"
+  ]
+ },
+ "PMC12021165": {
+  "author": "Robert Dickinson",
+  "authors": 4,
+  "journal": "PLoS ONE",
+  "topic": "Misinformation and Its Impacts",
+  "cites": [
+   "PMC7657933"
+  ]
+ },
+ "PMC7657933": {
+  "author": "Jon Roozenbeek",
+  "authors": 8,
+  "journal": "Royal Society Open Science",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "PMC7147328": {
+  "author": "Yunam Cuan-Baltazar",
+  "authors": 5,
+  "journal": "JMIR Public Health and Surveillance",
+  "topic": "Health Literacy and Information Accessibility",
+  "cites": []
+ },
+ "PMC13544416": {
+  "author": "David Blanco‐Herrero",
+  "authors": 3,
+  "journal": "JMIR Infodemiology",
+  "topic": "Misinformation and Its Impacts",
+  "cites": []
+ },
+ "2506.08872": {
+  "author": "Nataliya Kosmyna",
+  "authors": 8,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2501.10551"
+  ]
+ },
+ "2601.00856": {
+  "author": "Miloš Stanković",
+  "authors": 4,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2506.08872"
+  ]
+ },
+ "2601.22430": {
+  "author": "Rudrajit Choudhuri",
+  "authors": 4,
+  "journal": "Information and Software Technology",
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2506.08872"
+  ]
+ },
+ "2312.02422": {
+  "author": "Manuel G. Forero",
+  "authors": 2,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2405.00341": {
+  "author": "Mengmeng Zhang",
+  "authors": 2,
+  "journal": "Education and Information Technologies",
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2412.13487": {
+  "author": "Mahir Akgün",
+  "authors": 2,
+  "journal": null,
+  "topic": "Memory Processes and Influences",
+  "cites": []
+ },
+ "2606.11669": {
+  "author": "Shravika Mittal",
+  "authors": 3,
+  "journal": null,
+  "topic": "Information Retrieval and Search Behavior",
+  "cites": [
+   "2506.08872"
+  ]
+ },
+ "2507.07357": {
+  "author": "Mahir Akgün",
+  "authors": 2,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2405.00341"
+  ]
+ },
+ "2504.10249": {
+  "author": "Mahir Akgün",
+  "authors": 2,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2605.21629": {
+  "author": "Sina Rismanchian",
+  "authors": 5,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2601.11835": {
+  "author": "Yufan Zhang",
+  "authors": 4,
+  "journal": null,
+  "topic": "Teaching and Learning Programming",
+  "cites": []
+ },
+ "2603.22672": {
+  "author": "Boxuan Ma",
+  "authors": 7,
+  "journal": "ACM Transactions on Computing Education",
+  "topic": "Teaching and Learning Programming",
+  "cites": []
+ },
+ "2512.12306": {
+  "author": "Amir Yunus",
+  "authors": 3,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2604.03022": {
+  "author": "Hanyu Su",
+  "authors": 3,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2610.01518": {
+  "author": "Xiaotian Su",
+  "authors": 9,
+  "journal": null,
+  "topic": "Innovative Human-Technology Interaction",
+  "cites": []
+ },
+ "2601.17055": {
+  "author": "Matthias Hümmer",
+  "authors": 4,
+  "journal": null,
+  "topic": "Human-Automation Interaction and Safety",
+  "cites": [
+   "2302.06590"
+  ]
+ },
+ "2501.10551": {
+  "author": "Andrew Jelson",
+  "authors": 6,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2506.08872"
+  ]
+ },
+ "2302.04536": {
+  "author": "Željana Bašić",
+  "authors": 4,
+  "journal": "Humanities and Social Sciences Communications",
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2404.19699": {
+  "author": "Janik Ole Wecks",
+  "authors": 4,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2607.08849": {
+  "author": "Zara Contractor",
+  "authors": 2,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2302.06590",
+   "2505.08672",
+   "2512.23633"
+  ]
+ },
+ "2512.23633": {
+  "author": "LearnLM Team",
+  "authors": 36,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": [
+   "2506.08872"
+  ]
+ },
+ "2604.02221": {
+  "author": "Karan Taneja",
+  "authors": 3,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2610.30945": {
+  "author": "Viktor Kewenig",
+  "authors": 5,
+  "journal": null,
+  "topic": "Innovative Teaching and Learning Methods",
+  "cites": [
+   "2506.06576",
+   "2605.21629",
+   "2606.11669",
+   "2607.08849"
+  ]
+ },
+ "2505.08672": {
+  "author": "Xusheng Dai",
+  "authors": 5,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2611.28951": {
+  "author": "Larissa Hahn",
+  "authors": 4,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2504.00408": {
+  "author": "Ruben Weijers",
+  "authors": 13,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2506.13845": {
+  "author": "Griffin Pitts",
+  "authors": 4,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": []
+ },
+ "2604.01114": {
+  "author": "Griffin Pitts",
+  "authors": 3,
+  "journal": null,
+  "topic": "Artificial Intelligence in Education",
+  "cites": [
+   "2506.13845"
+  ]
+ },
+ "2309.13060": {
+  "author": "Ambroise Baillifard",
+  "authors": 4,
+  "journal": "Education and Information Technologies",
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2312.11274": {
+  "author": "Danielle R. Thomas",
+  "authors": 11,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": []
+ },
+ "2609.28470": {
+  "author": "Curtis G. Northcutt",
+  "authors": 6,
+  "journal": null,
+  "topic": "Intelligent Tutoring Systems and Adaptive Learning",
+  "cites": [
+   "2512.23633",
+   "2607.08849"
+  ]
+ }
+}

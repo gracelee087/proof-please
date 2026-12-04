@@ -499,7 +499,7 @@ S["boss-robots"] = {
 const bigX = (p, x, y) => { p.l(x - 3, y - 3, x + 3, y + 3, 2, INK); p.l(x + 3, y - 3, x - 3, y + 3, 2, INK); };
 
 // A firework rocket with a clock face, always three seconds from a show that never starts.
-S["boss-fireworks"] = {
+S["boss-brain"] = {
   w: 96, h: 96, st: BOSS,
   draw(p, s, f) {
     const go = s === "attack", hit = s === "stunned", lost = s === "beaten", yell = s === "talk";
@@ -768,7 +768,7 @@ const PLACES = {
       for (let i = 0; i < 18; i++) { const k = mod(t * 2 + rnd(i), 1), x = mod(rnd(i + floor(t * 2 + rnd(i)) * 3) * W, W), y = 198 + rnd(i * 3) * 66; p.c.globalAlpha = .7 * (1 - k); p.b(x - k * 6, y, 2, 1, "#d8fbff"); p.b(x + k * 6, y, 2, 1, "#d8fbff"); if (k < .3) p.b(x, y - 3, 1, 2, "#d8fbff"); } p.c.globalAlpha = 1;
     },
   },
-  fireworks: {
+  brain: {
     sick: "#c83414", water: 196, tint: "#0c1c48",
     layers: [
       [.02, p => { dusk(p.c, ["#040820", "#08123a", "#10245c", "#234684", "#5579b0", "#b5cbe6"], 206); stars(p, 120, 120, 31); glow(p, 84, 46, 34, "#dce8ff", .06); p.e(84, 46, 15, 15, "#eef4ff"); p.e(79, 42, 4, 3, "#c5d4ee"); p.e(89, 51, 5, 4, "#c5d4ee"); cloud(p, 250, 60, 120, "#16306a", "#2c4e8c"); cloud(p, 500, 84, 150, "#1c3a78", "#3a609c"); }],
@@ -872,19 +872,19 @@ function sky(ctx, id, camX, t, rumor, W, H) {
   ctx.restore();
 }
 // Tiles: top, body and accent colours of each district.
-const LOOK = { horns: ["#8662ff", "#231b52", "#17123c", "#ff4d8d"], goldfish: ["#e0a86e", "#4a3350", "#36253f", "#3df5e6"], shark: ["#8fb5b8", "#2b3d48", "#1f2e38", "#ffc46b"], fireworks: ["#c5d4ee", "#2f2c48", "#221f38", "#ffd34d"], title: ["#8662ff", "#2b2260", "#1e1848", "#3df5e6"] };
+const LOOK = { horns: ["#8662ff", "#231b52", "#17123c", "#ff4d8d"], goldfish: ["#e0a86e", "#4a3350", "#36253f", "#3df5e6"], shark: ["#8fb5b8", "#2b3d48", "#1f2e38", "#ffc46b"], brain: ["#c5d4ee", "#2f2c48", "#221f38", "#ffd34d"], title: ["#8662ff", "#2b2260", "#1e1848", "#3df5e6"] };
 const TILES = {
   fill(p, [top, mid, dark, acc], id) {
     p.b(0, 0, 16, 16, mid);
     if (id === "goldfish") { for (let y = 0; y < 16; y += 8) { p.b(0, y + 7, 16, 1, dark); p.b(y, y, 1, 7, dark); p.b(y + 3, y + 3, 5, 1, dark); } p.b(2, 2, 1, 1, top); }
-    else if (id === "fireworks") { p.b(0, 7, 16, 1, dark); p.b(0, 15, 16, 1, dark); p.b(5, 0, 1, 7, dark); p.b(12, 8, 1, 7, dark); p.b(6, 0, 10, 1, "#413d60"); p.b(0, 0, 5, 1, "#413d60"); p.b(0, 8, 12, 1, "#413d60"); p.b(13, 8, 3, 1, "#413d60"); }
+    else if (id === "brain") { p.b(0, 7, 16, 1, dark); p.b(0, 15, 16, 1, dark); p.b(5, 0, 1, 7, dark); p.b(12, 8, 1, 7, dark); p.b(6, 0, 10, 1, "#413d60"); p.b(0, 0, 5, 1, "#413d60"); p.b(0, 8, 12, 1, "#413d60"); p.b(13, 8, 3, 1, "#413d60"); }
     else if (id === "shark") { p.b(0, 7, 16, 1, dark); p.b(0, 15, 16, 1, dark); p.b(7, 0, 1, 8, dark); p.b(15, 8, 1, 8, dark); p.b(0, 0, 7, 1, "#385060"); p.b(8, 0, 8, 1, "#385060"); p.b(0, 8, 15, 1, "#385060"); p.b(3, 4, 2, 1, dark); }
     else { p.b(15, 0, 1, 16, dark); p.b(0, 15, 16, 1, dark); p.b(0, 0, 15, 1, "#2f2668"); p.b(0, 0, 1, 15, "#2f2668"); p.b(3, 3, 1, 1, dark); p.b(12, 3, 1, 1, dark); p.b(3, 12, 1, 1, dark); p.b(12, 12, 1, 1, dark); }
   },
   ground(p, look, id) {
     const [top, mid, dark, acc] = look; TILES.fill(p, look, id);
     if (id === "goldfish") { p.b(0, 0, 16, 5, "#b87a56"); p.b(0, 0, 16, 1, "#ffd9a0"); p.b(7, 1, 1, 4, "#7a4a48"); p.b(15, 1, 1, 4, "#7a4a48"); p.b(2, 2, 1, 1, "#7a4a48"); p.b(10, 2, 1, 1, "#7a4a48"); p.b(0, 5, 16, 2, dark); }
-    else if (id === "fireworks") { p.b(0, 0, 16, 4, "#dce8ff"); p.b(0, 0, 16, 1, "#fff"); p.b(0, 3, 3, 3, "#b5cbe6"); p.b(3, 4, 4, 1, "#b5cbe6"); p.b(7, 4, 5, 3, "#b5cbe6"); p.b(12, 4, 4, 1, "#b5cbe6"); }
+    else if (id === "brain") { p.b(0, 0, 16, 4, "#dce8ff"); p.b(0, 0, 16, 1, "#fff"); p.b(0, 3, 3, 3, "#b5cbe6"); p.b(3, 4, 4, 1, "#b5cbe6"); p.b(7, 4, 5, 3, "#b5cbe6"); p.b(12, 4, 4, 1, "#b5cbe6"); }
     else if (id === "shark") { p.b(0, 0, 16, 5, "#587682"); p.b(0, 0, 16, 1, "#c8f0ea"); p.b(3, 2, 6, 1, "#8fb5b8"); p.b(11, 3, 3, 1, "#8fb5b8"); p.b(0, 5, 16, 2, dark); }
     else { p.b(0, 0, 16, 4, top); p.b(0, 0, 16, 1, "#d9c9ff"); p.b(0, 4, 16, 1, acc); p.b(0, 5, 16, 2, dark); }
   },

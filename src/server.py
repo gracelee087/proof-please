@@ -29,8 +29,8 @@ def cases(**_) -> dict:
     for c in GAME["cases"]:
         boss = {"name": c["boss"]["name"], "claims": [r["claim"] for r in c["boss"]["rounds"]]}
         out.append({**{k: c[k] for k in ("id", "nr", "title", "district", "rumor", "brief", "truth", "power", "hoot", "hype", "search")}, "boss": boss, "nodes": c["nodes"],
-                    "questions": [{k: q.get(k) for k in ("ask", "options", "card", "at")} for q in c["questions"]]})
-    return {"cases": out, "tactics": GAME["tactics"]}
+                    "questions": [{k: q.get(k) for k in ("ask", "options", "card", "at", "step")} for q in c["questions"]]})
+    return {"cases": out, "tactics": GAME["tactics"], "steps": GAME["steps"]}
 
 
 def trace(node: str, **_) -> dict:
@@ -67,13 +67,20 @@ def judge(case: str, nr: str, answer: str, **_) -> dict:
     return {"ok": a["answer"] == answer, **a}
 
 
-def papers(shelf: str, words: str, **_) -> dict:
-    """The papers whose meaning is closest to the search words."""
+def papers(shelf: str, words: str, journals: str = "", **_) -> dict:
+    """The papers whose meaning is closest to the search words, if you like only those in journals."""
     from hype import embed
     return {"papers": ask_graph("""
         MATCH (p:Paper) SEARCH p IN (VECTOR INDEX paper_vector FOR vector($vector, 384, FLOAT32) LIMIT 250) SCORE AS score
-        WITH p, score WHERE p.shelf = $shelf RETURN p.id AS id, p.year AS year, p.title AS title ORDER BY score DESC LIMIT 4""",
-        vector=embed([words])[0].tolist(), shelf=shelf)}
+        WITH p, score WHERE EXISTS { (p)-[:IN_CASE]->(:Case {id: $shelf}) } AND (NOT $journals OR p.journal IS NOT NULL) RETURN p.id AS id, p.year AS year, p.title AS title, p.journal AS journal ORDER BY score DESC LIMIT 4""",
+        vector=embed([words])[0].tolist(), shelf=shelf, journals=bool(journals))}
+
+
+def paper(id: str, **_) -> dict:
+    """Who wrote it, where it was published, and who used it later."""
+    return ask_graph("""
+        MATCH (p:Paper {id: $id}) RETURN p.author AS author, p.authors AS authors, p.journal AS journal, p.year AS year, p.title AS title,
+          COLLECT { MATCH (later:Paper)-[:CITES]->(p) RETURN later.title ORDER BY later.year DESC LIMIT 2 } AS used_by""", id=id)[0]
 
 
 def hype(news: str, study: str, **_) -> dict:
@@ -86,7 +93,7 @@ def ask(question: str, **_) -> dict:
     return answer(question[:500])
 
 
-GET = {"cases": cases, "trace": trace, "map": rumor_map, "check": check, "judge": judge, "papers": papers}
+GET = {"cases": cases, "trace": trace, "map": rumor_map, "check": check, "judge": judge, "papers": papers, "paper": paper}
 POST = {"hype": hype, "ask": ask}
 
 

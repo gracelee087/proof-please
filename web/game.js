@@ -13,7 +13,7 @@ let DATA, time = 0, scene = "load", freeze = 0, shake = 0, slow = 1, wipe = null
 const saved = JSON.parse(localStorage.getItem("proof2") || "{}");
 const save = { done: [], best: {}, run: null, mute: false, ...saved };
 const store = () => localStorage.setItem("proof2", JSON.stringify(save));
-const has = power => save.done.includes({ lens: "robots", trail: "breath", rewind: "fireworks" }[power]);
+const has = power => save.done.includes({ lens: "robots", trail: "breath", rewind: "brain" }[power]);
 const api = async (name, args = {}) => {
   const r = await fetch(`api/${name}?${new URLSearchParams(args)}`);
   if (!r.ok) throw new Error(name);
@@ -207,20 +207,20 @@ const LEVELS = {
   } },
 
   // Case 3: a street in a storm. The tide rises, threads are rides, and something big is behind you.
-  fireworks: { w: 320, h: 24, row: 17, water: 23, tide: 5, make(b) {
+  brain: { w: 320, h: 24, row: 17, water: 23, tide: 5, make(b) {
     b.ground(0, 13, 17); b.put("student3", 7, 17); b.hint(8, "The water rises and falls. Get on the car roofs!");
-    b.ground(13, 31, 20); b.crate(18, 17, 3, 3); b.crate(26, 17, 4, 3); b.crate(36, 17, 3, 3); b.sparks(18, 15, 20, 2); b.plat(30, 14, 4); b.plat(27, 11, 3); b.card("f-timeout", 28, 11); b.mon("ai-image", 37, 17, { look: "heart" });
-    b.ground(44, 24, 17); b.post("f-post2", 60, 17); b.sparks(48, 16, 8); b.ground(68, 8, 15); b.gate(70, 15, ["f-post2", "f-timeout"]);
+    b.ground(13, 31, 20); b.crate(18, 17, 3, 3); b.crate(26, 17, 4, 3); b.crate(36, 17, 3, 3); b.sparks(18, 15, 20, 2); b.plat(30, 14, 4); b.plat(27, 11, 3); b.card("c-study", 28, 11); b.mon("ai-image", 37, 17, { look: "heart" });
+    b.ground(44, 24, 17); b.post("c-post2", 60, 17); b.sparks(48, 16, 8); b.ground(68, 8, 15); b.gate(70, 15, ["c-post2", "c-study"]);
 
     b.put("checkpoint", 72, 15); b.hint(71, "Trail Vision! Jump onto a thread and ride it.");
-    b.ride(76, 12.5, 93, 13); b.sparks(79, 12, 12); b.ground(94, 27, 17); b.post("f-post1", 106, 17, { homeX: 114 }); b.plat(100, 14, 4); b.plat(104, 11, 4); b.card("f-july", 106, 11); b.hoot(109); b.gate(118, 17, ["f-post1", "f-july", "hoot"]);
+    b.ride(76, 12.5, 93, 13); b.sparks(79, 12, 12); b.ground(94, 27, 17); b.post("c-post1", 106, 17, { homeX: 114 }); b.plat(100, 14, 4); b.plat(104, 11, 4); b.card("c-faq", 106, 11); b.hoot(109); b.gate(118, 17, ["c-post1", "c-faq", "hoot"]);
 
     b.put("checkpoint", 120, 17); b.ground(121, 11, 17); b.chase(126, 192); b.hint(120, "Uh, do not look behind you. RUN!");
     b.ground(135, 12, 17); b.crate(141, 15, 2, 2); b.sparks(137, 14, 8, 1); b.ground(147, 9, 15); b.plat(158, 13, 3); b.ground(163, 10, 17); b.spike(167, 16, 2); b.sparks(156, 12, 6, 1);
-    b.ride(174, 14, 186, 14.5); b.ground(187, 16, 17); b.card("f-park", 196, 17); b.gate(200, 17, ["f-park"]);
+    b.ride(174, 14, 186, 14.5); b.ground(187, 16, 17); b.card("c-comment", 196, 17); b.gate(200, 17, ["c-comment"]);
 
-    b.put("checkpoint", 202, 17); b.ground(203, 46, 17); b.card("f-prospect", 208, 17); b.mon("rush", 228, 17); b.post("f-post4", 219, 17); b.plat(212, 14, 4); b.lens(217, 12, 3); b.plat(222, 10, 5); b.card("f-tour", 224, 10); b.crate(230, 15, 2, 2); b.spike(232, 16, 3);
-    b.mon("recycled", 238, 17, { homeX: 242 }); b.plat(236, 14, 4); b.lens(241, 12, 3); b.card("f-unsure", 242, 12); b.post("f-post3", 246, 17, { look: "checkpoint" }); b.gate(249, 17, ["f-post4", "f-post3", "f-prospect", "f-tour", "f-unsure"]);
+    b.put("checkpoint", 202, 17); b.ground(203, 46, 17); b.card("c-learn", 208, 17); b.mon("rush", 228, 17); b.post("c-post4", 219, 17); b.plat(212, 14, 4); b.lens(217, 12, 3); b.plat(222, 10, 5); b.card("c-tutor", 224, 10); b.crate(230, 15, 2, 2); b.spike(232, 16, 3);
+    b.mon("recycled", 238, 17, { homeX: 242 }); b.plat(236, 14, 4); b.lens(241, 12, 3); b.card("c-unsure", 242, 12); b.post("c-post3", 246, 17, { look: "checkpoint" }); b.gate(249, 17, ["c-post4", "c-post3", "c-learn", "c-tutor", "c-unsure"]);
 
     b.ground(249, 71, 17); b.put("checkpoint", 252, 17); b.hype(265, 17); b.gate(278, 17, ["hype"]); b.put("terminal", 282, 17); b.gate(286, 17, ["trace"]); b.solid(319, 0, 1, 24); b.plat(292, 13, 4); b.plat(312, 13, 4); b.boss(289, 17);
   } }
@@ -376,7 +376,7 @@ function scan() {
   for (const m of [...lvl.mons]) if (AI[m.type].scanned && Math.hypot(m.x - x, m.y - 12 - y) < r + 10) { AI[m.type].scanned(m); found = true; }
   const near = kind => lvl.things.some(o => o.kind.startsWith(kind) && Math.abs(o.x - x) < 110);
   if (near("student")) {
-    if (!lvl.asked) { lvl.asked = true; Sound.play("right"); say("So nobody checked! Go right. Find the posts and where they came from.", 8); }
+    if (!lvl.asked) { lvl.asked = time; Sound.play("right"); say("So nobody checked! Go right. Find the posts and where they came from.", 8); }
   } else if (!found && !near("terminal")) pop("Nothing to check here", x, y - 24, C.dim, 8);
 }
 
@@ -603,6 +603,7 @@ async function takeCard(t) {
   lvl.things = lvl.things.filter(x => x !== t);
   Sound.play("card"); burst(t.x, t.y - 10, 24, C.green); shock(t.x, t.y - 10, C.green, 40);
   scene = "wait";                                     // the game stands still between the questions
+  await firstQuestion();
   if (lvl.kase.search.card === t.id) await findSource();
   await panel(`<small>SOURCE CARD FOUND</small>${cardHtml(t.node)}<button autofocus>Take it</button>`);
   await questions(t.id);
@@ -610,19 +611,41 @@ async function takeCard(t) {
   collect(t.id, null);
 }
 
+/** Step 1 comes after talking to the student, or at the first card for everybody who ran past. */
+async function firstQuestion() {
+  if (done.has("ask") || !lvl.kase.questions.some(q => q.at === "ask")) return;
+  const before = scene;
+  scene = "wait"; await questions("ask"); scene = before; collect("ask");
+}
+const stepName = nr => `STEP ${nr} OF 5: ${DATA.steps[nr - 1].name}`;
+const placeOf = p => p.journal || (lvl.kase.id === "breath" ? "" : "arXiv");
+
 /** Good search words bring up the right study. Bad ones do not. */
 async function findSource() {
   const s = lvl.kase.search;
   for (let note = s.task; ;) {
-    const i = await panel(`<small>FIND THE SOURCE</small><div class="talk"><p>${esc(note)}</p></div>${s.options.map((o, i) => `<button value="${i}">${esc(o)}</button>`).join("")}`);
+    const i = await panel(`<small>${s.paper ? stepName(2) : "FIND THE SOURCE"}</small><div class="talk"><p>${esc(note)}</p></div>${s.options.map((o, i) => `<button value="${i}">${esc(o)}</button>`).join("")}`);
     if (!s.paper) { Sound.play(+i === s.answer ? "right" : "wrong"); note = s.results[i]; if (+i !== s.answer) continue; await panel(`<div class="talk good"><p>${esc(note)}</p></div><button autofocus>Ask them</button>`); return; }
-    let found;
-    try { found = (await api("papers", { shelf: lvl.kase.id, words: s.options[i] })).papers; } catch { return; }   // no library: just take the card
-    const id = await panel(`<small>REAL STUDIES FOR “${esc(s.options[i].toUpperCase())}”</small><p>${esc(s.pick)}</p><div class="papers">${found.map(p => `<button value="${p.id}">${esc(p.title)} <small>${p.year}</small></button>`).join("")}</div><button value="back" data-esc>Not here. Try other words</button>`);
+    let found, id, journals = "";
+    do {
+      try { found = (await api("papers", { shelf: lvl.kase.id, words: s.options[i], journals })).papers; } catch { return; }   // no library: just take the card
+      id = await panel(`<small>REAL STUDIES FOR “${esc(s.options[i].toUpperCase())}”</small><p>${journals && !found.some(p => p.id === s.paper) ? "Filters can hide the study you need!" : esc(s.pick)}</p><div class="papers">${found.map(p => `<button value="${p.id}">${esc(p.title)} <small>${p.year}${placeOf(p) && `, ${esc(placeOf(p))}`}</small></button>`).join("")}</div>
+        <div class="row"><button value="filter">${journals ? "Show all studies" : "Only studies in journals"}</button><button value="back" data-esc>Not here. Try other words</button></div>`);
+      if (id === "filter") journals = journals ? "" : "yes";
+    } while (id === "filter");
     Sound.play(id === s.paper ? "right" : "wrong");
-    if (id === s.paper) return;
+    if (id === s.paper) return checkPaper(id);
     note = id === "back" ? "Use words a scientist would use. What was tested, and how?" : "Not that one. Read the titles again, or try other words.";
   }
+}
+
+/** Step 3: the record of the study, from the graph. */
+async function checkPaper(id) {
+  let p;
+  try { p = await api("paper", { id }); } catch { return; }
+  await panel(`<small>${stepName(3)}</small><h2>${esc(p.title)}</h2><div class="record"><b>Who?</b><span>${esc(p.author)}${p.authors > 1 ? ` and ${p.authors - 1} others` : ""}</span>
+    <b>Where?</b><span>${p.journal ? `${esc(p.journal)}, ${p.year}. A journal, where other experts usually check a study first.` : `${esc(placeOf(p))}, ${p.year}. Anyone can read it there. We found no journal.`}</span>
+    ${p.used_by.length ? `<b>Used by?</b><span>${p.used_by.map(esc).join("<br>")}</span>` : ""}</div><button autofocus>Read it</button>`);
 }
 
 /** Questions at a card, or after the trace. The help gets smaller from case to case. */
@@ -631,7 +654,7 @@ async function questions(at) {
   for (const [i, q] of k.questions.entries()) {
     if (q.at != at) continue;                         // no card: after the trace
     const card = k.nodes.find(n => n.id === q.card), help = at ? "" : k.nr === 1 ? `<p class="small">Your card says: ${esc(card.text)}</p>` : k.nr === 2 ? `<p class="small">Think of this card: ${esc(card.who)}</p>` : "";
-    const answer = await panel(`<small>${at ? "THINK" : "YOU DECIDE"}</small><h2>${at ? esc(q.ask) : `“${esc(q.ask)}”`}</h2>${help}<div class="row">${q.options.map(o => `<button value="${esc(o)}">${esc(o)}</button>`).join("")}</div>`);
+    const answer = await panel(`<small>${q.step ? stepName(q.step) : at ? "THINK" : "YOU DECIDE"}</small><h2>${at ? esc(q.ask) : `“${esc(q.ask)}”`}</h2>${help}<div class="${q.options.join("").length > 70 ? "list" : "row"}">${q.options.map(o => `<button value="${esc(o)}">${esc(o)}</button>`).join("")}</div>`);
     let r;
     try { r = await api("judge", { case: k.id, nr: i, answer }); } catch { continue; }
     Sound.play(r.ok ? "right" : "wrong");
@@ -676,6 +699,7 @@ function stepThings(dt) {
     if (t.kind === "terminal" && !done.has("trace") && Math.abs(dx) < 22 && Math.abs(dy) < 40 && h.scanning > 0) { startTrace(); return; }
   }
   h.scanning = Math.max(0, (h.scanning || 0) - dt);
+  if (lvl.asked && time > lvl.asked + 2.5) firstQuestion();
   for (const n of lvl.hints) if (!n.used && h.x > n.x && h.x < n.x + 200) { n.used = true; say(n.s, 8); }
   if (!done.has("hoot") && h.x > lvl.hootX && done.has(lvl.kase.hoot.card) && h.ground && Math.abs(h.x - lvl.hootX) < 300 && box.hidden) hootMoment();
   for (const g of lvl.gates) if (!g.open && Math.abs(h.x - g.x * T) < 60 && Math.abs(h.y - g.row * T) < 60) {
@@ -741,7 +765,7 @@ function stepHype(dt) {
     fetch("api/hype", { method: "POST", body: JSON.stringify({ news: s, study: k.source }) }).then(r => r.ok && r.json()).then(r => { head.meter = r; }).catch(() => {});
     return head;
   });
-  if (!q.told) { q.told = true; say("Jump, then dash into the headline that stays closest to the source.", 9); Sound.play("boss"); }
+  if (!q.told) { q.told = true; say("Step 4: read. Jump, then dash into the headline that stays closest to the study.", 9); Sound.play("boss"); }
   for (const c of q.heads) {
     c.x = q.x + (c.i - 1) * 142 + Math.sin(time * .9 + c.i * 2) * 8; c.y = q.y - 38 + (q.won ? 4 : Math.sin(time * 1.7 + c.i * 2) * 7);
     if (!hero.dash || q.won || c.off || !touching(c, hero)) continue;
@@ -854,7 +878,7 @@ const MOVES = {
     yield* wait(.6);
   }
 };
-const STYLE = { robots: ["stomp", "rain", "charge"], breath: ["bubbles", "swoop", "stomp"], fireworks: ["dive", "photos", "charge"] };
+const STYLE = { robots: ["stomp", "rain", "charge"], breath: ["bubbles", "swoop", "stomp"], brain: ["dive", "photos", "charge"] };
 
 function stepBoss(dt) {
   if (!boss) return;
@@ -920,6 +944,7 @@ function* explode(b) {
 }
 
 async function caseClosed() {
+  scene = "wait"; await questions("cite"); scene = "play";
   const k = lvl.kase, grade = hero.hurts < 3 ? "S" : hero.hurts < 8 ? "A" : "B", first = !save.done.includes(k.id);
   if (first) save.done.push(k.id);
   if (!save.best[k.id] || "SAB".indexOf(grade) < "SAB".indexOf(save.best[k.id])) save.best[k.id] = grade;
@@ -1146,7 +1171,7 @@ function drawPlay() {
   const c = lvl.chase;
   if (c && c.x !== null) {                             // the wave, with something big in it
     for (let y = 0; y < H + 16; y += 4) { const e = c.x - 8 + Math.sin(y * .05 + t * 9) * 9 | 0; ctx.fillStyle = "#14508acc"; ctx.fillRect(cx - 20, cy + y, Math.max(0, e - cx + 20), 4); ctx.fillStyle = "#cfeeff"; ctx.fillRect(e, cy + y, 4 + Math.random() * 5, 4); }
-    Art.draw(ctx, "boss-fireworks", "attack", t, c.x - 42, h.y + 30 + Math.sin(t * 5) * 8, { scale: 1.3 });
+    Art.draw(ctx, "boss-brain", "attack", t, c.x - 42, h.y + 30 + Math.sin(t * 5) * 8, { scale: 1.3 });
   }
   const w = waterLine();
   if (w < cy + H) for (let x = cx - cx % 4 - 4; x < cx + W; x += 4) { const y = w + Math.sin(x * .05 + t * 2) * 2 | 0; ctx.fillStyle = "#123a7acc"; ctx.fillRect(x, y, 4, cy + H - y); ctx.fillStyle = C.cyan; ctx.fillRect(x, y, 4, 1); }

@@ -1,0 +1,544 @@
+{
+ "questions": 22,
+ "correct": 0.91,
+ "faithfulness": 0.91,
+ "recall": 0.93,
+ "correct_by_type": {
+  "find": 0.87,
+  "count": 1.0,
+  "not in the graph": 1.0
+ },
+ "seconds": 3.56,
+ "usd_for_the_answers": 0.75,
+ "judge": "RAGAS with claude-haiku-5-5, and claude-opus-5-5 for correct",
+ "results": [
+  {
+   "type": "find",
+   "question": "Did more people lose their job after ChatGPT came out?",
+   "expected": "One study found that unemployment did not change in jobs with much AI. Others found losses for some groups, so it is mixed.",
+   "sources": [
+    "2509.15510",
+    "2507.08244",
+    "2603.09209",
+    "2503.19159"
+   ],
+   "id": 2,
+   "found": true,
+   "answer": "Studies disagree, but most found no general rise in unemployment after ChatGPT.\nOne study found unemployment stayed the same in jobs that use AI a lot, and pay went up.\nAnother found fewer workers under 30 in those jobs, because fewer young people got hired, not more layoffs.\nOn one freelancer website, there was less work in jobs ChatGPT can do.",
+   "used": [
+    "2509.15510",
+    "2507.08244",
+    "2308.05201",
+    "2503.19159",
+    "2603.09209"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.1,
+   "usd": 0.0404,
+   "correct": 0.0,
+   "faithfulness": 0.86,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Is it harder for young people to get a job now because of AI?",
+   "expected": "In jobs with much AI, the number of workers under 30 fell by about 8 percent. Overall, no job loss was found.",
+   "sources": [
+    "2507.08244"
+   ],
+   "id": 4,
+   "found": true,
+   "answer": "One study found fewer workers under 30 in jobs that AI can do a lot of.\nThe study saw no rise in unemployment, so fewer young people seem to start there, not get fired.\nAnother study found no change in unemployment in jobs that use AI a lot, so the evidence is mixed.",
+   "used": [
+    "2507.08244",
+    "2509.15510",
+    "2603.09209"
+   ],
+   "tools": [
+    "GraphRAG",
+    "GraphRAG"
+   ],
+   "seconds": 6.7,
+   "usd": 0.0614,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Does ChatGPT make everybody's work better?",
+   "expected": "Not everybody. In one test 34% did not improve at writing tasks.",
+   "sources": [
+    "2403.01770",
+    "2608.04198"
+   ],
+   "id": 6,
+   "found": true,
+   "answer": "Not for everybody: studies disagree on this.\nOne test with 1,174 people found that everybody did better with AI.\nProgrammers using an AI helper also finished a task 55.8% faster.\nBut in a student test, about a third did not get better at writing with ChatGPT.",
+   "used": [
+    "2403.01770",
+    "2608.04198",
+    "2302.06590",
+    "2509.20353"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.4,
+   "usd": 0.0362,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Are experts less worried about robots taking jobs than normal people?",
+   "expected": "Yes, a survey found experts were more careful with their predictions than other people.",
+   "sources": [
+    "1706.06906"
+   ],
+   "id": 8,
+   "found": true,
+   "answer": "Yes, in one 2017 survey, robot and AI experts were more careful than non-experts about jobs at risk.\nThey thought computers would match human skills decades later than non-experts guessed.",
+   "used": [
+    "1706.06906"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.9,
+   "usd": 0.0288,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Which jobs are safest from AI?",
+   "expected": "Work with your hands and caring for people, according to one study.",
+   "sources": [
+    "2604.04464",
+    "2510.13369"
+   ],
+   "id": 10,
+   "found": false,
+   "answer": "The Lab has no source that names which jobs are safest from AI.\nOne study found that AI affects collaborative tasks less than solo mental work.\nAnother found that highly skilled, analytical jobs are more open to AI than expected.",
+   "used": [
+    "2507.11403",
+    "2404.06472"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.3,
+   "usd": 0.0298,
+   "correct": 0.0,
+   "faithfulness": 0.33,
+   "recall": 0.0
+  },
+  {
+   "type": "find",
+   "question": "What did the 240 jobs test leave out?",
+   "expected": "Work with your hands and work with customers.",
+   "sources": [
+    "r-limits"
+   ],
+   "id": 12,
+   "found": true,
+   "answer": "The 240 jobs test never tested work done with your hands or work with customers.\nIt only used paid computer jobs.",
+   "used": [
+    "r-limits",
+    "r-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.7,
+   "usd": 0.0357,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Did Stanford invent the breath test?",
+   "expected": "No. Stanford said the message is not theirs.",
+   "sources": [
+    "b-notstan"
+   ],
+   "id": 14,
+   "found": true,
+   "answer": "No, Stanford said the breath test message was not theirs.\nThe Stanford version was a copy of an older chat message with no known writer.",
+   "used": [
+    "b-notstan",
+    "b-stanford",
+    "b-msg"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0418,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can a machine smell the virus?",
+   "expected": "Yes, partly. An electronic nose was right 88 to 95% of the time in one study.",
+   "sources": [
+    "PMC9379872",
+    "PMC9512806",
+    "PMC11196736"
+   ],
+   "id": 16,
+   "found": true,
+   "answer": "Studies disagree, but some machines could often find the virus in breath.\nAn electronic nose was right about 9 times out of 10.\nBut another machine missed some sick people, so it is not perfect.",
+   "used": [
+    "PMC9379872",
+    "PMC11196736",
+    "PMC8010128",
+    "PMC9247943"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.5,
+   "usd": 0.0451,
+   "correct": 1.0,
+   "faithfulness": 0.8,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "If somebody corrects a lie, is the lie gone from people's heads?",
+   "expected": "Not completely. Wrong bad news still had some effect after the correction.",
+   "sources": [
+    "PMC8652781"
+   ],
+   "id": 18,
+   "found": true,
+   "answer": "Not always: a correction helps, but some of the lie can stay.\nOne study found corrected bad news still swayed people a little afterward.",
+   "used": [
+    "PMC8652781"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.3,
+   "usd": 0.0397,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can an app hear from your cough if you are sick?",
+   "expected": "Researchers tried it with AI and recordings of coughs and breathing.",
+   "sources": [
+    "PMC9028864",
+    "PMC9138020"
+   ],
+   "id": 20,
+   "found": true,
+   "answer": "One study built a web app that found COVID-19 from cough sounds about 96% of the time.\nIt is meant as a first check before a real lab test, not a diagnosis.",
+   "used": [
+    "PMC9028864",
+    "PMC9138020"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.2,
+   "usd": 0.0446,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "What is wrong with the brain study about ChatGPT?",
+   "expected": "Other scientists say the group was small and the results should be read carefully.",
+   "sources": [
+    "c-comment",
+    "2601.00856"
+   ],
+   "id": 22,
+   "found": true,
+   "answer": "Other scientists say the group was small, only 54 people, so be careful with it.\nThey also raised concerns about its brain-scan methods, repeatability, and how results were reported.",
+   "used": [
+    "2601.00856",
+    "c-comment",
+    "2506.08872",
+    "c-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.7,
+   "usd": 0.0298,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do students study less since ChatGPT came out?",
+   "expected": "Yes, a study of 3.2 million interactions found less learning time on problems that AI can solve.",
+   "sources": [
+    "2605.21629"
+   ],
+   "id": 24,
+   "found": true,
+   "answer": "The Lab has no study that measures overall study time, but two studies hint at less effort.\nIn one course, students spent less time on problems AI can solve, and knew less later.\nCode from another course suggests learning dropped after ChatGPT came out, but that may not be caused by ChatGPT.",
+   "used": [
+    "2605.21629",
+    "2601.11835"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.7,
+   "usd": 0.036,
+   "correct": 1.0,
+   "faithfulness": 0.83,
+   "recall": 0.67
+  },
+  {
+   "type": "find",
+   "question": "Should I try it myself before I ask ChatGPT?",
+   "expected": "Yes. Students who tried first remembered more.",
+   "sources": [
+    "2412.13487",
+    "2504.10249"
+   ],
+   "id": 26,
+   "found": true,
+   "answer": "Yes, two studies found that trying first, then asking ChatGPT, helps you learn more.\nStudents who tried first remembered more, and it helped most with hard tasks.",
+   "used": [
+    "2412.13487",
+    "2504.10249"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.5,
+   "usd": 0.0369,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Did physics grades get worse with ChatGPT?",
+   "expected": "Yes, in one course grades fell.",
+   "sources": [
+    "2312.02422"
+   ],
+   "id": 28,
+   "found": true,
+   "answer": "In one engineering physics course, grades got worse when students used ChatGPT.\nAnother study found students who talked with an AI about physics scored higher afterwards.\nA third physics study found that an AI chatbot added no clear benefit.",
+   "used": [
+    "2312.02422",
+    "2504.00408",
+    "2611.28951"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.6,
+   "usd": 0.0386,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do students who trust AI think less?",
+   "expected": "They reported thinking less about their work.",
+   "sources": [
+    "2601.22430",
+    "2604.01114"
+   ],
+   "id": 30,
+   "found": true,
+   "answer": "One survey of 299 STEM students found those who trusted and often used AI reported thinking less.\nAn experiment with 432 students found higher trust meant worse judging of right and wrong AI answers.",
+   "used": [
+    "2601.22430",
+    "2604.01114",
+    "2506.13845"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.4,
+   "usd": 0.0379,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "Which study do the other studies cite most?",
+   "cypher": "MATCH (p:Paper)<-[:CITES]-(q:Paper) RETURN p.title AS title, count(q) AS n ORDER BY n DESC LIMIT 1",
+   "id": 32,
+   "expected": "[{\"title\": \"GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models\", \"n\": 26}]",
+   "found": true,
+   "answer": "The most cited study is \"GPTs are GPTs\" by Tyna Eloundou, from 2023.\n26 other studies cite it; the next one, about GitHub Copilot, is cited by 9.",
+   "used": [
+    "2303.10130",
+    "2302.06590"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.4,
+   "usd": 0.0195,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "Which ideas have studies for and against them?",
+   "cypher": "MATCH (i:Idea) WHERE EXISTS {(:Paper)-[:SUPPORTS]->(i)} AND EXISTS {(:Paper)-[:REFUTES]->(i)} RETURN i.text AS idea",
+   "id": 34,
+   "expected": "[{\"idea\": \"AI has already taken jobs away from people.\"}, {\"idea\": \"AI helps people work better or faster.\"}, {\"idea\": \"AI can help you learn.\"}]",
+   "found": true,
+   "answer": "Three ideas have studies both for and against them.\nThey are: AI has already taken jobs, AI helps people work better or faster, and AI can help you learn.\nFor each one, some studies support it while others refute it.",
+   "used": [
+    "2308.05201",
+    "2503.19159",
+    "2509.15510",
+    "2302.06590",
+    "2608.04198",
+    "2509.20353",
+    "2512.23633",
+    "2504.00408",
+    "2609.28470",
+    "2312.02422",
+    "2512.12306"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.3,
+   "usd": 0.0177,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "Where did @smart_ai_blog get its story? Show every step.",
+   "cypher": "MATCH p=(:Source {id:'b-post3'})-[:COPIED_FROM*1..9]->(o:Source) WHERE NOT EXISTS {(o)-[:COPIED_FROM]->(:Source)} RETURN [n IN nodes(p)|n.who] AS steps",
+   "id": 36,
+   "expected": "[{\"steps\": [\"@smart_ai_blog\", \"@wake_up_people\", \"The Stanford version\", \"One chat message, writer unknown\"]}]",
+   "found": true,
+   "answer": "@smart_ai_blog, a post made up for the game, copied @wake_up_people, another made-up post from 2020.\nThat post copied the 2020 \"Stanford\" message, which names no actual person.\nThat message came from a 2020 chat message, and nobody knows who wrote it first.",
+   "used": [
+    "b-post3",
+    "b-post1",
+    "b-stanford",
+    "b-msg"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.7,
+   "usd": 0.0197,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many studies about ChatGPT and learning came out in 2026?",
+   "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'brain'}) WHERE p.year=2026 RETURN count(p) AS n",
+   "id": 38,
+   "expected": "[{\"n\": 14}]",
+   "found": true,
+   "answer": "The Lab has 14 studies from 2026 in the case about ChatGPT and your brain.\nThat counts only the studies the Lab has, not every study in the world.",
+   "used": [
+    "2609.28470",
+    "2604.01114",
+    "2611.28951",
+    "2610.30945",
+    "2604.02221",
+    "2607.08849",
+    "2601.17055",
+    "2610.01518",
+    "2604.03022",
+    "2603.22672",
+    "2601.11835",
+    "2605.21629",
+    "2606.11669",
+    "2601.22430"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.1,
+   "usd": 0.0179,
+   "correct": 1.0,
+   "faithfulness": 0.33,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many studies are not sure whether AI has taken jobs away?",
+   "cypher": "MATCH (p:Paper)-[:UNSURE]->(i:Idea {id:'robots-lost'}) RETURN count(p) AS n",
+   "id": 40,
+   "expected": "[{\"n\": 2}]",
+   "found": true,
+   "answer": "Two studies are not sure whether AI has already taken jobs away from people.",
+   "used": [
+    "2603.09209",
+    "2507.08244"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 2.3,
+   "usd": 0.0168,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "not in the graph",
+   "question": "Does sugar make children wild?",
+   "expected": "The Lab has no source for this.",
+   "id": 42,
+   "found": false,
+   "answer": "The Lab has no source about sugar and children's behaviour.\nThis game only covers AI jobs, the breath test and ChatGPT and the brain.",
+   "used": [],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.5,
+   "usd": 0.0429,
+   "correct": 1.0
+  },
+  {
+   "type": "not in the graph",
+   "question": "How many people read the Remote Labor Index study?",
+   "expected": "The Lab has no source for this.",
+   "id": 44,
+   "found": false,
+   "answer": "The Lab has no source for how many people read the Remote Labor Index study.\nThe sources only say 47 researchers wrote it.",
+   "used": [
+    "r-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.0,
+   "usd": 0.0349,
+   "correct": 1.0
+  }
+ ]
+}

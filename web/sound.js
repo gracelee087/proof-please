@@ -14,7 +14,7 @@ const SONGS = {
     lead: ["E5 E5 . E5 . C5 E5 -", "F5 - E5 C5 A4 - . A4", "G4 C5 E5 G5 - E5 C5 -", "D5 - B4 - G4 - B4 D5", "E5 E5 . E5 . C5 E5 -", "A5 - G5 F5 E5 - C5 -", "D5 F5 A5 - F5 D5 A4 -", "G#4 B4 E5 - - - . .", "A5 - E5 - C5 - E5 A5", "A5 G5 F5 - C5 - F5 -", "G5 - E5 - C5 - E5 G5", "G5 F5 D5 - B4 - - .", "F5 - D5 F5 A5 - F5 -", "A5 - F5 A5 C6 - A5 -", "B5 - G#5 - E5 - G#5 -", "B5 A5 G#5 F5 E5 D5 B4 G#4"] },
   breath: { bpm: 116, swing: .3, chords: "Cj A7 Dj G7 Cj A7 Dj G7 Fj Em Dj Cj Fj A7 Dj G7", bass: "x...f...x..of...", arp: 0, duty: .5, drums: ["k..hs..hk.khs..h", "k..hs..hk..hs.ss"],
     lead: ["G4 . E5 - . D5 C5 .", "C#5 - E5 - . . A4 .", "F5 . D5 - A4 . D5 -", "B4 - D5 - . G4 A4 B4", "C5 . G5 - . E5 C5 .", "C#5 - A4 C#5 E5 - G5 -", "F5 E5 D5 - . A4 C5 -", "B4 - - G4 . . . .", "A5 - . G5 E5 - C5 -", "G5 - . E5 B4 - . .", "F5 - . D5 A4 - C5 -", "E5 - - - . G4 C5 E5", "A5 - . A5 G5 E5 C5 -", "C#5 E5 G5 - A5 - . .", "D5 F5 A5 - C6 - A5 -", "B5 - G5 - F5 - D5 -"] },
-  fireworks: { bpm: 126, swing: 0, chords: "Em Em C B7 Em Em Am B7 C G Am Em C Am B7 B7", bass: "x..x..x.x..x..oo", arp: 1, duty: .25, drums: ["k...s..k..k.s.h.", "k...s..k..k.s.ss"],
+  brain: { bpm: 126, swing: 0, chords: "Em Em C B7 Em Em Am B7 C G Am Em C Am B7 B7", bass: "x..x..x.x..x..oo", arp: 1, duty: .25, drums: ["k...s..k..k.s.h.", "k...s..k..k.s.ss"],
     lead: ["E5 - - B4 - - G4 -", "F#4 - G4 - B4 - - .", "E5 - - C5 - - G4 -", "A4 - F#4 - D#4 - - .", "E5 - - G5 - - F#5 -", "E5 - B4 - G4 - - .", "C5 - - A4 - - E5 -", "D#5 - - - F#5 - - .", "G5 - - E5 - C5 - -", "D5 - - B4 - G4 - -", "C5 - - A4 - E4 - -", "G4 - B4 - E5 - - .", "G5 - F#5 E5 - - C5 -", "E5 - D5 C5 - - A4 -", "B4 - D#5 - F#5 - A5 -", "G5 - F#5 - D#5 - B4 -"] },
   boss: { bpm: 164, swing: 0, chords: "Dm Dm Bb A7 Dm Dm F A7", bass: "x.x.xxx.x.x.xxoo", arp: 1, duty: .125, drums: ["k.hks.hkk.hks.hh", "k.hks.hkkkhksss."],
     lead: ["D5 - D5 F5 - D5 A5 -", "G5 F5 E5 F5 D5 - A4 -", "D5 - D5 F5 - A#5 A5 -", "G5 - E5 - C#5 - A4 -", "D5 - D5 F5 - D5 A5 -", "C6 A#5 A5 G5 F5 - D5 -", "C6 - A5 - F5 - A5 C6", "C#6 - A5 - G5 E5 C#5 A4"] },
@@ -124,7 +124,7 @@ return {
     if (ctx) { if (ctx.state === "suspended") ctx.resume(); return; }
     ctx = new AudioContext(); master = ctx.createGain(); tunes = ctx.createGain(); fx = ctx.createGain();
     const soft = ctx.createDynamicsCompressor(); soft.threshold.value = -10; soft.ratio.value = 8;
-    master.gain.value = quiet ? 0 : .8; tunes.gain.value = .38; fx.gain.value = 1.8;
+    master.gain.value = quiet ? 0 : .8; tunes.gain.value = .18; fx.gain.value = 1.8;
     tunes.connect(master); fx.connect(master); master.connect(soft).connect(ctx.destination);
     if (wanted) music(wanted);
   },

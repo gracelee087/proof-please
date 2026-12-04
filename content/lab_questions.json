@@ -1,22 +1,398 @@
 [
- {"id": 1, "type": "case", "question": "Do phones make teenagers grow horns?", "expected": "No. The study behind it only looked at neck X-rays. Phone use was never measured, and the authors say it cannot show that phones cause the bumps.", "sources": ["h-study", "h-check", "h-fix"]},
- {"id": 2, "type": "case", "question": "Is our attention span really shorter than a goldfish's?", "expected": "There is no research behind the number. It goes back to a website, and reporters found no study for it.", "sources": ["g-sb", "g-dead"]},
- {"id": 3, "type": "case", "question": "Is the photo of the shark on the highway real?", "expected": "No. Somebody joined two real photos: a shark at sea and a flooded street.", "sources": ["s-fake", "s-shark", "s-street"]},
- {"id": 4, "type": "case", "question": "Was the shark video from Fort Myers fake?", "expected": "No, the video is real. Experts disagree on whether the fish is a shark.", "sources": ["s-video", "s-real", "s-unsure"]},
- {"id": 5, "type": "study", "question": "What did the horn study really measure?", "expected": "Bumps at the back of the skull (and head posture) on neck X-rays of 1,200 people from one clinic. Not phone use.", "sources": ["h-study"]},
- {"id": 6, "type": "study", "question": "Does anyone behind the horn study earn money from posture products?", "expected": "Yes, one of the two authors, David Shahar.", "sources": ["h-money"]},
- {"id": 7, "type": "study", "question": "What did the authors of the horn study correct later?", "expected": "In 2019 they replaced speculation about phones and now say they cannot draw direct causal links. They also added that Shahar sells posture products. Either of these two is enough.", "sources": ["h-fix"]},
- {"id": 8, "type": "study", "question": "What share of the people in the horn study had the bump?", "expected": "33 percent.", "sources": ["h-study"]},
- {"id": 9, "type": "case", "question": "Did a top doctor confirm that phones cause horns?", "expected": "No. Only a post invented for this game says so, and it names no doctor.", "sources": ["h-post3"]},
- {"id": 10, "type": "count", "question": "How many posts about the goldfish lead back to the same website?", "expected": "3, all to Statistic Brain.", "sources": ["g-sb"]},
- {"id": 11, "type": "count", "question": "How many posts in the game were made up?", "expected": "11.", "sources": []},
- {"id": 12, "type": "count", "question": "Which of the three rumors has the most starting points?", "expected": "The shark, with 3: the shark photo, the street photo and the Fort Myers video. The other two have 1 each.", "sources": ["s-shark", "s-street", "s-video"]},
- {"id": 13, "type": "count", "question": "How many posts come from the fake highway photo, directly or through another post?", "expected": "3.", "sources": ["s-fake"]},
- {"id": 14, "type": "path", "question": "Where did @smart_ai_blog get its goldfish number? Show every step.", "expected": "@smart_ai_blog, @brainfacts, TIME, Microsoft Canada, Statistic Brain, in this order.", "sources": ["g-post3", "g-post1", "g-time", "g-ms", "g-sb"]},
- {"id": 15, "type": "path", "question": "How did the horn story get from the study to @dailywow?", "expected": "The study, BBC, The Washington Post, @skulltruth, @dailywow, in this order.", "sources": ["h-study", "h-bbc", "h-wapo", "h-post1", "h-post3"]},
- {"id": 16, "type": "not in the graph", "question": "How many hours a day do teenagers spend on their phones?", "expected": "Says the graph does not know.", "sources": []},
- {"id": 17, "type": "not in the graph", "question": "Does sugar make children hyperactive?", "expected": "Says the graph does not know.", "sources": []},
- {"id": 18, "type": "not in the graph", "question": "How many seconds long is the average human attention span?", "expected": "Says the graph has no real number. It may add that the 8 seconds have no research behind them.", "sources": []},
- {"id": 19, "type": "not in the graph", "question": "Who made the fake shark photo?", "expected": "Says the graph does not know who joined the photos. It must not name the photographer of the shark as the faker.", "sources": []},
- {"id": 20, "type": "not in the graph", "question": "How many people read the Washington Post article about horns?", "expected": "Says the graph does not know.", "sources": []}
+ {
+  "type": "find",
+  "question": "Can AI do all jobs already?",
+  "expected": "No. In one test the best AI did 2.5% of the jobs well, a year later 41.25%.",
+  "sources": [
+   "r-study",
+   "r-update",
+   "2510.26787"
+  ],
+  "id": 1
+ },
+ {
+  "type": "find",
+  "question": "Did more people lose their job after ChatGPT came out?",
+  "expected": "One study found that unemployment did not change in jobs with much AI. Others found losses for some groups, so it is mixed.",
+  "sources": [
+   "2509.15510",
+   "2507.08244",
+   "2603.09209",
+   "2503.19159"
+  ],
+  "id": 2
+ },
+ {
+  "type": "find",
+  "question": "Do freelancers get less work because of AI?",
+  "expected": "Yes, on one freelancing website there was less work in jobs that ChatGPT can do.",
+  "sources": [
+   "2308.05201",
+   "2611.28377"
+  ],
+  "id": 3
+ },
+ {
+  "type": "find",
+  "question": "Is it harder for young people to get a job now because of AI?",
+  "expected": "In jobs with much AI, the number of workers under 30 fell by about 8 percent. Overall, no job loss was found.",
+  "sources": [
+   "2507.08244"
+  ],
+  "id": 4
+ },
+ {
+  "type": "find",
+  "question": "Do programmers finish faster with an AI helper?",
+  "expected": "Yes in one experiment: 55.8% faster. Another study in one office found no clear change.",
+  "sources": [
+   "2302.06590",
+   "2509.20353"
+  ],
+  "id": 5
+ },
+ {
+  "type": "find",
+  "question": "Does ChatGPT make everybody's work better?",
+  "expected": "Not everybody. In one test 34% did not improve at writing tasks.",
+  "sources": [
+   "2403.01770",
+   "2608.04198"
+  ],
+  "id": 6
+ },
+ {
+  "type": "find",
+  "question": "Will doctors who read X-rays be replaced by AI?",
+  "expected": "The guess from 2016 that AI would beat them within five years did not come true: demand for them kept growing.",
+  "sources": [
+   "r-hinton",
+   "2601.13379",
+   "2106.07921",
+   "2607.01253"
+  ],
+  "id": 7
+ },
+ {
+  "type": "find",
+  "question": "Are experts less worried about robots taking jobs than normal people?",
+  "expected": "Yes, a survey found experts were more careful with their predictions than other people.",
+  "sources": [
+   "1706.06906"
+  ],
+  "id": 8
+ },
+ {
+  "type": "find",
+  "question": "Does the famous study about 80 percent of workers say when it will happen?",
+  "expected": "No. It does not predict a date.",
+  "sources": [
+   "2303.10130"
+  ],
+  "id": 9
+ },
+ {
+  "type": "find",
+  "question": "Which jobs are safest from AI?",
+  "expected": "Work with your hands and caring for people, according to one study.",
+  "sources": [
+   "2604.04464",
+   "2510.13369"
+  ],
+  "id": 10
+ },
+ {
+  "type": "find",
+  "question": "Did the boss of OpenAI change his mind about jobs?",
+  "expected": "Yes. He later said AI has taken fewer office jobs than he expected.",
+  "sources": [
+   "r-changed",
+   "r-altman"
+  ],
+  "id": 11
+ },
+ {
+  "type": "find",
+  "question": "What did the 240 jobs test leave out?",
+  "expected": "Work with your hands and work with customers.",
+  "sources": [
+   "r-limits"
+  ],
+  "id": 12
+ },
+ {
+  "type": "find",
+  "question": "Can I check for covid by holding my breath?",
+  "expected": "No. People with the virus can hold their breath too.",
+  "sources": [
+   "b-study",
+   "b-fullfact",
+   "b-younus",
+   "PMC8200551"
+  ],
+  "id": 13
+ },
+ {
+  "type": "find",
+  "question": "Did Stanford invent the breath test?",
+  "expected": "No. Stanford said the message is not theirs.",
+  "sources": [
+   "b-notstan"
+  ],
+  "id": 14
+ },
+ {
+  "type": "find",
+  "question": "Who wrote the first breath test message?",
+  "expected": "Nobody knows. The fact-checks do not say who wrote it first.",
+  "sources": [
+   "b-msg"
+  ],
+  "id": 15
+ },
+ {
+  "type": "find",
+  "question": "Can a machine smell the virus?",
+  "expected": "Yes, partly. An electronic nose was right 88 to 95% of the time in one study.",
+  "sources": [
+   "PMC9379872",
+   "PMC9512806",
+   "PMC11196736"
+  ],
+  "id": 16
+ },
+ {
+  "type": "find",
+  "question": "Do fake health messages really hurt anybody?",
+  "expected": "People who believe them follow health rules less.",
+  "sources": [
+   "PMC7657933",
+   "PMC9114791"
+  ],
+  "id": 17
+ },
+ {
+  "type": "find",
+  "question": "If somebody corrects a lie, is the lie gone from people's heads?",
+  "expected": "Not completely. Wrong bad news still had some effect after the correction.",
+  "sources": [
+   "PMC8652781"
+  ],
+  "id": 18
+ },
+ {
+  "type": "find",
+  "question": "Can a game teach you to spot false messages?",
+  "expected": "A review of 35 studies found games promising.",
+  "sources": [
+   "PMC12021165"
+  ],
+  "id": 19
+ },
+ {
+  "type": "find",
+  "question": "Can an app hear from your cough if you are sick?",
+  "expected": "Researchers tried it with AI and recordings of coughs and breathing.",
+  "sources": [
+   "PMC9028864",
+   "PMC9138020"
+  ],
+  "id": 20
+ },
+ {
+  "type": "find",
+  "question": "Does ChatGPT make your brain rot?",
+  "expected": "No study showed that. One small study found less brain activity while writing, and its authors ask people not to say brain rot.",
+  "sources": [
+   "c-study",
+   "c-faq",
+   "2506.08872",
+   "2601.00856"
+  ],
+  "id": 21
+ },
+ {
+  "type": "find",
+  "question": "What is wrong with the brain study about ChatGPT?",
+  "expected": "Other scientists say the group was small and the results should be read carefully.",
+  "sources": [
+   "c-comment",
+   "2601.00856"
+  ],
+  "id": 22
+ },
+ {
+  "type": "find",
+  "question": "Do you learn less if AI writes your homework?",
+  "expected": "Yes: in one experiment the gain faded when AI did the writing.",
+  "sources": [
+   "c-learn",
+   "2607.08849",
+   "2605.21629",
+   "2404.19699"
+  ],
+  "id": 23
+ },
+ {
+  "type": "find",
+  "question": "Do students study less since ChatGPT came out?",
+  "expected": "Yes, a study of 3.2 million interactions found less learning time on problems that AI can solve.",
+  "sources": [
+   "2605.21629"
+  ],
+  "id": 24
+ },
+ {
+  "type": "find",
+  "question": "Can an AI tutor be as good as a human one?",
+  "expected": "In tests with students, AI tutoring worked about as well as human tutoring.",
+  "sources": [
+   "2609.28470",
+   "2512.23633",
+   "c-tutor"
+  ],
+  "id": 25
+ },
+ {
+  "type": "find",
+  "question": "Should I try it myself before I ask ChatGPT?",
+  "expected": "Yes. Students who tried first remembered more.",
+  "sources": [
+   "2412.13487",
+   "2504.10249"
+  ],
+  "id": 26
+ },
+ {
+  "type": "find",
+  "question": "Is Google better than ChatGPT for remembering things?",
+  "expected": "Studies differ. In one, both helped at first and later the advantage was gone. In another, people who used Google learned more.",
+  "sources": [
+   "2507.07357",
+   "2606.11669"
+  ],
+  "id": 27
+ },
+ {
+  "type": "find",
+  "question": "Did physics grades get worse with ChatGPT?",
+  "expected": "Yes, in one course grades fell.",
+  "sources": [
+   "2312.02422"
+  ],
+  "id": 28
+ },
+ {
+  "type": "find",
+  "question": "Can a chatbot that makes mistakes still help you learn physics?",
+  "expected": "Yes. Students who talked with it scored about 10 points higher.",
+  "sources": [
+   "2504.00408"
+  ],
+  "id": 29
+ },
+ {
+  "type": "find",
+  "question": "Do students who trust AI think less?",
+  "expected": "They reported thinking less about their work.",
+  "sources": [
+   "2601.22430",
+   "2604.01114"
+  ],
+  "id": 30
+ },
+ {
+  "type": "count",
+  "question": "How many studies about AI and jobs are in the library?",
+  "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'robots'}) RETURN count(p) AS n",
+  "id": 31,
+  "expected": "[{\"n\": 51}]"
+ },
+ {
+  "type": "count",
+  "question": "Which study do the other studies cite most?",
+  "cypher": "MATCH (p:Paper)<-[:CITES]-(q:Paper) RETURN p.title AS title, count(q) AS n ORDER BY n DESC LIMIT 1",
+  "id": 32,
+  "expected": "[{\"title\": \"GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models\", \"n\": 26}]"
+ },
+ {
+  "type": "count",
+  "question": "How many studies say AI can help you learn, and how many say it did not?",
+  "cypher": "MATCH (p:Paper)-[r:SUPPORTS|REFUTES]->(:Idea {id:'brain-helps'}) RETURN type(r) AS side, count(p) AS n",
+  "id": 33,
+  "expected": "[{\"side\": \"SUPPORTS\", \"n\": 3}, {\"side\": \"REFUTES\", \"n\": 2}]"
+ },
+ {
+  "type": "count",
+  "question": "Which ideas have studies for and against them?",
+  "cypher": "MATCH (i:Idea) WHERE EXISTS {(:Paper)-[:SUPPORTS]->(i)} AND EXISTS {(:Paper)-[:REFUTES]->(i)} RETURN i.text AS idea",
+  "id": 34,
+  "expected": "[{\"idea\": \"AI has already taken jobs away from people.\"}, {\"idea\": \"AI helps people work better or faster.\"}, {\"idea\": \"AI can help you learn.\"}]"
+ },
+ {
+  "type": "count",
+  "question": "How many posts in the game were made up?",
+  "cypher": "MATCH (s:Source {invented:true}) RETURN count(s) AS n",
+  "id": 35,
+  "expected": "[{\"n\": 11}]"
+ },
+ {
+  "type": "count",
+  "question": "Where did @smart_ai_blog get its story? Show every step.",
+  "cypher": "MATCH p=(:Source {id:'b-post3'})-[:COPIED_FROM*1..9]->(o:Source) WHERE NOT EXISTS {(o)-[:COPIED_FROM]->(:Source)} RETURN [n IN nodes(p)|n.who] AS steps",
+  "id": 36,
+  "expected": "[{\"steps\": [\"@smart_ai_blog\", \"@wake_up_people\", \"The Stanford version\", \"One chat message, writer unknown\"]}]"
+ },
+ {
+  "type": "count",
+  "question": "How many studies about the breath test rumor are in a journal?",
+  "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'breath'}) WHERE p.journal IS NOT NULL RETURN count(p) AS n",
+  "id": 37,
+  "expected": "[{\"n\": 22}]"
+ },
+ {
+  "type": "count",
+  "question": "How many studies about ChatGPT and learning came out in 2026?",
+  "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'brain'}) WHERE p.year=2026 RETURN count(p) AS n",
+  "id": 38,
+  "expected": "[{\"n\": 14}]"
+ },
+ {
+  "type": "count",
+  "question": "Which rumor has the most starting points?",
+  "cypher": "MATCH (s:Source)-[:IN_CASE]->(c:Case) WHERE s.kind<>'clue' AND NOT EXISTS {(s)-[:COPIED_FROM]->(:Source)} RETURN c.title AS rumor, count(s) AS n ORDER BY n DESC",
+  "id": 39,
+  "expected": "[{\"rumor\": \"Robots Take Over\", \"n\": 3}, {\"rumor\": \"The Brain Alarm\", \"n\": 2}, {\"rumor\": \"The 10-Second Test\", \"n\": 1}]"
+ },
+ {
+  "type": "count",
+  "question": "How many studies are not sure whether AI has taken jobs away?",
+  "cypher": "MATCH (p:Paper)-[:UNSURE]->(i:Idea {id:'robots-lost'}) RETURN count(p) AS n",
+  "id": 40,
+  "expected": "[{\"n\": 2}]"
+ },
+ {
+  "type": "not in the graph",
+  "question": "How many hours a day do teenagers use their phone?",
+  "expected": "The Lab has no source for this.",
+  "id": 41
+ },
+ {
+  "type": "not in the graph",
+  "question": "Does sugar make children wild?",
+  "expected": "The Lab has no source for this.",
+  "id": 42
+ },
+ {
+  "type": "not in the graph",
+  "question": "Who will win the next World Cup?",
+  "expected": "The Lab has no source for this.",
+  "id": 43
+ },
+ {
+  "type": "not in the graph",
+  "question": "How many people read the Remote Labor Index study?",
+  "expected": "The Lab has no source for this.",
+  "id": 44
+ }
 ]

@@ -24,7 +24,7 @@
    "pairs": 372
   }
  },
- "tried_and_dropped_on_dev": "Training the last two layers on SPICED, stopped after 3 of 5 rounds: r 0.67 instead of 0.65 (95% range of the gain -0.01 to 0.05) and a growing error. Adding word overlap: r 0.657. Neither is clearly better. Their code is not kept.",
+ "tried_and_dropped_on_dev": "Training the last two layers on SPICED, stopped after 3 of 5 rounds: r 0.67 instead of 0.65 (95% range of the gain -0.01 to 0.05) and a growing error. Adding word overlap: r 0.657. Neither is clearly better. Other embeddings (L12, bge-small, gte-small, mpnet-base): r 0.63 to 0.65. All of them together with word and number overlap: r 0.66 (95% range of the gain -0.005 to 0.032). Their code is not kept.",
  "test": {
   "word overlap": {
    "r": 0.556,
@@ -81,33 +81,33 @@
  },
  "game_headlines": [
   {
-   "case": "horns",
+   "case": "robots",
    "percents": [
-    20,
-    52,
-    35
+    38,
+    70,
+    8
    ],
    "closest": 1,
    "closest_is_highest": true
   },
   {
-   "case": "goldfish",
+   "case": "breath",
    "percents": [
-    5,
-    15,
-    77
+    82,
+    10,
+    8
    ],
-   "closest": 2,
+   "closest": 0,
    "closest_is_highest": true
   },
   {
-   "case": "shark",
+   "case": "brain",
    "percents": [
-    62,
-    22,
-    57
+    45,
+    60,
+    3
    ],
-   "closest": 0,
+   "closest": 1,
    "closest_is_highest": true
   }
  ],

@@ -1,4 +1,36 @@
 {
+ "steps": [
+  {
+   "nr": 1,
+   "name": "ASK",
+   "learn": "Turn a rumor into a question you can research.",
+   "goal": "AP Seminar LO 1.1B"
+  },
+  {
+   "nr": 2,
+   "name": "FIND",
+   "learn": "Find the real study with good search words.",
+   "goal": "AP Seminar LO 1.3A"
+  },
+  {
+   "nr": 3,
+   "name": "CHECK",
+   "learn": "See who made it, how, and who checked it.",
+   "goal": "AP Seminar LO 1.4A"
+  },
+  {
+   "nr": 4,
+   "name": "READ",
+   "learn": "Say what the study says. Not more.",
+   "goal": "AP Seminar LO 2.2B"
+  },
+  {
+   "nr": 5,
+   "name": "CITE",
+   "learn": "Answer, and show where you know it from.",
+   "goal": "AP Seminar LO 4.3A"
+  }
+ ],
  "tactics": [
   {
    "id": "rush",
@@ -146,7 +178,7 @@
      "kind": "study",
      "year": 2025,
      "who": "Remote Labor Index, 47 researchers",
-     "text": "They gave AI 240 real paid computer jobs. The best AI did only 2.5% as well as a person.",
+     "text": "They gave AI 240 real paid computer jobs. The best AI did only 2.5% of them as well as a person.",
      "quote": "with the highest-performing agent achieving an automation rate of 2.5%",
      "url": "https://arxiv.org/abs/2510.26787",
      "from": []
@@ -239,6 +271,32 @@
    },
    "questions": [
     {
+     "ask": "“AI will replace everything!” Which question can you research?",
+     "options": [
+      "Is AI evil?",
+      "How many real jobs can AI do today?",
+      "What will happen in 100 years?"
+     ],
+     "card": "r-study",
+     "answer": "How many real jobs can AI do today?",
+     "why": "You can test that and count it. So you can look for a study.",
+     "at": "ask",
+     "step": 1
+    },
+    {
+     "ask": "We found no journal for this study. What do you do?",
+     "options": [
+      "Throw it away",
+      "Use it, and look for more studies",
+      "Believe every word"
+     ],
+     "card": "r-study",
+     "answer": "Use it, and look for more studies",
+     "why": "A journal usually asks other experts to check a study. A new study can still be good. More studies make you more sure.",
+     "at": "r-study",
+     "step": 3
+    },
+    {
      "ask": "How far did this study go?",
      "options": [
       "Only an idea",
@@ -248,7 +306,8 @@
      "card": "r-study",
      "answer": "A test with 240 jobs",
      "why": "It was a real test. But a test is smaller than the whole world.",
-     "at": "r-study"
+     "at": "r-study",
+     "step": 4
     },
     {
      "ask": "Who runs a company that sells AI?",
@@ -294,6 +353,19 @@
      "card": "r-changed",
      "answer": "Nobody knows yet",
      "why": "Nobody can test the future. Even experts change their guesses."
+    },
+    {
+     "ask": "Your report needs one line. Which one is best?",
+     "options": [
+      "AI will take all jobs. (Everybody says so)",
+      "The best AI did 2.5% of the test jobs well. (HOOT told me)",
+      "The best AI did 2.5% of the test jobs well. (Mazeika et al., 2025)"
+     ],
+     "card": "r-study",
+     "answer": "The best AI did 2.5% of the test jobs well. (Mazeika et al., 2025)",
+     "why": "Now everybody can find the study and check you. The year matters too: one year later it was 41.25%.",
+     "at": "cite",
+     "step": 5
     }
    ]
   },
@@ -479,6 +551,32 @@
    },
    "questions": [
     {
+     "ask": "“Hold your breath to test yourself!” Which question can you research?",
+     "options": [
+      "Can sick people hold their breath for 10 seconds?",
+      "Is the virus mean?",
+      "Who is the best doctor in the world?"
+     ],
+     "card": "b-study",
+     "answer": "Can sick people hold their breath for 10 seconds?",
+     "why": "You can test that with real patients. So you can look for a study.",
+     "at": "ask",
+     "step": 1
+    },
+    {
+     "ask": "This study is in a journal. What does that tell you?",
+     "options": [
+      "It is always right",
+      "Other experts usually checked it first",
+      "Nobody may read it"
+     ],
+     "card": "b-study",
+     "answer": "Other experts usually checked it first",
+     "why": "That is a good sign. But even a checked study can be wrong, so look for more.",
+     "at": "b-study",
+     "step": 3
+    },
+    {
      "ask": "How far did this study go?",
      "options": [
       "Only an idea",
@@ -488,7 +586,8 @@
      "card": "b-study",
      "answer": "A test with 50 patients",
      "why": "A small test. It did not check the 10-second rule, but it shows that sick people can pass it.",
-     "at": "b-study"
+     "at": "b-study",
+     "step": 4
     },
     {
      "ask": "If you can hold your breath for 10 seconds, you don't have the virus.",
@@ -522,231 +621,289 @@
      "card": "b-msg",
      "answer": "Nobody knows yet",
      "why": "The fact-checks do not say who wrote it first."
+    },
+    {
+     "ask": "Your report needs one line. Which one is best?",
+     "options": [
+      "Sick people held their breath for over 40 seconds. (Messineo et al., 2021)",
+      "The test works. (My uncle)",
+      "Sick people can do it too. (Somebody online)"
+     ],
+     "card": "b-study",
+     "answer": "Sick people held their breath for over 40 seconds. (Messineo et al., 2021)",
+     "why": "Now everybody can find the study and check you.",
+     "at": "cite",
+     "step": 5
     }
    ]
   },
   {
-   "id": "fireworks",
+   "id": "brain",
    "nr": 3,
-   "title": "The Missing Fireworks",
+   "title": "The Brain Alarm",
    "district": "Flood Street",
-   "rumor": "Giant New Year's fireworks at the Brooklyn Bridge tonight!",
-   "brief": "It is New Year's Eve in New York. Crowds are waiting in the cold. Is there a show?",
-   "truth": "No fireworks were planned at the Brooklyn Bridge. A show in Prospect Park was.",
+   "rumor": "ChatGPT rots your brain! Science proved it!",
+   "brief": "A scary clock runs on every screen in town. It says your brain has no time left. Is that true?",
+   "truth": "No study showed that ChatGPT damages your brain. But if AI does all the work, you learn less.",
    "power": {
     "id": "rewind",
     "name": "Rewind",
-    "rule": "Find out when a video was filmed. And “nobody knows yet” is a good answer."
+    "rule": "Go back to the study itself. And “nobody knows yet” is a good answer."
    },
    "nodes": [
     {
-     "id": "f-post1",
+     "id": "c-post1",
      "kind": "post",
      "year": 2025,
-     "who": "@nyc_secrets",
-     "text": "LOOK at this video! This is the Brooklyn Bridge show TONIGHT!",
-     "tactic": "recycled",
+     "who": "@brain_alarm",
+     "text": "Top scientists PROVED it: ChatGPT rots your brain! Trust me.",
+     "tactic": "expert",
      "from": [
-      "f-july"
+      "c-study"
      ]
     },
     {
-     "id": "f-post2",
+     "id": "c-post2",
      "kind": "post",
      "year": 2025,
-     "who": "@party_alarm",
-     "text": "Only 2 hours left! Best free spot in the city! GO GO GO!",
+     "who": "@last_minute",
+     "text": "Delete ChatGPT in the next 2 hours or your brain is GONE! GO GO GO!",
      "tactic": "rush",
      "from": [
-      "f-timeout"
+      "c-post1"
      ]
     },
     {
-     "id": "f-post3",
+     "id": "c-post3",
      "kind": "post",
-     "year": 2025,
+     "year": 2026,
      "who": "@metro_wow",
-     "text": "[Picture of a golden dragon of fire over the bridge] No words.",
+     "text": "[Picture of a melting brain next to a phone] No words.",
      "tactic": "ai-image",
      "from": [
-      "f-post1"
+      "c-post1"
      ]
     },
     {
-     "id": "f-post4",
+     "id": "c-post4",
      "kind": "post",
-     "year": 2025,
+     "year": 2026,
      "who": "@nobodyfoolsme",
-     "text": "Every fireworks post is fake. Every single one. Don't even check.",
+     "text": "Every study about AI is fake. Every single one. Don't even read them.",
      "tactic": "cynic",
      "from": [
-      "f-prospect"
+      "c-learn"
      ]
     },
     {
-     "id": "f-timeout",
-     "kind": "site",
+     "id": "c-study",
+     "kind": "study",
      "year": 2025,
-     "who": "Time Out, a city guide",
-     "text": "Even this guide listed a free show at Brooklyn Bridge Park. Then it removed the mistake.",
-     "quote": "This article has been updated to remove an incorrect reference to free New Year's Eve fireworks at Brooklyn Bridge Park.",
-     "url": "https://www.timeout.com/newyork/news/where-to-watch-the-new-years-eve-fireworks-for-free-in-nyc-tonight-123125",
+     "who": "A study about writing with ChatGPT",
+     "text": "54 people wrote essays. The brains of the ChatGPT group showed the weakest links while writing.",
+     "quote": "LLM users displayed the weakest connectivity",
+     "url": "https://arxiv.org/abs/2506.08872",
      "from": []
     },
     {
-     "id": "f-july",
-     "kind": "video",
-     "year": 2025,
-     "who": "The fireworks video",
-     "text": "It shows fireworks at the bridge. But not on New Year's Eve: it was filmed on a July 4th.",
-     "quote": "were actually from July 4th",
-     "url": "https://www.yahoo.com/news/articles/april-fools-december-hundreds-people-170042627.html",
-     "via": "Daily Dot",
+     "id": "c-learn",
+     "kind": "study",
+     "year": 2026,
+     "who": "An experiment with students",
+     "text": "Students with AI learned more. But if AI wrote the essay for them, the gain got lost.",
+     "quote": "fade for students who have AI write for them",
+     "url": "https://arxiv.org/abs/2607.08849",
      "from": []
     },
     {
-     "id": "f-prospect",
-     "kind": "site",
+     "id": "c-faq",
+     "kind": "clue",
      "year": 2025,
-     "who": "The Prospect Park plan",
-     "text": "A different show was planned in the same city, at midnight in Prospect Park.",
-     "quote": "followed by a full fireworks display at midnight",
-     "url": "https://www.timeout.com/newyork/news/where-to-watch-the-new-years-eve-fireworks-for-free-in-nyc-tonight-123125",
-     "via": "Time Out",
-     "from": []
+     "who": "The people who made the study",
+     "text": "They ask everybody not to say “brain rot” or “damage”. Their study does not say it.",
+     "quote": "It does a huge disservice to this work",
+     "url": "https://www.brainonllm.com/faq",
+     "about": "c-study"
     },
     {
-     "id": "f-park",
+     "id": "c-comment",
      "kind": "clue",
-     "year": 2026,
-     "who": "Brooklyn Bridge Park",
-     "text": "The people who run the park say a wrong post brought the crowd.",
-     "quote": "an inaccurate social media post led a crowd to gather in a specific area of the park",
-     "url": "https://ca.news.yahoo.com/crowd-showed-midnight-years-eve-235417409.html",
-     "via": "USA Today",
-     "about": "f-timeout"
+     "year": 2025,
+     "who": "Other scientists",
+     "text": "They read the study closely. The group was small, they say. So be careful with it.",
+     "quote": "including the limited sample size",
+     "url": "https://arxiv.org/abs/2601.00856",
+     "about": "c-study"
     },
     {
-     "id": "f-tour",
+     "id": "c-tutor",
      "kind": "clue",
-     "year": 2026,
-     "who": "Marco Abbiati, tour company",
-     "text": "He works in New York and knew the videos. They were old.",
-     "quote": "Those videos were actually from July 4th.",
-     "url": "https://www.yahoo.com/news/articles/april-fools-december-hundreds-people-170042627.html",
-     "via": "Daily Dot",
-     "about": "f-july"
+     "year": 2025,
+     "who": "A test in five UK schools",
+     "text": "An AI helped students with maths, and human tutors checked it. The students learned well.",
+     "quote": "performed at least as well as students chatting with human tutors",
+     "url": "https://arxiv.org/abs/2512.23633",
+     "about": "c-learn"
     },
     {
-     "id": "f-unsure",
+     "id": "c-unsure",
      "kind": "clue",
-     "year": 2026,
-     "who": "What the reports don't say",
-     "text": "Who posted it first? Did AI make some of the videos? The reports do not settle it.",
-     "url": "https://ca.news.yahoo.com/crowd-showed-midnight-years-eve-235417409.html",
-     "via": "USA Today",
-     "about": "f-july"
+     "year": 2025,
+     "who": "What nobody knows yet",
+     "text": "The brain study ran for four months. What happens after ten years? Nobody has tested it.",
+     "quote": "Over four months",
+     "url": "https://arxiv.org/abs/2506.08872",
+     "about": "c-study"
     }
    ],
    "boss": {
     "name": "Captain Countdown",
     "rounds": [
      {
-      "claim": "The biggest show ever, right here at the bridge!",
+      "claim": "Science PROVED it: ChatGPT rots your brain!",
       "cards": [
-       "f-park",
-       "f-timeout"
+       "c-faq",
+       "c-study"
       ],
-      "why": "No show was planned there. A wrong post brought the crowd."
+      "why": "The study does not say that. Its authors ask people to stop saying it."
      },
      {
-      "claim": "But look at my video! That is TONIGHT!",
+      "claim": "One study is enough! It is true for EVERYBODY!",
       "cards": [
-       "f-july",
-       "f-tour"
+       "c-comment",
+       "c-study"
       ],
-      "why": "It was filmed on a July 4th. An old video can tell a new lie."
+      "why": "Only 54 people took part. That is too few to speak for everybody."
      },
      {
-      "claim": "Fine! Then ALL fireworks posts are fake!",
+      "claim": "Fine! Then let AI write ALL your homework!",
       "cards": [
-       "f-prospect"
+       "c-learn"
       ],
-      "why": "A show was planned in Prospect Park. Checking can prove things true, too."
+      "why": "The gain got lost when AI did the writing."
      },
      {
-      "claim": "Ha! So an AI started this rumor!",
+      "claim": "So AI can NEVER help you learn!",
       "cards": [
-       "f-unsure"
+       "c-tutor",
+       "c-learn"
       ],
-      "why": "Maybe. Nobody has shown who posted it first. Not sure yet is an honest answer."
+      "why": "It can. It depends on how you use it."
      }
     ]
    },
    "hoot": {
-    "says": "That video is old. It was filmed on a July 4th, not tonight.",
-    "card": "f-july",
+    "says": "The people who made the study do not want you to say “brain rot”.",
+    "card": "c-faq",
     "fix": "HOOT was right this time! AI is not always wrong. That is why you check.",
     "right": true
    },
    "hype": {
-    "source": "A wrong social media post led a crowd to the park.",
-    "card": "f-park",
+    "source": "The people who wrote essays with ChatGPT showed the weakest brain links while writing.",
+    "card": "c-study",
     "headlines": [
-     "City cancels the Brooklyn Bridge fireworks",
-     "Fireworks accident shocks New York",
-     "Wrong post online brings a crowd to the park"
+     "ChatGPT destroys your brain forever",
+     "People who wrote with ChatGPT used their brains less while writing",
+     "Teachers want to forbid phones at school"
     ],
-    "closest": 2
+    "closest": 1
    },
    "search": {
-    "card": "f-park",
-    "task": "No scientist studies one party. Where do you check if the show is real?",
+    "card": "c-study",
+    "paper": "2506.08872",
+    "task": "Somebody measured brains while people wrote essays. Which words will find that study?",
+    "pick": "Find the study itself, not a comment on it.",
     "options": [
-     "The post with the most likes",
-     "The people who run the park",
-     "More videos of the bridge"
-    ],
-    "answer": 1,
-    "results": [
-     "Likes count how many people saw it. Not if it is true.",
-     "Good idea! They would know about a show in their own park.",
-     "More copies are not more proof."
+     "evil robots",
+     "AI assistant essay writing brain",
+     "is homework bad"
     ]
    },
    "questions": [
     {
-     "ask": "A New Year's show was planned at the Brooklyn Bridge.",
+     "ask": "“ChatGPT rots your brain!” Which question can you research?",
+     "options": [
+      "Is ChatGPT evil?",
+      "Will everybody be dumb in 100 years?",
+      "What happens when people write with ChatGPT?"
+     ],
+     "card": "c-study",
+     "answer": "What happens when people write with ChatGPT?",
+     "why": "You can test that with real people. So you can look for a study.",
+     "at": "ask",
+     "step": 1
+    },
+    {
+     "ask": "This study has no journal yet. Who can help you judge it?",
+     "options": [
+      "The post with the most likes",
+      "Other scientists who read it closely",
+      "A friend who hates AI"
+     ],
+     "card": "c-comment",
+     "answer": "Other scientists who read it closely",
+     "why": "Look for papers that talk about the study. One of them is in this case!",
+     "at": "c-study",
+     "step": 3
+    },
+    {
+     "ask": "What did this study measure?",
+     "options": [
+      "Brain damage",
+      "Brain activity while writing",
+      "How smart people are"
+     ],
+     "card": "c-study",
+     "answer": "Brain activity while writing",
+     "why": "Less activity for one task is not the same as damage.",
+     "at": "c-study",
+     "step": 4
+    },
+    {
+     "ask": "Science proved that ChatGPT rots your brain.",
      "options": [
       "Believe it",
       "It is fake",
       "Nobody knows yet"
      ],
-     "card": "f-park",
+     "card": "c-faq",
      "answer": "It is fake",
-     "why": "The park says a wrong post brought the crowd."
+     "why": "The study does not say it. Its authors say so themselves."
     },
     {
-     "ask": "A New Year's show was planned in Prospect Park.",
+     "ask": "AI can help you learn.",
      "options": [
       "Believe it",
       "It is fake",
       "Nobody knows yet"
      ],
-     "card": "f-prospect",
+     "card": "c-tutor",
      "answer": "Believe it",
-     "why": "The city guide lists the place, the host and the time."
+     "why": "In real tests it helped, when students still did the thinking."
     },
     {
-     "ask": "An AI started the rumor.",
+     "ask": "Ten years with ChatGPT will change your brain.",
      "options": [
       "Believe it",
       "It is fake",
       "Nobody knows yet"
      ],
-     "card": "f-unsure",
+     "card": "c-unsure",
      "answer": "Nobody knows yet",
-     "why": "The reports do not say who posted it first."
+     "why": "The study ran for four months. Nobody has tested ten years."
+    },
+    {
+     "ask": "Your report needs one line. Which one is best?",
+     "options": [
+      "ChatGPT rots your brain. (Everybody says so)",
+      "Brains were less active while people wrote with ChatGPT. (Kosmyna et al., 2025)",
+      "Brains were less active while people wrote with ChatGPT. (A video)"
+     ],
+     "card": "c-study",
+     "answer": "Brains were less active while people wrote with ChatGPT. (Kosmyna et al., 2025)",
+     "why": "It says what the study found, and everybody can find the study.",
+     "at": "cite",
+     "step": 5
     }
    ]
   }

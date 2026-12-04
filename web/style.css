@@ -59,3 +59,6 @@ kbd { font: inherit; color: var(--night); background: var(--text); padding: 0 ca
 #touch [data-key=jump] { right: 3vmin; bottom: 5vmin; } #touch [data-key=dash] { right: 23vmin; bottom: 5vmin; }
 #touch [data-key=scan] { right: 13vmin; bottom: 24vmin; }
 #touch [data-key=pause] { right: 2vmin; top: 2vmin; width: 10vmin; height: 10vmin; }
+.list { display: grid; gap: calc(4 * var(--u)); }
+.record { display: grid; grid-template-columns: auto 1fr; gap: calc(4 * var(--u)) calc(10 * var(--u)); text-align: left; max-width: calc(340 * var(--u)); }
+.record b { color: var(--cyan); font-weight: 500; }

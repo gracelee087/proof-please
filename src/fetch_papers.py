@@ -1,6 +1,6 @@
 """Collect titles and abstracts for the paper search in the game. Run once; the result is kept in content/papers.json.
 
-robots: arXiv. breath: PubMed Central, only papers with a CC BY licence.
+robots and brain: arXiv. breath: PubMed Central, only papers with a CC BY licence.
 """
 import json
 import re
@@ -11,10 +11,12 @@ from html import unescape
 
 from store import ROOT
 
-ARXIV = [  # words that must all be in the abstract, and how many papers
-    (("AI agents", "labor automation"), 10), (("large language models", "labor market"), 40), (("generative AI", "productivity", "experiment"), 30),
-    (("AI", "automation", "jobs"), 40), (("AI", "occupations", "exposure"), 30), (("AI", "radiologists"), 20), (("robots", "workers"), 20), (("AI tutor", "students"), 20),
-]
+ARXIV = {  # words that must all be in the abstract, and how many papers
+    "robots": [(("AI agents", "labor automation"), 10), (("large language models", "labor market"), 40), (("generative AI", "productivity", "experiment"), 30),
+    (("AI", "automation", "jobs"), 40), (("AI", "occupations", "exposure"), 30), (("AI", "radiologists"), 20), (("robots", "workers"), 20), (("AI tutor", "students"), 20)],
+    "brain": [(("cognitive load during essay writing",), 1), (("cognitive debt",), 15), (("ChatGPT", "critical thinking"), 30), (("ChatGPT", "learning outcomes"), 25), (("generative AI", "cognitive offloading"), 25), (("ChatGPT", "essay", "students"), 20),
+              (("generative AI", "learning", "randomized"), 25), (("Your Brain on ChatGPT",), 10), (("AI", "overreliance", "students"), 15)],
+}
 PMC = ['"breath-holding"[Title] AND COVID-19[Title]', "COVID-19[Title] AND (breathing[Title] OR breath[Title])", "COVID-19[Title] AND misinformation[Title]", "COVID-19[Title] AND (cough[Title] OR smell[Title])"]
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 
@@ -38,11 +40,11 @@ def pick(xml: str, tag: str) -> str:
 
 if __name__ == "__main__":
     papers = {}
-    for words, limit in ARXIV:
+    for shelf, words, limit in ((shelf, *search) for shelf, searches in ARXIV.items() for search in searches):
         feed = get("https://export.arxiv.org/api/query", search_query=" AND ".join(f'abs:"{w}"' for w in words), max_results=limit)
         for e in feed.split("<entry>")[1:]:
             id = re.sub(r"v\d+$", "", pick(e, "id").split("/abs/")[1])
-            papers[id] = {"id": id, "shelf": "robots", "year": int(pick(e, "published")[:4]), "title": pick(e, "title"), "abstract": pick(e, "summary")}
+            papers.setdefault(id, {"id": id, "shelf": shelf, "year": int(pick(e, "published")[:4]), "title": pick(e, "title"), "abstract": pick(e, "summary")})
     for term in PMC:
         ids = json.loads(get(EUTILS + "esearch.fcgi", db="pmc", term=f'({term}) AND "cc by license"[filter] NOT vaccination[Title]', retmode="json", retmax=25, sort="relevance"))["esearchresult"]["idlist"]
         for e in get(EUTILS + "efetch.fcgi", db="pmc", id=",".join(ids), retmode="xml").split("<article ")[1:]:

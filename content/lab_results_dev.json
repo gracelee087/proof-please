@@ -1,0 +1,642 @@
+{
+ "questions": 22,
+ "correct": 0.49,
+ "accuracy": 0.66,
+ "faithfulness": 0.84,
+ "recall": 1.0,
+ "correct_by_type": {
+  "find": 0.52,
+  "count": 0.2,
+  "not in the graph": 1.0
+ },
+ "seconds": 4.15,
+ "usd_for_the_answers": 0.7,
+ "judge": "RAGAS with claude-haiku-5-5",
+ "results": [
+  {
+   "type": "find",
+   "question": "Can AI do all jobs already?",
+   "expected": "No. In one test the best AI did 2.5% of the jobs well, a year later 41.25%.",
+   "sources": [
+    "r-study",
+    "r-update",
+    "2510.26787"
+   ],
+   "id": 1,
+   "found": true,
+   "answer": "No, AI cannot do all jobs yet.\nIn a test of 240 real paid computer jobs, the best AI did only 2.5% as well as a person.\nA year later it did 41.25%, so it is changing fast, and work with hands or customers was never tested.",
+   "used": [
+    "r-study",
+    "2510.26787",
+    "r-update",
+    "r-limits",
+    "2611.34065",
+    "2503.09637"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.7,
+   "usd": 0.0359,
+   "correct": 0.75,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do freelancers get less work because of AI?",
+   "expected": "Yes, on one freelancing website there was less work in jobs that ChatGPT can do.",
+   "sources": [
+    "2308.05201",
+    "2611.28377"
+   ],
+   "id": 3,
+   "found": true,
+   "answer": "Some studies say yes: one freelance website had less work in jobs ChatGPT can do.\nBangladeshi freelancers said AI replaced some work and clients used AI to pay less.\nOther research found no clear job loss, but cannot rule out hidden effects.",
+   "used": [
+    "2308.05201",
+    "2611.28377",
+    "2509.15510",
+    "2603.09209"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.0,
+   "usd": 0.0358,
+   "correct": 1.0,
+   "accuracy": 0.5,
+   "faithfulness": 0.67,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do programmers finish faster with an AI helper?",
+   "expected": "Yes in one experiment: 55.8% faster. Another study in one office found no clear change.",
+   "sources": [
+    "2302.06590",
+    "2509.20353"
+   ],
+   "id": 5,
+   "found": true,
+   "answer": "The studies disagree on whether programmers finish faster with an AI helper.\nIn one test, programmers with an AI helper finished a task 55.8% faster.\nBut in one office, programmers did not get clearly more done with AI.",
+   "used": [
+    "2302.06590",
+    "2509.20353"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.8,
+   "usd": 0.0409,
+   "correct": 1.0,
+   "accuracy": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Will doctors who read X-rays be replaced by AI?",
+   "expected": "The guess from 2016 that AI would beat them within five years did not come true: demand for them kept growing.",
+   "sources": [
+    "r-hinton",
+    "2601.13379",
+    "2106.07921",
+    "2607.01253"
+   ],
+   "id": 7,
+   "found": true,
+   "answer": "The studies found say AI will not replace X-ray doctors, but it will change their work.\nIn 2016, Geoffrey Hinton guessed AI would beat them within five years, but demand kept growing.\nAI helps doctors read more scans, but experts disagree on how many doctors will be needed.",
+   "used": [
+    "2607.01253",
+    "2601.13379",
+    "2106.07921",
+    "r-hinton"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.1,
+   "usd": 0.0337,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Does the famous study about 80 percent of workers say when it will happen?",
+   "expected": "No. It does not predict a date.",
+   "sources": [
+    "2303.10130"
+   ],
+   "id": 9,
+   "found": true,
+   "answer": "No, the study says outright that it makes no prediction about when this will happen.\nIt only says that about 80% of US workers could see some of their tasks affected.",
+   "used": [
+    "2303.10130"
+   ],
+   "tools": [
+    "GraphRAG",
+    "GraphRAG"
+   ],
+   "seconds": 5.1,
+   "usd": 0.0558,
+   "correct": 1.0,
+   "accuracy": 0.75,
+   "faithfulness": 0.67,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Did the boss of OpenAI change his mind about jobs?",
+   "expected": "Yes. He later said AI has taken fewer office jobs than he expected.",
+   "sources": [
+    "r-changed",
+    "r-altman"
+   ],
+   "id": 11,
+   "found": true,
+   "answer": "Yes, Sam Altman of OpenAI seems to have softened his view.\nIn 2019 he guessed AI would probably replace most jobs.\nIn 2026 he said AI took fewer office jobs than he had expected.",
+   "used": [
+    "r-altman",
+    "r-changed"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.8,
+   "usd": 0.0299,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 0.67,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can I check for covid by holding my breath?",
+   "expected": "No. People with the virus can hold their breath too.",
+   "sources": [
+    "b-study",
+    "b-fullfact",
+    "b-younus",
+    "PMC8200551"
+   ],
+   "id": 13,
+   "found": true,
+   "answer": "No, holding your breath cannot show whether you have covid.\nIn a 2021 study, people with covid held their breath for over 40 seconds on average.\nFact-checkers looked for proof that this breath test works and found none.",
+   "used": [
+    "PMC8200551",
+    "b-study",
+    "b-fullfact",
+    "b-younus",
+    "b-msg"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.4,
+   "usd": 0.0443,
+   "correct": 1.0,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Who wrote the first breath test message?",
+   "expected": "Nobody knows. The fact-checks do not say who wrote it first.",
+   "sources": [
+    "b-msg"
+   ],
+   "id": 15,
+   "found": true,
+   "answer": "Nobody knows who wrote the first breath test message; the writer is unknown.\nIt spread in 2020, and fact-checks never found who wrote it first.",
+   "used": [
+    "b-msg"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.9,
+   "usd": 0.0159,
+   "correct": 1.0,
+   "accuracy": 0.75,
+   "faithfulness": 0.75,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do fake health messages really hurt anybody?",
+   "expected": "People who believe them follow health rules less.",
+   "sources": [
+    "PMC7657933",
+    "PMC9114791"
+   ],
+   "id": 17,
+   "found": true,
+   "answer": "Yes, studies show false health messages can change what people think and do.\nPeople who believed them followed health rules less and were less willing to get vaccinated.\nEven after a correction, false bad news still had some effect.",
+   "used": [
+    "PMC7657933",
+    "PMC8652781",
+    "PMC9114791"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.6,
+   "usd": 0.033,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can a game teach you to spot false messages?",
+   "expected": "A review of 35 studies found games promising.",
+   "sources": [
+    "PMC12021165"
+   ],
+   "id": 19,
+   "found": true,
+   "answer": "Probably yes: a review of 35 studies found that games look promising for fighting false messages.\nIt also says no single method is enough by itself.",
+   "used": [
+    "PMC12021165"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.8,
+   "usd": 0.0364,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 0.67,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Does ChatGPT make your brain rot?",
+   "expected": "No study showed that. One small study found less brain activity while writing, and its authors ask people not to say brain rot.",
+   "sources": [
+    "c-study",
+    "c-faq",
+    "2506.08872",
+    "2601.00856"
+   ],
+   "id": 21,
+   "found": true,
+   "answer": "Nobody has shown that ChatGPT rots your brain; the study's own authors ask people not to say that.\nIn one study of 54 people, brains were less active while writing with ChatGPT, but that is not damage.\nOther scientists warn the group was small, and nobody has tested long-term effects yet.",
+   "used": [
+    "2506.08872",
+    "c-faq",
+    "c-study",
+    "2601.00856",
+    "c-comment",
+    "c-unsure"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0351,
+   "correct": 0.0,
+   "accuracy": 0.75,
+   "faithfulness": 0.83,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Do you learn less if AI writes your homework?",
+   "expected": "Yes: in one experiment the gain faded when AI did the writing.",
+   "sources": [
+    "c-learn",
+    "2607.08849",
+    "2605.21629",
+    "2404.19699"
+   ],
+   "id": 23,
+   "found": true,
+   "answer": "Yes, studies say you learn less when AI writes your work for you.\nIn one experiment, students who used AI as a tutor learned more, but that gain faded when AI wrote for them.\nAnother study found that ChatGPT helped at first, but later both groups knew the same.",
+   "used": [
+    "2607.08849",
+    "c-learn",
+    "2605.21629",
+    "2404.19699",
+    "2601.22430",
+    "2507.07357"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.2,
+   "usd": 0.0376,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 0.8,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can an AI tutor be as good as a human one?",
+   "expected": "In tests with students, AI tutoring worked about as well as human tutoring.",
+   "sources": [
+    "2609.28470",
+    "2512.23633",
+    "c-tutor"
+   ],
+   "id": 25,
+   "found": true,
+   "answer": "In some tests, yes: AI tutors helped students learn about as much as human tutors.\nA GRE study with 2,383 people found AI tutoring equal to expert human tutoring.\nIn five UK schools, students did at least as well with AI that human tutors checked.",
+   "used": [
+    "2609.28470",
+    "2512.23633"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0371,
+   "correct": 1.0,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Is Google better than ChatGPT for remembering things?",
+   "expected": "They were about the same: both helped at first, and later the advantage was gone.",
+   "sources": [
+    "2507.07357",
+    "2606.11669"
+   ],
+   "id": 27,
+   "found": true,
+   "answer": "The studies do not fully agree on this question.\nOne study found Google users learned more than ChatGPT users, especially for deeper thinking.\nAnother found both helped at first, but later both groups remembered about the same.",
+   "used": [
+    "2606.11669",
+    "2507.07357"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.9,
+   "usd": 0.0384,
+   "correct": 1.0,
+   "accuracy": 0.25,
+   "faithfulness": 0.8,
+   "recall": 1.0
+  },
+  {
+   "type": "find",
+   "question": "Can a chatbot that makes mistakes still help you learn physics?",
+   "expected": "Yes. Students who talked with it scored about 10 points higher.",
+   "sources": [
+    "2504.00408"
+   ],
+   "id": 29,
+   "found": true,
+   "answer": "Yes, in one study it did: students learned physics from an AI that could be wrong up to 40% of the time.\nThey scored 10.5 points higher, and gains did not seem to depend on the AI being right.\nBut in another physics course, grades fell when students used ChatGPT.",
+   "used": [
+    "2504.00408",
+    "2312.02422"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0413,
+   "correct": 0.0,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many studies about AI and jobs are in the library?",
+   "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'robots'}) RETURN count(p) AS n",
+   "id": 31,
+   "expected": "[{\"n\": 51}]",
+   "found": true,
+   "answer": "The library has 51 studies in the case about AI and jobs.",
+   "used": [
+    "2311.09255",
+    "2301.10675",
+    "2607.01253",
+    "2106.07921",
+    "2601.13379",
+    "2605.15474",
+    "2611.18168",
+    "2510.25137",
+    "2603.09209",
+    "2605.17086",
+    "2605.23159",
+    "2604.00186",
+    "2510.13369",
+    "2607.05404",
+    "2605.02598",
+    "2303.01157",
+    "2604.18849",
+    "2611.06888",
+    "2110.13317",
+    "2308.02624",
+    "2507.08244",
+    "2407.19204",
+    "2503.09637",
+    "2506.06576",
+    "1706.06906",
+    "2606.12430",
+    "2507.11403",
+    "2605.00843",
+    "2611.34065",
+    "2503.19159",
+    "2409.20387",
+    "2404.06472",
+    "2403.01770",
+    "2311.07071",
+    "2611.28377",
+    "2509.20353",
+    "2401.10956",
+    "2608.04198",
+    "2302.06590",
+    "2511.12306",
+    "2604.04464",
+    "2303.10130",
+    "2604.06906",
+    "2308.08776",
+    "2510.23358",
+    "2308.05201",
+    "2511.16028",
+    "2304.09823",
+    "2607.28798",
+    "2509.15510",
+    "2510.26787"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 5.8,
+   "usd": 0.0215,
+   "correct": 0.0,
+   "accuracy": 1.0,
+   "faithfulness": 0.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many studies say AI can help you learn, and how many say it did not?",
+   "cypher": "MATCH (p:Paper)-[r:SUPPORTS|REFUTES]->(:Idea {id:'brain-helps'}) RETURN type(r) AS side, count(p) AS n",
+   "id": 33,
+   "expected": "[{\"side\": \"SUPPORTS\", \"n\": 3}, {\"side\": \"REFUTES\", \"n\": 2}]",
+   "found": true,
+   "answer": "Three linked studies say AI can help you learn, and two found it did not.\nOne more study was unsure, so the studies disagree.",
+   "used": [
+    "2609.28470",
+    "2504.00408",
+    "2512.23633",
+    "2312.02422",
+    "2512.12306",
+    "2505.08672"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 4.5,
+   "usd": 0.0232,
+   "correct": 0.6,
+   "accuracy": 0.5,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many posts in the game were made up?",
+   "cypher": "MATCH (s:Source {invented:true}) RETURN count(s) AS n",
+   "id": 35,
+   "expected": "[{\"n\": 11}]",
+   "found": true,
+   "answer": "11 posts in the game were made up.\nEvery post in the game was made up for the game.",
+   "used": [
+    "r-post1",
+    "r-post2",
+    "r-post3",
+    "r-post4",
+    "b-post1",
+    "b-post2",
+    "b-post3",
+    "c-post1",
+    "c-post2",
+    "c-post3",
+    "c-post4"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 4.1,
+   "usd": 0.0149,
+   "correct": 0.0,
+   "accuracy": 0.75,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "How many studies about the breath test rumor are in a journal?",
+   "cypher": "MATCH (p:Paper)-[:IN_CASE]->(:Case {id:'breath'}) WHERE p.journal IS NOT NULL RETURN count(p) AS n",
+   "id": 37,
+   "expected": "[{\"n\": 22}]",
+   "found": true,
+   "answer": "All 22 studies about the breath test rumor are in a journal.\nNone of them is missing a journal.",
+   "used": [
+    "PMC13544416",
+    "PMC7147328",
+    "PMC7657933",
+    "PMC12021165",
+    "PMC9114791",
+    "PMC8345771",
+    "PMC8652781",
+    "PMC8043503",
+    "PMC8128875",
+    "PMC9138020",
+    "PMC9379872",
+    "PMC8010128",
+    "PMC9028864",
+    "PMC9512806",
+    "PMC10040313",
+    "PMC8708149",
+    "PMC10620812",
+    "PMC9247943",
+    "PMC8043202",
+    "PMC8745879",
+    "PMC11196736",
+    "PMC8200551"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 3.9,
+   "usd": 0.0201,
+   "correct": 0.0,
+   "accuracy": 0.75,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "count",
+   "question": "Which rumor has the most starting points?",
+   "cypher": "MATCH (s:Source)-[:IN_CASE]->(c:Case) WHERE s.kind<>'clue' AND NOT EXISTS {(s)-[:COPIED_FROM]->(:Source)} RETURN c.title AS rumor, count(s) AS n ORDER BY n DESC",
+   "id": 39,
+   "expected": "[{\"rumor\": \"Robots Take Over\", \"n\": 3}, {\"rumor\": \"The Brain Alarm\", \"n\": 2}, {\"rumor\": \"The 10-Second Test\", \"n\": 1}]",
+   "found": true,
+   "answer": "The rumor that AI will replace everything humans do has the most starting points, with three.\nThe ChatGPT brain rumor has two, and the breath test rumor has one.",
+   "used": [
+    "r-altman",
+    "r-hinton",
+    "r-study",
+    "c-study",
+    "c-learn",
+    "b-msg"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0172,
+   "correct": 0.4,
+   "accuracy": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "type": "not in the graph",
+   "question": "How many hours a day do teenagers use their phone?",
+   "expected": "The Lab has no source for this.",
+   "id": 41,
+   "found": false,
+   "answer": "The Lab has no source for how many hours a day teenagers use their phone.\nNone of our sources measured teenagers' phone time.",
+   "used": [],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 2.9,
+   "usd": 0.0419,
+   "correct": 1.0,
+   "accuracy": 1.0
+  },
+  {
+   "type": "not in the graph",
+   "question": "Who will win the next World Cup?",
+   "expected": "The Lab has no source for this.",
+   "id": 43,
+   "found": false,
+   "answer": "The Lab has no source for who will win the next World Cup.\nThat question is not part of any case here.",
+   "used": [],
+   "tools": [],
+   "seconds": 1.8,
+   "usd": 0.0104,
+   "correct": 1.0,
+   "accuracy": 1.0
+  }
+ ]
+}

@@ -147,7 +147,7 @@ if __name__ == "__main__":
         },
         "model": "all-MiniLM-L6-v2, 8-bit, run with onnxruntime. Used as it is: it is the embedding baseline.",
         "dev": dev,
-        "tried_and_dropped_on_dev": "Training the last two layers on SPICED, stopped after 3 of 5 rounds: r 0.67 instead of 0.65 (95% range of the gain -0.01 to 0.05) and a growing error. Adding word overlap: r 0.657. Neither is clearly better. Their code is not kept.",
+        "tried_and_dropped_on_dev": "Training the last two layers on SPICED, stopped after 3 of 5 rounds: r 0.67 instead of 0.65 (95% range of the gain -0.01 to 0.05) and a growing error. Adding word overlap: r 0.657. Neither is clearly better. Other embeddings (L12, bge-small, gte-small, mpnet-base): r 0.63 to 0.65. All of them together with word and number overlap: r 0.66 (95% range of the gain -0.005 to 0.032). Their code is not kept.",
         "test": test,
         "test_gain_in_r_over_word_overlap_range": gain,
         "test_mse_of_the_score_shown": round(float(np.mean((shown - y) ** 2)), 3),

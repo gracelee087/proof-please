@@ -1,0 +1,434 @@
+{
+ "papers": {
+  "robots": [
+   "2510.26787",
+   "2509.15510",
+   "2607.28798",
+   "2304.09823",
+   "2511.16028",
+   "2308.05201",
+   "2510.23358",
+   "2308.08776",
+   "2604.06906",
+   "2303.10130",
+   "2604.04464",
+   "2511.12306",
+   "2302.06590",
+   "2608.04198",
+   "2401.10956",
+   "2509.20353",
+   "2611.28377",
+   "2311.07071",
+   "2403.01770",
+   "2404.06472",
+   "2409.20387",
+   "2503.19159",
+   "2611.34065",
+   "2605.00843",
+   "2507.11403",
+   "2606.12430",
+   "1706.06906",
+   "2506.06576",
+   "2503.09637",
+   "2407.19204",
+   "2507.08244",
+   "2308.02624",
+   "2110.13317",
+   "2611.06888",
+   "2604.18849",
+   "2303.01157",
+   "2605.02598",
+   "2607.05404",
+   "2510.13369",
+   "2604.00186",
+   "2605.23159",
+   "2605.17086",
+   "2603.09209",
+   "2510.25137",
+   "2611.18168",
+   "2605.15474",
+   "2601.13379",
+   "2106.07921",
+   "2607.01253",
+   "2301.10675",
+   "2311.09255"
+  ],
+  "breath": [
+   "PMC8200551",
+   "PMC11196736",
+   "PMC8745879",
+   "PMC8043202",
+   "PMC9247943",
+   "PMC10620812",
+   "PMC8708149",
+   "PMC10040313",
+   "PMC9512806",
+   "PMC9028864",
+   "PMC8010128",
+   "PMC9379872",
+   "PMC9138020",
+   "PMC8128875",
+   "PMC8043503",
+   "PMC8652781",
+   "PMC8345771",
+   "PMC9114791",
+   "PMC12021165",
+   "PMC7657933",
+   "PMC7147328",
+   "PMC13544416"
+  ],
+  "brain": [
+   "2506.08872",
+   "2601.00856",
+   "2601.22430",
+   "2312.02422",
+   "2405.00341",
+   "2412.13487",
+   "2606.11669",
+   "2507.07357",
+   "2504.10249",
+   "2605.21629",
+   "2601.11835",
+   "2603.22672",
+   "2512.12306",
+   "2604.03022",
+   "2610.01518",
+   "2601.17055",
+   "2501.10551",
+   "2302.04536",
+   "2404.19699",
+   "2607.08849",
+   "2512.23633",
+   "2604.02221",
+   "2610.30945",
+   "2505.08672",
+   "2611.28951",
+   "2504.00408",
+   "2506.13845",
+   "2604.01114",
+   "2309.13060",
+   "2312.11274",
+   "2609.28470"
+  ]
+ },
+ "ideas": [
+  {
+   "id": "robots-all",
+   "case": "robots",
+   "text": "AI can do every job today.",
+   "papers": [
+    {
+     "id": "2510.26787",
+     "stance": "REFUTES",
+     "found": "The best AI did only 2.5% of the test jobs well.",
+     "quote": "highest-performing agent achieving an automation rate of 2.5%"
+    },
+    {
+     "id": "2503.09637",
+     "stance": "REFUTES",
+     "found": "AI mostly helps people in these jobs. It can replace only small parts.",
+     "quote": "with limited substitution potential"
+    },
+    {
+     "id": "2611.34065",
+     "stance": "REFUTES",
+     "found": "AI usually takes over some tasks, not a whole job.",
+     "quote": "AI rarely replaces a job wholesale"
+    }
+   ]
+  },
+  {
+   "id": "robots-lost",
+   "case": "robots",
+   "text": "AI has already taken jobs away from people.",
+   "papers": [
+    {
+     "id": "2509.15510",
+     "stance": "REFUTES",
+     "found": "In jobs that use AI a lot, not more people lost their work.",
+     "quote": "unemployment rates remained unchanged"
+    },
+    {
+     "id": "2308.05201",
+     "stance": "SUPPORTS",
+     "found": "On one website for freelancers, there was less work in jobs that ChatGPT can do.",
+     "quote": "a pronounced displacement effect"
+    },
+    {
+     "id": "2503.19159",
+     "stance": "SUPPORTS",
+     "found": "Some kinds of AI cut jobs and pay in low-skilled work.",
+     "quote": "automation AI negatively impacts new work, employment, and wages in low-skilled occupations"
+    },
+    {
+     "id": "2507.08244",
+     "stance": "UNSURE",
+     "found": "No job loss overall, but fewer workers under 30 in these jobs.",
+     "quote": "the number of workers under 30 in these occupations fell by about 8 percent"
+    },
+    {
+     "id": "2603.09209",
+     "stance": "UNSURE",
+     "found": "Finding no job loss does not prove that there is none.",
+     "quote": "How much labour displacement do these null results exclude?"
+    }
+   ]
+  },
+  {
+   "id": "robots-help",
+   "case": "robots",
+   "text": "AI helps people work better or faster.",
+   "papers": [
+    {
+     "id": "2302.06590",
+     "stance": "SUPPORTS",
+     "found": "Programmers with an AI helper finished a task much faster.",
+     "quote": "completed the task 55.8% faster than the control group"
+    },
+    {
+     "id": "2608.04198",
+     "stance": "SUPPORTS",
+     "found": "In a test with 1,174 people, everybody did better with AI.",
+     "quote": "AI improves performance for all participants"
+    },
+    {
+     "id": "2403.01770",
+     "stance": "UNSURE",
+     "found": "Many students got better with ChatGPT, but about a third did not get better at writing tasks.",
+     "quote": "34% of participants saw no improvement in writing analysis tasks"
+    },
+    {
+     "id": "2509.20353",
+     "stance": "REFUTES",
+     "found": "In one office, programmers did not get clearly more done with AI.",
+     "quote": "We did not find any statistically significant changes in commit-based activity"
+    }
+   ]
+  },
+  {
+   "id": "robots-future",
+   "case": "robots",
+   "text": "We know how many jobs AI will take in the future.",
+   "papers": [
+    {
+     "id": "2303.10130",
+     "stance": "REFUTES",
+     "found": "This famous study says what AI could change. It does not say when.",
+     "quote": "We do not make predictions about the development or adoption timeline"
+    },
+    {
+     "id": "2308.02624",
+     "stance": "REFUTES",
+     "found": "One list of \"jobs in danger\" alone could not tell who lost their work.",
+     "quote": "individual AI exposure models are not predictive of unemployment rates"
+    },
+    {
+     "id": "1706.06906",
+     "stance": "UNSURE",
+     "found": "Experts were more careful with their guesses than other people.",
+     "quote": "they were more cautious than people outside the field"
+    }
+   ]
+  },
+  {
+   "id": "breath-test",
+   "case": "breath",
+   "text": "Holding your breath for 10 seconds shows that you do not have the virus.",
+   "papers": [
+    {
+     "id": "PMC8200551",
+     "stance": "REFUTES",
+     "found": "Sick people held their breath too. Longer was not a sign of health.",
+     "quote": "greater maximal breath-holding duration"
+    },
+    {
+     "id": "PMC8745879",
+     "stance": "UNSURE",
+     "found": "Counting in one breath showed which patients need help to breathe. It did not test who has the virus.",
+     "quote": "SBCT predicted NIRS requirement"
+    }
+   ]
+  },
+  {
+   "id": "breath-lab",
+   "case": "breath",
+   "text": "A machine can find the virus in your breath.",
+   "papers": [
+    {
+     "id": "PMC11196736",
+     "stance": "SUPPORTS",
+     "found": "A lab machine told sick and healthy people apart in most cases.",
+     "quote": "COVID-19 positive patients can be detected by analysis of carbonyl compounds"
+    },
+    {
+     "id": "PMC9379872",
+     "stance": "SUPPORTS",
+     "found": "An electronic nose was right about 9 times out of 10.",
+     "quote": "high system detection accuracy (88–95%)"
+    },
+    {
+     "id": "PMC9247943",
+     "stance": "UNSURE",
+     "found": "The air test found the virus in about half of the sick people.",
+     "quote": "52 individuals (46.8%) had at least one positive air sample"
+    },
+    {
+     "id": "PMC8010128",
+     "stance": "UNSURE",
+     "found": "The machine missed some sick people.",
+     "quote": "10 patients obtained opposite results"
+    }
+   ]
+  },
+  {
+   "id": "breath-harm",
+   "case": "breath",
+   "text": "False health messages can change what people think and do.",
+   "papers": [
+    {
+     "id": "PMC7657933",
+     "stance": "SUPPORTS",
+     "found": "People who believed false messages followed health rules less.",
+     "quote": "increased susceptibility to misinformation negatively affects people's self-reported compliance"
+    },
+    {
+     "id": "PMC8652781",
+     "stance": "SUPPORTS",
+     "found": "Bad news that was wrong still worked a little after it was corrected.",
+     "quote": "continued influence remains for negative misinformation"
+    }
+   ]
+  },
+  {
+   "id": "breath-games",
+   "case": "breath",
+   "text": "Games can help people spot false messages.",
+   "papers": [
+    {
+     "id": "PMC12021165",
+     "stance": "SUPPORTS",
+     "found": "A review of 35 studies found that games look promising.",
+     "quote": "The results are promising to the advantages of game-type interventions"
+    }
+   ]
+  },
+  {
+   "id": "brain-damage",
+   "case": "brain",
+   "text": "ChatGPT damages your brain.",
+   "papers": [
+    {
+     "id": "2506.08872",
+     "stance": "UNSURE",
+     "found": "Brains were less active while people wrote with ChatGPT. That is not the same as damage.",
+     "quote": "LLM users displayed the weakest connectivity"
+    },
+    {
+     "id": "2601.00856",
+     "stance": "UNSURE",
+     "found": "Other scientists say: the group was small, so be careful.",
+     "quote": "including the limited sample size"
+    }
+   ]
+  },
+  {
+   "id": "brain-lazy",
+   "case": "brain",
+   "text": "You learn less when AI does the work for you.",
+   "papers": [
+    {
+     "id": "2607.08849",
+     "stance": "SUPPORTS",
+     "found": "What students gained with AI got lost when AI wrote for them.",
+     "quote": "fade for students who have AI write for them"
+    },
+    {
+     "id": "2605.21629",
+     "stance": "SUPPORTS",
+     "found": "Students spent less time on problems that AI can solve, and knew less later.",
+     "quote": "decline in odds of correct response"
+    },
+    {
+     "id": "2404.19699",
+     "stance": "SUPPORTS",
+     "found": "Students who seemed to use AI for essays got lower exam scores.",
+     "quote": "score on average 6.71 (out of 100) points lower than non-users"
+    },
+    {
+     "id": "2601.22430",
+     "stance": "SUPPORTS",
+     "found": "Students who trusted AI and used it a lot said they think less about their work.",
+     "quote": "reported significantly lower cognitive engagement"
+    },
+    {
+     "id": "2507.07357",
+     "stance": "UNSURE",
+     "found": "ChatGPT helped at first. Later the groups knew the same.",
+     "quote": "their advantage diminished over time"
+    }
+   ]
+  },
+  {
+   "id": "brain-helps",
+   "case": "brain",
+   "text": "AI can help you learn.",
+   "papers": [
+    {
+     "id": "2512.23633",
+     "stance": "SUPPORTS",
+     "found": "In five UK schools, students learned well with AI while human tutors checked it.",
+     "quote": "performed at least as well as students chatting with human tutors"
+    },
+    {
+     "id": "2504.00408",
+     "stance": "SUPPORTS",
+     "found": "Students talked with an AI about physics and scored higher after it.",
+     "quote": "10.5 percentage points higher"
+    },
+    {
+     "id": "2609.28470",
+     "stance": "SUPPORTS",
+     "found": "In a test with 2,383 people, AI tutors helped as much as human tutors.",
+     "quote": "AI tutoring is statistically equivalent to expert human tutoring"
+    },
+    {
+     "id": "2505.08672",
+     "stance": "UNSURE",
+     "found": "It helped some students and not others. It depends on how you use it.",
+     "quote": "the importance of usage patterns"
+    },
+    {
+     "id": "2512.12306",
+     "stance": "REFUTES",
+     "found": "In one school, grades did not get better with the AI helper.",
+     "quote": "no significant improvement in overall student assessment outcomes"
+    },
+    {
+     "id": "2312.02422",
+     "stance": "REFUTES",
+     "found": "In one physics course, grades fell with ChatGPT.",
+     "quote": "led to a significant decrease in student performance"
+    }
+   ]
+  },
+  {
+   "id": "brain-first",
+   "case": "brain",
+   "text": "Think first, then ask AI. That helps you learn.",
+   "papers": [
+    {
+     "id": "2412.13487",
+     "stance": "SUPPORTS",
+     "found": "Students who tried first and asked ChatGPT later remembered more.",
+     "quote": "the pretest group significantly outperformed the no-pretest group"
+    },
+    {
+     "id": "2504.10249",
+     "stance": "SUPPORTS",
+     "found": "Three tests found that trying first helps, most of all with hard tasks.",
+     "quote": "AI-assisted pretesting enhances learning outcomes"
+    }
+   ]
+  }
+ ]
+}
