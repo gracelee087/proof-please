@@ -1,6 +1,8 @@
 # Proof, Please!
 
-A pixel action game where students aged about 12 to 18 beat rumors with real research. [Watch the demo (2 minutes)](https://youtu.be/-yWsXa6C8jI)
+A pixel action game where students aged about 12 to 18 beat rumors with real research.
+
+**[Play it in your browser](https://gracelee087.github.io/proof-please/)** or [watch the demo (2 minutes)](https://youtu.be/-yWsXa6C8jI)
 
 ![The game](content/game_screenshot.png)
 
@@ -63,6 +65,10 @@ Open http://127.0.0.1:8000. Move with the arrow keys, jump with Space, dash with
 
 ![Ask the Lab](content/lab_screenshot.png)
 
+### The website
+
+On [the website](https://gracelee087.github.io/proof-please/) there is no server. Relate runs in your browser with WebAssembly, on the same graph and with the same Cypher queries. Ask the Lab and the Match Meter page need the server, so they only work on your own computer. `uv run python src/build_site.py` makes the website in `site/`.
+
 ## Where the data lives
 
 The graph is one file in this repository: [`data/proof.rl`](data/proof.rl). To look inside, [install the `relate` command](https://relatedb.ai/docs/get-started/install) and ask it something.
@@ -107,7 +113,7 @@ We wrote the questions ourselves, and Claude models graded the answers. So this 
 
 Our code is under the [MIT licence](LICENSE). The parts below keep their own licences.
 
-- [Relate](https://github.com/relatedb/relate), Apache 2.0
+- [Relate](https://github.com/relatedb/relate) and its browser version, Apache 2.0
 - Titles and abstracts from [arXiv](https://arxiv.org) (CC0). Thank you to arXiv for use of its open access interoperability. Papers from [PubMed Central](https://pmc.ncbi.nlm.nih.gov), all CC BY. Authors, journals and citations from [OpenAlex](https://openalex.org) (CC0)
 - Full text, CC BY: [Remote Labor Index](https://arxiv.org/abs/2510.26787) (Mazeika et al., 2025) and [Breath-holding in COVID-19](https://pmc.ncbi.nlm.nih.gov/articles/PMC8200551/) (Messineo et al., 2021)
 - [SPICED](https://huggingface.co/datasets/copenlu/spiced) (MIT), [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) (Apache 2.0), [RAGAS](https://pypi.org/project/ragas/) (Apache 2.0), Pixelify Sans (OFL, `web/PixelifySans-OFL.txt`)
