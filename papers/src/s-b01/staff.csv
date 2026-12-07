@@ -1,0 +1,41 @@
+id,age,sex,job,oxygen,breath_rate,smoker,lung,try1,try2,best,cough_after
+S01,43,F,lab worker,98,13,False,False,31,26,31,False
+S02,36,F,office worker,98,12,False,False,35,45,45,False
+S03,27,F,nurse,98,13,False,False,55,65,65,False
+S04,50,F,doctor,98,17,False,False,34,27,34,False
+S05,29,F,nurse,98,13,False,False,24,29,29,False
+S06,22,F,nurse,98,14,False,False,71,76,76,False
+S07,36,M,office worker,98,14,False,False,54,59,59,False
+S08,52,F,doctor,99,13,True,False,79,82,82,False
+S09,44,F,nurse,97,14,False,False,23,26,26,False
+S10,46,F,nurse,98,11,True,False,32,40,40,False
+S11,30,M,doctor,97,15,False,False,34,34,34,False
+S12,39,F,porter,97,15,False,False,34,39,39,False
+S13,32,M,doctor,98,14,False,False,25,27,27,False
+S14,28,F,doctor,99,13,False,False,74,75,75,False
+S15,22,F,porter,99,13,False,False,37,36,37,False
+S16,42,F,nurse,97,16,False,False,78,86,86,False
+S17,52,F,office worker,98,14,False,False,28,28,28,True
+S18,55,F,kitchen worker,98,11,False,False,43,44,44,False
+S19,41,M,cleaner,98,16,False,False,53,62,62,False
+S20,44,F,doctor,98,12,False,False,25,23,25,False
+S21,45,F,nurse,99,14,False,False,22,22,22,False
+S22,37,F,nurse,98,13,False,False,32,35,35,False
+S23,47,F,porter,98,13,False,False,53,57,57,False
+S24,41,F,nurse,97,16,False,False,30,29,30,False
+S25,37,M,office worker,98,16,False,False,79,72,79,False
+S26,35,F,nurse,98,14,False,False,79,81,81,False
+S27,41,M,kitchen worker,97,15,False,False,59,65,65,False
+S28,39,M,nurse,97,15,False,False,82,83,83,False
+S29,25,M,nurse,98,14,False,False,61,64,64,False
+S30,25,M,porter,99,16,False,False,71,65,71,False
+S31,52,M,doctor,98,15,False,True,24,26,26,False
+S32,39,M,office worker,98,14,True,False,42,44,44,False
+S33,46,F,nurse,98,14,False,False,42,42,42,False
+S34,22,F,cleaner,98,15,True,False,30,24,30,False
+S35,34,M,nurse,98,16,True,False,46,46,46,False
+S36,51,F,doctor,99,15,False,True,15,17,17,False
+S37,38,M,nurse,97,16,False,False,50,51,51,False
+S38,45,M,office worker,98,14,False,False,55,59,59,False
+S39,44,F,doctor,98,15,False,False,68,66,68,False
+S40,45,F,nurse,97,14,False,False,22,15,22,False

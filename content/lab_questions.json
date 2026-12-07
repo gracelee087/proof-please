@@ -1,0 +1,193 @@
+[
+ {
+  "id": 1,
+  "type": "find",
+  "question": "How many of the 180 shop jobs did the best AI agent finish in the first Shop Week Trial?",
+  "expected": "The best agent finished 6 of the 180 jobs well enough for the shop owner.",
+  "sources": [
+   "s-r01"
+  ]
+ },
+ {
+  "id": 2,
+  "type": "read",
+  "question": "Which kinds of shop work did the Shop Week Trial leave out?",
+  "expected": "Everything that shop workers do with their hands or with customers in the room was left out, so the results say nothing about it.",
+  "sources": [
+   "s-r01"
+  ]
+ },
+ {
+  "id": 3,
+  "type": "find",
+  "question": "How did the best agent do one year later, on the same 180 shop jobs?",
+  "expected": "In the second round the best agent finished 61 of the 180 jobs (before: 6).",
+  "sources": [
+   "s-r02"
+  ]
+ },
+ {
+  "id": 4,
+  "type": "read",
+  "question": "In the hospital study of the breath test, what was the median time that the patients with harbor flu held their breath?",
+  "expected": "31 seconds. The healthy hospital workers held their breath for a median of 44 seconds.",
+  "sources": [
+   "s-b01"
+  ]
+ },
+ {
+  "id": 5,
+  "type": "find",
+  "question": "How much did a forecast of lost jobs change when one guess was changed?",
+  "expected": "It moved from 5% to 46% of jobs when one guess changed.",
+  "sources": [
+   "s-r10"
+  ]
+ },
+ {
+  "id": 6,
+  "type": "find",
+  "question": "Who judged the results of the Shop Week Trial, and did they know who had made each result?",
+  "expected": "The shop owners judged the results, without knowing who had made them (an AI agent or a worker).",
+  "sources": [
+   "s-r01"
+  ]
+ },
+ {
+  "id": 7,
+  "type": "find",
+  "question": "Did Lantern Hill Hospital send the breath message?",
+  "expected": "No. Researchers asked the nine sources named most often, Lantern Hill Hospital first, and all nine said the message did not come from them.",
+  "sources": [
+   "s-b02"
+  ]
+ },
+ {
+  "id": 8,
+  "type": "find",
+  "question": "How many of the 62 patients with the virus held their breath for longer than 10 seconds?",
+  "expected": "57 of the 62 patients.",
+  "sources": [
+   "s-b01"
+  ]
+ },
+ {
+  "id": 9,
+  "type": "find",
+  "question": "What happened to the number of open posts for X-ray doctors?",
+  "expected": "It rose by 28%, although X-ray doctors were often named as the first doctors AI would replace.",
+  "sources": [
+   "s-r15"
+  ]
+ },
+ {
+  "id": 10,
+  "type": "find",
+  "question": "In the head-band study, how much weaker was the effort signal of the students who worked with a chat assistant?",
+  "expected": "30% weaker than in the group that worked alone.",
+  "sources": [
+   "s-c01"
+  ]
+ },
+ {
+  "id": 11,
+  "type": "find",
+  "question": "Who wrote the first breath message?",
+  "expected": "Nobody knows: nobody has found out who wrote it first.",
+  "sources": [
+   "b-msg"
+  ]
+ },
+ {
+  "id": 12,
+  "type": "find",
+  "question": "Did the head-band study measure damage to the brain?",
+  "expected": "No. Its authors write that they did not measure damage, and that their data cannot show it.",
+  "sources": [
+   "s-c01"
+  ]
+ },
+ {
+  "id": 13,
+  "type": "count",
+  "question": "How many studies in the game have an author who works at Arcade Harbor University?",
+  "expected": "14 studies: s-r01, s-r02, s-r04, s-r07, s-r09, s-r11, s-r12, s-r16, s-b05, s-b06, s-c01, s-c04, s-c05, s-c07",
+  "sources": []
+ },
+ {
+  "id": 14,
+  "type": "find",
+  "question": "In the trial in 24 science classes, which AI helper helped students learn?",
+  "expected": "The helper that asked questions: those students scored 8 points higher than students without a helper. Students with the helper that wrote the answers scored 5 points lower.",
+  "sources": [
+   "s-c03"
+  ]
+ },
+ {
+  "id": 15,
+  "type": "find",
+  "question": "What did other researchers say about the size of the head-band study?",
+  "expected": "They found its numbers held, but they say twenty students in a group are too few for strong claims.",
+  "sources": [
+   "s-c02"
+  ]
+ },
+ {
+  "id": 16,
+  "type": "path",
+  "question": "Trace the post by @smart_ai_blog back to where it started.",
+  "expected": "@smart_ai_blog (b-post3) copied @wake_up_people (b-post1), which copied the hospital version of the message (b-hospital), which came from one chat message whose writer is unknown (b-msg).",
+  "sources": [
+   "b-post3",
+   "b-post1",
+   "b-hospital",
+   "b-msg"
+  ]
+ },
+ {
+  "id": 17,
+  "type": "count",
+  "question": "How many studies in the game have the keyword harbor flu?",
+  "expected": "6 studies: s-b01, s-b02, s-b03, s-b04, s-b05, s-b06",
+  "sources": []
+ },
+ {
+  "id": 18,
+  "type": "count",
+  "question": "How many other studies in the game cite the head-band study?",
+  "expected": "5 studies: s-c02, s-c03, s-c06, s-c07, s-c08",
+  "sources": []
+ },
+ {
+  "id": 19,
+  "type": "find",
+  "question": "Who is Rik Danvers, and what did he say about AI agents?",
+  "expected": "He runs an online course on AI agents for small firms. He told a newspaper: \"Everything you do at a computer, an agent can do.\"",
+  "sources": [
+   "r-seller"
+  ]
+ },
+ {
+  "id": 20,
+  "type": "not in the graph",
+  "question": "In the real world, can AI already do every job?",
+  "expected": "",
+  "sources": []
+ },
+ {
+  "id": 21,
+  "type": "find",
+  "question": "A week after the head-band study ended, how many of 20 problems did each group solve alone?",
+  "expected": "Students who had used the assistant solved 9 of the 20 problems, students who had worked alone solved 14.",
+  "sources": [
+   "s-c01"
+  ]
+ },
+ {
+  "id": 22,
+  "type": "not in the graph",
+  "question": "What will the weather be in my town tomorrow?",
+  "expected": "",
+  "sources": []
+ }
+]

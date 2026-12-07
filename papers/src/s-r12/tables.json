@@ -1,0 +1,1193 @@
+{
+ "years": {
+  "caption": "Ads and job titles per year.",
+  "header": [
+   "Year",
+   "Ads",
+   "Different titles",
+   "Ads with a title that had no ad in 2019",
+   "Share"
+  ],
+  "rows": [
+   [
+    "2019",
+    "148,000",
+    "14,620",
+    "0",
+    "0.0%"
+   ],
+   [
+    "2020",
+    "121,000",
+    "14,516",
+    "1,800",
+    "1.5%"
+   ],
+   [
+    "2021",
+    "139,000",
+    "14,550",
+    "3,600",
+    "2.6%"
+   ],
+   [
+    "2022",
+    "171,000",
+    "14,710",
+    "6,500",
+    "3.8%"
+   ],
+   [
+    "2023",
+    "182,000",
+    "14,905",
+    "9,800",
+    "5.4%"
+   ],
+   [
+    "2024",
+    "176,000",
+    "15,152",
+    "13,600",
+    "7.7%"
+   ],
+   [
+    "2025",
+    "163,000",
+    "15,440",
+    "16,600",
+    "10.2%"
+   ],
+   [
+    "2019 to 2025",
+    "1,100,000",
+    "18,400",
+    "",
+    ""
+   ]
+  ],
+  "note": "A year runs from October of the year before to September. Titles after cleaning.",
+  "widths": [
+   18,
+   18,
+   20,
+   30,
+   14
+  ]
+ },
+ "groups": {
+  "caption": "New titles in 2025, by group.",
+  "header": [
+   "Group",
+   "Titles",
+   "Share of titles",
+   "Ads 2025",
+   "Share of ads",
+   "Largest titles"
+  ],
+  "rows": [
+   [
+    "Names AI, robots or data",
+    "391",
+    "34%",
+    "3,940",
+    "27%",
+    "AI output checker, AI tool trainer, robot fleet minder"
+   ],
+   [
+    "Energy and building",
+    "207",
+    "18%",
+    "2,753",
+    "19%",
+    "heat pump fitter, home battery planner, solar roof fitter"
+   ],
+   [
+    "Online trade and delivery",
+    "184",
+    "16%",
+    "3,415",
+    "23%",
+    "online shop packer, parcel locker attendant, delivery route planner"
+   ],
+   [
+    "Care and health",
+    "149",
+    "13%",
+    "1,907",
+    "13%",
+    "home care coordinator, telecare operator, dementia care assistant"
+   ],
+   [
+    "Other new titles",
+    "219",
+    "19%",
+    "2,685",
+    "18%",
+    "talent finder, repair café host, event safety steward"
+   ],
+   [
+    "All new titles",
+    "1150",
+    "100%",
+    "14,700",
+    "100%",
+    ""
+   ]
+  ],
+  "note": "New title: at least five ads in 2025 and no ad in 2019.",
+  "widths": [
+   22,
+   8,
+   10,
+   10,
+   10,
+   40
+  ]
+ },
+ "top": {
+  "caption": "The 20 new titles with the most ads in 2025.",
+  "header": [
+   "Rank",
+   "Title",
+   "Group",
+   "First ad",
+   "Ads 2025"
+  ],
+  "rows": [
+   [
+    "1",
+    "heat pump fitter",
+    "Energy and building",
+    "2020",
+    "150"
+   ],
+   [
+    "2",
+    "online shop packer",
+    "Online trade and delivery",
+    "2021",
+    "148"
+   ],
+   [
+    "3",
+    "parcel locker attendant",
+    "Online trade and delivery",
+    "2021",
+    "109"
+   ],
+   [
+    "4",
+    "home care coordinator",
+    "Care and health",
+    "2020",
+    "96"
+   ],
+   [
+    "5",
+    "delivery route planner",
+    "Online trade and delivery",
+    "2020",
+    "92"
+   ],
+   [
+    "6",
+    "returns clerk",
+    "Online trade and delivery",
+    "2023",
+    "82"
+   ],
+   [
+    "7",
+    "home battery planner",
+    "Energy and building",
+    "2023",
+    "81"
+   ],
+   [
+    "8",
+    "solar roof fitter",
+    "Energy and building",
+    "2022",
+    "72"
+   ],
+   [
+    "9",
+    "click and collect assistant",
+    "Online trade and delivery",
+    "2023",
+    "64"
+   ],
+   [
+    "10",
+    "online marketplace seller",
+    "Online trade and delivery",
+    "2021",
+    "63"
+   ],
+   [
+    "11",
+    "online shop photographer",
+    "Online trade and delivery",
+    "2020",
+    "60"
+   ],
+   [
+    "12",
+    "parcel hub picker",
+    "Online trade and delivery",
+    "2020",
+    "60"
+   ],
+   [
+    "13",
+    "AI output checker",
+    "Names AI, robots or data",
+    "2023",
+    "55"
+   ],
+   [
+    "14",
+    "same-day courier",
+    "Online trade and delivery",
+    "2025",
+    "48"
+   ],
+   [
+    "15",
+    "insulation adviser",
+    "Energy and building",
+    "2020",
+    "47"
+   ],
+   [
+    "16",
+    "online order clerk",
+    "Online trade and delivery",
+    "2022",
+    "47"
+   ],
+   [
+    "17",
+    "returns sorter",
+    "Online trade and delivery",
+    "2021",
+    "46"
+   ],
+   [
+    "18",
+    "charging point installer",
+    "Energy and building",
+    "2021",
+    "45"
+   ],
+   [
+    "19",
+    "telecare operator",
+    "Care and health",
+    "2021",
+    "45"
+   ],
+   [
+    "20",
+    "dementia care assistant",
+    "Care and health",
+    "2022",
+    "45"
+   ]
+  ],
+  "note": "First ad: the year of the first ad with this title.",
+  "widths": [
+   7,
+   33,
+   30,
+   12,
+   18
+  ]
+ },
+ "gone": {
+  "caption": "The 15 titles with the most ads in 2019 among the 1,640 titles that had no ad in 2025.",
+  "header": [
+   "Rank",
+   "Title",
+   "Ads 2019",
+   "Last ad"
+  ],
+  "rows": [
+   [
+    "1",
+    "fax clerk",
+    "101",
+    "2021"
+   ],
+   [
+    "2",
+    "video shop assistant",
+    "47",
+    "2021"
+   ],
+   [
+    "3",
+    "phone book editor",
+    "43",
+    "2019"
+   ],
+   [
+    "4",
+    "photo lab developer",
+    "40",
+    "2021"
+   ],
+   [
+    "5",
+    "typing pool secretary",
+    "40",
+    "2019"
+   ],
+   [
+    "6",
+    "switchboard operator",
+    "35",
+    "2024"
+   ],
+   [
+    "7",
+    "film projector operator",
+    "34",
+    "2019"
+   ],
+   [
+    "8",
+    "map seller",
+    "33",
+    "2019"
+   ],
+   [
+    "9",
+    "music shop assistant",
+    "25",
+    "2021"
+   ],
+   [
+    "10",
+    "dictation typist",
+    "25",
+    "2024"
+   ],
+   [
+    "11",
+    "paper invoice clerk",
+    "24",
+    "2022"
+   ],
+   [
+    "12",
+    "lottery ticket seller",
+    "23",
+    "2019"
+   ],
+   [
+    "13",
+    "coin counting clerk",
+    "23",
+    "2024"
+   ],
+   [
+    "14",
+    "photo booth attendant",
+    "22",
+    "2024"
+   ],
+   [
+    "15",
+    "newspaper deliverer",
+    "21",
+    "2022"
+   ]
+  ],
+  "note": "All 1,640 such titles together had 5,920 ads in 2019, 4.0% of the ads of that year.",
+  "widths": [
+   8,
+   50,
+   20,
+   22
+  ]
+ },
+ "families": {
+  "caption": "New and vanished titles by job family.",
+  "header": [
+   "Job family",
+   "Ads 2025",
+   "Ads 2025 with new titles",
+   "Share new",
+   "Share of 2019 ads with titles gone by 2025"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "47,072",
+    "3,013",
+    "6.4%",
+    "6.2%"
+   ],
+   [
+    "Sales and service",
+    "24,587",
+    "2,565",
+    "10.4%",
+    "6.7%"
+   ],
+   [
+    "Teaching, care and health",
+    "28,216",
+    "1,933",
+    "6.9%",
+    "0.9%"
+   ],
+   [
+    "Technical, science and media",
+    "15,297",
+    "2,137",
+    "14.0%",
+    "5.5%"
+   ],
+   [
+    "Hands-on work",
+    "47,828",
+    "5,052",
+    "10.6%",
+    "1.5%"
+   ]
+  ],
+  "note": "Each title was placed in one of the five job families of the city job register.",
+  "widths": [
+   30,
+   14,
+   18,
+   14,
+   24
+  ]
+ },
+ "check": {
+  "caption": "The hand check of 500 new titles, drawn by lot.",
+  "header": [
+   "Group",
+   "Checked",
+   "New work",
+   "Renamed",
+   "Share of ads: new work"
+  ],
+  "rows": [
+   [
+    "Names AI, robots or data",
+    "173",
+    "113 (65%)",
+    "60",
+    "69%"
+   ],
+   [
+    "Energy and building",
+    "98",
+    "63 (64%)",
+    "35",
+    "65%"
+   ],
+   [
+    "Online trade and delivery",
+    "64",
+    "40 (62%)",
+    "24",
+    "72%"
+   ],
+   [
+    "Care and health",
+    "74",
+    "37 (50%)",
+    "37",
+    "56%"
+   ],
+   [
+    "Other new titles",
+    "91",
+    "57 (63%)",
+    "34",
+    "59%"
+   ],
+   [
+    "All checked titles",
+    "500",
+    "310 (62%)",
+    "190",
+    "65%"
+   ]
+  ],
+  "note": "New work: the tasks in the ad were not done under any title of 2019. Renamed: the ad describes work done in 2019 under another title.",
+  "widths": [
+   30,
+   13,
+   20,
+   13,
+   24
+  ]
+ },
+ "rules": {
+  "caption": "New titles in 2025 under other rules.",
+  "header": [
+   "Rule",
+   "Titles",
+   "Ads 2025",
+   "Share of the 163,000 ads of 2025"
+  ],
+  "rows": [
+   [
+    "At least one ad in 2025, none in 2019",
+    "2,460",
+    "16,600",
+    "10.2%"
+   ],
+   [
+    "At least five ads in 2025, none in 2019 (main rule)",
+    "1,150",
+    "14,700",
+    "9.0%"
+   ],
+   [
+    "At least ten ads in 2025, none in 2019",
+    "552",
+    "10,576",
+    "6.5%"
+   ],
+   [
+    "At least twenty ads in 2025, none in 2019",
+    "168",
+    "5,492",
+    "3.4%"
+   ],
+   [
+    "At least five ads in 2025, none in 2019 or 2020",
+    "1,031",
+    "12,376",
+    "7.6%"
+   ],
+   [
+    "At least five ads in 2024 and in 2025, none in 2019",
+    "603",
+    "10,344",
+    "6.3%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   52,
+   14,
+   14,
+   20
+  ]
+ },
+ "pay": {
+  "caption": "Pay offered in the ads of 2025.",
+  "header": [
+   "Ads",
+   "Ads that state the pay",
+   "Median pay offered (all ads of 2025 = 100)"
+  ],
+  "rows": [
+   [
+    "All ads of 2025",
+    "58%",
+    "100"
+   ],
+   [
+    "Titles that had ads in 2019",
+    "58%",
+    "100"
+   ],
+   [
+    "New titles: names AI, robots or data",
+    "57%",
+    "116"
+   ],
+   [
+    "New titles: energy and building",
+    "56%",
+    "111"
+   ],
+   [
+    "New titles: online trade and delivery",
+    "58%",
+    "93"
+   ],
+   [
+    "New titles: care and health",
+    "58%",
+    "94"
+   ],
+   [
+    "New titles: other new titles",
+    "58%",
+    "93"
+   ]
+  ],
+  "note": "Monthly pay before tax for full-time work, among the ads that state the pay.",
+  "widths": [
+   46,
+   24,
+   30
+  ]
+ },
+ "checklist": {
+  "caption": "The 40 checked titles with the most ads in 2025, and the verdict of the hand check.",
+  "header": [
+   "Title",
+   "Group",
+   "First ad",
+   "Ads 2025",
+   "Verdict"
+  ],
+  "rows": [
+   [
+    "online shop packer",
+    "Online trade and delivery",
+    "2021",
+    "148",
+    "new work"
+   ],
+   [
+    "parcel locker attendant",
+    "Online trade and delivery",
+    "2021",
+    "109",
+    "new work"
+   ],
+   [
+    "home care coordinator",
+    "Care and health",
+    "2020",
+    "96",
+    "new work"
+   ],
+   [
+    "home battery planner",
+    "Energy and building",
+    "2023",
+    "81",
+    "new work"
+   ],
+   [
+    "solar roof fitter",
+    "Energy and building",
+    "2022",
+    "72",
+    "renamed"
+   ],
+   [
+    "AI output checker",
+    "Names AI, robots or data",
+    "2023",
+    "55",
+    "new work"
+   ],
+   [
+    "insulation adviser",
+    "Energy and building",
+    "2020",
+    "47",
+    "renamed"
+   ],
+   [
+    "charging point installer",
+    "Energy and building",
+    "2021",
+    "45",
+    "new work"
+   ],
+   [
+    "telecare operator",
+    "Care and health",
+    "2021",
+    "45",
+    "new work"
+   ],
+   [
+    "dementia care assistant",
+    "Care and health",
+    "2022",
+    "45",
+    "renamed"
+   ],
+   [
+    "repair café host",
+    "Other new titles",
+    "2020",
+    "41",
+    "new work"
+   ],
+   [
+    "customer happiness agent",
+    "Other new titles",
+    "2021",
+    "40",
+    "renamed"
+   ],
+   [
+    "AI tool trainer",
+    "Names AI, robots or data",
+    "2024",
+    "39",
+    "new work"
+   ],
+   [
+    "second-hand clothes sorter",
+    "Other new titles",
+    "2022",
+    "39",
+    "new work"
+   ],
+   [
+    "food box packer",
+    "Online trade and delivery",
+    "2024",
+    "38",
+    "new work"
+   ],
+   [
+    "online shop customer adviser",
+    "Online trade and delivery",
+    "2022",
+    "37",
+    "new work"
+   ],
+   [
+    "robot fleet minder",
+    "Names AI, robots or data",
+    "2020",
+    "36",
+    "new work"
+   ],
+   [
+    "cargo bike rider",
+    "Online trade and delivery",
+    "2024",
+    "36",
+    "new work"
+   ],
+   [
+    "chat assistant editor",
+    "Names AI, robots or data",
+    "2023",
+    "35",
+    "new work"
+   ],
+   [
+    "care home activity leader",
+    "Care and health",
+    "2022",
+    "35",
+    "new work"
+   ],
+   [
+    "parcel locker technician",
+    "Online trade and delivery",
+    "2020",
+    "34",
+    "renamed"
+   ],
+   [
+    "people partner",
+    "Other new titles",
+    "2022",
+    "34",
+    "renamed"
+   ],
+   [
+    "escape room game master",
+    "Other new titles",
+    "2021",
+    "34",
+    "renamed"
+   ],
+   [
+    "online shop content writer",
+    "Online trade and delivery",
+    "2020",
+    "33",
+    "new work"
+   ],
+   [
+    "plant-based cook",
+    "Other new titles",
+    "2024",
+    "33",
+    "renamed"
+   ],
+   [
+    "heat network technician",
+    "Energy and building",
+    "2022",
+    "32",
+    "new work"
+   ],
+   [
+    "energy saving adviser",
+    "Energy and building",
+    "2024",
+    "32",
+    "renamed"
+   ],
+   [
+    "heat pump service technician",
+    "Energy and building",
+    "2022",
+    "32",
+    "new work"
+   ],
+   [
+    "delivery app support agent",
+    "Online trade and delivery",
+    "2023",
+    "32",
+    "renamed"
+   ],
+   [
+    "solar panel cleaner",
+    "Energy and building",
+    "2023",
+    "30",
+    "renamed"
+   ],
+   [
+    "data steward",
+    "Names AI, robots or data",
+    "2020",
+    "29",
+    "new work"
+   ],
+   [
+    "AI helpdesk agent",
+    "Names AI, robots or data",
+    "2024",
+    "29",
+    "renamed"
+   ],
+   [
+    "data quality checker",
+    "Names AI, robots or data",
+    "2020",
+    "29",
+    "new work"
+   ],
+   [
+    "night care visitor",
+    "Care and health",
+    "2020",
+    "29",
+    "renamed"
+   ],
+   [
+    "home battery installer",
+    "Energy and building",
+    "2021",
+    "28",
+    "new work"
+   ],
+   [
+    "grocery picker",
+    "Online trade and delivery",
+    "2022",
+    "28",
+    "renamed"
+   ],
+   [
+    "second-hand online seller",
+    "Online trade and delivery",
+    "2021",
+    "28",
+    "new work"
+   ],
+   [
+    "AI text reviewer",
+    "Names AI, robots or data",
+    "2024",
+    "27",
+    "new work"
+   ],
+   [
+    "home care planner",
+    "Care and health",
+    "2022",
+    "27",
+    "renamed"
+   ],
+   [
+    "coffee roaster",
+    "Other new titles",
+    "2020",
+    "27",
+    "new work"
+   ]
+  ],
+  "note": "",
+  "small": true,
+  "widths": [
+   34,
+   30,
+   10,
+   10,
+   16
+  ]
+ },
+ "renamed": {
+  "caption": "The renamed titles among the 40 largest checked titles, and the title of 2019 under which the same work was advertised.",
+  "header": [
+   "Title of 2025",
+   "Title of 2019 for the same work",
+   "Ads 2025"
+  ],
+  "rows": [
+   [
+    "solar roof fitter",
+    "roofer",
+    "72"
+   ],
+   [
+    "insulation adviser",
+    "building adviser",
+    "47"
+   ],
+   [
+    "dementia care assistant",
+    "care assistant",
+    "45"
+   ],
+   [
+    "customer happiness agent",
+    "customer service clerk",
+    "40"
+   ],
+   [
+    "parcel locker technician",
+    "maintenance technician",
+    "34"
+   ],
+   [
+    "people partner",
+    "personnel officer",
+    "34"
+   ],
+   [
+    "escape room game master",
+    "games host",
+    "34"
+   ],
+   [
+    "plant-based cook",
+    "cook",
+    "33"
+   ],
+   [
+    "energy saving adviser",
+    "energy adviser",
+    "32"
+   ],
+   [
+    "delivery app support agent",
+    "customer service clerk",
+    "32"
+   ],
+   [
+    "solar panel cleaner",
+    "window cleaner",
+    "30"
+   ],
+   [
+    "AI helpdesk agent",
+    "helpdesk agent",
+    "29"
+   ],
+   [
+    "night care visitor",
+    "home help",
+    "29"
+   ],
+   [
+    "grocery picker",
+    "warehouse picker",
+    "28"
+   ],
+   [
+    "home care planner",
+    "care rota planner",
+    "27"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   40,
+   42,
+   18
+  ]
+ },
+ "clean": {
+  "caption": "Cleaning the ads and the titles.",
+  "header": [
+   "Step",
+   "Number"
+  ],
+  "rows": [
+   [
+    "Ads collected from the city job board",
+    "1,187,300"
+   ],
+   [
+    "Same ad posted twice or on several days",
+    "–71,900"
+   ],
+   [
+    "Ads without a title, or for work outside the city",
+    "–15,400"
+   ],
+   [
+    "Ads kept, 2019 to 2025",
+    "1,100,000"
+   ],
+   [
+    "Different spellings of titles in the ads",
+    "63,700"
+   ],
+   [
+    "After removing words about hours, seniority and place, and lower-casing",
+    "31,900"
+   ],
+   [
+    "After merging spelling mistakes and word order",
+    "22,600"
+   ],
+   [
+    "After merging titles listed as the same by two of us",
+    "18,400"
+   ]
+  ],
+  "note": "The last step was done by hand for the 4,200 titles with the most ads; the others were merged by the same lists of words.",
+  "widths": [
+   75,
+   25
+  ]
+ },
+ "last": {
+  "caption": "Do new titles last? Titles without an ad in 2019 that first reached five ads in a year, and what became of them by 2025.",
+  "header": [
+   "First year with five or more ads",
+   "Titles",
+   "Five or more ads in 2025",
+   "Any ad in 2025",
+   "No ad in 2025"
+  ],
+  "rows": [
+   [
+    "2020",
+    "79",
+    "74 (94%)",
+    "74 (94%)",
+    "5"
+   ],
+   [
+    "2021",
+    "119",
+    "96 (81%)",
+    "100 (84%)",
+    "19"
+   ],
+   [
+    "2022",
+    "145",
+    "139 (96%)",
+    "141 (97%)",
+    "4"
+   ],
+   [
+    "2023",
+    "157",
+    "152 (97%)",
+    "154 (98%)",
+    "3"
+   ],
+   [
+    "2024",
+    "200",
+    "190 (95%)",
+    "200 (100%)",
+    "0"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   28,
+   12,
+   22,
+   20,
+   18
+  ]
+ },
+ "districts": {
+  "caption": "Ads of 2025 with new titles, by district of the workplace.",
+  "header": [
+   "District",
+   "Ads 2025",
+   "With new titles",
+   "Share new",
+   "Share with titles that name AI, robots or data"
+  ],
+  "rows": [
+   [
+    "Neon School",
+    "29,175",
+    "2,617",
+    "9.0%",
+    "3.4%"
+   ],
+   [
+    "Arcade Harbor",
+    "34,007",
+    "2,852",
+    "8.4%",
+    "3.5%"
+   ],
+   [
+    "Flood Street",
+    "29,077",
+    "2,606",
+    "9.0%",
+    "1.8%"
+   ],
+   [
+    "Lantern Hill",
+    "22,873",
+    "2,122",
+    "9.3%",
+    "2.0%"
+   ],
+   [
+    "Old Mill",
+    "24,917",
+    "2,353",
+    "9.4%",
+    "1.6%"
+   ],
+   [
+    "Tin Roof",
+    "22,951",
+    "2,150",
+    "9.4%",
+    "1.6%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   22,
+   15,
+   17,
+   15,
+   31
+  ]
+ }
+}

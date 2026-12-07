@@ -1,0 +1,397 @@
+{
+ "tests": {
+  "caption": "The six tests of breath machines for harbor flu in the Harbor Lands, 2021 to 2024.",
+  "header": [
+   "Test",
+   "Setting",
+   "Year",
+   "Place",
+   "Machine",
+   "People",
+   "Full data seen"
+  ],
+  "rows": [
+   [
+    "L1",
+    "lab",
+    "2022",
+    "Lantern Hill Hospital, testing area",
+    "Machine A (Neon School of Science design)",
+    "400",
+    "yes"
+   ],
+   [
+    "L2",
+    "lab",
+    "2021",
+    "laboratory of Maker B",
+    "Machine B",
+    "650",
+    "no"
+   ],
+   [
+    "L3",
+    "lab",
+    "2023",
+    "Neon School of Science, sample room",
+    "Machine C",
+    "520",
+    "yes"
+   ],
+   [
+    "C1",
+    "clinic",
+    "2022",
+    "clinic in Flood Street",
+    "Machine B",
+    "560",
+    "no"
+   ],
+   [
+    "C2",
+    "clinic",
+    "2023",
+    "clinic in Tin Roof",
+    "Machine A (Neon School of Science design)",
+    "310",
+    "yes"
+   ],
+   [
+    "C3",
+    "clinic",
+    "2024",
+    "clinic in Arcade Harbor",
+    "Machine C",
+    "900",
+    "yes"
+   ]
+  ],
+  "note": "Machine A was built from the published design of the Neon School of Science; Makers B and C sell their machines. The tests in the lab took samples under strict rules; the tests in clinics took samples from ordinary patients during ordinary work.",
+  "small": true,
+  "widths": [
+   6,
+   8,
+   6,
+   26,
+   30,
+   9,
+   9
+  ]
+ },
+ "results": {
+  "caption": "Results of the six tests.",
+  "header": [
+   "Test",
+   "Setting",
+   "Found",
+   "Per cent found (95% interval)",
+   "False alarms",
+   "Per cent false alarms (95% interval)"
+  ],
+  "rows": [
+   [
+    "L1",
+    "lab",
+    "88 of 100",
+    "88.0 (80.2 to 93.0)",
+    "27 of 300",
+    "9.0 (6.3 to 12.8)"
+   ],
+   [
+    "L2",
+    "lab",
+    "170 of 200",
+    "85.0 (79.4 to 89.3)",
+    "45 of 450",
+    "10.0 (7.6 to 13.1)"
+   ],
+   [
+    "L3",
+    "lab",
+    "146 of 160",
+    "91.2 (85.8 to 94.7)",
+    "29 of 360",
+    "8.1 (5.7 to 11.3)"
+   ],
+   [
+    "C1",
+    "clinic",
+    "81 of 130",
+    "62.3 (53.7 to 70.2)",
+    "73 of 430",
+    "17.0 (13.7 to 20.8)"
+   ],
+   [
+    "C2",
+    "clinic",
+    "49 of 70",
+    "70.0 (58.5 to 79.5)",
+    "38 of 240",
+    "15.8 (11.8 to 21.0)"
+   ],
+   [
+    "C3",
+    "clinic",
+    "133 of 180",
+    "73.9 (67.0 to 79.8)",
+    "130 of 720",
+    "18.1 (15.4 to 21.0)"
+   ]
+  ],
+  "note": "Found: samples or patients with a positive lab test that the machine flagged. False alarms: those with a negative lab test that it flagged.",
+  "widths": [
+   7,
+   9,
+   14,
+   25,
+   14,
+   31
+  ]
+ },
+ "pooled": {
+  "caption": "Tests in the lab and in clinics compared.",
+  "header": [
+   "Setting",
+   "Tests",
+   "People",
+   "Found, range",
+   "Found, all tests together",
+   "False alarms, mean of tests",
+   "False alarms, all tests together"
+  ],
+  "rows": [
+   [
+    "lab",
+    "3",
+    "1570",
+    "85% to 91%",
+    "87.8 (84.5 to 90.5)",
+    "9.0%",
+    "9.1 (7.5 to 10.9)"
+   ],
+   [
+    "clinic",
+    "3",
+    "1770",
+    "62% to 74%",
+    "69.2 (64.4 to 73.6)",
+    "17.0%",
+    "17.3 (15.4 to 19.4)"
+   ]
+  ],
+  "note": "All tests together: counts of the three tests added up. Mean of tests: average of the three per cents.",
+  "widths": [
+   10,
+   8,
+   9,
+   15,
+   21,
+   15,
+   22
+  ]
+ },
+ "reasons": {
+  "caption": "False alarms in the two clinic tests with full data, by what the patient had done and by the state of the machine.",
+  "header": [
+   "Patients with a negative lab test",
+   "False alarms, yes",
+   "Per cent",
+   "False alarms, no",
+   "Per cent"
+  ],
+  "rows": [
+   [
+    "Had eaten or drunk within 2 hours",
+    "70 of 309",
+    "23%",
+    "98 of 651",
+    "15%"
+   ],
+   [
+    "Had smoked within 2 hours",
+    "55 of 170",
+    "32%",
+    "113 of 790",
+    "14%"
+   ],
+   [
+    "Had used mouthwash or brushed teeth within 2 hours",
+    "20 of 93",
+    "22%",
+    "148 of 867",
+    "17%"
+   ],
+   [
+    "Known other illness of the airways or lungs",
+    "30 of 93",
+    "32%",
+    "138 of 867",
+    "16%"
+   ],
+   [
+    "Machine last set anew more than 3 weeks before",
+    "70 of 273",
+    "26%",
+    "98 of 687",
+    "14%"
+   ]
+  ],
+  "note": "Tests C2 and C3 together: 960 patients with a negative lab test. 'Yes': the patient had done this, or the machine was in this state.",
+  "widths": [
+   40,
+   15,
+   10,
+   15,
+   10
+  ]
+ },
+ "found": {
+  "caption": "Patients with the virus found in the two clinic tests with full data.",
+  "header": [
+   "Patients with a positive lab test",
+   "Found",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "With symptoms",
+    "158 of 190",
+    "83.2 (77.2 to 87.8)"
+   ],
+   [
+    "Without symptoms",
+    "24 of 60",
+    "40.0 (28.6 to 52.6)"
+   ],
+   [
+    "Had eaten or drunk within 2 hours",
+    "61 of 92",
+    "66.3 (56.2 to 75.1)"
+   ],
+   [
+    "Had not eaten or drunk",
+    "121 of 158",
+    "76.6 (69.4 to 82.5)"
+   ],
+   [
+    "Mouthwash or brushed teeth within 2 hours",
+    "25 of 38",
+    "65.8 (49.9 to 78.8)"
+   ]
+  ],
+  "note": "Tests C2 and C3 together: 250 patients with a positive lab test.",
+  "widths": [
+   46,
+   20,
+   34
+  ]
+ },
+ "conditions": {
+  "caption": "Conditions of the six tests.",
+  "header": [
+   "Test",
+   "Rules about food, drink and smoking",
+   "Who ran the machine",
+   "Set anew",
+   "Staff knew the lab result",
+   "Cut-off fixed in advance"
+  ],
+  "rows": [
+   [
+    "L1",
+    "yes, 2 hours",
+    "trained study staff",
+    "every week",
+    "no",
+    "yes"
+   ],
+   [
+    "L2",
+    "yes, 2 hours",
+    "staff of the maker",
+    "every week",
+    "no",
+    "yes"
+   ],
+   [
+    "L3",
+    "yes, 2 hours",
+    "trained study staff",
+    "every week",
+    "no",
+    "yes"
+   ],
+   [
+    "C1",
+    "no",
+    "clinic nurses",
+    "every month, as advised",
+    "no",
+    "yes"
+   ],
+   [
+    "C2",
+    "no",
+    "clinic nurses",
+    "irregularly",
+    "no",
+    "yes"
+   ],
+   [
+    "C3",
+    "no",
+    "clinic nurses",
+    "every month, some weeks later",
+    "no",
+    "yes"
+   ]
+  ],
+  "note": "From the reports and, where available, the full data. In all six tests the lab result came the next day, after the machine result had been recorded.",
+  "widths": [
+   7,
+   20,
+   19,
+   20,
+   17,
+   17
+  ]
+ },
+ "retrain": {
+  "caption": "The clinic in Tin Roof before and after training the program again with its own samples.",
+  "header": [
+   "Period",
+   "Patients",
+   "Found",
+   "Per cent found (95% interval)",
+   "False alarms",
+   "Per cent false alarms (95% interval)"
+  ],
+  "rows": [
+   [
+    "Before (test C2), 2023",
+    "310",
+    "49 of 70",
+    "70.0 (58.5 to 79.5)",
+    "38 of 240",
+    "15.8 (11.8 to 21.0)"
+   ],
+   [
+    "After, 2023 to 2024",
+    "260",
+    "49 of 62",
+    "79.0 (67.4 to 87.3)",
+    "30 of 198",
+    "15.2 (10.8 to 20.8)"
+   ]
+  ],
+  "note": "The program was trained again with 600 samples collected in the clinic itself. The patients after training were other patients.",
+  "widths": [
+   20,
+   10,
+   12,
+   22,
+   13,
+   23
+  ]
+ }
+}

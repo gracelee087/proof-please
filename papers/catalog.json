@@ -1,0 +1,958 @@
+{
+ "s-r01": {
+  "case": "robots",
+  "title": "The Shop Week Trial: How Much Desk Work of Small Shops Can AI Agents Do?",
+  "authors": [
+   [
+    "Amara Tindlewick",
+    [
+     1
+    ]
+   ],
+   [
+    "Bram Oskaride",
+    [
+     2
+    ]
+   ],
+   [
+    "Ji-ho Marrowby",
+    [
+     1
+    ]
+   ],
+   [
+    "Leila Fenwright",
+    [
+     1
+    ]
+   ],
+   [
+    "Sunniva Harborne",
+    [
+     2
+    ]
+   ],
+   [
+    "Idris Coppergate",
+    [
+     3
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Department of Computing, Neon School of Science",
+   "School of Business, Arcade Harbor University",
+   "Arcade Harbor Shopkeepers' Guild"
+  ],
+  "journal": "Neon Letters on Machine Tests",
+  "volume": 4,
+  "year": 2025,
+  "method": "test"
+ },
+ "s-r02": {
+  "case": "robots",
+  "title": "The Shop Week Trial, One Year On",
+  "authors": [
+   [
+    "Amara Tindlewick",
+    [
+     1
+    ]
+   ],
+   [
+    "Ji-ho Marrowby",
+    [
+     1
+    ]
+   ],
+   [
+    "Leila Fenwright",
+    [
+     1
+    ]
+   ],
+   [
+    "Rafi Wintermere",
+    [
+     1
+    ]
+   ],
+   [
+    "Sunniva Harborne",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Neon School of Science"
+  ],
+  "journal": "Neon Letters on Machine Tests",
+  "volume": 5,
+  "year": 2026,
+  "method": "test"
+ },
+ "s-r03": {
+  "case": "robots",
+  "title": "Hands, Tools and Ladders: Robots With AI on 40 Workshop Tasks",
+  "authors": [
+   [
+    "Dario Kettlewick",
+    [
+     1
+    ]
+   ],
+   [
+    "Nilufar Ashgrove",
+    [
+     1
+    ]
+   ],
+   [
+    "Pim Underhay",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Old Mill Polytechnic"
+  ],
+  "journal": "Neon Letters on Machine Tests",
+  "volume": 5,
+  "year": 2026,
+  "method": "test"
+ },
+ "s-r04": {
+  "case": "robots",
+  "title": "Counting Workers After the Chat Assistants Arrived: Staff Numbers of 2,300 City Firms",
+  "authors": [
+   [
+    "Henrike Lowmarsh",
+    [
+     1
+    ]
+   ],
+   [
+    "Samir Pellorin",
+    [
+     1
+    ]
+   ],
+   [
+    "Odile Greywater",
+    [
+     1
+    ]
+   ],
+   [
+    "Tavita Dunmarrow",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "City Work Office"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 11,
+  "year": 2025,
+  "method": "data"
+ },
+ "s-r05": {
+  "case": "robots",
+  "title": "First Jobs First? New Trainee Contracts in Office Trades and Hands-On Trades",
+  "authors": [
+   [
+    "Odile Greywater",
+    [
+     1
+    ]
+   ],
+   [
+    "Henrike Lowmarsh",
+    [
+     1
+    ]
+   ],
+   [
+    "Emeka Thistlewood",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "City Work Office"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 12,
+  "year": 2026,
+  "method": "data"
+ },
+ "s-r06": {
+  "case": "robots",
+  "title": "Did the Assistants Do It? A Second Look at Trainee Contracts and AI",
+  "authors": [
+   [
+    "Marit Castellow",
+    [
+     1
+    ]
+   ],
+   [
+    "Imke Varrowdale",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Tin Roof College"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 12,
+  "year": 2026,
+  "method": "data"
+ },
+ "s-r07": {
+  "case": "robots",
+  "title": "A Helper at the Permit Desk: 620 City Clerks and an AI Assistant",
+  "authors": [
+   [
+    "Yusra Elmsworthy",
+    [
+     1
+    ]
+   ],
+   [
+    "Daniel Farrowdale",
+    [
+     1
+    ]
+   ],
+   [
+    "Mateo Gullsworth",
+    [
+     1
+    ]
+   ],
+   [
+    "Bongani Quenby",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Harbor Journal of Work and Machines",
+  "volume": 6,
+  "year": 2024,
+  "method": "data"
+ },
+ "s-r08": {
+  "case": "robots",
+  "title": "No Faster at the Ledger: An Experiment With 32 Experienced Bookkeepers",
+  "authors": [
+   [
+    "Pim Underhay",
+    [
+     1
+    ]
+   ],
+   [
+    "Selma Brightmoor",
+    [
+     1
+    ]
+   ],
+   [
+    "Tariq Lumenby",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Neon School of Science"
+  ],
+  "journal": "Neon Letters on Machine Tests",
+  "volume": 4,
+  "year": 2025,
+  "method": "test"
+ },
+ "s-r09": {
+  "case": "robots",
+  "title": "What Could a Chat Assistant Do? An Openness Score for 900 Job Descriptions",
+  "authors": [
+   [
+    "Tavita Dunmarrow",
+    [
+     1
+    ]
+   ],
+   [
+    "Lorenz Yarrowind",
+    [
+     1
+    ]
+   ],
+   [
+    "Hana Okarell",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Harbor Journal of Work and Machines",
+  "volume": 5,
+  "year": 2023,
+  "method": "estimate"
+ },
+ "s-r10": {
+  "case": "robots",
+  "title": "One City, One Method, Three Futures: How Much a Forecast of Job Loss Depends on One Guess",
+  "authors": [
+   [
+    "Noor Elderwick",
+    [
+     1
+    ]
+   ],
+   [
+    "Marit Castellow",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Tin Roof College"
+  ],
+  "journal": "Harbor Journal of Work and Machines",
+  "volume": 7,
+  "year": 2025,
+  "method": "estimate"
+ },
+ "s-r11": {
+  "case": "robots",
+  "title": "What 800 Employers Plan: New Roles, Cut Roles and the Next Three Years",
+  "authors": [
+   [
+    "Bongani Quenby",
+    [
+     1
+    ]
+   ],
+   [
+    "Ines Starlow",
+    [
+     1
+    ]
+   ],
+   [
+    "Peter Novakind",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Harbor Journal of Work and Machines",
+  "volume": 8,
+  "year": 2026,
+  "method": "asked"
+ },
+ "s-r12": {
+  "case": "robots",
+  "title": "New Names on the Door: Job Titles in 1.1 Million City Job Ads, 2019 to 2025",
+  "authors": [
+   [
+    "Emeka Thistlewood",
+    [
+     1
+    ]
+   ],
+   [
+    "Hana Okarell",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "City Work Office"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 11,
+  "year": 2025,
+  "method": "data"
+ },
+ "s-r13": {
+  "case": "robots",
+  "title": "Who Gets the Gain? Pay of 5,200 Office Workers Before and After AI Tools",
+  "authors": [
+   [
+    "Selma Brightmoor",
+    [
+     1
+    ]
+   ],
+   [
+    "Samir Pellorin",
+    [
+     1
+    ]
+   ],
+   [
+    "Hollis Brandywine",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "City Work Office"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 12,
+  "year": 2026,
+  "method": "data"
+ },
+ "s-r14": {
+  "case": "robots",
+  "title": "Twelve Thousand Chest Pictures: AI Alone, Doctors Alone, and Both Together",
+  "authors": [
+   [
+    "Kofi Lanternau",
+    [
+     1
+    ]
+   ],
+   [
+    "Greta Wintermere",
+    [
+     1
+    ]
+   ],
+   [
+    "Sefa Kilnworth",
+    [
+     1
+    ]
+   ],
+   [
+    "Mei Brackenfold",
+    [
+     1
+    ]
+   ],
+   [
+    "Soraya Ashcombe",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Lantern Hill Hospital"
+  ],
+  "journal": "Neon Letters on Machine Tests",
+  "volume": 3,
+  "year": 2024,
+  "method": "test"
+ },
+ "s-r15": {
+  "case": "robots",
+  "title": "Still Hiring: Ten Years of Job Ads and Pay for X-ray Doctors",
+  "authors": [
+   [
+    "Greta Wintermere",
+    [
+     1
+    ]
+   ],
+   [
+    "Emeka Thistlewood",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Lantern Hill Hospital"
+  ],
+  "journal": "City Papers on Jobs and Pay",
+  "volume": 11,
+  "year": 2025,
+  "method": "data"
+ },
+ "s-r16": {
+  "case": "robots",
+  "title": "What Changed in My Day: 1,200 Workers on AI at Work",
+  "authors": [
+   [
+    "Ines Starlow",
+    [
+     1
+    ]
+   ],
+   [
+    "Yusra Elmsworthy",
+    [
+     1
+    ]
+   ],
+   [
+    "Rafi Wintermere",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Harbor Journal of Work and Machines",
+  "volume": 7,
+  "year": 2025,
+  "method": "asked"
+ },
+ "s-c01": {
+  "case": "brain",
+  "title": "Less Effort, Less Memory? Head-Band Signals in 40 Students Who Solved Problems With a Chat Assistant",
+  "authors": [
+   [
+    "Aiko Penhallow",
+    [
+     1
+    ]
+   ],
+   [
+    "Dario Kettlewick",
+    [
+     1
+    ]
+   ],
+   [
+    "Soraya Ashcombe",
+    [
+     1
+    ]
+   ],
+   [
+    "Jun Halvenko",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Flood Street Institute for Learning"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 16,
+  "year": 2025,
+  "method": "test"
+ },
+ "s-c02": {
+  "case": "brain",
+  "title": "Small Groups, Loud Headlines: A Comment on the Head-Band Study",
+  "authors": [
+   [
+    "Marit Castellow",
+    [
+     1
+    ]
+   ],
+   [
+    "Ada Pennyrose",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Tin Roof College"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 16,
+  "year": 2025,
+  "method": "overview"
+ },
+ "s-c03": {
+  "case": "brain",
+  "title": "Questions or Answers? Two Kinds of AI Helper in the Science Classes of 600 Students",
+  "authors": [
+   [
+    "Chiara Vexley",
+    [
+     1
+    ]
+   ],
+   [
+    "Arjun Santimo",
+    [
+     1
+    ]
+   ],
+   [
+    "Nilufar Ashgrove",
+    [
+     1
+    ]
+   ],
+   [
+    "Keziah Hollowmere",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Flood Street Institute for Learning"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 17,
+  "year": 2026,
+  "method": "test"
+ },
+ "s-c04": {
+  "case": "brain",
+  "title": "A Checked Helper: AI Comments on Writing, Reviewed by Teachers in 18 Classes",
+  "authors": [
+   [
+    "Hana Okarell",
+    [
+     1
+    ]
+   ],
+   [
+    "Ruth Ambersley",
+    [
+     1
+    ]
+   ],
+   [
+    "Bram Oskaride",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 16,
+  "year": 2025,
+  "method": "test"
+ },
+ "s-c05": {
+  "case": "brain",
+  "title": "When the Helper Is Taken Away: Exam Results After a Year of Language Practice With AI",
+  "authors": [
+   [
+    "Jun Halvenko",
+    [
+     1
+    ]
+   ],
+   [
+    "Yusra Elmsworthy",
+    [
+     1
+    ]
+   ],
+   [
+    "Callum Ferrowby",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Old Mill Polytechnic"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 15,
+  "year": 2024,
+  "method": "test"
+ },
+ "s-c06": {
+  "case": "brain",
+  "title": "Think First, Ask Second: Does the Order of Work With an AI Assistant Matter?",
+  "authors": [
+   [
+    "Paloma Sorrelby",
+    [
+     1
+    ]
+   ],
+   [
+    "Chiara Vexley",
+    [
+     1
+    ]
+   ],
+   [
+    "Tobias Wrenfield",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Flood Street Institute for Learning"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 17,
+  "year": 2026,
+  "method": "test"
+ },
+ "s-c07": {
+  "case": "brain",
+  "title": "How 900 Students Say They Use AI for Schoolwork",
+  "authors": [
+   [
+    "Ines Starlow",
+    [
+     1
+    ]
+   ],
+   [
+    "Aiko Penhallow",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 16,
+  "year": 2025,
+  "method": "asked"
+ },
+ "s-c08": {
+  "case": "brain",
+  "title": "What 21 Classroom Studies in the Harbor Lands Say About AI and Learning",
+  "authors": [
+   [
+    "Arjun Santimo",
+    [
+     1
+    ]
+   ],
+   [
+    "Paloma Sorrelby",
+    [
+     1
+    ]
+   ],
+   [
+    "Marit Castellow",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Flood Street Institute for Learning"
+  ],
+  "journal": "Flood Street Review of Learning",
+  "volume": 17,
+  "year": 2026,
+  "method": "overview"
+ },
+ "s-b01": {
+  "case": "breath",
+  "title": "Can Patients With Harbor Flu Hold Their Breath? A Check of a Chat Message in 62 Patients",
+  "authors": [
+   [
+    "Greta Wintermere",
+    [
+     1
+    ]
+   ],
+   [
+    "Kofi Lanternau",
+    [
+     1
+    ]
+   ],
+   [
+    "Soraya Ashcombe",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Lantern Hill Hospital"
+  ],
+  "journal": "Lantern Notes on Health",
+  "volume": 21,
+  "year": 2021,
+  "method": "test"
+ },
+ "s-b02": {
+  "case": "breath",
+  "title": "Fourteen Home Tips, One Study: Which Chat-Message Tests for Harbor Flu Were Ever Checked?",
+  "authors": [
+   [
+    "Soraya Ashcombe",
+    [
+     1
+    ]
+   ],
+   [
+    "Tamar Oakhollow",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Lantern Hill Hospital"
+  ],
+  "journal": "Lantern Notes on Health",
+  "volume": 22,
+  "year": 2022,
+  "method": "overview"
+ },
+ "s-b03": {
+  "case": "breath",
+  "title": "An Electronic Nose for Harbor Flu: A Test With 400 Breath Samples",
+  "authors": [
+   [
+    "Tomas Quillon",
+    [
+     1
+    ]
+   ],
+   [
+    "Ravi Coldbrook",
+    [
+     1
+    ]
+   ],
+   [
+    "Lena Brindlecombe",
+    [
+     1
+    ]
+   ],
+   [
+    "Dario Kettlewick",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Neon School of Science"
+  ],
+  "journal": "Lantern Notes on Health",
+  "volume": 23,
+  "year": 2023,
+  "method": "test"
+ },
+ "s-b04": {
+  "case": "breath",
+  "title": "Electronic Noses Outside the Lab: Why the Results Drop",
+  "authors": [
+   [
+    "Mei Brackenfold",
+    [
+     1
+    ]
+   ],
+   [
+    "Ottilie Fernhaw",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Lantern Hill Hospital"
+  ],
+  "journal": "Lantern Notes on Health",
+  "volume": 24,
+  "year": 2024,
+  "method": "overview"
+ },
+ "s-b05": {
+  "case": "breath",
+  "title": "Forwarded Many Times: What 1,500 People Did After They Saw a False Health Tip",
+  "authors": [
+   [
+    "Yusra Elmsworthy",
+    [
+     1
+    ]
+   ],
+   [
+    "Ines Starlow",
+    [
+     1
+    ]
+   ],
+   [
+    "Bongani Quenby",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Arcade Quarterly of Media and Trust",
+  "volume": 6,
+  "year": 2021,
+  "method": "asked"
+ },
+ "s-b06": {
+  "case": "breath",
+  "title": "Playing Detective: A Short Game in Which Players Trace Messages Back to Their Source",
+  "authors": [
+   [
+    "Peter Novakind",
+    [
+     1
+    ]
+   ],
+   [
+    "Mateo Gullsworth",
+    [
+     1
+    ]
+   ],
+   [
+    "Rafi Wintermere",
+    [
+     1
+    ]
+   ]
+  ],
+  "affiliations": [
+   "Arcade Harbor University"
+  ],
+  "journal": "Arcade Quarterly of Media and Trust",
+  "volume": 7,
+  "year": 2022,
+  "method": "test"
+ }
+}

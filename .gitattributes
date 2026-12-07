@@ -1,0 +1,6 @@
+# These are binary: never change their line endings.
+*.pdf binary
+*.rl binary
+*.onnx binary
+*.png binary
+*.ttf binary

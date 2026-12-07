@@ -1,0 +1,577 @@
+{
+ "leftout": {
+  "caption": "Why 43 of the 64 studies found were left out.",
+  "header": [
+   "Reason",
+   "Studies"
+  ],
+  "rows": [
+   [
+    "No test without AI at the end (only marks of work done with AI)",
+    "17"
+   ],
+   [
+    "No comparison group without AI or with another way of use",
+    "11"
+   ],
+   [
+    "Not in a school or college class",
+    "6"
+   ],
+   [
+    "Fewer than 20 students in a group",
+    "5"
+   ],
+   [
+    "The same study reported a second time",
+    "4"
+   ],
+   [
+    "All studies left out",
+    "43"
+   ],
+   [
+    "Studies kept",
+    "21"
+   ]
+  ],
+  "note": "Each study left out is counted once, under the first reason in this order that applied to it."
+ },
+ "studies": {
+  "caption": "The 21 studies.",
+  "header": [
+   "Study",
+   "Year",
+   "Students",
+   "Ages",
+   "Subject",
+   "Kind of help",
+   "Lots",
+   "Weeks",
+   "Test",
+   "Result"
+  ],
+  "rows": [
+   [
+    "s-c01",
+    "2025",
+    "40",
+    "16-19",
+    "Mathematics and logic problems",
+    "Full answers",
+    "yes",
+    "16",
+    "later",
+    "Loss"
+   ],
+   [
+    "s-c03",
+    "2026",
+    "600",
+    "13-15",
+    "Science worksheets",
+    "Try first or hints",
+    "yes",
+    "12",
+    "later",
+    "Gain"
+   ],
+   [
+    "s-c04",
+    "2025",
+    "430",
+    "12-14",
+    "Writing",
+    "Try first or hints",
+    "yes",
+    "10",
+    "right after",
+    "Gain"
+   ],
+   [
+    "s-c05",
+    "2024",
+    "320",
+    "18-21",
+    "Second language",
+    "Mixed",
+    "yes",
+    "30",
+    "later",
+    "No change"
+   ],
+   [
+    "s-c06",
+    "2026",
+    "240",
+    "16-18",
+    "History",
+    "Try first or hints",
+    "yes",
+    "1",
+    "later",
+    "Gain"
+   ],
+   [
+    "A",
+    "2023",
+    "352",
+    "college",
+    "Programming",
+    "Try first or hints",
+    "no",
+    "6",
+    "right after",
+    "Gain"
+   ],
+   [
+    "B",
+    "2024",
+    "324",
+    "13-15",
+    "Mathematics",
+    "Try first or hints",
+    "yes",
+    "8",
+    "later",
+    "Gain"
+   ],
+   [
+    "C",
+    "2024",
+    "174",
+    "16-18",
+    "Physics",
+    "Try first or hints",
+    "no",
+    "12",
+    "right after",
+    "Gain"
+   ],
+   [
+    "D",
+    "2025",
+    "389",
+    "college",
+    "Statistics",
+    "Try first or hints",
+    "no",
+    "4",
+    "right after",
+    "Gain"
+   ],
+   [
+    "E",
+    "2025",
+    "416",
+    "12-14",
+    "Reading",
+    "Try first or hints",
+    "no",
+    "14",
+    "right after",
+    "No change"
+   ],
+   [
+    "F",
+    "2026",
+    "177",
+    "15-17",
+    "Chemistry",
+    "Try first or hints",
+    "no",
+    "3",
+    "later",
+    "Gain"
+   ],
+   [
+    "G",
+    "2023",
+    "260",
+    "college",
+    "Essay writing",
+    "Full answers",
+    "no",
+    "5",
+    "right after",
+    "No change"
+   ],
+   [
+    "H",
+    "2024",
+    "122",
+    "16-18",
+    "Mathematics homework",
+    "Full answers",
+    "yes",
+    "9",
+    "later",
+    "No change"
+   ],
+   [
+    "I",
+    "2024",
+    "268",
+    "college",
+    "Bookkeeping",
+    "Full answers",
+    "no",
+    "10",
+    "right after",
+    "Loss"
+   ],
+   [
+    "J",
+    "2025",
+    "251",
+    "14-16",
+    "Second language",
+    "Full answers",
+    "no",
+    "20",
+    "right after",
+    "Loss"
+   ],
+   [
+    "K",
+    "2025",
+    "345",
+    "13-15",
+    "Science homework",
+    "Full answers",
+    "no",
+    "2",
+    "right after",
+    "Gain"
+   ],
+   [
+    "L",
+    "2026",
+    "191",
+    "college",
+    "Programming",
+    "Full answers",
+    "no",
+    "7",
+    "right after",
+    "No change"
+   ],
+   [
+    "M",
+    "2024",
+    "765",
+    "15-17",
+    "History projects",
+    "Mixed",
+    "no",
+    "12",
+    "right after",
+    "Gain"
+   ],
+   [
+    "N",
+    "2025",
+    "343",
+    "college",
+    "Business writing",
+    "Mixed",
+    "no",
+    "16",
+    "right after",
+    "Gain"
+   ],
+   [
+    "O",
+    "2025",
+    "493",
+    "12-13",
+    "Mathematics",
+    "Mixed",
+    "no",
+    "1",
+    "right after",
+    "Gain"
+   ],
+   [
+    "P",
+    "2026",
+    "400",
+    "16-18",
+    "Geography",
+    "Mixed",
+    "yes",
+    "8",
+    "later",
+    "Loss"
+   ]
+  ],
+  "note": "Study: catalog number of a paper in this journal's list, or a letter for a study described in Appendix C. Ages: college means students of a polytechnic, college or university. Test: the test without AI right after the study, or one week or more later. Result: the result of the test without AI, as sorted in Section 2.5.",
+  "small": true
+ },
+ "by_help": {
+  "caption": "Results by the kind of help that the AI gave.",
+  "header": [
+   "Kind of help",
+   "Studies",
+   "Students",
+   "Gain",
+   "No change",
+   "Loss",
+   "Share with a gain"
+  ],
+  "rows": [
+   [
+    "Try first or hints",
+    "9",
+    "3,102",
+    "8",
+    "1",
+    "0",
+    "89%"
+   ],
+   [
+    "Full answers",
+    "7",
+    "1,477",
+    "1",
+    "3",
+    "3",
+    "14%"
+   ],
+   [
+    "Mixed",
+    "5",
+    "2,321",
+    "3",
+    "1",
+    "1",
+    "60%"
+   ],
+   [
+    "All studies",
+    "21",
+    "6,900",
+    "12",
+    "5",
+    "4",
+    "57%"
+   ]
+  ],
+  "note": "Try first or hints: students had to try first, or the AI gave only hints, questions or comments, never the solution. Full answers: the AI gave full answers or wrote the work. Mixed: students could use the AI as they wished."
+ },
+ "by_design": {
+  "caption": "Results by features of the studies.",
+  "header": [
+   "Studies with",
+   "Studies",
+   "Gain",
+   "No change",
+   "Loss",
+   "Share with a gain"
+  ],
+  "rows": [
+   [
+    "Groups drawn by lot",
+    "8",
+    "4",
+    "2",
+    "2",
+    "50%"
+   ],
+   [
+    "Groups not drawn by lot",
+    "13",
+    "8",
+    "3",
+    "2",
+    "62%"
+   ],
+   [
+    "9 weeks or less",
+    "11",
+    "7",
+    "3",
+    "1",
+    "64%"
+   ],
+   [
+    "More than 9 weeks",
+    "10",
+    "5",
+    "2",
+    "3",
+    "50%"
+   ],
+   [
+    "Fewer than 200 students",
+    "5",
+    "2",
+    "2",
+    "1",
+    "40%"
+   ],
+   [
+    "200 students or more",
+    "16",
+    "10",
+    "3",
+    "3",
+    "62%"
+   ],
+   [
+    "Test right after the study",
+    "13",
+    "8",
+    "3",
+    "2",
+    "62%"
+   ],
+   [
+    "Test one week or more later",
+    "8",
+    "4",
+    "2",
+    "2",
+    "50%"
+   ],
+   [
+    "Test marked blind",
+    "10",
+    "4",
+    "3",
+    "3",
+    "40%"
+   ],
+   [
+    "Test not marked blind",
+    "11",
+    "8",
+    "2",
+    "1",
+    "73%"
+   ],
+   [
+    "School students",
+    "14",
+    "9",
+    "2",
+    "3",
+    "64%"
+   ],
+   [
+    "College students",
+    "7",
+    "3",
+    "3",
+    "1",
+    "43%"
+   ]
+  ],
+  "note": "Each pair of rows splits the same 21 studies in two."
+ },
+ "sens": {
+  "caption": "Further analyses: gain / no change / loss.",
+  "header": [
+   "Studies",
+   "All kinds of help",
+   "Try first or hints",
+   "Full answers",
+   "Mixed"
+  ],
+  "rows": [
+   [
+    "All 21 studies (main analysis)",
+    "12 / 5 / 4",
+    "8 / 1 / 0",
+    "1 / 3 / 3",
+    "3 / 1 / 1"
+   ],
+   [
+    "The answer group of s-c03 added as a 22nd comparison",
+    "12 / 5 / 5",
+    "8 / 1 / 0",
+    "1 / 3 / 4",
+    "3 / 1 / 1"
+   ],
+   [
+    "Only the 8 studies with groups drawn by lot",
+    "4 / 2 / 2",
+    "4 / 0 / 0",
+    "0 / 1 / 1",
+    "0 / 1 / 1"
+   ],
+   [
+    "Without the 3 studies of the Flood Street Institute for Learning",
+    "10 / 5 / 3",
+    "6 / 1 / 0",
+    "1 / 3 / 2",
+    "3 / 1 / 1"
+   ],
+   [
+    "Only studies with a test one week or more later",
+    "4 / 2 / 2",
+    "4 / 0 / 0",
+    "0 / 1 / 1",
+    "0 / 1 / 1"
+   ],
+   [
+    "Only studies with 200 students or more",
+    "10 / 3 / 3",
+    "6 / 1 / 0",
+    "1 / 1 / 2",
+    "3 / 1 / 1"
+   ]
+  ],
+  "note": "Each cell gives the number of studies with a gain, no change and a loss.",
+  "small": true
+ },
+ "catalog": {
+  "caption": "The five studies of this journal.",
+  "header": [
+   "Study",
+   "What was compared",
+   "Test without AI",
+   "Result in the study's own units"
+  ],
+  "rows": [
+   [
+    "s-c01",
+    "Practice with a chat assistant that could solve the problems, against practice alone",
+    "Word problems solved alone one week after 16 weekly sessions, of 20",
+    "9 with the assistant, 14 alone"
+   ],
+   [
+    "s-c03",
+    "A helper that only asked questions and gave hints, against no helper (a third group with an answer helper: see Section 3.7)",
+    "Final science test without a helper, of 100",
+    "69 with the question helper, 61 without a helper (answer helper: 56)"
+   ],
+   [
+    "s-c04",
+    "AI comments on the students' own drafts, checked by the teacher, against teacher comments as usual",
+    "Gain in a writing test by hand, points of 100",
+    "12 with checked AI comments, 7 with teacher comments"
+   ],
+   [
+    "s-c05",
+    "A writing helper that students could use as they wished, against no helper",
+    "Course exam without the helper, of 100",
+    "57 with the helper, 58 without"
+   ],
+   [
+    "s-c06",
+    "Ten minutes of thinking alone before the assistant, against the assistant from the start",
+    "Key ideas remembered in a quiz one week later",
+    "68% thinking first, 49% asking first"
+   ]
+  ],
+  "note": "From the papers of the five studies.",
+  "small": true,
+  "widths": [
+   1,
+   4,
+   3,
+   3
+  ]
+ }
+}

@@ -1,0 +1,273 @@
+{
+ "baseline": {
+  "caption": "The two groups before the study.",
+  "header": [
+   "",
+   "Think first",
+   "Ask first"
+  ],
+  "rows": [
+   [
+    "Students",
+    "120",
+    "120"
+   ],
+   [
+    "Girls",
+    "56%",
+    "56%"
+   ],
+   [
+    "Age 16 / 17 / 18",
+    "41 / 49 / 30",
+    "36 / 61 / 23"
+   ],
+   [
+    "History grade of the last term, mean (SD)",
+    "6.66 (1.21)",
+    "6.62 (1.22)"
+   ]
+  ],
+  "note": "History grade: from the school reports, on the city's scale from 1 to 10."
+ },
+ "results": {
+  "caption": "The text, the requests and the quiz one week later.",
+  "header": [
+   "",
+   "Think first",
+   "Ask first",
+   "Difference (95% interval)"
+  ],
+  "rows": [
+   [
+    "Text, mark from 1 to 10",
+    "6.9",
+    "7.0",
+    "-0.10 (-0.34 to +0.14)"
+   ],
+   [
+    "Requests to the assistant, mean (median)",
+    "4.0 (4)",
+    "9.0 (9)",
+    "-5.0 (-5.6 to -4.4)"
+   ],
+   [
+    "Words of the text taken from the assistant, mean",
+    "33%",
+    "69%",
+    "-35 (-39 to -32)"
+   ],
+   [
+    "Students who took the quiz",
+    "113",
+    "114",
+    ""
+   ],
+   [
+    "Quiz one week later: key ideas remembered, mean",
+    "68% (8.2 of 12)",
+    "49% (5.9 of 12)",
+    "+19.0 (+15.2 to +22.8)"
+   ],
+   [
+    "Quiz, adjusted for the history grade and the school",
+    "",
+    "",
+    "+18.8 (+15.5 to +22.1)"
+   ]
+  ],
+  "note": "Difference: think first minus ask first. Text: mean of the marks of two teachers who did not know the groups. Quiz in percentage points."
+ },
+ "first": {
+  "caption": "The first request to the assistant.",
+  "header": [
+   "First request",
+   "Think first",
+   "Ask first"
+  ],
+  "rows": [
+   [
+    "Write the whole text",
+    "11 (9%)",
+    "71 (59%)"
+   ],
+   [
+    "Write a part of the text",
+    "29 (24%)",
+    "19 (16%)"
+   ],
+   [
+    "Explain or summarise the sources",
+    "10 (8%)",
+    "16 (13%)"
+   ],
+   [
+    "Check or improve my text or plan",
+    "51 (42%)",
+    "9 (8%)"
+   ],
+   [
+    "Other",
+    "19 (16%)",
+    "5 (4%)"
+   ]
+  ],
+  "note": "Sorted by two of the authors from the records of the assistant; think first: the first request after the ten minutes of thinking."
+ },
+ "quiz": {
+  "caption": "The quiz by kind of question, and for some groups of students (key ideas remembered).",
+  "header": [
+   "",
+   "Think first",
+   "Ask first",
+   "Difference (95% interval)"
+  ],
+  "rows": [
+   [
+    "Facts (6 questions)",
+    "69%",
+    "61%",
+    "+8.4 (+3.0 to +13.7)"
+   ],
+   [
+    "Reasons and links (6 questions)",
+    "67%",
+    "37%",
+    "+29.7 (+24.6 to +34.7)"
+   ],
+   [
+    "Ask first: first request for the whole text (67) / other first request (47)",
+    "54% (other)",
+    "45% (whole text)",
+    "+8.7 (+3.9 to +13.4)"
+   ],
+   [
+    "Think first: outline with 5 key ideas or fewer (44) / more than 7 (25)",
+    "59% (fewer)",
+    "77% (more)",
+    ""
+   ],
+   [
+    "History grade up to 6.5",
+    "61%",
+    "44%",
+    "+16.5 (+11.6 to +21.5)"
+   ],
+   [
+    "History grade above 6.5",
+    "77%",
+    "54%",
+    "+23.3 (+18.6 to +28.1)"
+   ]
+  ],
+  "note": "Facts: what, where and who. Reasons and links: why one thing led to another. The rows on the first request and on the outline compare students within one group; the columns there say which students are meant. History grade: halves at the median grade."
+ },
+ "schools": {
+  "caption": "Results by school (60 students each).",
+  "header": [
+   "School",
+   "Text: think first",
+   "Text: ask first",
+   "Quiz: think first",
+   "Quiz: ask first",
+   "Quiz difference (points)"
+  ],
+  "rows": [
+   [
+    "School 1",
+    "6.8",
+    "7.2",
+    "71%",
+    "51%",
+    "+20"
+   ],
+   [
+    "School 2",
+    "7.0",
+    "6.6",
+    "67%",
+    "48%",
+    "+19"
+   ],
+   [
+    "School 3",
+    "6.8",
+    "7.3",
+    "67%",
+    "50%",
+    "+16"
+   ],
+   [
+    "School 4",
+    "7.0",
+    "6.9",
+    "68%",
+    "47%",
+    "+21"
+   ]
+  ],
+  "note": "Means.",
+  "small": true
+ },
+ "form": {
+  "caption": "The students' answers right after the session, from 1 (not at all) to 5 (very much).",
+  "header": [
+   "Statement",
+   "Think first",
+   "Ask first",
+   "Difference (95% interval)"
+  ],
+  "rows": [
+   [
+    "The task was hard",
+    "3.35",
+    "2.51",
+    "+0.84 (+0.60 to +1.08)"
+   ],
+   [
+    "I learned a lot about the harbor",
+    "3.25",
+    "3.50",
+    "-0.25 (-0.48 to -0.02)"
+   ],
+   [
+    "The text is my own work",
+    "3.96",
+    "2.49",
+    "+1.47 (+1.26 to +1.67)"
+   ]
+  ],
+  "note": "All 240 students filled in the form."
+ },
+ "texts": {
+  "caption": "What the texts contained, and what the students remembered of it.",
+  "header": [
+   "",
+   "Think first",
+   "Ask first"
+  ],
+  "rows": [
+   [
+    "Length of the text, words (mean)",
+    "406",
+    "439"
+   ],
+   [
+    "Key ideas in the text, of 12 (mean)",
+    "7.5",
+    "7.9"
+   ],
+   [
+    "Key ideas that were in the student's own text: remembered in the quiz",
+    "78%",
+    "54%"
+   ],
+   [
+    "Key ideas that were not in the student's own text: remembered in the quiz",
+    "51%",
+    "40%"
+   ]
+  ],
+  "note": "Key ideas in the text: counted by two of the authors with the list in Appendix A. The last two rows: students who took the quiz."
+ }
+}

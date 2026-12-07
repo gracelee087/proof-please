@@ -1,0 +1,357 @@
+{
+ "samples": {
+  "caption": "The samples of the training set and the test set.",
+  "header": [
+   "Set",
+   "Positive lab test",
+   "Negative lab test",
+   "Median age",
+   "Women",
+   "Symptoms (positive)",
+   "Symptoms (negative)"
+  ],
+  "rows": [
+   [
+    "Training set, Oct 2021 to Jan 2022",
+    "400",
+    "800",
+    "42",
+    "49%",
+    "322 of 400",
+    "271 of 800"
+   ],
+   [
+    "Test set, Feb to Mar 2022",
+    "100",
+    "300",
+    "39",
+    "51%",
+    "78 of 100",
+    "99 of 300"
+   ],
+   [
+    "Extra samples from smokers, Mar 2022",
+    "0",
+    "30",
+    "38",
+    "57%",
+    "0 of 0",
+    "6 of 30"
+   ]
+  ],
+  "note": "Symptoms: any of cough, sore throat, fever or tiredness on the day of the sample. Every sample came from a different person.",
+  "widths": [
+   27,
+   11,
+   11,
+   10,
+   9,
+   16,
+   16
+  ]
+ },
+ "main": {
+  "caption": "Results of the machine in the test set.",
+  "header": [
+   "",
+   "Positive lab test",
+   "Negative lab test"
+  ],
+  "rows": [
+   [
+    "Machine: virus signal",
+    "88",
+    "27"
+   ],
+   [
+    "Machine: no virus signal",
+    "12",
+    "273"
+   ],
+   [
+    "All",
+    "100",
+    "300"
+   ],
+   [
+    "Share found (95% interval)",
+    "88.0 (80.2 to 93.0)",
+    ""
+   ],
+   [
+    "Share of false alarms (95% interval)",
+    "",
+    "9.0 (6.3 to 12.8)"
+   ]
+  ],
+  "note": "The lab test is the reference. The cut-off of the machine was fixed before the test set was measured.",
+  "widths": [
+   40,
+   30,
+   30
+  ]
+ },
+ "groups": {
+  "caption": "Results in groups of the test set.",
+  "header": [
+   "Group",
+   "Found (positive lab test)",
+   "Per cent (95% interval)",
+   "False alarms (negative lab test)",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "With symptoms",
+    "73 of 78",
+    "93.6 (85.9 to 97.2)",
+    "9 of 99",
+    "9.1 (4.9 to 16.4)"
+   ],
+   [
+    "Without symptoms",
+    "15 of 22",
+    "68.2 (47.3 to 83.6)",
+    "18 of 201",
+    "9.0 (5.7 to 13.7)"
+   ],
+   [
+    "Aged under 40",
+    "51 of 55",
+    "92.7 (82.7 to 97.1)",
+    "15 of 152",
+    "9.9 (6.1 to 15.6)"
+   ],
+   [
+    "Aged 40 to 59",
+    "31 of 37",
+    "83.8 (68.9 to 92.3)",
+    "10 of 119",
+    "8.4 (4.6 to 14.8)"
+   ],
+   [
+    "Aged 60 and over",
+    "6 of 8",
+    "75.0 (40.9 to 92.9)",
+    "2 of 29",
+    "6.9 (1.9 to 22.0)"
+   ],
+   [
+    "Women",
+    "42 of 47",
+    "89.4 (77.4 to 95.4)",
+    "17 of 158",
+    "10.8 (6.8 to 16.6)"
+   ],
+   [
+    "Men",
+    "46 of 53",
+    "86.8 (75.2 to 93.5)",
+    "10 of 142",
+    "7.0 (3.9 to 12.5)"
+   ]
+  ],
+  "note": "The groups are small; the table shows patterns, not firm differences.",
+  "widths": [
+   20,
+   18,
+   22,
+   18,
+   22
+  ]
+ },
+ "days": {
+  "caption": "Samples from people with the virus, by days since the first symptoms.",
+  "header": [
+   "Days since the first symptoms",
+   "Samples",
+   "Found",
+   "Median score"
+  ],
+  "rows": [
+   [
+    "No symptoms",
+    "22",
+    "15",
+    "0.70"
+   ],
+   [
+    "1 or 2 days",
+    "20",
+    "19",
+    "0.98"
+   ],
+   [
+    "3 or 4 days",
+    "27",
+    "25",
+    "0.95"
+   ],
+   [
+    "5 or 6 days",
+    "31",
+    "29",
+    "0.98"
+   ]
+  ],
+  "note": "100 samples from people with a positive lab test in the test set."
+ },
+ "smokers": {
+  "caption": "False alarms in people who had smoked within the last hour.",
+  "header": [
+   "Samples",
+   "People",
+   "False alarms",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Test set, negative lab test, rules kept",
+    "300",
+    "27",
+    "9.0 (6.3 to 12.8)"
+   ],
+   [
+    "Extra samples, negative lab test, smoked within the last hour",
+    "30",
+    "12",
+    "40.0 (24.6 to 57.7)"
+   ]
+  ],
+  "note": "All 30 extra samples came from people with a negative lab test.",
+  "widths": [
+   46,
+   12,
+   14,
+   28
+  ]
+ },
+ "drift": {
+  "caption": "Machine A (set anew every week) and machine B (not set anew) on the same people, week by week.",
+  "header": [
+   "Week",
+   "Samples",
+   "A: found",
+   "A: false alarms",
+   "A: all mistakes",
+   "B: found",
+   "B: false alarms",
+   "B: all mistakes"
+  ],
+  "rows": [
+   [
+    "1",
+    "67",
+    "11 of 12",
+    "3 of 55",
+    "4",
+    "11 of 12",
+    "3 of 55",
+    "4"
+   ],
+   [
+    "2",
+    "67",
+    "12 of 16",
+    "3 of 51",
+    "7",
+    "12 of 16",
+    "5 of 51",
+    "9"
+   ],
+   [
+    "3",
+    "66",
+    "18 of 20",
+    "7 of 46",
+    "9",
+    "18 of 20",
+    "6 of 46",
+    "8"
+   ],
+   [
+    "4",
+    "67",
+    "20 of 22",
+    "4 of 45",
+    "6",
+    "22 of 22",
+    "9 of 45",
+    "9"
+   ],
+   [
+    "5",
+    "67",
+    "13 of 14",
+    "9 of 53",
+    "10",
+    "14 of 14",
+    "22 of 53",
+    "22"
+   ],
+   [
+    "6",
+    "66",
+    "14 of 16",
+    "1 of 50",
+    "3",
+    "16 of 16",
+    "35 of 50",
+    "35"
+   ]
+  ],
+  "note": "Each person blew two bags; one was measured on machine A and one on machine B. Both machines were set at the start of week 1.",
+  "widths": [
+   8,
+   10,
+   13,
+   14,
+   11,
+   13,
+   14,
+   11
+  ]
+ },
+ "cuts": {
+  "caption": "Other cut-offs of the machine's score in the test set.",
+  "header": [
+   "Cut-off",
+   "Found",
+   "False alarms",
+   "Share of false alarms"
+  ],
+  "rows": [
+   [
+    "0.3",
+    "94 of 100",
+    "58 of 300",
+    "19%"
+   ],
+   [
+    "0.4",
+    "93 of 100",
+    "40 of 300",
+    "13%"
+   ],
+   [
+    "0.5 (fixed in advance)",
+    "88 of 100",
+    "27 of 300",
+    "9%"
+   ],
+   [
+    "0.6",
+    "86 of 100",
+    "13 of 300",
+    "4%"
+   ],
+   [
+    "0.7",
+    "79 of 100",
+    "10 of 300",
+    "3%"
+   ]
+  ],
+  "note": "The machine gives a score between 0 and 1. A score at or above the cut-off is reported as a virus signal."
+ }
+}

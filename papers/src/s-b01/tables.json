@@ -1,0 +1,2988 @@
+{
+ "flow": {
+  "caption": "From screening to analysis.",
+  "header": [
+   "Step",
+   "Patients",
+   "Hospital workers"
+  ],
+  "rows": [
+   [
+    "Screened",
+    "214 adults on the harbor flu ward",
+    "47 volunteers"
+   ],
+   [
+    "Not eligible",
+    "143: needed extra oxygen (88), lab test older than five days (26), could not sit for ten minutes (21), could not give consent (8)",
+    "7: no negative lab test in the last two days (5), symptoms of a cold (2)"
+   ],
+   [
+    "Eligible and asked",
+    "71",
+    "40"
+   ],
+   [
+    "Declined",
+    "9: too tired (5), did not want to (3), moved to another ward before the test (1)",
+    "0"
+   ],
+   [
+    "Took part and analysed",
+    "62",
+    "40"
+   ]
+  ],
+  "note": "Patients were screened every weekday from 2 November 2020 to 29 January 2021.",
+  "widths": [
+   22,
+   48,
+   30
+  ]
+ },
+ "people": {
+  "caption": "The people in the study.",
+  "header": [
+   "",
+   "Patients (n = 62)",
+   "Hospital workers (n = 40)"
+  ],
+  "rows": [
+   [
+    "Age in years, median (middle half)",
+    "54 (44 to 63)",
+    "40 (34 to 45)"
+   ],
+   [
+    "Age range in years",
+    "20 to 81",
+    "22 to 55"
+   ],
+   [
+    "Women",
+    "29 (47%)",
+    "26 (65%)"
+   ],
+   [
+    "Smoke now",
+    "9 (15%)",
+    "5 (12%)"
+   ],
+   [
+    "Long-term lung illness",
+    "7 (11%)",
+    "2 (5%)"
+   ],
+   [
+    "Oxygen in the blood (%), median (range)",
+    "97 (94 to 99)",
+    "98 (97 to 99)"
+   ],
+   [
+    "Breaths per minute, median (middle half)",
+    "18 (16 to 20)",
+    "14 (13 to 15)"
+   ],
+   [
+    "Days since first symptoms, median (range)",
+    "5 (1 to 9)",
+    "not ill"
+   ],
+   [
+    "Body temperature (degrees), median",
+    "37.7",
+    "not measured"
+   ],
+   [
+    "Symptom score (0 to 10), median (middle half)",
+    "5 (4 to 6)",
+    "not ill"
+   ],
+   [
+    "Had heard of the breath message",
+    "41 (66%)",
+    "not asked"
+   ],
+   [
+    "Had tried the breath message at home",
+    "11 (18%)",
+    "not asked"
+   ]
+  ],
+  "note": "Middle half: the range from the 25th to the 75th percentile. Oxygen in the blood was read from a finger clip while seated, without extra oxygen.",
+  "widths": [
+   44,
+   28,
+   28
+  ]
+ },
+ "main": {
+  "caption": "How many people would have been told that they are free of the virus.",
+  "header": [
+   "Group",
+   "Held longer than 10 seconds without coughing",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Patients with a positive lab test",
+    "57 of 62",
+    "91.9 (82.5 to 96.5)"
+   ],
+   [
+    "Hospital workers with a negative lab test",
+    "40 of 40",
+    "100.0 (91.2 to 100.0)"
+   ]
+  ],
+  "note": "For the patients, every pass is a wrong answer of the message: all of them had the virus. Intervals: Wilson score method."
+ },
+ "times": {
+  "caption": "Breath-holding times in seconds.",
+  "header": [
+   "Group and try",
+   "Median",
+   "Middle half",
+   "Mean",
+   "Range"
+  ],
+  "rows": [
+   [
+    "Patients, better try",
+    "31",
+    "18 to 49",
+    "34.6",
+    "6 to 74"
+   ],
+   [
+    "Patients, first try",
+    "30",
+    "17 to 48",
+    "32.7",
+    "3 to 70"
+   ],
+   [
+    "Patients, second try",
+    "30",
+    "17 to 46",
+    "33.2",
+    "3 to 74"
+   ],
+   [
+    "Workers, better try",
+    "44",
+    "30 to 65",
+    "48.4",
+    "17 to 86"
+   ],
+   [
+    "Workers, first try",
+    "42",
+    "30 to 60",
+    "45.8",
+    "15 to 82"
+   ],
+   [
+    "Workers, second try",
+    "44",
+    "28 to 65",
+    "47.3",
+    "15 to 86"
+   ]
+  ],
+  "note": "The main analysis uses the better of the two tries, as the study plan said."
+ },
+ "short": {
+  "caption": "The five patients who held their breath for less than 10 seconds.",
+  "header": [
+   "Patient",
+   "Age",
+   "Days ill",
+   "Oxygen (%)",
+   "Breaths per minute",
+   "Better try (s)",
+   "Why the try ended",
+   "Later needed oxygen"
+  ],
+  "rows": [
+   [
+    "P53",
+    "54",
+    "1",
+    "94",
+    "27",
+    "6",
+    "needed to breathe",
+    "yes"
+   ],
+   [
+    "P29",
+    "60",
+    "4",
+    "94",
+    "25",
+    "7",
+    "cough",
+    "yes"
+   ],
+   [
+    "P09",
+    "63",
+    "6",
+    "94",
+    "24",
+    "8",
+    "needed to breathe",
+    "yes"
+   ],
+   [
+    "P16",
+    "46",
+    "6",
+    "94",
+    "22",
+    "9",
+    "needed to breathe",
+    "no"
+   ],
+   [
+    "P42",
+    "40",
+    "3",
+    "94",
+    "24",
+    "9",
+    "cough",
+    "no"
+   ]
+  ],
+  "note": "All five had an oxygen level of 94%, the lowest in the study and the lowest allowed for taking part."
+ },
+ "groups": {
+  "caption": "Breath-holding time and the message's verdict in groups of patients.",
+  "header": [
+   "Group",
+   "Patients",
+   "Median time (s)",
+   "Held longer than 10 s",
+   "Per cent"
+  ],
+  "rows": [
+   [
+    "All patients",
+    "62",
+    "31",
+    "57",
+    "92%"
+   ],
+   [
+    "Age under 40",
+    "10",
+    "54",
+    "10",
+    "100%"
+   ],
+   [
+    "Age 40 to 59",
+    "31",
+    "30",
+    "28",
+    "90%"
+   ],
+   [
+    "Age 60 and over",
+    "21",
+    "21",
+    "19",
+    "90%"
+   ],
+   [
+    "Women",
+    "29",
+    "30",
+    "27",
+    "93%"
+   ],
+   [
+    "Men",
+    "33",
+    "37",
+    "30",
+    "91%"
+   ],
+   [
+    "Smoke now",
+    "9",
+    "27",
+    "8",
+    "89%"
+   ],
+   [
+    "Do not smoke",
+    "53",
+    "33",
+    "49",
+    "92%"
+   ],
+   [
+    "Long-term lung illness",
+    "7",
+    "27",
+    "6",
+    "86%"
+   ],
+   [
+    "No long-term lung illness",
+    "55",
+    "32",
+    "51",
+    "93%"
+   ],
+   [
+    "Ill for 1 to 3 days",
+    "16",
+    "25",
+    "14",
+    "88%"
+   ],
+   [
+    "Ill for 4 to 6 days",
+    "36",
+    "30",
+    "33",
+    "92%"
+   ],
+   [
+    "Ill for 7 days or more",
+    "10",
+    "40",
+    "10",
+    "100%"
+   ],
+   [
+    "Oxygen 94%",
+    "5",
+    "8",
+    "0",
+    "0%"
+   ],
+   [
+    "Oxygen 95 to 96%",
+    "8",
+    "26",
+    "8",
+    "100%"
+   ],
+   [
+    "Oxygen 97 to 99%",
+    "49",
+    "36",
+    "49",
+    "100%"
+   ],
+   [
+    "Symptom score 0 to 3",
+    "14",
+    "46",
+    "14",
+    "100%"
+   ],
+   [
+    "Symptom score 4 to 6",
+    "36",
+    "30",
+    "35",
+    "97%"
+   ],
+   [
+    "Symptom score 7 to 10",
+    "12",
+    "20",
+    "8",
+    "67%"
+   ]
+  ],
+  "note": "Groups are small; the per cents are given to show the pattern, not as firm estimates."
+ },
+ "cuts": {
+  "caption": "What would happen with other time limits.",
+  "header": [
+   "Rule: 'if you hold longer than ..., you are free of the virus'",
+   "Patients told they are free of the virus",
+   "Healthy workers told they may have it"
+  ],
+  "rows": [
+   [
+    "10 seconds",
+    "57 of 62 (92%)",
+    "0 of 40 (0%)"
+   ],
+   [
+    "15 seconds",
+    "51 of 62 (82%)",
+    "0 of 40 (0%)"
+   ],
+   [
+    "20 seconds",
+    "44 of 62 (71%)",
+    "1 of 40 (2%)"
+   ],
+   [
+    "25 seconds",
+    "38 of 62 (61%)",
+    "4 of 40 (10%)"
+   ],
+   [
+    "30 seconds",
+    "32 of 62 (52%)",
+    "11 of 40 (28%)"
+   ],
+   [
+    "35 seconds",
+    "27 of 62 (44%)",
+    "15 of 40 (38%)"
+   ],
+   [
+    "40 seconds",
+    "23 of 62 (37%)",
+    "18 of 40 (45%)"
+   ],
+   [
+    "45 seconds",
+    "17 of 62 (27%)",
+    "22 of 40 (55%)"
+   ],
+   [
+    "50 seconds",
+    "14 of 62 (23%)",
+    "23 of 40 (58%)"
+   ]
+  ],
+  "note": "A good test would put few people in both columns at the same time. No time limit does.",
+  "widths": [
+   40,
+   30,
+   30
+  ]
+ },
+ "model": {
+  "caption": "Difference in breath-holding time between patients and workers, in seconds.",
+  "header": [
+   "Term",
+   "Simple comparison",
+   "Taking age, sex, smoking and lung illness into account"
+  ],
+  "rows": [
+   [
+    "Patient (compared with worker)",
+    "-13.8 (-21.6 to -6.0)",
+    "-8.0 (-16.3 to +0.3)"
+   ],
+   [
+    "Each 10 years of age",
+    "",
+    "-4.5 (-7.2 to -1.8)"
+   ],
+   [
+    "Woman (compared with man)",
+    "",
+    "-6.9 (-14.1 to +0.3)"
+   ],
+   [
+    "Smokes now",
+    "",
+    "-7.3 (-17.6 to +3.1)"
+   ],
+   [
+    "Long-term lung illness",
+    "",
+    "-11.4 (-24.1 to +1.4)"
+   ]
+  ],
+  "note": "Linear regression of the better try on the terms shown, 102 people. Brackets: 95% interval. Plus: longer time; minus: shorter time.",
+  "widths": [
+   34,
+   28,
+   38
+  ]
+ },
+ "sens": {
+  "caption": "The main result under other choices.",
+  "header": [
+   "Analysis",
+   "Patients told they are free of the virus",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Main analysis: better try, longer than 10 s, no cough in the first 10 s",
+    "57 of 62",
+    "91.9 (82.5 to 96.5)"
+   ],
+   [
+    "First try only",
+    "56 of 62",
+    "90.3 (80.5 to 95.5)"
+   ],
+   [
+    "Second try only",
+    "56 of 62",
+    "90.3 (80.5 to 95.5)"
+   ],
+   [
+    "Without patients who smoke",
+    "49 of 53",
+    "92.5 (82.1 to 97.0)"
+   ],
+   [
+    "Without patients with long-term lung illness",
+    "51 of 55",
+    "92.7 (82.7 to 97.1)"
+   ],
+   [
+    "Strict: also no cough in the 30 s after the try",
+    "44 of 62",
+    "71.0 (58.7 to 80.8)"
+   ],
+   [
+    "Message version 3: 12 seconds",
+    "57 of 62",
+    "91.9 (82.5 to 96.5)"
+   ],
+   [
+    "Message version 4: 20 seconds",
+    "44 of 62",
+    "71.0 (58.7 to 80.8)"
+   ]
+  ],
+  "note": "Every line counts patients who all had a positive lab test.",
+  "widths": [
+   48,
+   24,
+   28
+  ]
+ },
+ "course": {
+  "caption": "What happened to the patients later, by breath-holding time.",
+  "header": [
+   "Better try",
+   "Patients",
+   "Later needed extra oxygen",
+   "Median days in hospital"
+  ],
+  "rows": [
+   [
+    "10 s or less",
+    "5",
+    "3",
+    "13"
+   ],
+   [
+    "11 to 30 s",
+    "25",
+    "6",
+    "7"
+   ],
+   [
+    "more than 30 s",
+    "32",
+    "0",
+    "4"
+   ],
+   [
+    "All patients",
+    "62",
+    "9",
+    "6"
+   ]
+  ],
+  "note": "Extra oxygen and days in hospital up to discharge. This table describes the patients; it is not a test of whether breath-holding predicts the course."
+ },
+ "repeat": {
+  "caption": "How much the two tries of the same person differed.",
+  "header": [
+   "",
+   "Patients",
+   "Hospital workers"
+  ],
+  "rows": [
+   [
+    "Correlation between first and second try",
+    "0.98",
+    "0.98"
+   ],
+   [
+    "Second try minus first try, mean (s)",
+    "+0.5",
+    "+1.5"
+   ],
+   [
+    "Absolute difference, median (s)",
+    "3",
+    "3"
+   ],
+   [
+    "Absolute difference, largest (s)",
+    "10",
+    "10"
+   ],
+   [
+    "Both tries exactly the same",
+    "10",
+    "5"
+   ],
+   [
+    "Second try was the better one",
+    "28",
+    "25"
+   ],
+   [
+    "Verdict at 10 s differs between the tries",
+    "2",
+    "0"
+   ]
+  ],
+  "note": ""
+ },
+ "patients": {
+  "caption": "Every patient in the study.",
+  "header": [
+   "Patient",
+   "Age",
+   "Sex",
+   "Days ill",
+   "Oxygen %",
+   "Breaths /min",
+   "Try 1 (s)",
+   "Try 2 (s)",
+   "Better (s)",
+   "Passed message",
+   "Cough after",
+   "Later oxygen"
+  ],
+  "rows": [
+   [
+    "P01",
+    "81",
+    "F",
+    "5",
+    "98",
+    "18",
+    "11",
+    "14",
+    "14",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P02",
+    "64",
+    "M",
+    "3",
+    "97",
+    "20",
+    "16",
+    "16",
+    "16",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P03",
+    "48",
+    "M",
+    "7",
+    "97",
+    "15",
+    "65",
+    "60",
+    "65",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P04",
+    "45",
+    "M",
+    "6",
+    "97",
+    "22",
+    "25",
+    "24",
+    "25",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P05",
+    "28",
+    "F",
+    "3",
+    "96",
+    "16",
+    "70",
+    "65",
+    "70",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P06",
+    "27",
+    "M",
+    "2",
+    "97",
+    "17",
+    "32",
+    "27",
+    "32",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P07",
+    "20",
+    "F",
+    "6",
+    "98",
+    "13",
+    "43",
+    "44",
+    "44",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P08",
+    "70",
+    "F",
+    "5",
+    "97",
+    "18",
+    "29",
+    "35",
+    "35",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P09",
+    "63",
+    "M",
+    "6",
+    "94",
+    "24",
+    "4",
+    "8",
+    "8",
+    "no",
+    "no",
+    "yes"
+   ],
+   [
+    "P10",
+    "41",
+    "F",
+    "6",
+    "98",
+    "16",
+    "37",
+    "37",
+    "37",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P11",
+    "78",
+    "F",
+    "3",
+    "97",
+    "15",
+    "42",
+    "42",
+    "42",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P12",
+    "63",
+    "F",
+    "5",
+    "96",
+    "16",
+    "17",
+    "24",
+    "24",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P13",
+    "40",
+    "F",
+    "4",
+    "95",
+    "23",
+    "42",
+    "42",
+    "42",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P14",
+    "69",
+    "M",
+    "3",
+    "99",
+    "17",
+    "18",
+    "21",
+    "21",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P15",
+    "57",
+    "M",
+    "5",
+    "99",
+    "14",
+    "52",
+    "58",
+    "58",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P16",
+    "46",
+    "M",
+    "6",
+    "94",
+    "22",
+    "3",
+    "9",
+    "9",
+    "no",
+    "no",
+    "no"
+   ],
+   [
+    "P17",
+    "81",
+    "M",
+    "7",
+    "98",
+    "15",
+    "35",
+    "37",
+    "37",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P18",
+    "29",
+    "F",
+    "4",
+    "99",
+    "17",
+    "61",
+    "69",
+    "69",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P19",
+    "44",
+    "F",
+    "3",
+    "98",
+    "20",
+    "16",
+    "18",
+    "18",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P20",
+    "62",
+    "M",
+    "8",
+    "97",
+    "17",
+    "61",
+    "63",
+    "63",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P21",
+    "62",
+    "M",
+    "4",
+    "98",
+    "18",
+    "17",
+    "12",
+    "17",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P22",
+    "44",
+    "M",
+    "6",
+    "97",
+    "20",
+    "46",
+    "49",
+    "49",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P23",
+    "64",
+    "M",
+    "5",
+    "99",
+    "14",
+    "63",
+    "63",
+    "63",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P24",
+    "78",
+    "M",
+    "5",
+    "99",
+    "18",
+    "38",
+    "31",
+    "38",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P25",
+    "25",
+    "M",
+    "6",
+    "98",
+    "17",
+    "41",
+    "41",
+    "41",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P26",
+    "48",
+    "M",
+    "5",
+    "96",
+    "17",
+    "14",
+    "15",
+    "15",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P27",
+    "54",
+    "F",
+    "4",
+    "96",
+    "18",
+    "27",
+    "26",
+    "27",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "P28",
+    "60",
+    "F",
+    "4",
+    "98",
+    "20",
+    "27",
+    "30",
+    "30",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P29",
+    "60",
+    "F",
+    "4",
+    "94",
+    "25",
+    "7",
+    "3",
+    "7",
+    "no",
+    "no",
+    "yes"
+   ],
+   [
+    "P30",
+    "64",
+    "M",
+    "7",
+    "97",
+    "17",
+    "38",
+    "42",
+    "42",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P31",
+    "57",
+    "M",
+    "7",
+    "99",
+    "15",
+    "48",
+    "45",
+    "48",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P32",
+    "59",
+    "F",
+    "6",
+    "97",
+    "20",
+    "12",
+    "20",
+    "20",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "P33",
+    "50",
+    "M",
+    "7",
+    "98",
+    "13",
+    "54",
+    "53",
+    "54",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P34",
+    "40",
+    "M",
+    "5",
+    "98",
+    "16",
+    "67",
+    "74",
+    "74",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P35",
+    "44",
+    "F",
+    "6",
+    "97",
+    "16",
+    "26",
+    "25",
+    "26",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P36",
+    "73",
+    "F",
+    "3",
+    "98",
+    "16",
+    "18",
+    "14",
+    "18",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P37",
+    "77",
+    "F",
+    "6",
+    "98",
+    "20",
+    "13",
+    "14",
+    "14",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P38",
+    "73",
+    "M",
+    "5",
+    "98",
+    "15",
+    "31",
+    "25",
+    "31",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P39",
+    "57",
+    "M",
+    "8",
+    "97",
+    "20",
+    "27",
+    "23",
+    "27",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P40",
+    "44",
+    "F",
+    "3",
+    "96",
+    "17",
+    "5",
+    "15",
+    "15",
+    "yes",
+    "no",
+    "yes"
+   ],
+   [
+    "P41",
+    "53",
+    "M",
+    "2",
+    "98",
+    "18",
+    "61",
+    "63",
+    "63",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P42",
+    "40",
+    "M",
+    "3",
+    "94",
+    "24",
+    "3",
+    "9",
+    "9",
+    "no",
+    "no",
+    "no"
+   ],
+   [
+    "P43",
+    "35",
+    "F",
+    "3",
+    "99",
+    "17",
+    "63",
+    "69",
+    "69",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P44",
+    "80",
+    "F",
+    "4",
+    "98",
+    "19",
+    "16",
+    "15",
+    "16",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P45",
+    "71",
+    "M",
+    "4",
+    "97",
+    "19",
+    "19",
+    "19",
+    "19",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P46",
+    "45",
+    "F",
+    "3",
+    "98",
+    "14",
+    "29",
+    "31",
+    "31",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P47",
+    "58",
+    "F",
+    "1",
+    "99",
+    "15",
+    "42",
+    "44",
+    "44",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P48",
+    "24",
+    "F",
+    "5",
+    "98",
+    "18",
+    "58",
+    "57",
+    "58",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P49",
+    "61",
+    "M",
+    "1",
+    "98",
+    "18",
+    "18",
+    "21",
+    "21",
+    "yes",
+    "yes",
+    "no"
+   ],
+   [
+    "P50",
+    "54",
+    "F",
+    "5",
+    "97",
+    "19",
+    "21",
+    "17",
+    "21",
+    "yes",
+    "no",
+    "yes"
+   ],
+   [
+    "P51",
+    "34",
+    "M",
+    "5",
+    "98",
+    "13",
+    "67",
+    "63",
+    "67",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P52",
+    "45",
+    "M",
+    "3",
+    "97",
+    "17",
+    "26",
+    "29",
+    "29",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "P53",
+    "54",
+    "F",
+    "1",
+    "94",
+    "27",
+    "6",
+    "3",
+    "6",
+    "no",
+    "no",
+    "yes"
+   ],
+   [
+    "P54",
+    "49",
+    "F",
+    "5",
+    "97",
+    "19",
+    "30",
+    "22",
+    "30",
+    "yes",
+    "yes",
+    "yes"
+   ],
+   [
+    "P55",
+    "50",
+    "M",
+    "4",
+    "98",
+    "16",
+    "57",
+    "57",
+    "57",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P56",
+    "49",
+    "M",
+    "5",
+    "98",
+    "14",
+    "52",
+    "52",
+    "52",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P57",
+    "35",
+    "M",
+    "5",
+    "97",
+    "21",
+    "50",
+    "47",
+    "50",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P58",
+    "56",
+    "M",
+    "7",
+    "97",
+    "18",
+    "17",
+    "22",
+    "22",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P59",
+    "36",
+    "M",
+    "4",
+    "96",
+    "20",
+    "13",
+    "7",
+    "13",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P60",
+    "42",
+    "F",
+    "4",
+    "99",
+    "16",
+    "36",
+    "34",
+    "36",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P61",
+    "55",
+    "F",
+    "9",
+    "97",
+    "19",
+    "15",
+    "15",
+    "15",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "P62",
+    "51",
+    "F",
+    "8",
+    "96",
+    "19",
+    "33",
+    "30",
+    "33",
+    "yes",
+    "no",
+    "no"
+   ]
+  ],
+  "note": "Passed message: held longer than 10 seconds without coughing in the first 10 seconds. Cough after: coughed in the 30 seconds after a try. Later oxygen: needed extra oxygen later during the stay. Ages are given as recorded; no patient can be recognised from them.",
+  "small": true,
+  "widths": [
+   9,
+   7,
+   6,
+   8,
+   9,
+   9,
+   8,
+   8,
+   9,
+   10,
+   9,
+   9
+  ]
+ },
+ "staff": {
+  "caption": "Every hospital worker in the study.",
+  "header": [
+   "Worker",
+   "Age",
+   "Sex",
+   "Job",
+   "Oxygen %",
+   "Breaths /min",
+   "Smokes",
+   "Try 1 (s)",
+   "Try 2 (s)",
+   "Better (s)"
+  ],
+  "rows": [
+   [
+    "S01",
+    "43",
+    "F",
+    "lab worker",
+    "98",
+    "13",
+    "no",
+    "31",
+    "26",
+    "31"
+   ],
+   [
+    "S02",
+    "36",
+    "F",
+    "office worker",
+    "98",
+    "12",
+    "no",
+    "35",
+    "45",
+    "45"
+   ],
+   [
+    "S03",
+    "27",
+    "F",
+    "nurse",
+    "98",
+    "13",
+    "no",
+    "55",
+    "65",
+    "65"
+   ],
+   [
+    "S04",
+    "50",
+    "F",
+    "doctor",
+    "98",
+    "17",
+    "no",
+    "34",
+    "27",
+    "34"
+   ],
+   [
+    "S05",
+    "29",
+    "F",
+    "nurse",
+    "98",
+    "13",
+    "no",
+    "24",
+    "29",
+    "29"
+   ],
+   [
+    "S06",
+    "22",
+    "F",
+    "nurse",
+    "98",
+    "14",
+    "no",
+    "71",
+    "76",
+    "76"
+   ],
+   [
+    "S07",
+    "36",
+    "M",
+    "office worker",
+    "98",
+    "14",
+    "no",
+    "54",
+    "59",
+    "59"
+   ],
+   [
+    "S08",
+    "52",
+    "F",
+    "doctor",
+    "99",
+    "13",
+    "yes",
+    "79",
+    "82",
+    "82"
+   ],
+   [
+    "S09",
+    "44",
+    "F",
+    "nurse",
+    "97",
+    "14",
+    "no",
+    "23",
+    "26",
+    "26"
+   ],
+   [
+    "S10",
+    "46",
+    "F",
+    "nurse",
+    "98",
+    "11",
+    "yes",
+    "32",
+    "40",
+    "40"
+   ],
+   [
+    "S11",
+    "30",
+    "M",
+    "doctor",
+    "97",
+    "15",
+    "no",
+    "34",
+    "34",
+    "34"
+   ],
+   [
+    "S12",
+    "39",
+    "F",
+    "porter",
+    "97",
+    "15",
+    "no",
+    "34",
+    "39",
+    "39"
+   ],
+   [
+    "S13",
+    "32",
+    "M",
+    "doctor",
+    "98",
+    "14",
+    "no",
+    "25",
+    "27",
+    "27"
+   ],
+   [
+    "S14",
+    "28",
+    "F",
+    "doctor",
+    "99",
+    "13",
+    "no",
+    "74",
+    "75",
+    "75"
+   ],
+   [
+    "S15",
+    "22",
+    "F",
+    "porter",
+    "99",
+    "13",
+    "no",
+    "37",
+    "36",
+    "37"
+   ],
+   [
+    "S16",
+    "42",
+    "F",
+    "nurse",
+    "97",
+    "16",
+    "no",
+    "78",
+    "86",
+    "86"
+   ],
+   [
+    "S17",
+    "52",
+    "F",
+    "office worker",
+    "98",
+    "14",
+    "no",
+    "28",
+    "28",
+    "28"
+   ],
+   [
+    "S18",
+    "55",
+    "F",
+    "kitchen worker",
+    "98",
+    "11",
+    "no",
+    "43",
+    "44",
+    "44"
+   ],
+   [
+    "S19",
+    "41",
+    "M",
+    "cleaner",
+    "98",
+    "16",
+    "no",
+    "53",
+    "62",
+    "62"
+   ],
+   [
+    "S20",
+    "44",
+    "F",
+    "doctor",
+    "98",
+    "12",
+    "no",
+    "25",
+    "23",
+    "25"
+   ],
+   [
+    "S21",
+    "45",
+    "F",
+    "nurse",
+    "99",
+    "14",
+    "no",
+    "22",
+    "22",
+    "22"
+   ],
+   [
+    "S22",
+    "37",
+    "F",
+    "nurse",
+    "98",
+    "13",
+    "no",
+    "32",
+    "35",
+    "35"
+   ],
+   [
+    "S23",
+    "47",
+    "F",
+    "porter",
+    "98",
+    "13",
+    "no",
+    "53",
+    "57",
+    "57"
+   ],
+   [
+    "S24",
+    "41",
+    "F",
+    "nurse",
+    "97",
+    "16",
+    "no",
+    "30",
+    "29",
+    "30"
+   ],
+   [
+    "S25",
+    "37",
+    "M",
+    "office worker",
+    "98",
+    "16",
+    "no",
+    "79",
+    "72",
+    "79"
+   ],
+   [
+    "S26",
+    "35",
+    "F",
+    "nurse",
+    "98",
+    "14",
+    "no",
+    "79",
+    "81",
+    "81"
+   ],
+   [
+    "S27",
+    "41",
+    "M",
+    "kitchen worker",
+    "97",
+    "15",
+    "no",
+    "59",
+    "65",
+    "65"
+   ],
+   [
+    "S28",
+    "39",
+    "M",
+    "nurse",
+    "97",
+    "15",
+    "no",
+    "82",
+    "83",
+    "83"
+   ],
+   [
+    "S29",
+    "25",
+    "M",
+    "nurse",
+    "98",
+    "14",
+    "no",
+    "61",
+    "64",
+    "64"
+   ],
+   [
+    "S30",
+    "25",
+    "M",
+    "porter",
+    "99",
+    "16",
+    "no",
+    "71",
+    "65",
+    "71"
+   ],
+   [
+    "S31",
+    "52",
+    "M",
+    "doctor",
+    "98",
+    "15",
+    "no",
+    "24",
+    "26",
+    "26"
+   ],
+   [
+    "S32",
+    "39",
+    "M",
+    "office worker",
+    "98",
+    "14",
+    "yes",
+    "42",
+    "44",
+    "44"
+   ],
+   [
+    "S33",
+    "46",
+    "F",
+    "nurse",
+    "98",
+    "14",
+    "no",
+    "42",
+    "42",
+    "42"
+   ],
+   [
+    "S34",
+    "22",
+    "F",
+    "cleaner",
+    "98",
+    "15",
+    "yes",
+    "30",
+    "24",
+    "30"
+   ],
+   [
+    "S35",
+    "34",
+    "M",
+    "nurse",
+    "98",
+    "16",
+    "yes",
+    "46",
+    "46",
+    "46"
+   ],
+   [
+    "S36",
+    "51",
+    "F",
+    "doctor",
+    "99",
+    "15",
+    "no",
+    "15",
+    "17",
+    "17"
+   ],
+   [
+    "S37",
+    "38",
+    "M",
+    "nurse",
+    "97",
+    "16",
+    "no",
+    "50",
+    "51",
+    "51"
+   ],
+   [
+    "S38",
+    "45",
+    "M",
+    "office worker",
+    "98",
+    "14",
+    "no",
+    "55",
+    "59",
+    "59"
+   ],
+   [
+    "S39",
+    "44",
+    "F",
+    "doctor",
+    "98",
+    "15",
+    "no",
+    "68",
+    "66",
+    "68"
+   ],
+   [
+    "S40",
+    "45",
+    "F",
+    "nurse",
+    "97",
+    "14",
+    "no",
+    "22",
+    "15",
+    "22"
+   ]
+  ],
+  "note": "All workers had a negative lab test in the two days before the measurement and no symptoms.",
+  "small": true,
+  "widths": [
+   9,
+   7,
+   6,
+   16,
+   9,
+   10,
+   8,
+   9,
+   9,
+   9
+  ]
+ },
+ "sens_groups": {
+  "caption": "The main result and two other analyses in groups of patients.",
+  "header": [
+   "Group",
+   "Patients",
+   "Main analysis",
+   "Strict (no cough after)",
+   "First try only"
+  ],
+  "rows": [
+   [
+    "Age under 40",
+    "10",
+    "10",
+    "10",
+    "10"
+   ],
+   [
+    "Age 40 to 59",
+    "31",
+    "28",
+    "21",
+    "27"
+   ],
+   [
+    "Age 60 and over",
+    "21",
+    "19",
+    "13",
+    "19"
+   ],
+   [
+    "Women",
+    "29",
+    "27",
+    "21",
+    "26"
+   ],
+   [
+    "Men",
+    "33",
+    "30",
+    "23",
+    "30"
+   ],
+   [
+    "Smoke now",
+    "9",
+    "8",
+    "7",
+    "7"
+   ],
+   [
+    "Do not smoke",
+    "53",
+    "49",
+    "37",
+    "49"
+   ],
+   [
+    "Long-term lung illness",
+    "7",
+    "6",
+    "3",
+    "6"
+   ],
+   [
+    "No long-term lung illness",
+    "55",
+    "51",
+    "41",
+    "50"
+   ],
+   [
+    "Ill for 1 to 3 days",
+    "16",
+    "14",
+    "11",
+    "13"
+   ],
+   [
+    "Ill for 4 to 6 days",
+    "36",
+    "33",
+    "23",
+    "33"
+   ],
+   [
+    "Ill for 7 days or more",
+    "10",
+    "10",
+    "10",
+    "10"
+   ],
+   [
+    "Oxygen 94%",
+    "5",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Oxygen 95 to 96%",
+    "8",
+    "8",
+    "4",
+    "7"
+   ],
+   [
+    "Oxygen 97 to 99%",
+    "49",
+    "49",
+    "40",
+    "49"
+   ],
+   [
+    "Symptom score 0 to 3",
+    "14",
+    "14",
+    "13",
+    "14"
+   ],
+   [
+    "Symptom score 4 to 6",
+    "36",
+    "35",
+    "27",
+    "35"
+   ],
+   [
+    "Symptom score 7 to 10",
+    "12",
+    "8",
+    "4",
+    "7"
+   ]
+  ],
+  "note": "Numbers of patients whom the message would have told that they are free of the virus."
+ },
+ "timing": {
+  "caption": "Two nurses timing the same try: difference between their two times.",
+  "header": [
+   "Difference",
+   "Tries",
+   "Per cent"
+  ],
+  "rows": [
+   [
+    "0 seconds",
+    "14",
+    "70%"
+   ],
+   [
+    "1 second",
+    "5",
+    "25%"
+   ],
+   [
+    "2 seconds",
+    "1",
+    "5%"
+   ],
+   [
+    "3 seconds or more",
+    "0",
+    "0%"
+   ],
+   [
+    "All",
+    "20",
+    "100%"
+   ]
+  ],
+  "note": "Twenty tries, from 10 patients and 10 workers, chosen on days when both study nurses were on duty. Times were noted in whole seconds."
+ },
+ "home": {
+  "caption": "Patients who had tried the breath message at home before coming to hospital.",
+  "header": [
+   "",
+   "Patients"
+  ],
+  "rows": [
+   [
+    "Had heard of the message",
+    "41 of 62"
+   ],
+   [
+    "Had tried it at home",
+    "11 of 62"
+   ],
+   [
+    "Said they passed it at home",
+    "11 of 11"
+   ],
+   [
+    "Said that passing made them wait longer before a lab test",
+    "4 of 11"
+   ],
+   [
+    "Of those who tried it at home: passed it again in hospital",
+    "11 of 11"
+   ]
+  ],
+  "note": "Answers to questions 14 to 17 of the case form (Appendix C)."
+ },
+ "per1000": {
+  "caption": "What the breath test would do in 1,000 people, if it worked everywhere as it did in our study.",
+  "header": [
+   "Share of people with the virus",
+   "People with the virus",
+   "...told they are free of it",
+   "...told they may have it",
+   "People without the virus",
+   "Among all told 'free of the virus': share who have it"
+  ],
+  "rows": [
+   [
+    "1%",
+    "10",
+    "9",
+    "1",
+    "990",
+    "0.9%"
+   ],
+   [
+    "5%",
+    "50",
+    "46",
+    "4",
+    "950",
+    "4.6%"
+   ],
+   [
+    "10%",
+    "100",
+    "92",
+    "8",
+    "900",
+    "9.3%"
+   ],
+   [
+    "20%",
+    "200",
+    "184",
+    "16",
+    "800",
+    "18.7%"
+   ]
+  ],
+  "note": "Based on the 57 of 62 patients who passed and the 0 of 40 workers who failed. People without the virus are all counted as told 'free of the virus', as all workers were. People at home are less ill than our patients, so the true number of people with the virus who pass is likely to be even higher.",
+  "widths": [
+   16,
+   14,
+   16,
+   16,
+   16,
+   22
+  ]
+ },
+ "timeline": {
+  "caption": "The message and the study: a timeline.",
+  "header": [
+   "When",
+   "What happened"
+  ],
+  "rows": [
+   [
+    "Spring 2020",
+    "Harbor flu reaches the Harbor Lands. Lantern Hill Hospital opens the harbor flu ward (March)."
+   ],
+   [
+    "April 2020",
+    "The first form of the breath message is seen in family chats."
+   ],
+   [
+    "Summer 2020",
+    "Fewer cases. Versions 2 and 3 of the message appear."
+   ],
+   [
+    "October 2020",
+    "Second wave. Patients on the ward say that they tested themselves by holding their breath. Version 4 appears."
+   ],
+   [
+    "19 October 2020",
+    "Study plan filed with the review board."
+   ],
+   [
+    "28 October 2020",
+    "Review board approves the study."
+   ],
+   [
+    "2 November 2020",
+    "First patient takes part."
+   ],
+   [
+    "December 2020",
+    "The hospital puts a notice on its public pages: the message did not come from it."
+   ],
+   [
+    "29 January 2021",
+    "Last patient takes part (62nd)."
+   ],
+   [
+    "February 2021",
+    "First results shared with the city's health office; a short summary is published by the hospital. Readers send questions (Appendix H)."
+   ],
+   [
+    "12 March 2021",
+    "This paper is sent to the journal."
+   ]
+  ],
+  "note": "",
+  "widths": [
+   22,
+   78
+  ]
+ },
+ "weeks": {
+  "caption": "Recruitment week by week.",
+  "header": [
+   "Week starting",
+   "Screened",
+   "Eligible",
+   "Took part",
+   "Patients",
+   "Passed the message's test",
+   "Median time (s)"
+  ],
+  "rows": [
+   [
+    "2 Nov",
+    "12",
+    "4",
+    "3",
+    "P01 to P03",
+    "3",
+    "16"
+   ],
+   [
+    "9 Nov",
+    "15",
+    "5",
+    "5",
+    "P04 to P08",
+    "5",
+    "35"
+   ],
+   [
+    "16 Nov",
+    "18",
+    "6",
+    "5",
+    "P09 to P13",
+    "4",
+    "37"
+   ],
+   [
+    "23 Nov",
+    "21",
+    "7",
+    "6",
+    "P14 to P19",
+    "5",
+    "29"
+   ],
+   [
+    "30 Nov",
+    "22",
+    "7",
+    "6",
+    "P20 to P25",
+    "6",
+    "45"
+   ],
+   [
+    "7 Dec",
+    "20",
+    "6",
+    "5",
+    "P26 to P30",
+    "4",
+    "27"
+   ],
+   [
+    "14 Dec",
+    "19",
+    "6",
+    "5",
+    "P31 to P35",
+    "5",
+    "48"
+   ],
+   [
+    "21 Dec",
+    "14",
+    "4",
+    "4",
+    "P36 to P39",
+    "4",
+    "22"
+   ],
+   [
+    "28 Dec",
+    "13",
+    "5",
+    "4",
+    "P40 to P43",
+    "3",
+    "39"
+   ],
+   [
+    "4 Jan",
+    "16",
+    "5",
+    "4",
+    "P44 to P47",
+    "4",
+    "25"
+   ],
+   [
+    "11 Jan",
+    "17",
+    "6",
+    "6",
+    "P48 to P53",
+    "5",
+    "25"
+   ],
+   [
+    "18 Jan",
+    "15",
+    "5",
+    "4",
+    "P54 to P57",
+    "4",
+    "51"
+   ],
+   [
+    "25 Jan",
+    "12",
+    "5",
+    "5",
+    "P58 to P62",
+    "5",
+    "22"
+   ],
+   [
+    "All 13 weeks",
+    "214",
+    "71",
+    "62",
+    "P01 to P62",
+    "57",
+    "31"
+   ]
+  ],
+  "note": "Weeks of 2020 and 2021. Patients are numbered in the order in which they took part."
+ },
+ "matched": {
+  "caption": "Patients and workers of the same ages (22 to 55 years).",
+  "header": [
+   "",
+   "Patients",
+   "Hospital workers"
+  ],
+  "rows": [
+   [
+    "People",
+    "34",
+    "40"
+   ],
+   [
+    "Age, median",
+    "44",
+    "40"
+   ],
+   [
+    "Better try, median (s)",
+    "34",
+    "44"
+   ],
+   [
+    "Better try, range (s)",
+    "6 to 74",
+    "17 to 86"
+   ],
+   [
+    "Held longer than 10 s without coughing",
+    "31 of 34",
+    "40 of 40"
+   ]
+  ],
+  "note": "Only patients whose age lies within the age range of the workers."
+ },
+ "seen": {
+  "caption": "Where the 41 patients who knew the message had seen it, and why those who tried it had trusted it.",
+  "header": [
+   "Answer",
+   "Patients"
+  ],
+  "rows": [
+   [
+    "Where seen (41 patients who had heard of it)",
+    ""
+   ],
+   [
+    "In a family chat",
+    "27"
+   ],
+   [
+    "In a chat with friends or colleagues",
+    "7"
+   ],
+   [
+    "In a public post",
+    "4"
+   ],
+   [
+    "Told by another person",
+    "3"
+   ],
+   [
+    "Why trusted (11 patients who had tried it)",
+    ""
+   ],
+   [
+    "It named the hospital",
+    "5"
+   ],
+   [
+    "So many people had sent it",
+    "3"
+   ],
+   [
+    "It sounded logical",
+    "2"
+   ],
+   [
+    "A family member asked me to do it",
+    "1"
+   ]
+  ],
+  "note": "Free answers to questions 14 to 17, sorted into groups by two authors (GW and SA). One answer per patient: the first reason given."
+ },
+ "jobs": {
+  "caption": "Hospital workers by job.",
+  "header": [
+   "Job",
+   "Workers",
+   "Median age",
+   "Median better try (s)",
+   "Shortest better try (s)"
+  ],
+  "rows": [
+   [
+    "nurse",
+    "16",
+    "38",
+    "44",
+    "22"
+   ],
+   [
+    "doctor",
+    "9",
+    "44",
+    "34",
+    "17"
+   ],
+   [
+    "office worker",
+    "6",
+    "38",
+    "52",
+    "28"
+   ],
+   [
+    "porter",
+    "4",
+    "32",
+    "48",
+    "37"
+   ],
+   [
+    "kitchen worker",
+    "2",
+    "48",
+    "54",
+    "44"
+   ],
+   [
+    "cleaner",
+    "2",
+    "32",
+    "46",
+    "30"
+   ],
+   [
+    "lab worker",
+    "1",
+    "43",
+    "31",
+    "31"
+   ]
+  ],
+  "note": "Groups are small; the table only shows that every kind of worker held the breath for longer than 10 seconds."
+ },
+ "cuts_groups": {
+  "caption": "Other time limits within groups of age and sex.",
+  "header": [
+   "Group",
+   "10 s",
+   "20 s",
+   "30 s",
+   "40 s"
+  ],
+  "rows": [
+   [
+    "Under 40",
+    "10/10; 0/20",
+    "9/10; 0/20",
+    "9/10; 3/20",
+    "8/10; 7/20"
+   ],
+   [
+    "40 to 59",
+    "28/31; 0/20",
+    "23/31; 1/20",
+    "15/31; 8/20",
+    "11/31; 11/20"
+   ],
+   [
+    "60 and over",
+    "19/21; none",
+    "12/21; none",
+    "8/21; none",
+    "4/21; none"
+   ],
+   [
+    "Women",
+    "27/29; 0/26",
+    "19/29; 1/26",
+    "13/29; 9/26",
+    "8/29; 15/26"
+   ],
+   [
+    "Men",
+    "30/33; 0/14",
+    "25/33; 0/14",
+    "19/33; 2/14",
+    "15/33; 3/14"
+   ]
+  ],
+  "note": "Each cell: patients told they are free of the virus (above the limit) / all patients in the group; then healthy workers told they may have it (at or below the limit) / all workers in the group. No worker was 60 or older."
+ },
+ "dictionary": {
+  "caption": "The columns of the two data files.",
+  "header": [
+   "Column",
+   "Meaning",
+   "Values"
+  ],
+  "rows": [
+   [
+    "id",
+    "Study number, in the order of taking part",
+    "P01 to P62; S01 to S40"
+   ],
+   [
+    "age",
+    "Age in years",
+    "whole years"
+   ],
+   [
+    "sex",
+    "Sex",
+    "F, M"
+   ],
+   [
+    "days",
+    "Days since the first symptoms (patients)",
+    "1 to 9"
+   ],
+   [
+    "oxygen",
+    "Oxygen level after five minutes of rest",
+    "per cent"
+   ],
+   [
+    "breath_rate",
+    "Breaths in one minute after five minutes of rest",
+    "per minute"
+   ],
+   [
+    "temp",
+    "Body temperature closest to the measurement (patients)",
+    "degrees"
+   ],
+   [
+    "score",
+    "Symptom score (patients)",
+    "0 to 10"
+   ],
+   [
+    "smoker",
+    "Smokes now",
+    "True, False"
+   ],
+   [
+    "lung",
+    "Long-term illness of the lungs",
+    "True, False"
+   ],
+   [
+    "try1, try2",
+    "Time of the first and the second try",
+    "whole seconds"
+   ],
+   [
+    "best",
+    "The better of the two tries",
+    "whole seconds"
+   ],
+   [
+    "stop",
+    "How the better try ended (patients)",
+    "needed to breathe, cough"
+   ],
+   [
+    "cough_before_10",
+    "Coughed in the first 10 seconds of the better try",
+    "True, False"
+   ],
+   [
+    "cough_after",
+    "Coughed in the 30 seconds after a try",
+    "True, False"
+   ],
+   [
+    "later_oxygen",
+    "Needed extra oxygen later during the stay",
+    "True, False"
+   ],
+   [
+    "stay",
+    "Days in hospital up to discharge",
+    "days"
+   ],
+   [
+    "heard, tried_home, waited",
+    "Answers to questions 14, 15 and 17 of the case form",
+    "True, False"
+   ],
+   [
+    "job",
+    "Job (workers)",
+    "seven kinds"
+   ]
+  ],
+  "note": "patients.csv has one row per patient and staff.csv one row per worker.",
+  "widths": [
+   22,
+   52,
+   26
+  ]
+ },
+ "heard": {
+  "caption": "Breath-holding of patients who had or had not heard of the message.",
+  "header": [
+   "Patients",
+   "Number",
+   "Median better try (s)",
+   "Median age",
+   "Passed the message's test"
+  ],
+  "rows": [
+   [
+    "Had heard of the message",
+    "41",
+    "31",
+    "53",
+    "39 of 41"
+   ],
+   [
+    "Had not heard of it",
+    "21",
+    "30",
+    "54",
+    "18 of 21"
+   ],
+   [
+    "Had tried it at home",
+    "11",
+    "37",
+    "44",
+    "11 of 11"
+   ],
+   [
+    "Had not tried it at home",
+    "51",
+    "30",
+    "55",
+    "46 of 51"
+   ]
+  ],
+  "note": ""
+ },
+ "checklist": {
+  "caption": "Every item of the analysis plan and where it is reported.",
+  "header": [
+   "Item of the plan (Appendix F)",
+   "Where in this paper"
+  ],
+  "rows": [
+   [
+    "F.4 Main measure",
+    "Section 3.2, Table 3"
+   ],
+   [
+    "F.5 (a) Share of workers who pass",
+    "Section 3.2, Table 3"
+   ],
+   [
+    "F.5 (b) Breath-holding times",
+    "Section 3.3, Table 4, Figures 2 and 3"
+   ],
+   [
+    "F.5 (c) Other time limits",
+    "Section 3.7, Table 8, Figure 7; Appendix U"
+   ],
+   [
+    "F.5 (d) Groups of patients",
+    "Section 3.5, Table 6, Figures 4 to 6; Appendix N"
+   ],
+   [
+    "F.5 (e) Agreement between the tries",
+    "Section 3.8, Table 9, Figure 8"
+   ],
+   [
+    "F.5 (f) Patients and workers compared",
+    "Section 3.6, Table 7; Appendices L and P"
+   ],
+   [
+    "F.5 (g) Later course",
+    "Section 3.11, Table 12"
+   ],
+   [
+    "F.6 (1) and (2) First or second try only",
+    "Section 3.10, Table 11"
+   ],
+   [
+    "F.6 (3) and (4) Without smokers, without lung illness",
+    "Section 3.10, Table 11"
+   ],
+   [
+    "Added: strict rule about coughing",
+    "Sections 3.9 and 3.10, Table 11"
+   ],
+   [
+    "Added: limits of 12 and 20 seconds",
+    "Section 3.10, Table 11"
+   ],
+   [
+    "F.8 Patients who did not finish",
+    "Appendix F (none)"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   50,
+   50
+  ]
+ },
+ "cough": {
+  "caption": "Coughing during and after the tries.",
+  "header": [
+   "Group",
+   "People",
+   "Coughed in the first 10 s",
+   "Coughed in the 30 s after a try",
+   "Did not cough"
+  ],
+  "rows": [
+   [
+    "Patients who passed",
+    "57",
+    "0",
+    "13",
+    "44"
+   ],
+   [
+    "Patients who failed",
+    "5",
+    "2",
+    "0",
+    "3"
+   ],
+   [
+    "Hospital workers",
+    "40",
+    "0",
+    "1",
+    "39"
+   ],
+   [
+    "Passed, symptom score 0 to 3",
+    "14",
+    "0",
+    "1",
+    "13"
+   ],
+   [
+    "Passed, symptom score 4 to 6",
+    "35",
+    "0",
+    "8",
+    "27"
+   ],
+   [
+    "Passed, symptom score 7 to 10",
+    "8",
+    "0",
+    "4",
+    "4"
+   ]
+  ],
+  "note": "Patients who failed: two of the five ended the better try with a cough. The last three lines split the patients who passed by symptom score."
+ }
+}

@@ -1,0 +1,391 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask the Lab - Proof, Please!</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face { font-family: Pixelify; src: url(PixelifySans.ttf); font-weight: 400 700; unicode-range: U+20-2F, U+3A-FFFF; } /* its 5 looks like an S, so digits use the next font */
+:root { --night: #0d0b1e; --panel: #1b1838; --text: #f4f1ff; --soft: #b9b3dd; --line: #4b4590; --cyan: #3df5e6; --pink: #ff4d8d; --yellow: #ffd34d; --red: #ff3344; --green: #5dff9b; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { min-height: 100dvh; background: var(--night); color: var(--text); font: 500 clamp(17px, 1.35vw, 26px)/1.35 Pixelify, Consolas, monospace; font-variant-ligatures: none; } /* its fi looks like an A */
+#sky { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; z-index: -1; filter: brightness(.45); }
+main { width: min(94vw, 62em); margin: 0 auto; padding: 1.2em 0 3em; }
+header { display: flex; align-items: center; gap: .8em; margin-bottom: .6em; }
+.lead { width: fit-content; margin-bottom: 1em; padding: 0 .4em; background: var(--night); color: var(--soft); }
+#site, #keybox, #saved { margin: 1em 0 0; }
+h1 { font-size: 2.6em; line-height: 1; color: var(--yellow); }
+header a { margin-left: auto; }
+h2 { width: fit-content; background: var(--night); padding: 0 .4em; font-size: 1.1em; color: var(--cyan); margin: 1.4em 0 .5em; }
+a { color: var(--cyan); }
+canvas.icon { image-rendering: pixelated; flex: none; }
+form { display: flex; gap: .6em; }
+input { flex: 1; min-width: 0; font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--cyan); padding: .55em .7em; }
+input::placeholder { color: var(--soft); }
+button { font: inherit; color: var(--text); background: var(--panel); border: 3px solid var(--line); padding: .35em .7em; cursor: pointer; text-align: left; }
+button:hover { border-color: var(--yellow); }
+form button { color: var(--night); background: var(--yellow); border-color: var(--yellow); padding: 0 1.4em; }
+button:disabled { opacity: .5; cursor: wait; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+#examples { display: flex; flex-wrap: wrap; gap: .5em; margin-top: .7em; font-size: .85em; }
+#status { margin-top: 1.2em; font-size: 1.2em; color: var(--yellow); }
+#answer p { width: fit-content; max-width: 100%; margin-top: .5em; padding: .5em .8em; font-size: 1.25em; background: var(--panel); border-left: 6px solid var(--green); }
+#answer.unknown p { border-color: var(--yellow); }
+.map { overflow-x: auto; background: #0d0b1ecc; border: 3px solid var(--line); }
+.map > div { position: relative; margin: 0 auto; }
+.map svg { position: absolute; inset: 0; }
+.map path { fill: none; stroke: var(--cyan); stroke-width: 3; stroke-dasharray: 1; animation: thread 1.1s ease-out backwards; }
+.map path.CHECKS { stroke: var(--green); }
+.map path.SUPPORTS { stroke: var(--green); } .map path.REFUTES { stroke: var(--red); } .map path.UNSURE { stroke: var(--yellow); }
+.map path.chosen { stroke: var(--soft); stroke-dasharray: 7 6; animation: none; }
+.knot { position: absolute; display: flex; flex-direction: column; justify-content: center; gap: 3px; padding: 4px 8px; overflow: hidden; background: var(--panel); border: 2px solid var(--line); font-size: 15px; line-height: 1.1; }
+.knot span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.knot small { color: var(--soft); font-size: 13px; }
+.knot.asked { flex-direction: row; justify-content: flex-start; align-items: center; gap: 8px; border-color: var(--cyan); }
+.knot.asked span { -webkit-line-clamp: 4; }
+.knot.study { border-left: 6px solid var(--green); font-size: 13px; }
+.knot.study span { -webkit-line-clamp: 1; }
+.knot.REFUTES { border-left-color: var(--red); } .knot.UNSURE { border-left-color: var(--yellow); }
+.knot.rests { outline: 2px solid var(--pink); outline-offset: -2px; }
+.tag { position: absolute; top: 9px; font: 13px Consolas, monospace; color: var(--cyan); white-space: nowrap; }
+#links pre { margin: 0; padding: .5em .8em; background: #0d0b1ecc; border: 3px solid var(--line); }
+#links #pattern { border-bottom: 0; }
+.knot.study { cursor: pointer; }
+.knot.study:hover, .knot.study:focus, .knot.study.open { background: var(--line); outline: 2px solid var(--cyan); outline-offset: -2px; }
+#study { margin-top: 1em; }
+.fact { display: grid; grid-template-columns: 17em 1fr; gap: .2em 1em; padding: .45em .7em; background: #0d0b1ecc; border: 3px solid var(--line); border-top: 0; font-size: .85em; }
+.fact:first-child { border-top: 3px solid var(--line); }
+.fact code { font: 13px/1.5 Consolas, monospace; color: var(--cyan); overflow-wrap: anywhere; }
+.fact.SUPPORTS code { color: var(--green); } .fact.REFUTES code { color: var(--red); } .fact.UNSURE code { color: var(--yellow); }
+.fact div > * { display: block; }
+.fact small { color: var(--soft); }
+.fact q { color: var(--green); }
+@media (max-width: 700px) { .fact { grid-template-columns: 1fr; } }
+.bar { display: flex; flex: none; height: 18px; font-size: 13px; line-height: 18px; text-align: center; color: var(--night); }
+.bar i { min-width: 1.3em; font-style: normal; background: var(--green); } .bar .REFUTES { background: var(--red); } .bar .UNSURE { background: var(--yellow); }
+@keyframes thread { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+.node { position: absolute; width: 170px; height: 62px; display: flex; align-items: center; gap: 8px; padding: 4px 7px; overflow: hidden; background: var(--panel); border: 2px solid var(--line); font-size: 15px; line-height: 1.1; }
+.node span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; }
+.node small { display: block; color: var(--soft); font-size: 13px; }
+.node.origin { border-color: var(--yellow); } .node.post { border-color: var(--red); } .node.clue { border-color: var(--green); }
+.legend { display: flex; flex-wrap: wrap; gap: .3em 1.4em; font-size: .85em; padding: .3em .7em; background: var(--night); }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17em), 1fr)); gap: .7em; }
+.card { display: flex; align-items: flex-start; gap: .7em; background: var(--panel); border: 3px solid var(--green); padding: .7em; font-size: .9em; }
+.card.post { border-color: var(--red); }
+.card b { display: block; color: var(--yellow); font-weight: 500; }
+.card q { display: block; margin: .3em 0; color: var(--green); }
+.card small { display: block; color: var(--pink); }
+.card a { display: block; width: fit-content; margin-top: .3em; }
+.card .ref { margin-top: .3em; color: var(--soft); overflow-wrap: anywhere; }
+.card .ref a { display: inline; }
+.fictional { color: var(--yellow); }
+.card.news { border-color: var(--pink); }
+#next { width: fit-content; max-width: 100%; margin-top: .9em; padding: .5em .8em; background: var(--panel); border-left: 6px solid var(--cyan); }
+#next b { color: var(--cyan); font-weight: 500; }
+#next li { margin-left: 1.2em; }
+.idea h2 { color: var(--yellow); }
+.idea h3, .tally { width: fit-content; margin: .8em 0 .4em; padding: 0 .4em; background: var(--night); font-size: .9em; font-weight: 500; }
+.tally { margin-top: 0; color: var(--soft); }
+.sides { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7em; align-items: start; }
+.side { padding: .5em; background: #0d0b1ecc; border-top: 6px solid var(--green); }
+.side.REFUTES { border-color: var(--red); } .side.UNSURE { border-color: var(--yellow); }
+.side h3 { margin-top: 0; }
+.side .card { display: block; margin-top: .5em; border: 2px solid var(--line); font-size: .8em; }
+.how { display: inline-block; padding: 0 .4em; background: var(--line); }
+details { margin-top: 1.6em; background: #0d0b1ecc; border: 3px solid var(--line); padding: .5em .8em; font-size: .85em; }
+summary { cursor: pointer; }
+pre { margin-top: .6em; white-space: pre-wrap; overflow-wrap: anywhere; font: 14px/1.45 Consolas, monospace; color: var(--cyan); }
+@media (max-width: 800px) { .sides { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { h1 { font-size: 1.9em; } form { flex-direction: column; } form button { padding: .5em; text-align: center; } }
+@media (prefers-reduced-motion: reduce) { .map path { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="sky" width="480" height="270" aria-hidden="true"></canvas>
+<main>
+  <header><h1>Ask the Lab</h1><a href="./">Back to the game</a></header>
+  <p class="lead">Type a headline or a question about the game's three rumors. The Lab shows what the game's studies found. You decide.</p>
+  <p class="lead fictional">Every study, article, person and place the Lab knows was made up for this game. Its sources are not evidence about the real world.</p>
+  <form id="form">
+    <input id="question" maxlength="300" required aria-label="A headline or a question" placeholder="A headline or a question">
+    <button id="send">Ask</button>
+  </form>
+  <p id="site" class="lead" hidden>This website has no server. These questions have a saved answer:</p>
+  <div id="examples"></div>
+  <div id="keybox" hidden>
+    <p class="lead">For your own question, the Lab asks Claude, an AI. On this website that needs an Anthropic API key, and each question costs a few US cents. Ask your teacher for one.
+      The key stays in this tab and goes only to Anthropic. It is gone when you close the tab. Here the Lab finds studies by words, and it holds less of their full text than on your own computer.</p>
+    <form id="keyform">
+      <input id="key" type="password" autocomplete="off" required aria-label="Anthropic API key" placeholder="Anthropic API key">
+      <button>Use this key</button>
+    </form>
+  </div>
+  <p id="status" role="status"></p>
+  <section id="result" hidden>
+    <div id="answer" aria-live="polite"></div>
+    <p class="legend fictional">This answer is about the made-up studies of this game, not about the real world.</p>
+    <p id="saved" class="lead" hidden></p>
+    <div id="next"></div>
+    <div id="links">
+      <h2>How Relate connects it</h2>
+      <pre id="pattern">(:News)-[:CLAIMS|DENIES|UNSURE]-&gt;(:Idea)&lt;-[:SUPPORTS|REFUTES|UNSURE]-(:Paper)</pre>
+      <div id="web" class="map"></div>
+      <p class="legend"><span style="color:var(--green)">[:SUPPORTS] A study that says yes</span><span style="color:var(--red)">[:REFUTES] A study that says no</span><span style="color:var(--yellow)">[:UNSURE] Not sure, or it depends</span><span style="color:var(--cyan)">Solid line: [:CLAIMS], [:DENIES] or [:UNSURE], in the graph. It is our reading of the article</span><span style="color:var(--soft)">Dashed line: not in the graph. The AI chose this idea for these words</span><span style="color:var(--pink)">Pink edge: [:REPORTS], a study the article reports</span></p>
+      <p class="legend"><span>The numbers count the made-up studies of this game. They are not the chance that the headline is right.</span></p>
+      <p id="ran" class="legend"></p>
+      <pre id="query"></pre>
+      <p class="legend"><span style="color:var(--cyan)">Click a study in the picture to see everything the graph holds around it.</span></p>
+      <div id="study" hidden>
+        <h2>One study, as Relate holds it</h2>
+        <div id="facts"></div>
+        <p id="ran2" class="legend"></p>
+        <pre id="query2"></pre>
+      </div>
+    </div>
+    <div id="board"></div>
+    <div id="trail">
+      <h2>The trail in the graph</h2>
+      <div id="map" class="map"></div>
+      <p class="legend"><span style="color:var(--yellow)">Starting point</span><span style="color:var(--cyan)">Copied from</span><span style="color:var(--green)">Checked by, or a study for it</span><span style="color:var(--red)">A study against it</span><span style="color:var(--red)">Post made up for this game</span></p>
+    </div>
+    <div id="found"><h2>Sources, all made up for this game</h2><div class="cards"></div></div>
+    <div id="posts"><h2>Rumor posts, made up for this game. Not evidence.</h2><div class="cards"></div></div>
+    <details><summary>How did it find this?</summary><div id="steps"></div></details>
+  </section>
+</main>
+<script src="art.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const EXAMPLES = [
+  "From 3% to 34% in one year: do the math on AI agents", // a made-up headline, it is in the graph (news/n-r3.pdf)
+  "What did the game's studies find about young workers?",
+  "In the game, will AI replace doctors who read X-rays?",
+  "How many posts about the breath test lead back to the same message?",
+  "Did the head-band study show that chat assistants damage the brain?",
+];
+const SIDES = [["SUPPORTS", "Studies that say yes"], ["REFUTES", "Studies that say no"], ["UNSURE", "Not sure, or it depends"]];
+const SAY = { CLAIMS: "yes", DENIES: "no", UNSURE: "not sure" }; // what an article says to an idea, in our reading
+
+function el(tag, className, ...children) {
+  const e = document.createElement(tag);
+  e.className = className;
+  e.append(...children.filter(Boolean));
+  return e;
+}
+
+function icon(name, scale) {
+  const { w, h } = Art.size(name), c = el("canvas", "icon");
+  c.width = w; c.height = h;
+  c.style.width = w * scale + "px";
+  Art.draw(c.getContext("2d"), name, "idle", 0, w / 2, h);
+  return c;
+}
+
+function card(s) {
+  const text = el("div", "", el("b", "", `${s.who}, ${s.year}`), s.text, s.quote && el("q", "", s.quote));
+  text.append(el("small", "fictional", s.invented ? "Rumor post, made up for this game" : s.url?.startsWith("news/") ? "Fictional article created for this game"
+    : s.url?.startsWith("papers/") ? "Fictional study created for this game" : "Made up for this game"));
+  if (s.url) {
+    const a = el("a", "", s.via ? `Read about it: ${s.via} (PDF)` : "Open the source (PDF)");
+    a.href = s.url; a.target = "_blank"; a.rel = "noopener";
+    text.append(a);
+  }
+  return el("div", "card " + s.kind, icon("card-" + s.kind, 2), text);
+}
+
+function link(text, url) {
+  const a = el("a", "", text);
+  a.href = url; a.target = "_blank"; a.rel = "noopener";
+  return a;
+}
+
+function study(s) {
+  return el("div", "card", el("b", "", `${s.who ? s.who + (s.authors > 1 ? " and others, " : ", ") : ""}${s.year}`), s.found, s.quote ? el("q", "", s.quote) : el("small", "", "In our own words, not a quote."),
+    el("span", "how", s.how), s.journal && el("small", "", "Published in " + s.journal), s.used_by > 0 && el("small", "", `Used by ${s.used_by} other ${s.used_by > 1 ? "studies" : "study"} in the Lab`),
+    ...s.checked_by.map(c => el("small", "", "Checked later: " + c)), s.news.length > 0 && el("small", "", "In the news: " + s.news.join(", ")),
+    el("small", "fictional", "Fictional study created for this game."),
+    el("small", "ref", `${s.cited_as} (${s.year}) '${s.title}', `, el("i", "", s.journal), ". ", link("Open the study (PDF)", s.pdf)));
+}
+
+// One idea behind the headline: the studies in three columns, then the news on the same idea.
+function idea(b) {
+  const count = {};
+  for (const s of b.studies) count[s.how] = (count[s.how] || 0) + 1;
+  const how = Object.entries(count).sort((x, y) => y[1] - x[1]).map(([name, n]) => `${name} (${n})`).join(", ");
+  const sides = SIDES.map(([side, title]) => {
+    const list = b.studies.filter(s => s.side === side);
+    return el("div", "side " + side, el("h3", "", `${title} (${list.length})`), ...list.map(study));
+  });
+  const news = b.news.map(n => el("div", "card news", icon("card-news", 2), el("div", "", el("b", "", `${n.outlet}, ${n.date}`), n.headline,
+    el("small", "", `Our reading: the article says ${SAY[n.says]} to this idea.`), el("small", "fictional", "Fictional article created for this game."), link("Open the article (PDF)", n.pdf))));
+  return el("div", "idea", el("h2", "", "The idea: " + b.idea), el("p", "tally", "How these studies found out: " + how), el("div", "sides", ...sides),
+    news.length > 0 && el("h3", "", "News about this idea"), news.length > 0 && el("div", "cards", ...news));
+}
+
+// Starting points stand on the left. Every copy or check is one column further right.
+function drawMap({ nodes, edges }) {
+  const W = 170, H = 62, GX = 46, GY = 14, byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+  const from = id => edges.filter(e => e.a === id).map(e => e.b);
+  const column = id => from(id).length ? 1 + Math.max(...from(id).map(column)) : 0;
+  const columns = [];
+  for (const n of nodes) (columns[n.col = column(n.id)] ||= []).push(n);
+  columns.forEach((list, x) => {
+    const parentRow = n => Math.min(...from(n.id).map(id => byId[id].row));
+    if (x) list.sort((a, b) => parentRow(a) - parentRow(b)); else list.sort((a, b) => a.id < b.id ? -1 : 1);
+    list.forEach((n, row) => Object.assign(n, { row, x: 14 + x * (W + GX), y: 14 + row * (H + GY) }));
+  });
+  const w = 28 + columns.length * (W + GX) - GX, h = 28 + Math.max(...columns.map(c => c.length)) * (H + GY) - GY;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("width", w); svg.setAttribute("height", h);
+  svg.innerHTML = edges.map(({ a, b, type }) => {
+    const p = byId[a], q = byId[b], x1 = p.x, y1 = p.y + H / 2, x2 = q.x + W, y2 = q.y + H / 2, m = x2 + GX / 2;
+    return `<path class="${type}" pathLength="1" style="animation-delay:${(columns.length - 1 - p.col) * .35}s" d="M${x1} ${y1}H${m}V${y2}H${x2}"/>`;
+  }).join("");
+  const box = el("div", "", svg, ...nodes.map(n => {
+    const e = el("div", `node ${n.kind} ${n.col ? "" : "origin"}`, icon("card-" + n.kind, 1), el("div", "", el("span", "", n.who), el("small", "", `${n.year ?? "An idea, tested by studies"}${n.invented ? ", rumor post" : ""}`)));
+    e.style.left = n.x + "px"; e.style.top = n.y + "px"; e.title = n.who;
+    return e;
+  }));
+  box.style.width = w + "px"; box.style.height = h + "px";
+  $("map").replaceChildren(box);
+}
+
+let key = ""; // only on the website, and only in this tab: see src/site_lab.js
+// The picture above the cards: the words that were asked, the ideas behind them and every study on each idea, as Relate returned them in the board.
+function drawLinks(board, question, sources) {
+  const SW = 250, SH = 26, IW = 230, IH = 120, HW = 210, HH = 116, GX = 50, STEP = SH + 6, xi = 14 + HW + GX, xs = xi + IW + GX, boxes = [];
+  const plain = text => text.trim().toLowerCase().replace(/\s+/g, " ");
+  const real = board.flatMap(b => b.news).find(n => plain(n.headline) === plain(question)) || sources.find(c => c.kind === "news" && plain(c.text) === plain(question));
+  const place = (e, x, y, w, h) => { Object.assign(e.style, { left: x + "px", top: y + "px", width: w + "px", height: h + "px" }); boxes.push(e); return y + h / 2; };
+  let y = 36, paths = "";
+  for (const [text, x] of [[real ? "(:News)" : "typed words, not a node", 14], ["(:Idea)", xi], ["(:Paper)", xs]]) {
+    const e = el("small", "tag", text);
+    e.style.left = x + "px";
+    boxes.push(e);
+  }
+  const ideas = board.map(b => {
+    const list = SIDES.flatMap(([side]) => b.studies.filter(s => s.side === side)), tall = list.length * STEP - 6, h = Math.max(IH, tall), mid = y + h / 2;
+    const says = real && b.news.find(n => n.id === real.id);
+    const bar = SIDES.map(([side]) => [side, list.filter(s => s.side === side).length]).filter(([, n]) => n).map(([side, n]) => { const i = el("i", side, String(n)); i.style.flex = n; return i; });
+    place(el("div", "knot", el("span", "", b.idea), el("div", "bar", ...bar), el("small", "", `${list.length} ${list.length === 1 ? "study" : "studies"} in the Lab`),
+      says && el("small", "", `[:${says.says}] The article says ${SAY[says.says]} to this`)), xi, mid - IH / 2, IW, IH);
+    list.forEach((s, i) => {
+      const e = el("div", `knot study ${s.side}${real?.studies?.includes(s.id) ? " rests" : ""}`, el("span", "", s.who ? `${s.who}${s.authors > 1 ? " and others" : ""}, ${s.year}` : s.title));
+      e.title = s.title;
+      e.tabIndex = 0;
+      e.onclick = () => openStudy(s.id, e);
+      e.onkeydown = k => { if (k.key === "Enter") openStudy(s.id, e); };
+      const sy = place(e, xs, y + (h - tall) / 2 + i * STEP, SW, SH);
+      paths += `<path class="${s.side}" pathLength="1" style="animation-delay:.35s" d="M${xs} ${sy}H${xs - GX / 2}V${mid}H${xi + IW}"/>`;
+    });
+    y += h + 22;
+    return [mid, says];
+  });
+  const w = xs + SW + 14, h = y - 8;
+  const asked = place(el("div", "knot asked", real && icon("card-news", 1), el("div", "", el("span", "", real ? real.headline || real.text : question), el("small", "", real ? "A headline in the graph, made up for this game" : "Your words"))), 14, (h - HH) / 2, HW, HH);
+  for (const [mid, says] of ideas) paths += `<path ${says ? 'pathLength="1"' : 'class="chosen"'} d="M${14 + HW} ${asked}H${xi - GX / 2}V${mid}H${xi}"/>`;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("width", w); svg.setAttribute("height", h);
+  svg.innerHTML = paths;
+  const box = el("div", "", svg, ...boxes);
+  box.style.width = w + "px"; box.style.height = h + "px";
+  $("web").replaceChildren(box);
+}
+
+// One study and everything Relate holds around it: its method, its ideas, the news that reports it, who checked it, who used it.
+async function openStudy(id, knot) {
+  const r = await (await fetch("api/study?id=" + encodeURIComponent(id))).json(), s = r.study;
+  if (!s) return;
+  document.querySelectorAll(".knot.open").forEach(k => k.classList.remove("open"));
+  knot.classList.add("open");
+  const name = p => `${p.who}${p.authors > 1 ? " and others" : ""}, ${p.year}`, none = el("small", "", "None in the Lab.");
+  const fact = (pattern, cls, ...kids) => el("div", "fact " + cls, el("code", "", pattern), el("div", "", ...kids));
+  const some = (list, one, many) => [el("b", "", list.length === 1 ? one : many.replace("N", list.length)), ...list.slice(0, 5).map(p => el("span", "", `${name(p)}: ${p.title}`)),
+    list.length > 5 && el("small", "", `and ${list.length - 5} more`)];
+  $("facts").replaceChildren(
+    fact("(s)", "", link(s.title, s.url), el("small", "", s.who ? name(s) : String(s.year)), s.journal && el("small", "", "Published in " + s.journal), el("small", "fictional", "Fictional study created for this game")),
+    fact("(s)-[:FOUND_BY]->(:Method)", "", ...(s.method ? [el("b", "", s.method.name), el("small", "", s.method.means)] : [none])),
+    ...s.ideas.map(i => fact(`(s)-[:${i.side}]->(:Idea)`, i.side, el("b", "", i.idea), el("span", "", "It found: " + i.found), i.quote && el("q", "", i.quote))),
+    ...(s.news.length ? s.news : [null]).map(n => fact("(:News)-[:REPORTS]->(s)", "", ...(n ? [link(n.headline, n.url), el("small", "", `${n.outlet}, ${n.date}`),
+      ...n.says.map(k => el("span", "", `[:${k.says}] The article says ${SAY[k.says]} to: ${k.idea}`))] : [none]))),
+    ...(s.checks.length ? s.checks : [null]).map(c => fact("(:Source)-[:CHECKS]->()-[:REPORTS]->(s)", "", ...(c ? [el("b", "", `${c.who}, ${c.year}`), el("span", "", c.text), c.quote && el("q", "", c.quote), c.url && link("Open it", c.url)] : [none]))),
+    fact("(:Paper)-[:CITES]->(s)", "", ...(s.used_by.length ? some(s.used_by, "1 other study in the Lab uses it", "N other studies in the Lab use it") : [none])),
+    fact("(s)-[:CITES]->(:Paper)", "", ...(s.uses.length ? some(s.uses, "It uses 1 other study in the Lab", "It uses N other studies in the Lab") : [none])),
+    fact("(:Chunk)-[:PART_OF]->(s)", "", el("span", "", `${s.pieces} ${s.pieces === 1 ? "piece" : "pieces"} of its text ${s.pieces === 1 ? "is" : "are"} in this copy of the graph.`)));
+  $("ran2").textContent = `Relate ran this query ${r.relate.where} in ${r.relate.ms || "under 0.1"} ms, by its own clock. (s) is this study.`;
+  $("query2").textContent = `${r.relate.cypher}\n\n$id = ${JSON.stringify(id)}`;
+  $("study").hidden = false;
+  $("study").scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
+const post = async question => {
+  const r = await fetch("api/ask", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(key ? { question, key } : { question }) });
+  if (!r.ok) throw Error(r.status);
+  return r.json();
+};
+
+const busy = on => document.querySelectorAll("button").forEach(b => b.disabled = on);
+
+async function ask(question) {
+  $("question").value = question;
+  $("result").hidden = $("keybox").hidden = true;
+  $("status").textContent = "Following the threads...";
+  busy(true);
+  try {
+    const r = await post(question);
+    $("status").textContent = r.bad_key ? "That key did not work. Please check it." : "";
+    if (r.need_key) { key = ""; $("keybox").hidden = false; $("key").focus(); } else show(r);
+    const now = r.need_key ? $("keybox") : $("answer"); // with many buttons above, it can be below the screen
+    if (now.getBoundingClientRect().top > innerHeight * .6) now.scrollIntoView();
+  } catch {
+    $("status").textContent = "The Lab could not answer. Please try again.";
+  }
+  busy(false);
+}
+
+function show(r) {
+  $("answer").className = r.found ? "" : "unknown";
+  $("answer").replaceChildren(...r.answer.split("\n").filter(l => l.trim()).map(l => el("p", "", l)));
+  $("saved").hidden = !r.saved;
+  $("saved").textContent = `A saved answer: Claude, an AI, wrote these sentences on ${r.saved}. The cards below come from the graph, live in your browser.`;
+  $("next").hidden = !r.ask_next.length;
+  $("next").replaceChildren(el("b", "", "Ask yourself next"), el("ul", "", ...r.ask_next.map(q => el("li", "", q))));
+  $("links").hidden = !r.board.length;
+  $("study").hidden = true;
+  if (r.board.length) {
+    drawLinks(r.board, $("question").value, r.sources);
+    $("ran").textContent = `Relate ran this query ${r.relate.where} in ${r.relate.ms || "under 0.1"} ms, by its own clock. It returned ${r.board.length} ${r.board.length === 1 ? "row" : "rows"}, one for each idea. The picture and the columns below are drawn from them.`;
+    $("query").textContent = `${r.relate.cypher}\n\n$ideas = ${JSON.stringify(r.relate.ideas)}`;
+  }
+  $("board").replaceChildren(...r.board.map(idea));
+  $("trail").hidden = !r.path.edges.length || r.board.length > 0; // the board already shows these studies
+  if (!$("trail").hidden) drawMap(r.path);
+  for (const [id, posts] of [["found", false], ["posts", true]]) {
+    const list = r.sources.filter(s => (s.kind === "post") === posts);
+    $(id).hidden = !list.length;
+    $(id).querySelector(".cards").replaceChildren(...list.map(card));
+  }
+  const HOW = { weigh: "It chose the idea behind the words ($ideas), then followed the graph to every study and news article on it.",
+    GraphRAG: "GraphRAG: it searched the passages, then followed the graph from each hit ($hits).", text2cypher: "text2cypher: the AI wrote this query." };
+  $("steps").replaceChildren(...r.steps.map(s => el("div", "", HOW[s.tool], el("pre", "", s.cypher))));
+  document.querySelector("details").hidden = !r.steps.length;
+  $("result").hidden = false;
+}
+
+function off() {
+  $("status").textContent = "The Lab is off today. The game still works!";
+  $("form").hidden = $("examples").hidden = true;
+}
+
+document.querySelector("header").prepend(icon("terminal", 2));
+Art.sky($("sky").getContext("2d"), "title", 0, 0, 0, 480, 270);
+const offer = list => $("examples").replaceChildren(...list.map(q => { const b = el("button", "", q); b.onclick = () => ask(q); return b; }));
+offer(EXAMPLES);
+$("form").onsubmit = e => { e.preventDefault(); ask($("question").value); };
+$("keyform").onsubmit = e => { e.preventDefault(); key = $("key").value.trim(); $("key").value = ""; ask($("question").value); };
+post("").then(r => { if (r.off) off(); else if (r.saved) { offer(r.saved); $("site").hidden = false; } }, off);
+</script>
+</body>
+</html>

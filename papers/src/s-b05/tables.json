@@ -1,0 +1,378 @@
+{
+ "response": {
+  "caption": "From phone numbers to interviews.",
+  "header": [
+   "Step",
+   "Numbers",
+   "Per cent of the step before"
+  ],
+  "rows": [
+   [
+    "Phone numbers drawn by lot from the city's phone register",
+    "4,120",
+    ""
+   ],
+   [
+    "Not in use or a business",
+    "610",
+    "14.8%"
+   ],
+   [
+    "No answer after six calls",
+    "1,200",
+    "34.2%"
+   ],
+   [
+    "Answered",
+    "2,310",
+    "65.8%"
+   ],
+   [
+    "Refused or broke off",
+    "792",
+    "34.3%"
+   ],
+   [
+    "Not an adult living in the city",
+    "18",
+    "0.8%"
+   ],
+   [
+    "Completed interviews",
+    "1,500",
+    "64.9%"
+   ]
+  ],
+  "note": "Calls were made from 1 to 26 February 2021, at different times of the day and on all days of the week. Per cents: line 2 of all 4,120 numbers; lines 3 and 4 of the 3,510 numbers in use; lines 5 to 7 of the 2,310 numbers answered."
+ },
+ "sample": {
+  "caption": "The people interviewed and the adults of the city.",
+  "header": [
+   "Group",
+   "Interviewed",
+   "Share of interviews",
+   "Share of the city's adults"
+  ],
+  "rows": [
+   [
+    "Age 18 to 29",
+    "240",
+    "16%",
+    "20%"
+   ],
+   [
+    "Age 30 to 44",
+    "360",
+    "24%",
+    "26%"
+   ],
+   [
+    "Age 45 to 59",
+    "405",
+    "27%",
+    "25%"
+   ],
+   [
+    "Age 60 to 74",
+    "345",
+    "23%",
+    "20%"
+   ],
+   [
+    "Age 75 and over",
+    "150",
+    "10%",
+    "9%"
+   ],
+   [
+    "Women",
+    "790",
+    "53%",
+    "51%"
+   ],
+   [
+    "Neon School",
+    "280",
+    "19%",
+    "18%"
+   ],
+   [
+    "Arcade Harbor",
+    "310",
+    "21%",
+    "21%"
+   ],
+   [
+    "Flood Street",
+    "230",
+    "15%",
+    "15%"
+   ],
+   [
+    "Lantern Hill",
+    "260",
+    "17%",
+    "17%"
+   ],
+   [
+    "Old Mill",
+    "220",
+    "15%",
+    "15%"
+   ],
+   [
+    "Tin Roof",
+    "200",
+    "13%",
+    "14%"
+   ]
+  ],
+  "note": "City shares from the city's register of residents, January 2021."
+ },
+ "chain": {
+  "caption": "From seeing the tip to acting on it.",
+  "header": [
+   "Step",
+   "People",
+   "Of the step before",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Interviewed",
+    "1500",
+    "",
+    ""
+   ],
+   [
+    "Had seen the tip",
+    "960",
+    "of 1,500",
+    "64.0 (61.5 to 66.4)"
+   ],
+   [
+    "Believed it at the time",
+    "182",
+    "of 960 who had seen it",
+    "19.0 (16.6 to 21.6)"
+   ],
+   [
+    "Skipped a real test because of it",
+    "42",
+    "of 182 who believed it",
+    "23.1 (17.6 to 29.7)"
+   ],
+   [
+    "Sent it on (believers)",
+    "75",
+    "of 182 who believed it",
+    "41.2 (34.3 to 48.5)"
+   ],
+   [
+    "Sent it on (did not believe it)",
+    "47",
+    "of 778 who did not believe it",
+    "6.0 (4.6 to 7.9)"
+   ],
+   [
+    "Both skipped a test and sent it on",
+    "16",
+    "of 182 who believed it",
+    "8.8 (5.5 to 13.8)"
+   ],
+   [
+    "Tried the breath test themselves",
+    "233",
+    "of 960 who had seen it",
+    "24.3 (21.7 to 27.1)"
+   ],
+   [
+    "Tried it (believers)",
+    "88",
+    "of 182 who believed it",
+    "48.4 (41.2 to 55.6)"
+   ],
+   [
+    "Tried it (did not believe it)",
+    "145",
+    "of 778 who did not believe it",
+    "18.6 (16.1 to 21.5)"
+   ]
+  ],
+  "note": "Unweighted numbers. Table 7 gives the same shares weighted to the adults of the city.",
+  "widths": [
+   34,
+   14,
+   26,
+   26
+  ]
+ },
+ "where": {
+  "caption": "Where people had first seen the tip, and how many of them believed it.",
+  "header": [
+   "Where",
+   "People",
+   "Share of those who had seen it",
+   "Believed it"
+  ],
+  "rows": [
+   [
+    "family chat",
+    "547",
+    "57%",
+    "121 (22%)"
+   ],
+   [
+    "chat with friends or colleagues",
+    "221",
+    "23%",
+    "36 (16%)"
+   ],
+   [
+    "public post",
+    "115",
+    "12%",
+    "17 (15%)"
+   ],
+   [
+    "other: told in person, radio, notice",
+    "77",
+    "8%",
+    "8 (10%)"
+   ]
+  ],
+  "note": "960 people who had seen the tip. Last column: number and share of the people in the line."
+ },
+ "ages": {
+  "caption": "The tip in age groups.",
+  "header": [
+   "Age",
+   "Interviewed",
+   "Had seen it",
+   "Believed it (of those who saw it)",
+   "Skipped a test (believers)",
+   "Sent it on (of those who saw it)",
+   "Saw it first in a family chat"
+  ],
+  "rows": [
+   [
+    "18 to 29",
+    "240",
+    "65%",
+    "10%",
+    "4 of 16",
+    "9%",
+    "36%"
+   ],
+   [
+    "30 to 44",
+    "360",
+    "66%",
+    "14%",
+    "14 of 34",
+    "10%",
+    "51%"
+   ],
+   [
+    "45 to 59",
+    "405",
+    "61%",
+    "19%",
+    "10 of 46",
+    "12%",
+    "60%"
+   ],
+   [
+    "60 to 74",
+    "345",
+    "66%",
+    "25%",
+    "10 of 57",
+    "14%",
+    "69%"
+   ],
+   [
+    "75 and over",
+    "150",
+    "60%",
+    "32%",
+    "4 of 29",
+    "26%",
+    "69%"
+   ]
+  ],
+  "note": "Per cents of the people in each age group."
+ },
+ "why": {
+  "caption": "Why the believers had trusted the tip: the first reason they gave.",
+  "header": [
+   "Reason",
+   "People",
+   "Share of believers"
+  ],
+  "rows": [
+   [
+    "it named a hospital",
+    "87",
+    "48%"
+   ],
+   [
+    "so many people had sent it",
+    "56",
+    "31%"
+   ],
+   [
+    "it sounded logical",
+    "22",
+    "12%"
+   ],
+   [
+    "a family member sent it",
+    "17",
+    "9%"
+   ]
+  ],
+  "note": "182 people who said that they had believed the tip. Free answers, sorted into groups by two of us."
+ },
+ "weighted": {
+  "caption": "Main shares without and with weights.",
+  "header": [
+   "Share",
+   "Unweighted",
+   "Weighted to the city's adults"
+  ],
+  "rows": [
+   [
+    "Had seen the tip (of all)",
+    "64.0%",
+    "64.1%"
+   ],
+   [
+    "Believed it (of those who saw it)",
+    "19.0%",
+    "18.2%"
+   ],
+   [
+    "Skipped a real test (of believers)",
+    "23.1%",
+    "23.9%"
+   ],
+   [
+    "Sent it on (of believers)",
+    "41.2%",
+    "41.5%"
+   ],
+   [
+    "Sent it on (of those who did not believe it)",
+    "6.0%",
+    "5.9%"
+   ]
+  ],
+  "note": "Weights make the interviewed people match the city's adults by age group, sex and district (raking).",
+  "widths": [
+   44,
+   26,
+   30
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "questions": 11,
+ "correct": 1.0,
+ "faithfulness": 0.94,
+ "recall": 1.0,
+ "correct_by_type": {
+  "read": 1.0,
+  "find": 1.0,
+  "path": 1.0,
+  "count": 1.0,
+  "not in the graph": 1.0
+ },
+ "seconds": 4.01,
+ "usd_for_the_answers": 0.57,
+ "judge": "RAGAS with claude-haiku-5-5, and claude-opus-5-5 for correct",
+ "results": [
+  {
+   "id": 2,
+   "type": "read",
+   "question": "Which kinds of shop work did the Shop Week Trial leave out?",
+   "expected": "Everything that shop workers do with their hands or with customers in the room was left out, so the results say nothing about it.",
+   "sources": [
+    "s-r01"
+   ],
+   "found": true,
+   "answer": "The Shop Week Trial never tested work done with your hands.\nIt also left out work with customers in the room.",
+   "used": [
+    "r-limits",
+    "r-study",
+    "s-r01"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.1,
+   "usd": 0.063,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 4,
+   "type": "read",
+   "question": "In the hospital study of the breath test, what was the median time that the patients with harbor flu held their breath?",
+   "expected": "31 seconds. The healthy hospital workers held their breath for a median of 44 seconds.",
+   "sources": [
+    "s-b01"
+   ],
+   "found": true,
+   "answer": "In the hospital study in the game, the patients with harbor flu held their breath for a median of 31 seconds.\nTheir times went from 6 to 74 seconds, and the healthy hospital workers had a median of 44 seconds.",
+   "used": [
+    "s-b01",
+    "b-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.4,
+   "usd": 0.0584,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 6,
+   "type": "find",
+   "question": "Who judged the results of the Shop Week Trial, and did they know who had made each result?",
+   "expected": "The shop owners judged the results, without knowing who had made them (an AI agent or a worker).",
+   "sources": [
+    "s-r01"
+   ],
+   "found": true,
+   "answer": "In the Shop Week Trial, each shop owner judged the results of their own shop's jobs.\nThey did not know who had made each result: the agents' and worker's results were shown side by side, mixed up.\nOne year later, the owners judged again without knowing who made what, and a baker took the place of one shop that had closed.",
+   "used": [
+    "s-r01",
+    "s-r02"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 5.6,
+   "usd": 0.0697,
+   "correct": 1.0,
+   "faithfulness": 0.83,
+   "recall": 1.0
+  },
+  {
+   "id": 8,
+   "type": "find",
+   "question": "How many of the 62 patients with the virus held their breath for longer than 10 seconds?",
+   "expected": "57 of the 62 patients.",
+   "sources": [
+    "s-b01"
+   ],
+   "found": true,
+   "answer": "In a study in the game at Lantern Hill Hospital, 57 of the 62 patients held their breath for longer than 10 seconds.\nNone of these 57 coughed in the first 10 seconds.",
+   "used": [
+    "s-b01",
+    "b-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 6.3,
+   "usd": 0.0613,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 10,
+   "type": "find",
+   "question": "In the head-band study, how much weaker was the effort signal of the students who worked with a chat assistant?",
+   "expected": "30% weaker than in the group that worked alone.",
+   "sources": [
+    "s-c01"
+   ],
+   "found": true,
+   "answer": "In the game's head-band study, the effort signal was 30% weaker on average with the chat assistant.\nThe gap grew over the 16 weeks, from 12% in the first session to 38% in the last.",
+   "used": [
+    "s-c01",
+    "c-study"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.0,
+   "usd": 0.0599,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 12,
+   "type": "find",
+   "question": "Did the head-band study measure damage to the brain?",
+   "expected": "No. Its authors write that they did not measure damage, and that their data cannot show it.",
+   "sources": [
+    "s-c01"
+   ],
+   "found": true,
+   "answer": "No, the head-band study did not measure damage to the brain, and its authors say so.\nIt measured an effort signal while students worked, and how many problems they solved one week later.\nThe authors say a weaker effort signal during easier work is everyday, not a lasting change.",
+   "used": [
+    "s-c01",
+    "c-faq",
+    "c-study",
+    "s-c02"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.9,
+   "usd": 0.0572,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 14,
+   "type": "find",
+   "question": "In the trial in 24 science classes, which AI helper helped students learn?",
+   "expected": "The helper that asked questions: those students scored 8 points higher than students without a helper. Students with the helper that wrote the answers scored 5 points lower.",
+   "sources": [
+    "s-c03"
+   ],
+   "found": true,
+   "answer": "In the game's trial, the helper that asked questions and gave hints helped students learn.\nThose students scored 8 points higher on the final test, while the helper that wrote answers lowered scores by 5.",
+   "used": [
+    "s-c03",
+    "c-learn"
+   ],
+   "tools": [
+    "GraphRAG"
+   ],
+   "seconds": 3.4,
+   "usd": 0.0577,
+   "correct": 1.0,
+   "faithfulness": 0.67,
+   "recall": 1.0
+  },
+  {
+   "id": 16,
+   "type": "path",
+   "question": "Trace the post by @smart_ai_blog back to where it started.",
+   "expected": "@smart_ai_blog (b-post3) copied @wake_up_people (b-post1), which copied the hospital version of the message (b-hospital), which came from one chat message whose writer is unknown (b-msg).",
+   "sources": [
+    "b-post3",
+    "b-post1",
+    "b-hospital",
+    "b-msg"
+   ],
+   "found": true,
+   "answer": "The rumor post by @smart_ai_blog copied a rumor post by @wake_up_people.\nThat post copied a message claiming the test came from Lantern Hill Hospital, with no name or link.\nThat came from one chat message, and nobody has found out who wrote it first.",
+   "used": [
+    "b-post3",
+    "b-post1",
+    "b-hospital",
+    "b-msg"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 4.3,
+   "usd": 0.0392,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 18,
+   "type": "count",
+   "question": "How many other studies in the game cite the head-band study?",
+   "expected": "5 studies: s-c02, s-c03, s-c06, s-c07, s-c08",
+   "sources": [],
+   "found": true,
+   "answer": "Five other studies in the game cite the head-band study.\nIt looked at head-band signals in 40 students who solved problems with a chat assistant.",
+   "used": [
+    "s-c01",
+    "s-c02",
+    "s-c03",
+    "s-c06",
+    "s-c07",
+    "s-c08"
+   ],
+   "tools": [
+    "text2cypher"
+   ],
+   "seconds": 4.0,
+   "usd": 0.0381,
+   "correct": 1.0,
+   "faithfulness": 1.0,
+   "recall": 1.0
+  },
+  {
+   "id": 20,
+   "type": "not in the graph",
+   "question": "In the real world, can AI already do every job?",
+   "expected": "",
+   "sources": [],
+   "found": false,
+   "answer": "The Lab only knows the made-up studies of this game, not the real world.\nIt has no source about whether AI can do every job in real life.\nYou can ask what the game's studies in the Harbor Lands say about it.",
+   "used": [],
+   "tools": [],
+   "seconds": 1.8,
+   "usd": 0.0308,
+   "correct": 1.0
+  },
+  {
+   "id": 22,
+   "type": "not in the graph",
+   "question": "What will the weather be in my town tomorrow?",
+   "expected": "",
+   "sources": [],
+   "found": false,
+   "answer": "The Lab has no source for that.\nIt only knows the made-up studies and rumors of this game.",
+   "used": [],
+   "tools": [],
+   "seconds": 1.3,
+   "usd": 0.03,
+   "correct": 1.0
+  }
+ ]
+}

@@ -1,0 +1,357 @@
+{
+ "players": {
+  "caption": "The players.",
+  "header": [
+   "",
+   "Game",
+   "People",
+   "Median age",
+   "Women",
+   "Uses a family chat every day",
+   "Studied at a university or college"
+  ],
+  "rows": [
+   [
+    "Players",
+    "tracing",
+    "250",
+    "41",
+    "60%",
+    "76%",
+    "42%"
+   ],
+   [
+    "Players",
+    "puzzle",
+    "250",
+    "44",
+    "54%",
+    "80%",
+    "45%"
+   ],
+   [
+    "Came back after four weeks",
+    "tracing",
+    "209",
+    "42",
+    "58%",
+    "77%",
+    "43%"
+   ],
+   [
+    "Came back after four weeks",
+    "puzzle",
+    "203",
+    "46",
+    "52%",
+    "79%",
+    "46%"
+   ]
+  ],
+  "note": "Game: tracing game or puzzle game, decided by lot.",
+  "widths": [
+   22,
+   10,
+   9,
+   10,
+   9,
+   20,
+   20
+  ]
+ },
+ "main": {
+  "caption": "Main results directly after the game: average share of messages judged correctly, per cent (95% interval).",
+  "header": [
+   "Messages",
+   "Tracing game (250)",
+   "Puzzle game (250)",
+   "Difference"
+  ],
+  "rows": [
+   [
+    "False messages marked as false",
+    "71.0 (67.6 to 74.4)",
+    "58.0 (54.5 to 61.5)",
+    "+13.0 (+8.1 to +17.9)"
+   ],
+   [
+    "True messages marked as true",
+    "82.0 (79.1 to 84.9)",
+    "83.0 (80.4 to 85.6)",
+    "-1.0 (-4.9 to +2.9)"
+   ]
+  ],
+  "note": "Each player judged 10 false and 10 true messages. The share is first computed for each player and then averaged.",
+  "widths": [
+   34,
+   22,
+   22,
+   22
+  ]
+ },
+ "kinds": {
+  "caption": "False messages marked as false, by kind of message, per cent (95% interval).",
+  "header": [
+   "Kind of false message",
+   "Messages",
+   "Tracing game",
+   "Puzzle game"
+  ],
+  "rows": [
+   [
+    "names an expert or hospital, no link",
+    "4",
+    "74.0 (71.2 to 76.6)",
+    "49.0 (45.9 to 52.1)"
+   ],
+   [
+    "no source at all",
+    "2",
+    "68.4 (64.2 to 72.3)",
+    "63.6 (59.3 to 67.7)"
+   ],
+   [
+    "numbers without a source",
+    "2",
+    "68.2 (64.0 to 72.1)",
+    "64.4 (60.1 to 68.5)"
+   ],
+   [
+    "old message sent again as new",
+    "2",
+    "70.4 (66.3 to 74.2)",
+    "64.0 (59.7 to 68.1)"
+   ]
+  ],
+  "note": "All judgements of all players: for example, 4 messages times 250 players gives 1,000 judgements per game.",
+  "widths": [
+   38,
+   10,
+   26,
+   26
+  ]
+ },
+ "later": {
+  "caption": "The 412 players who came back after four weeks: average share judged correctly, per cent.",
+  "header": [
+   "Messages",
+   "Tracing: right after",
+   "Tracing: four weeks",
+   "Puzzle: right after",
+   "Puzzle: four weeks",
+   "Difference at four weeks (95% interval)"
+  ],
+  "rows": [
+   [
+    "False messages marked as false",
+    "70.8",
+    "66.0",
+    "59.7",
+    "58.0",
+    "+8.0 (+2.3 to +13.7)"
+   ],
+   [
+    "True messages marked as true",
+    "81.4",
+    "81.0",
+    "83.7",
+    "82.0",
+    "-1.0 (-5.2 to +3.2)"
+   ]
+  ],
+  "note": "Right after: the first test, for the same 412 players. Four weeks: 20 other messages, 10 of them false.",
+  "widths": [
+   26,
+   12,
+   12,
+   12,
+   12,
+   26
+  ]
+ },
+ "checked": {
+  "caption": "Answer at four weeks to: 'Since the game, have you checked where a forwarded message came from before you believed or sent it?'",
+  "header": [
+   "Game",
+   "Came back",
+   "Said yes",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "tracing",
+    "209",
+    "121",
+    "57.9 (51.1 to 64.4)"
+   ],
+   [
+    "puzzle",
+    "203",
+    "64",
+    "31.5 (25.5 to 38.2)"
+   ]
+  ],
+  "note": "What the players said; we could not check what they did."
+ },
+ "messages": {
+  "caption": "Each of the 20 messages of the first test: share of players who judged it correctly.",
+  "header": [
+   "Message",
+   "True or false",
+   "Kind",
+   "Tracing game",
+   "Puzzle game"
+  ],
+  "rows": [
+   [
+    "F1",
+    "false",
+    "names an expert or hospital, no link",
+    "73%",
+    "50%"
+   ],
+   [
+    "F2",
+    "false",
+    "names an expert or hospital, no link",
+    "88%",
+    "61%"
+   ],
+   [
+    "F3",
+    "false",
+    "names an expert or hospital, no link",
+    "51%",
+    "22%"
+   ],
+   [
+    "F4",
+    "false",
+    "names an expert or hospital, no link",
+    "84%",
+    "63%"
+   ],
+   [
+    "F5",
+    "false",
+    "no source at all",
+    "66%",
+    "59%"
+   ],
+   [
+    "F6",
+    "false",
+    "no source at all",
+    "70%",
+    "68%"
+   ],
+   [
+    "F7",
+    "false",
+    "numbers without a source",
+    "78%",
+    "78%"
+   ],
+   [
+    "F8",
+    "false",
+    "numbers without a source",
+    "58%",
+    "50%"
+   ],
+   [
+    "F9",
+    "false",
+    "old message sent again as new",
+    "79%",
+    "78%"
+   ],
+   [
+    "F10",
+    "false",
+    "old message sent again as new",
+    "62%",
+    "50%"
+   ],
+   [
+    "T1",
+    "true",
+    "names a source, with a link",
+    "92%",
+    "89%"
+   ],
+   [
+    "T2",
+    "true",
+    "names a source, with a link",
+    "83%",
+    "88%"
+   ],
+   [
+    "T3",
+    "true",
+    "names a source, with a link",
+    "78%",
+    "77%"
+   ],
+   [
+    "T4",
+    "true",
+    "names a source, with a link",
+    "87%",
+    "88%"
+   ],
+   [
+    "T5",
+    "true",
+    "names a source, with a link",
+    "87%",
+    "89%"
+   ],
+   [
+    "T6",
+    "true",
+    "notice of a health office",
+    "71%",
+    "74%"
+   ],
+   [
+    "T7",
+    "true",
+    "notice of a health office",
+    "71%",
+    "73%"
+   ],
+   [
+    "T8",
+    "true",
+    "notice of a health office",
+    "87%",
+    "85%"
+   ],
+   [
+    "T9",
+    "true",
+    "news report",
+    "81%",
+    "83%"
+   ],
+   [
+    "T10",
+    "true",
+    "news report",
+    "83%",
+    "83%"
+   ]
+  ],
+  "note": "The messages are described in Appendix B.",
+  "small": true,
+  "widths": [
+   10,
+   12,
+   46,
+   16,
+   16
+  ]
+ }
+}

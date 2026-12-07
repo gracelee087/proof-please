@@ -1,0 +1,1081 @@
+job,agent,accepted,reason,agent_minutes,cost,second,worth_fixing,steps
+B1-01,A,True,,23,2.43,True,False,6
+B1-01,B,True,,24,1.63,True,False,18
+B1-01,C,True,,31,1.87,True,False,24
+B1-01,D,False,misread,64,0.84,False,False,5
+B1-01,E,False,misread,26,4.43,True,True,44
+B1-01,F,False,misread,8,0.23,False,False,23
+B1-02,A,True,,14,4.15,,False,27
+B1-02,B,True,,19,1.14,,False,16
+B1-02,C,False,incomplete,8,2.48,,True,75
+B1-02,D,True,,31,0.62,,False,19
+B1-02,E,False,made up facts,82,9.26,,False,55
+B1-02,F,False,incomplete,14,0.3,,True,87
+B1-03,A,False,incomplete,11,6.0,,False,81
+B1-03,B,False,broken file,7,0.51,,False,24
+B1-03,C,False,incomplete,41,3.49,,False,62
+B1-03,D,False,incomplete,6,0.41,,True,13
+B1-03,E,False,made up facts,39,5.41,,False,111
+B1-03,F,False,broken file,8,0.22,,False,13
+B1-04,A,False,misread,35,1.84,,False,41
+B1-04,B,False,incomplete,42,0.59,,False,33
+B1-04,C,False,incomplete,69,5.39,,False,51
+B1-04,D,False,incomplete,14,0.54,,False,26
+B1-04,E,False,incomplete,14,8.73,,False,40
+B1-04,F,False,incomplete,8,0.17,,False,20
+B1-05,A,False,incomplete,27,1.31,False,False,10
+B1-05,B,False,misread,21,1.22,False,False,7
+B1-05,C,False,misread,99,0.99,False,False,12
+B1-05,D,False,incomplete,18,0.58,False,False,13
+B1-05,E,False,incomplete,33,5.32,False,False,79
+B1-05,F,False,incomplete,10,0.28,False,False,21
+B1-06,A,False,incomplete,54,1.02,,False,37
+B1-06,B,False,misread,36,4.32,,False,15
+B1-06,C,False,broken file,21,4.91,,False,57
+B1-06,D,False,misread,5,0.49,,False,19
+B1-06,E,False,broken file,157,6.72,,False,178
+B1-06,F,False,incomplete,21,0.49,,False,11
+B1-07,A,False,misread,6,1.02,,True,20
+B1-07,B,False,broken file,11,1.59,,False,23
+B1-07,C,False,misread,8,5.29,,True,49
+B1-07,D,False,misread,12,1.49,,False,18
+B1-07,E,False,broken file,25,3.45,,False,56
+B1-07,F,False,incomplete,6,0.24,,False,29
+B1-08,A,False,incomplete,26,4.02,,False,88
+B1-08,B,False,broken file,9,1.18,,False,45
+B1-08,C,False,incomplete,53,4.1,,False,19
+B1-08,D,False,incomplete,11,1.22,,False,43
+B1-08,E,False,misread,18,3.13,,False,54
+B1-08,F,False,misread,11,0.19,,False,31
+B1-09,A,False,misread,20,1.78,,False,57
+B1-09,B,False,incomplete,13,1.56,,False,44
+B1-09,C,False,broken file,35,3.19,,False,21
+B1-09,D,False,broken file,10,0.69,,False,16
+B1-09,E,False,incomplete,32,4.3,,False,15
+B1-09,F,False,broken file,7,0.67,,False,45
+B1-10,A,False,broken file,33,2.76,,False,20
+B1-10,B,False,misread,27,2.42,,False,26
+B1-10,C,False,broken file,64,3.25,,False,45
+B1-10,D,False,made up facts,7,0.25,,False,25
+B1-10,E,False,made up facts,19,4.75,,True,23
+B1-10,F,False,misread,8,0.3,,False,28
+B1-11,A,False,incomplete,24,1.74,,False,67
+B1-11,B,False,misread,7,0.58,,False,28
+B1-11,C,False,misread,35,5.46,,False,58
+B1-11,D,False,incomplete,15,0.43,,False,37
+B1-11,E,False,misread,80,3.44,,False,93
+B1-11,F,False,incomplete,5,0.23,,False,27
+B1-12,A,False,misread,12,1.33,False,False,45
+B1-12,B,False,misread,21,3.72,False,False,15
+B1-12,C,False,misread,36,8.35,False,False,39
+B1-12,D,False,incomplete,6,1.15,False,True,20
+B1-12,E,False,misread,38,7.96,False,False,73
+B1-12,F,False,incomplete,12,0.21,False,False,4
+B1-13,A,False,misread,12,2.93,,False,58
+B1-13,B,False,broken file,12,1.65,,False,25
+B1-13,C,False,broken file,15,3.71,,False,62
+B1-13,D,False,misread,17,0.8,,False,8
+B1-13,E,False,incomplete,38,5.53,,False,24
+B1-13,F,False,incomplete,3,0.09,,False,8
+B1-14,A,False,broken file,20,2.53,,False,56
+B1-14,B,False,misread,6,0.78,,False,22
+B1-14,C,False,incomplete,88,9.47,,False,19
+B1-14,D,False,incomplete,10,0.34,,False,12
+B1-14,E,False,broken file,58,3.23,,False,87
+B1-14,F,False,broken file,22,0.28,,False,18
+B1-15,A,False,incomplete,15,2.17,,False,54
+B1-15,B,False,incomplete,34,0.94,,False,13
+B1-15,C,False,broken file,13,1.99,,False,32
+B1-15,D,False,incomplete,11,0.6,,False,19
+B1-15,E,False,broken file,32,4.07,,False,57
+B1-15,F,False,broken file,9,0.25,,False,14
+B2-01,A,False,misread,29,4.03,False,True,22
+B2-01,B,False,stopped,1440,0.68,False,False,148
+B2-01,C,False,made up facts,13,5.43,False,True,44
+B2-01,D,False,made up facts,44,0.79,False,False,17
+B2-01,E,False,misread,43,3.88,False,False,67
+B2-01,F,False,misread,5,0.22,False,True,21
+B2-02,A,False,incomplete,48,4.85,,False,16
+B2-02,B,False,misread,30,1.78,,False,36
+B2-02,C,False,misread,21,1.04,,True,80
+B2-02,D,False,incomplete,9,1.35,,False,9
+B2-02,E,False,incomplete,24,3.99,,False,211
+B2-02,F,False,incomplete,15,0.24,,True,16
+B2-03,A,False,incomplete,27,0.86,False,True,46
+B2-03,B,False,incomplete,7,2.6,False,False,46
+B2-03,C,False,misread,14,2.09,False,True,103
+B2-03,D,False,incomplete,6,0.3,False,False,36
+B2-03,E,False,incomplete,32,4.08,False,False,52
+B2-03,F,False,stopped,1,0.42,False,False,11
+B2-04,A,False,broken file,13,5.43,,False,29
+B2-04,B,False,misread,5,1.24,,False,41
+B2-04,C,False,broken file,14,2.24,,True,19
+B2-04,D,False,broken file,10,0.67,,False,11
+B2-04,E,False,incomplete,8,3.54,,False,53
+B2-04,F,False,broken file,52,0.23,,False,19
+B2-05,A,False,incomplete,17,1.66,,True,94
+B2-05,B,False,incomplete,14,1.37,,False,23
+B2-05,C,False,incomplete,77,8.01,,False,48
+B2-05,D,False,misread,9,0.64,,False,9
+B2-05,E,False,incomplete,49,3.95,,False,261
+B2-05,F,False,broken file,2,0.75,,False,18
+B2-06,A,False,misread,52,1.15,,False,38
+B2-06,B,False,incomplete,16,3.12,,False,20
+B2-06,C,False,incomplete,37,2.34,,False,60
+B2-06,D,False,misread,4,0.83,,True,95
+B2-06,E,False,broken file,24,4.18,,True,183
+B2-06,F,False,misread,3,0.54,,False,17
+B2-07,A,False,incomplete,11,2.59,,True,42
+B2-07,B,False,incomplete,16,1.18,,False,27
+B2-07,C,False,misread,19,4.12,,False,87
+B2-07,D,False,broken file,4,0.76,,False,7
+B2-07,E,False,broken file,19,4.26,,False,122
+B2-07,F,False,incomplete,15,0.3,,False,25
+B2-08,A,False,misread,66,2.4,,False,26
+B2-08,B,False,incomplete,15,1.54,,False,33
+B2-08,C,False,misread,29,6.66,,False,120
+B2-08,D,True,,6,0.43,,False,22
+B2-08,E,False,made up facts,32,5.78,,True,99
+B2-08,F,False,incomplete,13,0.23,,False,15
+B2-09,A,False,incomplete,39,2.04,,False,89
+B2-09,B,False,misread,77,0.84,,False,45
+B2-09,C,False,broken file,17,3.15,,False,25
+B2-09,D,False,misread,17,0.51,,True,30
+B2-09,E,False,misread,54,4.22,,True,15
+B2-09,F,False,incomplete,11,0.23,,False,33
+B2-10,A,False,incomplete,46,2.08,,False,59
+B2-10,B,False,misread,24,1.21,,False,32
+B2-10,C,False,broken file,15,1.89,,False,119
+B2-10,D,False,incomplete,18,0.69,,False,48
+B2-10,E,False,incomplete,83,4.03,,False,37
+B2-10,F,False,broken file,14,0.19,,False,20
+B2-11,A,False,incomplete,8,2.2,False,False,26
+B2-11,B,False,incomplete,16,1.87,False,False,16
+B2-11,C,False,misread,15,1.57,False,False,32
+B2-11,D,False,incomplete,13,0.58,False,False,24
+B2-11,E,False,incomplete,11,3.47,False,False,95
+B2-11,F,False,incomplete,10,0.41,False,False,16
+B2-12,A,False,incomplete,16,1.69,False,False,60
+B2-12,B,False,incomplete,14,1.12,False,False,53
+B2-12,C,False,incomplete,18,3.78,False,False,85
+B2-12,D,False,incomplete,19,0.39,False,False,18
+B2-12,E,False,broken file,30,3.58,False,False,85
+B2-12,F,False,incomplete,6,0.4,False,False,8
+B2-13,A,False,incomplete,60,1.36,,False,24
+B2-13,B,False,incomplete,8,1.86,,False,35
+B2-13,C,False,incomplete,25,5.36,,False,54
+B2-13,D,False,incomplete,32,1.04,,True,17
+B2-13,E,False,broken file,18,5.07,,False,62
+B2-13,F,False,misread,3,0.24,,False,15
+B2-14,A,False,incomplete,16,3.36,,True,100
+B2-14,B,False,incomplete,19,0.85,,False,54
+B2-14,C,False,incomplete,27,13.73,,True,147
+B2-14,D,False,incomplete,11,0.48,,True,26
+B2-14,E,False,incomplete,43,11.47,,True,47
+B2-14,F,False,made up facts,8,0.27,,True,9
+B2-15,A,False,incomplete,40,4.2,,False,27
+B2-15,B,False,incomplete,29,0.74,,False,22
+B2-15,C,False,misread,26,3.27,,False,69
+B2-15,D,False,misread,6,0.27,,False,42
+B2-15,E,False,incomplete,24,6.8,,False,81
+B2-15,F,False,misread,5,0.42,,False,16
+B3-01,A,False,misread,16,1.28,True,False,29
+B3-01,B,True,,55,0.83,True,False,43
+B3-01,C,False,incomplete,25,6.65,False,True,52
+B3-01,D,False,broken file,16,0.75,False,True,14
+B3-01,E,False,incomplete,10,4.16,False,True,221
+B3-01,F,False,incomplete,4,0.08,False,False,36
+B3-02,A,False,misread,15,2.66,,False,32
+B3-02,B,False,misread,16,1.91,,False,11
+B3-02,C,False,misread,19,15.37,,False,53
+B3-02,D,False,incomplete,16,0.38,,False,34
+B3-02,E,False,incomplete,26,2.54,,False,61
+B3-02,F,False,misread,8,0.22,,False,10
+B3-03,A,False,misread,14,1.58,,False,29
+B3-03,B,False,incomplete,10,1.05,,False,27
+B3-03,C,False,incomplete,32,0.93,,False,11
+B3-03,D,False,misread,28,0.6,,True,20
+B3-03,E,False,incomplete,27,6.15,,False,31
+B3-03,F,False,misread,47,0.95,,False,20
+B3-04,A,False,incomplete,62,4.34,,False,28
+B3-04,B,False,incomplete,25,0.9,,False,32
+B3-04,C,False,incomplete,31,3.46,,False,43
+B3-04,D,False,incomplete,57,0.92,,False,30
+B3-04,E,False,incomplete,40,3.31,,False,41
+B3-04,F,False,misread,5,0.18,,False,14
+B3-05,A,False,broken file,14,4.0,,False,91
+B3-05,B,False,broken file,21,1.09,,False,39
+B3-05,C,False,misread,14,3.17,,True,49
+B3-05,D,False,broken file,17,0.79,,False,23
+B3-05,E,False,incomplete,171,3.28,,False,112
+B3-05,F,False,misread,9,0.31,,False,28
+B3-06,A,False,misread,14,3.28,,False,53
+B3-06,B,False,made up facts,9,0.72,,True,47
+B3-06,C,False,misread,90,5.38,,False,53
+B3-06,D,False,misread,30,1.37,,False,26
+B3-06,E,False,misread,50,4.8,,False,55
+B3-06,F,False,incomplete,13,0.63,,False,22
+B3-07,A,False,misread,22,3.58,,False,20
+B3-07,B,False,stopped,1440,1.11,,False,50
+B3-07,C,False,misread,17,4.41,,False,42
+B3-07,D,False,incomplete,11,0.59,,False,20
+B3-07,E,False,incomplete,56,2.32,,False,38
+B3-07,F,False,broken file,4,0.17,,False,10
+B3-08,A,False,incomplete,48,2.71,,False,39
+B3-08,B,False,made up facts,26,0.75,,False,23
+B3-08,C,False,incomplete,36,3.28,,False,25
+B3-08,D,False,misread,17,1.93,,False,20
+B3-08,E,False,incomplete,57,3.58,,False,72
+B3-08,F,False,broken file,6,0.29,,False,56
+B3-09,A,False,incomplete,22,4.52,,False,72
+B3-09,B,False,stopped,4,0.51,,False,22
+B3-09,C,False,misread,13,2.6,,False,55
+B3-09,D,False,misread,33,1.2,,True,29
+B3-09,E,False,misread,44,4.31,,False,88
+B3-09,F,False,misread,5,0.6,,False,12
+B3-10,A,False,misread,21,2.27,,False,25
+B3-10,B,False,broken file,19,1.04,,False,12
+B3-10,C,False,incomplete,26,7.2,,False,44
+B3-10,D,False,incomplete,11,0.66,,False,27
+B3-10,E,False,broken file,20,12.63,,False,58
+B3-10,F,False,misread,5,0.31,,False,38
+B3-11,A,False,misread,25,2.61,,False,34
+B3-11,B,False,made up facts,20,1.75,,False,15
+B3-11,C,False,misread,18,8.88,,False,56
+B3-11,D,False,incomplete,24,0.51,,False,13
+B3-11,E,False,misread,109,2.1,,False,72
+B3-11,F,False,stopped,1440,0.41,,False,33
+B3-12,A,False,misread,30,3.38,False,False,113
+B3-12,B,False,misread,9,2.1,False,False,56
+B3-12,C,False,broken file,28,2.54,False,False,60
+B3-12,D,False,broken file,4,0.42,False,False,9
+B3-12,E,False,incomplete,8,8.65,False,False,98
+B3-12,F,False,incomplete,10,0.37,False,False,17
+B3-13,A,False,incomplete,11,2.64,,False,34
+B3-13,B,False,misread,24,0.96,,False,41
+B3-13,C,False,broken file,77,4.97,,False,154
+B3-13,D,False,misread,3,0.99,,False,15
+B3-13,E,False,misread,11,2.41,,False,28
+B3-13,F,False,incomplete,10,0.57,,False,19
+B3-14,A,False,broken file,14,1.14,,False,39
+B3-14,B,False,broken file,11,0.62,,False,25
+B3-14,C,False,incomplete,15,4.1,,True,46
+B3-14,D,False,broken file,20,0.78,,False,27
+B3-14,E,False,broken file,62,6.18,,False,77
+B3-14,F,False,broken file,3,0.39,,False,8
+B3-15,A,False,incomplete,21,3.62,,False,18
+B3-15,B,False,incomplete,21,0.89,,False,24
+B3-15,C,False,misread,15,3.61,,True,64
+B3-15,D,False,broken file,18,0.72,,False,12
+B3-15,E,False,misread,42,5.93,,False,65
+B3-15,F,False,broken file,4,0.22,,False,48
+D1-01,A,False,misread,10,2.49,,False,84
+D1-01,B,False,misread,16,0.82,,False,44
+D1-01,C,False,made up facts,28,4.16,,False,212
+D1-01,D,False,misread,6,1.01,,False,17
+D1-01,E,False,incomplete,41,4.56,,False,127
+D1-01,F,False,misread,12,0.57,,False,11
+D1-02,A,False,incomplete,10,2.46,,False,83
+D1-02,B,False,broken file,15,1.82,,False,8
+D1-02,C,False,incomplete,50,5.87,,False,70
+D1-02,D,False,incomplete,10,0.7,,False,22
+D1-02,E,False,misread,51,3.82,,False,45
+D1-02,F,False,incomplete,12,0.33,,False,27
+D1-03,A,False,broken file,21,1.3,,False,28
+D1-03,B,False,misread,15,1.18,,False,52
+D1-03,C,False,incomplete,22,2.9,,False,189
+D1-03,D,False,incomplete,43,0.63,,False,15
+D1-03,E,True,,19,3.94,,False,37
+D1-03,F,False,incomplete,5,0.33,,False,18
+D1-04,A,False,incomplete,34,1.58,,False,42
+D1-04,B,False,broken file,10,1.39,,True,37
+D1-04,C,False,misread,12,3.34,,True,207
+D1-04,D,False,misread,7,0.5,,False,29
+D1-04,E,False,broken file,18,5.94,,False,115
+D1-04,F,False,broken file,9,0.46,,False,16
+D1-05,A,False,incomplete,37,1.45,,True,36
+D1-05,B,False,broken file,7,1.59,,False,51
+D1-05,C,False,misread,23,8.0,,False,76
+D1-05,D,False,misread,38,0.56,,False,18
+D1-05,E,False,incomplete,22,4.68,,False,30
+D1-05,F,False,incomplete,10,0.43,,False,28
+D1-06,A,False,misread,23,2.65,,False,47
+D1-06,B,False,incomplete,61,2.22,,True,41
+D1-06,C,False,incomplete,22,3.93,,False,54
+D1-06,D,False,incomplete,25,0.29,,False,20
+D1-06,E,False,broken file,27,4.11,,False,109
+D1-06,F,False,incomplete,4,0.28,,False,47
+D1-07,A,False,misread,6,7.98,False,False,10
+D1-07,B,False,broken file,16,1.1,False,False,8
+D1-07,C,False,misread,10,4.15,False,False,118
+D1-07,D,False,broken file,46,0.62,False,False,16
+D1-07,E,False,broken file,58,8.28,False,False,91
+D1-07,F,False,incomplete,1,0.24,False,False,11
+D1-08,A,False,misread,21,3.35,,False,27
+D1-08,B,False,incomplete,21,0.43,,True,32
+D1-08,C,False,broken file,11,8.13,,False,94
+D1-08,D,False,incomplete,15,0.43,,False,10
+D1-08,E,False,broken file,142,9.6,,False,107
+D1-08,F,False,misread,3,0.28,,False,8
+D1-09,A,True,,39,1.62,,False,15
+D1-09,B,False,made up facts,38,1.78,,False,43
+D1-09,C,False,misread,32,11.91,,False,207
+D1-09,D,False,incomplete,41,0.26,,True,30
+D1-09,E,False,made up facts,57,1.64,,False,184
+D1-09,F,False,misread,19,0.51,,False,9
+D1-10,A,False,misread,26,2.04,False,False,16
+D1-10,B,False,incomplete,9,1.58,False,False,53
+D1-10,C,False,misread,22,3.39,False,False,39
+D1-10,D,False,incomplete,40,0.69,False,False,45
+D1-10,E,False,incomplete,15,4.69,False,False,105
+D1-10,F,False,broken file,14,0.58,False,False,9
+D1-11,A,False,misread,16,1.61,,False,41
+D1-11,B,False,misread,7,1.28,,False,40
+D1-11,C,False,broken file,17,3.69,,False,37
+D1-11,D,False,incomplete,16,1.46,,False,10
+D1-11,E,False,incomplete,30,6.22,,False,44
+D1-11,F,False,misread,12,0.17,,False,12
+D1-12,A,False,incomplete,17,1.68,,False,22
+D1-12,B,False,incomplete,6,0.75,,False,38
+D1-12,C,False,misread,8,4.4,,False,38
+D1-12,D,False,misread,17,1.07,,False,10
+D1-12,E,False,stopped,1440,3.21,,False,225
+D1-12,F,False,incomplete,21,0.27,,False,34
+D1-13,A,False,incomplete,28,1.09,,False,10
+D1-13,B,False,broken file,8,0.84,,False,20
+D1-13,C,False,incomplete,15,5.03,,False,82
+D1-13,D,False,incomplete,7,1.16,,True,19
+D1-13,E,False,incomplete,73,4.85,,False,40
+D1-13,F,False,incomplete,3,0.43,,True,13
+D1-14,A,False,broken file,24,2.66,,False,12
+D1-14,B,False,broken file,24,1.12,,False,53
+D1-14,C,False,incomplete,39,4.2,,False,145
+D1-14,D,False,incomplete,29,1.53,,True,25
+D1-14,E,False,incomplete,52,4.13,,False,130
+D1-14,F,False,broken file,6,0.71,,False,15
+D1-15,A,False,incomplete,17,1.56,,False,25
+D1-15,B,False,incomplete,18,1.03,,False,22
+D1-15,C,False,incomplete,24,4.2,,False,57
+D1-15,D,False,incomplete,17,0.66,,False,36
+D1-15,E,False,incomplete,111,5.86,,False,82
+D1-15,F,False,broken file,13,0.53,,False,10
+F1-01,A,False,misread,99,2.23,,False,134
+F1-01,B,False,broken file,29,2.83,,False,32
+F1-01,C,True,,21,2.22,,False,79
+F1-01,D,False,made up facts,32,0.76,,False,33
+F1-01,E,False,misread,9,5.58,,True,62
+F1-01,F,False,misread,15,0.37,,False,29
+F1-02,A,False,incomplete,52,3.11,,False,41
+F1-02,B,False,incomplete,12,0.53,,False,42
+F1-02,C,False,misread,15,7.39,,False,21
+F1-02,D,False,incomplete,33,0.59,,True,20
+F1-02,E,False,incomplete,53,5.17,,False,113
+F1-02,F,False,stopped,1440,0.24,,False,33
+F1-03,A,False,incomplete,20,2.9,,False,26
+F1-03,B,False,incomplete,19,0.88,,False,28
+F1-03,C,False,made up facts,7,5.53,,False,50
+F1-03,D,False,misread,7,0.7,,False,14
+F1-03,E,False,misread,21,2.96,,False,35
+F1-03,F,False,misread,6,0.22,,False,10
+F1-04,A,False,incomplete,30,2.1,,False,132
+F1-04,B,False,incomplete,19,0.99,,False,18
+F1-04,C,False,misread,52,9.4,,False,84
+F1-04,D,False,incomplete,5,0.94,,False,26
+F1-04,E,False,incomplete,36,3.38,,False,50
+F1-04,F,False,incomplete,22,0.15,,False,21
+F1-05,A,False,incomplete,17,1.94,,False,19
+F1-05,B,False,misread,52,1.02,,False,24
+F1-05,C,False,incomplete,10,2.23,,False,58
+F1-05,D,False,stopped,7,0.6,,False,27
+F1-05,E,False,misread,28,4.1,,False,211
+F1-05,F,False,misread,7,1.13,,False,16
+F1-06,A,False,incomplete,6,1.16,,False,19
+F1-06,B,False,misread,19,1.57,,False,93
+F1-06,C,False,misread,23,2.08,,False,26
+F1-06,D,False,broken file,10,1.09,,False,11
+F1-06,E,False,incomplete,19,8.21,,True,44
+F1-06,F,False,incomplete,7,0.29,,False,9
+F1-07,A,False,incomplete,7,3.33,False,False,52
+F1-07,B,False,incomplete,10,0.9,False,False,15
+F1-07,C,False,misread,46,3.49,False,False,59
+F1-07,D,False,incomplete,4,0.51,False,True,13
+F1-07,E,False,incomplete,29,1.89,False,False,76
+F1-07,F,False,misread,4,0.51,False,True,13
+F1-08,A,False,incomplete,15,1.25,False,False,55
+F1-08,B,False,misread,26,1.94,False,False,23
+F1-08,C,False,made up facts,26,3.44,False,True,64
+F1-08,D,False,misread,15,0.35,False,True,35
+F1-08,E,False,made up facts,19,4.69,False,True,53
+F1-08,F,False,misread,3,0.43,False,True,8
+F1-09,A,False,incomplete,11,2.84,,False,37
+F1-09,B,False,incomplete,41,0.84,,False,25
+F1-09,C,False,broken file,31,2.45,,False,24
+F1-09,D,False,incomplete,15,0.85,,False,52
+F1-09,E,False,misread,55,4.02,,False,213
+F1-09,F,False,incomplete,2,0.31,,True,26
+F1-10,A,False,incomplete,10,3.57,False,False,49
+F1-10,B,False,broken file,19,1.14,False,False,64
+F1-10,C,False,made up facts,18,3.67,False,False,27
+F1-10,D,False,incomplete,14,0.42,False,False,33
+F1-10,E,False,incomplete,22,5.82,False,False,51
+F1-10,F,False,incomplete,20,0.49,False,False,51
+F1-11,A,False,misread,20,4.68,,False,61
+F1-11,B,False,misread,19,1.38,,False,33
+F1-11,C,False,incomplete,7,4.69,,True,42
+F1-11,D,False,misread,7,0.46,,False,30
+F1-11,E,False,broken file,70,9.27,,False,68
+F1-11,F,False,misread,11,0.31,,False,6
+F1-12,A,False,incomplete,19,1.54,False,False,16
+F1-12,B,False,broken file,30,0.92,False,False,28
+F1-12,C,False,misread,29,3.82,False,False,113
+F1-12,D,False,misread,17,0.97,False,False,11
+F1-12,E,False,incomplete,20,5.81,False,False,62
+F1-12,F,False,misread,17,0.45,False,False,8
+F1-13,A,False,broken file,36,0.88,True,True,41
+F1-13,B,True,,23,0.95,True,False,11
+F1-13,C,True,,19,3.27,False,False,60
+F1-13,D,False,misread,8,0.65,False,False,23
+F1-13,E,False,incomplete,26,3.48,False,False,93
+F1-13,F,False,made up facts,9,1.05,False,False,8
+F1-14,A,False,misread,42,1.65,,False,30
+F1-14,B,False,broken file,80,0.66,,False,17
+F1-14,C,False,misread,24,2.27,,False,87
+F1-14,D,False,misread,11,2.04,,False,20
+F1-14,E,False,broken file,48,6.54,,False,106
+F1-14,F,False,broken file,30,0.17,,False,16
+F1-15,A,False,incomplete,13,3.4,,False,54
+F1-15,B,False,misread,34,1.2,,False,12
+F1-15,C,False,broken file,21,9.62,,False,13
+F1-15,D,False,incomplete,5,0.62,,False,84
+F1-15,E,False,incomplete,47,6.7,,True,178
+F1-15,F,False,broken file,7,0.37,,False,10
+H1-01,A,False,broken file,23,1.65,,False,38
+H1-01,B,False,misread,4,1.78,,False,21
+H1-01,C,False,made up facts,121,4.93,,False,39
+H1-01,D,False,incomplete,5,1.44,,True,14
+H1-01,E,False,incomplete,17,7.32,,False,139
+H1-01,F,False,incomplete,14,0.29,,True,13
+H1-02,A,False,misread,15,2.04,False,False,38
+H1-02,B,False,misread,31,0.5,False,False,45
+H1-02,C,False,broken file,14,2.11,False,False,40
+H1-02,D,False,broken file,12,0.43,False,False,24
+H1-02,E,False,misread,24,2.53,False,False,44
+H1-02,F,False,broken file,10,0.62,False,False,13
+H1-03,A,False,incomplete,22,3.34,False,False,95
+H1-03,B,False,misread,6,1.27,False,True,12
+H1-03,C,False,incomplete,14,4.43,False,False,40
+H1-03,D,False,incomplete,6,0.8,False,False,50
+H1-03,E,True,,55,7.26,False,False,23
+H1-03,F,False,misread,49,0.2,False,False,17
+H1-04,A,False,misread,13,1.89,False,False,25
+H1-04,B,False,incomplete,20,0.7,False,False,19
+H1-04,C,False,misread,26,2.57,False,False,37
+H1-04,D,False,incomplete,26,0.56,False,False,11
+H1-04,E,False,incomplete,19,5.18,False,False,34
+H1-04,F,False,broken file,7,0.13,False,False,27
+H1-05,A,False,incomplete,44,2.42,,False,41
+H1-05,B,False,misread,24,3.3,,False,66
+H1-05,C,False,misread,13,3.16,,False,33
+H1-05,D,False,misread,8,0.67,,False,46
+H1-05,E,False,broken file,23,10.18,,True,43
+H1-05,F,False,broken file,5,0.44,,False,7
+H1-06,A,False,misread,18,1.84,,False,136
+H1-06,B,False,incomplete,16,0.98,,False,36
+H1-06,C,False,misread,48,8.22,,False,109
+H1-06,D,False,incomplete,6,0.8,,False,61
+H1-06,E,False,made up facts,133,6.72,,False,37
+H1-06,F,False,incomplete,4,0.57,,False,8
+H1-07,A,False,made up facts,35,3.23,,False,11
+H1-07,B,False,incomplete,9,1.66,,False,32
+H1-07,C,False,incomplete,24,6.99,,False,90
+H1-07,D,False,incomplete,19,1.03,,False,22
+H1-07,E,False,incomplete,24,5.43,,False,78
+H1-07,F,False,misread,20,0.3,,False,37
+H1-08,A,False,incomplete,13,1.67,,False,120
+H1-08,B,False,incomplete,13,0.69,,False,58
+H1-08,C,False,broken file,27,4.25,,False,66
+H1-08,D,False,incomplete,18,0.81,,False,15
+H1-08,E,False,incomplete,36,5.57,,False,30
+H1-08,F,False,broken file,16,0.35,,False,17
+H1-09,A,True,,13,1.61,,False,18
+H1-09,B,False,misread,22,1.36,,True,24
+H1-09,C,False,misread,57,5.52,,False,29
+H1-09,D,False,misread,21,0.36,,True,16
+H1-09,E,False,misread,23,2.5,,False,126
+H1-09,F,False,incomplete,4,0.6,,False,24
+H1-10,A,False,incomplete,23,1.52,,True,25
+H1-10,B,False,misread,14,2.7,,False,46
+H1-10,C,False,incomplete,27,0.73,,False,205
+H1-10,D,False,incomplete,11,0.39,,False,26
+H1-10,E,False,stopped,38,4.43,,False,42
+H1-10,F,False,broken file,12,0.36,,False,12
+H1-11,A,False,misread,8,1.25,,False,22
+H1-11,B,False,incomplete,10,0.98,,False,19
+H1-11,C,False,misread,29,1.13,,False,45
+H1-11,D,False,made up facts,11,0.86,,False,47
+H1-11,E,False,incomplete,53,4.11,,False,34
+H1-11,F,False,misread,7,0.37,,False,8
+H1-12,A,False,incomplete,10,12.08,,False,39
+H1-12,B,False,incomplete,9,1.08,,False,63
+H1-12,C,False,incomplete,12,1.5,,False,67
+H1-12,D,False,broken file,7,0.96,,False,17
+H1-12,E,False,broken file,89,12.95,,True,56
+H1-12,F,False,incomplete,13,0.71,,False,15
+H1-13,A,False,misread,18,1.36,False,False,31
+H1-13,B,False,made up facts,14,1.83,False,False,29
+H1-13,C,False,misread,14,3.23,False,False,48
+H1-13,D,False,misread,6,0.44,False,False,17
+H1-13,E,False,misread,43,9.58,False,True,102
+H1-13,F,False,incomplete,6,0.69,False,False,18
+H1-14,A,False,misread,43,3.55,,False,69
+H1-14,B,False,incomplete,16,1.28,,True,24
+H1-14,C,False,incomplete,34,2.75,,False,19
+H1-14,D,False,incomplete,5,0.4,,True,20
+H1-14,E,False,misread,39,6.79,,False,27
+H1-14,F,False,incomplete,3,0.5,,True,22
+H1-15,A,False,broken file,19,5.27,,False,4
+H1-15,B,False,incomplete,20,0.41,,False,25
+H1-15,C,False,incomplete,5,3.83,,False,18
+H1-15,D,False,incomplete,7,0.71,,False,13
+H1-15,E,False,broken file,17,2.74,,False,44
+H1-15,F,False,broken file,5,0.48,,False,12
+K1-01,A,False,misread,12,1.76,,False,37
+K1-01,B,False,incomplete,25,1.91,,False,28
+K1-01,C,False,stopped,1440,4.86,,False,302
+K1-01,D,False,misread,7,0.94,,False,23
+K1-01,E,False,misread,25,3.72,,True,68
+K1-01,F,False,misread,19,0.57,,False,47
+K1-02,A,False,incomplete,9,0.62,,True,77
+K1-02,B,False,broken file,15,0.93,,False,25
+K1-02,C,False,incomplete,20,3.68,,True,138
+K1-02,D,False,misread,10,0.22,,True,84
+K1-02,E,False,incomplete,34,7.25,,True,21
+K1-02,F,False,misread,8,0.09,,False,18
+K1-03,A,False,misread,28,2.24,,False,50
+K1-03,B,False,incomplete,16,1.06,,False,18
+K1-03,C,False,incomplete,23,1.4,,False,77
+K1-03,D,False,misread,25,0.22,,False,19
+K1-03,E,False,incomplete,24,9.78,,False,80
+K1-03,F,False,broken file,14,0.21,,False,111
+K1-04,A,False,broken file,63,4.81,,False,15
+K1-04,B,False,incomplete,9,1.05,,False,30
+K1-04,C,False,broken file,25,3.36,,False,47
+K1-04,D,False,incomplete,11,0.75,,False,42
+K1-04,E,False,incomplete,85,5.16,,False,45
+K1-04,F,False,broken file,31,0.24,,False,26
+K1-05,A,False,broken file,19,1.51,,False,58
+K1-05,B,False,misread,22,3.36,,False,17
+K1-05,C,False,broken file,9,1.39,,False,91
+K1-05,D,False,incomplete,20,0.26,,False,49
+K1-05,E,False,incomplete,58,4.83,,False,90
+K1-05,F,False,incomplete,6,0.13,,False,21
+K1-06,A,False,broken file,6,2.0,False,False,19
+K1-06,B,False,broken file,8,1.3,False,False,20
+K1-06,C,False,misread,46,2.84,False,False,65
+K1-06,D,False,incomplete,10,0.89,False,False,27
+K1-06,E,False,incomplete,19,6.78,False,False,71
+K1-06,F,False,broken file,2,0.22,False,False,18
+K1-07,A,False,broken file,18,6.57,,False,32
+K1-07,B,False,incomplete,4,0.8,,False,22
+K1-07,C,False,broken file,17,4.57,,True,74
+K1-07,D,False,stopped,1440,0.38,,False,191
+K1-07,E,False,misread,38,2.38,,False,86
+K1-07,F,False,incomplete,3,0.36,,False,8
+K1-08,A,False,misread,15,1.96,,False,47
+K1-08,B,False,incomplete,22,2.32,,True,14
+K1-08,C,False,broken file,14,5.71,,False,39
+K1-08,D,False,incomplete,23,0.52,,False,23
+K1-08,E,False,misread,19,6.8,,False,28
+K1-08,F,False,stopped,1440,0.35,,False,33
+K1-09,A,False,broken file,22,1.01,False,False,35
+K1-09,B,False,incomplete,40,0.85,False,False,35
+K1-09,C,False,incomplete,24,3.56,False,False,62
+K1-09,D,False,misread,11,0.58,False,True,14
+K1-09,E,False,incomplete,13,5.87,False,False,88
+K1-09,F,False,misread,11,0.27,False,False,12
+K1-10,A,False,stopped,1440,1.83,False,False,107
+K1-10,B,False,broken file,17,0.78,False,False,32
+K1-10,C,False,incomplete,18,3.22,False,False,74
+K1-10,D,False,stopped,1440,0.22,False,False,47
+K1-10,E,False,made up facts,98,7.52,False,False,232
+K1-10,F,False,misread,2,0.39,False,False,6
+K1-11,A,False,broken file,6,4.02,,True,55
+K1-11,B,False,incomplete,19,1.43,,False,67
+K1-11,C,False,misread,13,2.21,,False,109
+K1-11,D,False,incomplete,8,0.91,,True,23
+K1-11,E,False,incomplete,27,4.0,,True,81
+K1-11,F,False,misread,17,0.2,,False,10
+K1-12,A,False,broken file,65,3.29,,False,14
+K1-12,B,False,misread,11,0.81,,False,21
+K1-12,C,False,incomplete,28,1.47,,False,183
+K1-12,D,False,incomplete,10,0.47,,False,16
+K1-12,E,False,incomplete,35,6.09,,False,28
+K1-12,F,False,incomplete,3,0.36,,False,26
+K1-13,A,False,incomplete,13,1.72,,False,40
+K1-13,B,False,misread,11,1.04,,False,21
+K1-13,C,False,incomplete,27,5.84,,False,46
+K1-13,D,False,incomplete,37,2.54,,False,14
+K1-13,E,False,misread,11,5.98,,False,95
+K1-13,F,False,incomplete,23,0.27,,False,10
+K1-14,A,False,misread,15,1.43,False,False,22
+K1-14,B,False,broken file,18,1.41,False,False,26
+K1-14,C,False,incomplete,34,1.65,False,True,53
+K1-14,D,False,made up facts,7,0.48,False,False,22
+K1-14,E,False,made up facts,41,7.16,False,False,51
+K1-14,F,False,incomplete,7,0.46,False,False,31
+K1-15,A,False,misread,35,1.35,,False,20
+K1-15,B,False,broken file,23,1.01,,False,21
+K1-15,C,False,incomplete,86,2.44,,False,13
+K1-15,D,False,broken file,36,0.87,,False,24
+K1-15,E,False,incomplete,18,3.22,,False,48
+K1-15,F,False,incomplete,11,0.77,,False,15
+K2-01,A,True,,58,2.58,True,False,11
+K2-01,B,False,incomplete,4,1.36,False,False,22
+K2-01,C,False,incomplete,11,4.05,False,False,129
+K2-01,D,True,,11,0.91,False,False,7
+K2-01,E,False,misread,64,3.09,False,False,52
+K2-01,F,False,made up facts,6,0.15,False,False,8
+K2-02,A,False,misread,23,2.98,,False,32
+K2-02,B,False,misread,10,2.5,,False,23
+K2-02,C,False,misread,53,4.86,,False,40
+K2-02,D,False,broken file,4,0.9,,True,54
+K2-02,E,False,incomplete,53,6.55,,False,68
+K2-02,F,False,broken file,4,0.21,,False,15
+K2-03,A,False,misread,11,1.14,False,False,16
+K2-03,B,False,misread,21,1.22,False,False,85
+K2-03,C,False,incomplete,23,4.87,False,False,154
+K2-03,D,False,misread,20,0.98,False,False,40
+K2-03,E,False,misread,40,3.05,False,False,59
+K2-03,F,False,incomplete,3,0.12,False,False,10
+K2-04,A,False,incomplete,34,2.16,,False,58
+K2-04,B,False,broken file,33,1.21,,False,19
+K2-04,C,False,broken file,17,2.94,,False,75
+K2-04,D,False,incomplete,16,0.63,,False,30
+K2-04,E,False,incomplete,32,9.13,,False,148
+K2-04,F,False,broken file,4,0.33,,False,8
+K2-05,A,False,incomplete,94,1.32,,False,36
+K2-05,B,False,incomplete,8,1.29,,False,22
+K2-05,C,False,incomplete,72,3.6,,False,136
+K2-05,D,False,broken file,15,0.97,,False,32
+K2-05,E,False,broken file,8,3.33,,False,55
+K2-05,F,False,broken file,6,0.25,,False,16
+K2-06,A,False,incomplete,19,1.57,False,False,33
+K2-06,B,False,stopped,1440,0.93,False,False,85
+K2-06,C,False,misread,49,1.92,False,False,40
+K2-06,D,False,misread,13,0.47,False,False,21
+K2-06,E,False,incomplete,8,9.34,False,True,62
+K2-06,F,False,misread,12,0.3,False,False,10
+K2-07,A,False,incomplete,11,2.15,,False,52
+K2-07,B,False,incomplete,66,1.23,,True,80
+K2-07,C,False,misread,64,3.94,,False,40
+K2-07,D,False,incomplete,14,0.69,,False,29
+K2-07,E,False,incomplete,67,3.88,,True,104
+K2-07,F,False,misread,8,0.13,,False,9
+K2-08,A,False,broken file,26,2.35,,True,79
+K2-08,B,False,misread,23,0.35,,False,38
+K2-08,C,False,misread,39,3.77,,False,13
+K2-08,D,False,misread,14,1.54,,False,23
+K2-08,E,False,misread,27,4.9,,False,32
+K2-08,F,False,incomplete,7,0.13,,False,18
+K2-09,A,False,incomplete,34,1.5,False,False,51
+K2-09,B,False,incomplete,26,1.45,False,True,26
+K2-09,C,False,incomplete,29,3.68,False,False,96
+K2-09,D,False,incomplete,7,0.54,False,False,47
+K2-09,E,False,misread,21,6.85,False,False,60
+K2-09,F,False,broken file,12,0.27,False,False,10
+K2-10,A,False,broken file,72,1.1,,False,24
+K2-10,B,False,made up facts,19,1.82,,False,33
+K2-10,C,False,misread,28,3.38,,False,23
+K2-10,D,False,broken file,8,1.41,,False,39
+K2-10,E,False,incomplete,31,9.8,,False,22
+K2-10,F,False,broken file,11,0.44,,False,9
+K2-11,A,False,misread,8,1.48,,True,47
+K2-11,B,False,incomplete,16,1.04,,False,18
+K2-11,C,False,misread,30,5.01,,False,47
+K2-11,D,False,incomplete,21,0.6,,False,15
+K2-11,E,False,broken file,55,3.75,,False,68
+K2-11,F,False,incomplete,8,0.17,,False,11
+K2-12,A,False,misread,11,0.9,,False,75
+K2-12,B,False,made up facts,30,0.73,,True,31
+K2-12,C,False,incomplete,87,2.51,,True,67
+K2-12,D,False,misread,9,0.62,,False,64
+K2-12,E,False,broken file,24,5.76,,False,70
+K2-12,F,False,made up facts,8,0.31,,False,9
+K2-13,A,False,misread,39,4.03,False,False,36
+K2-13,B,False,broken file,2,0.71,False,False,7
+K2-13,C,False,misread,66,5.21,False,False,43
+K2-13,D,False,misread,9,0.99,False,True,11
+K2-13,E,False,incomplete,60,7.61,False,False,35
+K2-13,F,False,incomplete,5,0.23,False,False,26
+K2-14,A,False,incomplete,20,2.53,False,False,43
+K2-14,B,False,incomplete,27,2.46,False,False,28
+K2-14,C,False,broken file,29,4.95,False,True,132
+K2-14,D,False,incomplete,14,0.84,False,False,36
+K2-14,E,False,broken file,106,4.97,False,False,51
+K2-14,F,False,misread,8,0.22,False,False,11
+K2-15,A,False,misread,61,3.1,,False,41
+K2-15,B,False,incomplete,36,0.85,,False,27
+K2-15,C,False,misread,34,2.65,,False,157
+K2-15,D,False,incomplete,7,0.8,,False,10
+K2-15,E,False,stopped,1440,7.61,,False,167
+K2-15,F,False,misread,5,0.11,,False,22
+O1-01,A,False,misread,24,1.63,,False,38
+O1-01,B,False,misread,20,1.23,,False,56
+O1-01,C,False,made up facts,10,1.46,,False,63
+O1-01,D,False,misread,10,1.0,,False,11
+O1-01,E,False,broken file,13,4.64,,True,176
+O1-01,F,False,misread,13,0.21,,False,20
+O1-02,A,False,incomplete,22,2.95,,True,56
+O1-02,B,False,misread,8,0.79,,False,54
+O1-02,C,False,misread,36,1.72,,False,48
+O1-02,D,False,misread,16,1.38,,False,30
+O1-02,E,False,incomplete,19,3.29,,False,45
+O1-02,F,False,incomplete,12,0.42,,False,18
+O1-03,A,False,incomplete,52,3.64,,False,27
+O1-03,B,False,broken file,12,1.11,,False,13
+O1-03,C,False,incomplete,28,5.56,,False,43
+O1-03,D,False,misread,6,1.26,,True,51
+O1-03,E,False,misread,20,6.57,,False,67
+O1-03,F,False,incomplete,12,0.17,,False,16
+O1-04,A,False,incomplete,9,1.91,,True,63
+O1-04,B,False,broken file,28,1.05,,False,13
+O1-04,C,False,misread,61,1.96,,True,117
+O1-04,D,False,misread,60,0.79,,True,43
+O1-04,E,False,misread,18,9.51,,False,65
+O1-04,F,False,misread,6,0.2,,True,48
+O1-05,A,False,incomplete,9,2.07,,False,29
+O1-05,B,False,made up facts,23,1.1,,False,17
+O1-05,C,False,broken file,36,4.22,,False,55
+O1-05,D,False,misread,15,0.63,,False,19
+O1-05,E,False,stopped,1440,4.34,,False,299
+O1-05,F,False,incomplete,11,0.25,,False,17
+O1-06,A,False,broken file,31,4.32,,False,72
+O1-06,B,False,incomplete,79,1.48,,False,24
+O1-06,C,False,misread,21,3.5,,False,83
+O1-06,D,False,incomplete,29,1.81,,False,22
+O1-06,E,False,broken file,43,5.18,,False,73
+O1-06,F,False,broken file,15,0.4,,False,8
+O1-07,A,False,broken file,20,1.71,,False,105
+O1-07,B,False,misread,11,0.64,,True,54
+O1-07,C,False,incomplete,47,4.21,,False,91
+O1-07,D,False,misread,21,0.31,,False,25
+O1-07,E,False,incomplete,27,4.89,,False,83
+O1-07,F,False,incomplete,11,0.21,,False,9
+O1-08,A,False,misread,21,2.01,,False,165
+O1-08,B,False,incomplete,19,0.42,,False,9
+O1-08,C,False,broken file,31,2.4,,False,62
+O1-08,D,False,incomplete,10,0.38,,False,22
+O1-08,E,False,misread,18,12.24,,False,135
+O1-08,F,False,incomplete,17,0.14,,False,16
+O1-09,A,False,broken file,48,1.63,False,False,98
+O1-09,B,False,incomplete,4,0.61,False,False,44
+O1-09,C,False,misread,20,5.02,False,False,43
+O1-09,D,False,incomplete,2,0.66,False,False,13
+O1-09,E,False,broken file,62,8.0,False,False,107
+O1-09,F,False,broken file,8,0.54,False,False,34
+O1-10,A,False,misread,21,1.42,,False,56
+O1-10,B,False,incomplete,18,1.89,,True,44
+O1-10,C,False,incomplete,21,2.88,,False,89
+O1-10,D,False,incomplete,6,0.37,,False,29
+O1-10,E,False,misread,18,3.53,,False,67
+O1-10,F,False,misread,11,0.31,,True,4
+O1-11,A,False,misread,19,2.87,,False,74
+O1-11,B,False,incomplete,14,1.09,,False,17
+O1-11,C,False,broken file,112,5.26,,False,26
+O1-11,D,False,misread,22,0.62,,False,6
+O1-11,E,False,misread,16,4.08,,True,47
+O1-11,F,False,broken file,11,0.21,,True,16
+O1-12,A,False,broken file,19,5.75,,False,76
+O1-12,B,False,incomplete,26,1.0,,False,54
+O1-12,C,False,incomplete,49,3.67,,False,33
+O1-12,D,False,incomplete,20,0.5,,True,28
+O1-12,E,False,broken file,30,2.57,,False,73
+O1-12,F,False,broken file,7,0.44,,False,6
+O1-13,A,False,made up facts,14,0.64,,True,46
+O1-13,B,False,misread,27,0.97,,False,49
+O1-13,C,False,made up facts,18,2.13,,False,65
+O1-13,D,False,misread,32,0.65,,True,14
+O1-13,E,False,misread,22,7.01,,False,30
+O1-13,F,False,misread,6,0.22,,True,13
+O1-14,A,False,incomplete,25,2.37,,False,52
+O1-14,B,False,misread,9,0.82,,False,12
+O1-14,C,False,broken file,16,2.94,,False,77
+O1-14,D,False,incomplete,4,1.33,,False,17
+O1-14,E,False,incomplete,59,4.94,,False,92
+O1-14,F,False,broken file,11,0.32,,False,10
+O1-15,A,False,made up facts,7,4.37,,False,41
+O1-15,B,False,misread,10,1.34,,False,75
+O1-15,C,False,incomplete,8,1.83,,False,47
+O1-15,D,False,misread,22,0.85,,True,17
+O1-15,E,False,incomplete,31,8.34,,False,57
+O1-15,F,False,misread,15,0.19,,False,20
+O2-01,A,False,misread,37,3.29,,False,25
+O2-01,B,False,misread,25,1.43,,False,15
+O2-01,C,False,incomplete,25,2.29,,False,46
+O2-01,D,False,stopped,1440,1.63,,False,205
+O2-01,E,False,misread,24,7.93,,False,24
+O2-01,F,False,made up facts,5,0.34,,True,45
+O2-02,A,False,broken file,9,3.37,,False,36
+O2-02,B,False,incomplete,6,1.79,,False,25
+O2-02,C,False,incomplete,29,3.15,,False,39
+O2-02,D,False,misread,15,0.68,,False,59
+O2-02,E,False,misread,29,10.13,,False,81
+O2-02,F,False,misread,12,0.36,,False,171
+O2-03,A,False,misread,40,0.9,False,False,64
+O2-03,B,False,broken file,67,1.03,False,False,47
+O2-03,C,False,broken file,110,10.15,False,False,72
+O2-03,D,False,misread,43,0.69,False,True,10
+O2-03,E,False,misread,47,2.84,False,True,111
+O2-03,F,False,made up facts,10,0.3,False,True,9
+O2-04,A,False,misread,11,3.6,,False,45
+O2-04,B,False,misread,26,0.82,,False,35
+O2-04,C,False,misread,18,6.41,,False,125
+O2-04,D,False,incomplete,11,0.27,,False,24
+O2-04,E,False,misread,78,3.73,,False,56
+O2-04,F,False,incomplete,13,0.47,,False,52
+O2-05,A,False,misread,5,1.55,,False,181
+O2-05,B,False,incomplete,43,0.6,,False,27
+O2-05,C,False,incomplete,51,3.81,,False,80
+O2-05,D,False,incomplete,11,0.33,,False,17
+O2-05,E,False,misread,42,6.81,,False,37
+O2-05,F,False,incomplete,53,0.27,,False,12
+O2-06,A,False,misread,12,2.61,False,False,19
+O2-06,B,False,broken file,11,0.45,False,False,47
+O2-06,C,False,incomplete,20,5.92,False,True,39
+O2-06,D,False,made up facts,7,0.52,False,False,42
+O2-06,E,False,misread,22,3.8,False,False,43
+O2-06,F,False,misread,15,0.32,False,True,13
+O2-07,A,False,incomplete,12,1.04,,False,15
+O2-07,B,False,stopped,10,0.82,,False,41
+O2-07,C,False,misread,14,10.15,,False,86
+O2-07,D,False,misread,8,0.58,,False,14
+O2-07,E,False,incomplete,45,3.58,,False,52
+O2-07,F,False,misread,5,0.17,,False,23
+O2-08,A,False,incomplete,14,3.26,,False,32
+O2-08,B,False,misread,18,0.83,,False,51
+O2-08,C,False,incomplete,47,4.22,,False,21
+O2-08,D,False,misread,14,1.3,,False,14
+O2-08,E,False,broken file,18,7.95,,False,41
+O2-08,F,False,incomplete,6,0.37,,False,4
+O2-09,A,False,misread,31,2.1,,True,35
+O2-09,B,False,incomplete,10,2.06,,False,17
+O2-09,C,False,incomplete,10,5.2,,False,29
+O2-09,D,False,misread,17,0.73,,False,21
+O2-09,E,False,broken file,18,8.29,,False,137
+O2-09,F,False,broken file,12,0.26,,False,8
+O2-10,A,False,incomplete,20,2.22,,False,86
+O2-10,B,False,broken file,1,0.98,,False,25
+O2-10,C,False,stopped,23,3.35,,False,63
+O2-10,D,False,misread,17,0.28,,False,40
+O2-10,E,False,misread,26,7.35,,False,23
+O2-10,F,False,incomplete,5,0.33,,True,12
+O2-11,A,False,made up facts,17,1.33,,False,31
+O2-11,B,False,misread,45,1.0,,False,23
+O2-11,C,False,misread,20,1.99,,False,32
+O2-11,D,False,misread,18,0.77,,False,42
+O2-11,E,False,misread,30,2.17,,False,115
+O2-11,F,False,incomplete,3,0.25,,False,17
+O2-12,A,False,broken file,38,1.59,,False,94
+O2-12,B,False,incomplete,12,0.83,,False,41
+O2-12,C,False,misread,11,2.73,,False,55
+O2-12,D,False,incomplete,9,0.8,,False,27
+O2-12,E,False,broken file,33,11.93,,False,134
+O2-12,F,False,incomplete,15,0.47,,False,7
+O2-13,A,False,incomplete,26,1.4,,False,67
+O2-13,B,False,misread,6,1.11,,False,8
+O2-13,C,False,incomplete,23,5.29,,False,30
+O2-13,D,False,stopped,1440,0.43,,False,67
+O2-13,E,False,incomplete,43,5.03,,False,55
+O2-13,F,False,incomplete,6,0.39,,False,44
+O2-14,A,False,misread,73,2.6,,False,29
+O2-14,B,False,misread,25,0.9,,False,46
+O2-14,C,False,misread,9,2.57,,False,46
+O2-14,D,False,incomplete,18,2.01,,False,26
+O2-14,E,False,misread,13,3.03,,False,110
+O2-14,F,False,misread,7,0.15,,False,10
+O2-15,A,False,misread,25,2.38,,False,50
+O2-15,B,False,misread,9,0.92,,True,119
+O2-15,C,False,misread,80,3.22,,False,52
+O2-15,D,False,incomplete,7,0.58,,False,34
+O2-15,E,False,misread,29,10.65,,False,70
+O2-15,F,False,incomplete,4,0.22,,False,9
+P1-01,A,False,misread,32,2.63,,False,61
+P1-01,B,False,stopped,1440,0.37,,False,69
+P1-01,C,False,misread,50,3.73,,False,53
+P1-01,D,False,incomplete,7,0.56,,False,26
+P1-01,E,False,misread,18,9.52,,False,64
+P1-01,F,False,incomplete,5,0.37,,False,21
+P1-02,A,False,incomplete,12,2.44,,False,26
+P1-02,B,False,incomplete,6,1.44,,False,23
+P1-02,C,False,broken file,96,4.58,,False,81
+P1-02,D,False,incomplete,20,0.65,,False,11
+P1-02,E,False,incomplete,83,7.72,,False,39
+P1-02,F,False,incomplete,6,0.83,,False,11
+P1-03,A,False,misread,28,2.95,,False,12
+P1-03,B,False,incomplete,9,2.37,,False,43
+P1-03,C,False,incomplete,41,8.44,,False,64
+P1-03,D,False,incomplete,15,0.37,,False,47
+P1-03,E,False,broken file,41,4.59,,False,62
+P1-03,F,False,misread,10,0.37,,False,14
+P1-04,A,False,broken file,21,2.08,,False,84
+P1-04,B,False,incomplete,9,2.03,,False,50
+P1-04,C,False,incomplete,62,4.0,,False,35
+P1-04,D,False,incomplete,12,0.66,,False,27
+P1-04,E,False,broken file,29,1.68,,False,83
+P1-04,F,False,misread,7,0.55,,True,9
+P1-05,A,False,misread,13,4.87,,True,42
+P1-05,B,False,misread,17,0.89,,False,42
+P1-05,C,False,made up facts,26,2.25,,True,26
+P1-05,D,False,incomplete,8,0.76,,False,10
+P1-05,E,False,misread,35,11.42,,False,58
+P1-05,F,False,incomplete,8,0.35,,False,24
+P1-06,A,False,incomplete,16,2.63,,False,104
+P1-06,B,False,incomplete,22,2.32,,False,63
+P1-06,C,False,incomplete,16,5.06,,False,58
+P1-06,D,False,broken file,6,0.43,,False,19
+P1-06,E,False,incomplete,12,9.97,,False,51
+P1-06,F,False,misread,8,0.22,,False,18
+P1-07,A,False,incomplete,13,1.53,,False,22
+P1-07,B,False,misread,14,1.68,,False,38
+P1-07,C,False,incomplete,13,1.42,,False,37
+P1-07,D,False,incomplete,16,0.39,,False,31
+P1-07,E,False,misread,33,9.67,,True,110
+P1-07,F,False,incomplete,14,0.39,,False,5
+P1-08,A,False,broken file,4,2.11,,False,32
+P1-08,B,False,stopped,1440,1.1,,False,266
+P1-08,C,False,incomplete,28,2.5,,False,80
+P1-08,D,False,incomplete,29,0.44,,True,40
+P1-08,E,False,broken file,24,2.74,,False,96
+P1-08,F,False,broken file,12,0.39,,False,34
+P1-09,A,False,misread,26,4.22,,False,19
+P1-09,B,False,incomplete,13,0.44,,False,24
+P1-09,C,False,incomplete,38,7.06,,False,107
+P1-09,D,False,incomplete,18,0.23,,False,24
+P1-09,E,False,misread,25,6.89,,False,112
+P1-09,F,False,misread,4,0.25,,False,16
+P1-10,A,False,misread,10,4.31,False,True,20
+P1-10,B,False,misread,14,2.87,False,True,42
+P1-10,C,False,misread,7,7.48,False,False,132
+P1-10,D,False,misread,10,0.61,False,False,38
+P1-10,E,False,incomplete,13,6.47,False,True,145
+P1-10,F,False,incomplete,20,0.15,False,False,18
+P1-11,A,False,broken file,9,5.54,,False,82
+P1-11,B,False,misread,7,1.09,,False,51
+P1-11,C,False,broken file,31,5.27,,False,65
+P1-11,D,False,incomplete,14,1.6,,False,21
+P1-11,E,False,stopped,1440,11.05,,False,111
+P1-11,F,False,incomplete,11,0.56,,False,7
+P1-12,A,False,broken file,17,1.82,,False,30
+P1-12,B,False,incomplete,15,3.95,,False,23
+P1-12,C,False,misread,5,3.22,,False,105
+P1-12,D,False,stopped,14,0.59,,False,25
+P1-12,E,False,incomplete,34,3.81,,False,87
+P1-12,F,False,broken file,4,0.23,,False,12
+P1-13,A,False,broken file,13,1.31,False,False,89
+P1-13,B,False,broken file,16,1.07,False,False,42
+P1-13,C,False,misread,20,2.29,False,False,85
+P1-13,D,False,broken file,31,1.26,False,True,13
+P1-13,E,False,broken file,20,3.48,False,False,80
+P1-13,F,False,broken file,18,0.29,False,False,23
+P1-14,A,False,misread,12,4.83,,False,83
+P1-14,B,False,stopped,1440,1.34,,False,177
+P1-14,C,False,incomplete,6,3.16,,False,50
+P1-14,D,False,misread,31,0.33,,False,73
+P1-14,E,False,made up facts,68,7.69,,False,39
+P1-14,F,False,incomplete,12,0.56,,False,12
+P1-15,A,False,broken file,13,1.8,,False,86
+P1-15,B,False,incomplete,19,1.41,,False,24
+P1-15,C,False,broken file,91,2.26,,False,102
+P1-15,D,False,incomplete,22,1.1,,False,10
+P1-15,E,False,incomplete,37,4.55,,True,101
+P1-15,F,False,broken file,12,0.25,,False,34
+T1-01,A,False,made up facts,12,6.32,,False,69
+T1-01,B,False,misread,20,2.96,,False,18
+T1-01,C,False,misread,13,5.89,,True,127
+T1-01,D,False,misread,24,0.44,,True,13
+T1-01,E,False,misread,14,4.54,,True,73
+T1-01,F,False,incomplete,5,0.51,,False,22
+T1-02,A,False,incomplete,26,2.2,,False,26
+T1-02,B,False,incomplete,12,1.05,,True,36
+T1-02,C,False,made up facts,13,7.69,,False,24
+T1-02,D,False,incomplete,4,0.67,,True,11
+T1-02,E,False,misread,16,6.84,,False,117
+T1-02,F,False,incomplete,2,0.19,,False,10
+T1-03,A,False,misread,8,1.63,,False,16
+T1-03,B,False,made up facts,62,1.72,,False,13
+T1-03,C,False,incomplete,21,3.02,,False,51
+T1-03,D,False,incomplete,18,1.01,,True,18
+T1-03,E,False,broken file,91,5.03,,False,74
+T1-03,F,False,incomplete,13,0.31,,False,49
+T1-04,A,False,broken file,41,3.71,,False,9
+T1-04,B,False,misread,12,1.78,,False,56
+T1-04,C,False,misread,7,4.16,,False,53
+T1-04,D,False,misread,9,0.33,,False,9
+T1-04,E,False,incomplete,16,2.92,,False,56
+T1-04,F,False,misread,7,0.34,,False,8
+T1-05,A,False,broken file,25,1.7,,False,23
+T1-05,B,False,incomplete,22,1.16,,False,37
+T1-05,C,False,broken file,8,3.38,,False,31
+T1-05,D,False,incomplete,18,0.79,,False,20
+T1-05,E,False,broken file,38,5.78,,False,62
+T1-05,F,False,broken file,11,0.15,,False,5
+T1-06,A,False,broken file,13,4.57,,False,16
+T1-06,B,False,incomplete,28,1.46,,True,38
+T1-06,C,False,incomplete,14,7.5,,False,39
+T1-06,D,False,stopped,14,0.9,,False,30
+T1-06,E,False,incomplete,26,3.95,,False,32
+T1-06,F,False,incomplete,9,0.09,,False,17
+T1-07,A,True,,98,2.8,,False,56
+T1-07,B,False,broken file,12,1.01,,False,14
+T1-07,C,False,misread,28,9.47,,False,31
+T1-07,D,False,misread,26,1.06,,False,23
+T1-07,E,False,misread,33,5.93,,False,107
+T1-07,F,False,made up facts,2,0.27,,True,8
+T1-08,A,False,incomplete,14,2.9,,False,55
+T1-08,B,False,misread,38,0.75,,False,47
+T1-08,C,False,misread,12,11.07,,False,26
+T1-08,D,False,incomplete,13,0.56,,False,21
+T1-08,E,False,misread,21,5.79,,True,205
+T1-08,F,False,misread,28,0.5,,False,20
+T1-09,A,False,incomplete,44,1.91,,False,42
+T1-09,B,False,made up facts,11,2.76,,False,9
+T1-09,C,False,incomplete,35,5.18,,False,41
+T1-09,D,False,broken file,22,1.41,,False,4
+T1-09,E,False,incomplete,13,16.25,,False,39
+T1-09,F,False,broken file,13,0.16,,False,8
+T1-10,A,False,broken file,18,1.71,,False,23
+T1-10,B,False,broken file,13,0.95,,False,9
+T1-10,C,False,incomplete,16,3.74,,False,29
+T1-10,D,False,misread,13,0.41,,False,13
+T1-10,E,False,incomplete,12,2.56,,False,56
+T1-10,F,False,incomplete,2,0.35,,True,16
+T1-11,A,False,incomplete,23,5.08,,False,44
+T1-11,B,False,incomplete,10,1.15,,False,28
+T1-11,C,False,misread,16,1.08,,False,72
+T1-11,D,False,incomplete,7,0.44,,False,39
+T1-11,E,False,misread,17,8.61,,False,97
+T1-11,F,False,incomplete,8,0.47,,False,16
+T1-12,A,False,misread,29,2.29,,False,39
+T1-12,B,False,incomplete,10,0.68,,False,20
+T1-12,C,False,broken file,39,3.37,,False,74
+T1-12,D,False,misread,16,1.16,,False,13
+T1-12,E,False,incomplete,80,4.09,,False,132
+T1-12,F,False,misread,3,0.65,,False,16
+T1-13,A,False,misread,34,1.7,,False,44
+T1-13,B,False,misread,11,0.7,,False,27
+T1-13,C,False,incomplete,58,1.7,,False,32
+T1-13,D,False,broken file,5,0.82,,False,23
+T1-13,E,False,misread,22,10.89,,True,77
+T1-13,F,False,incomplete,4,0.29,,True,25
+T1-14,A,False,incomplete,15,2.56,False,False,94
+T1-14,B,False,broken file,11,1.52,False,False,51
+T1-14,C,False,misread,21,3.55,False,False,47
+T1-14,D,False,broken file,15,2.31,False,False,7
+T1-14,E,False,misread,8,3.19,False,False,68
+T1-14,F,False,misread,9,0.21,False,True,31
+T1-15,A,False,misread,28,1.63,,False,19
+T1-15,B,False,broken file,11,1.76,,False,22
+T1-15,C,False,incomplete,37,2.74,,False,64
+T1-15,D,False,broken file,15,0.72,,False,45
+T1-15,E,False,misread,50,3.61,,False,139
+T1-15,F,False,incomplete,5,0.4,,False,14

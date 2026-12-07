@@ -1,0 +1,1195 @@
+{
+ "response": {
+  "caption": "Firms drawn and firms that answered, by size.",
+  "header": [
+   "Size of firm",
+   "Drawn",
+   "Answered",
+   "Share answered"
+  ],
+  "rows": [
+   [
+    "20 to 49 workers",
+    "1240",
+    "380",
+    "31%"
+   ],
+   [
+    "50 to 250 workers",
+    "760",
+    "270",
+    "36%"
+   ],
+   [
+    "more than 250 workers",
+    "350",
+    "150",
+    "43%"
+   ],
+   [
+    "All firms",
+    "2350",
+    "800",
+    "34%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   40,
+   20,
+   20,
+   20
+  ]
+ },
+ "plans": {
+  "caption": "Use of AI tools today and plans for the next three years, by size of firm.",
+  "header": [
+   "Size of firm",
+   "Firms",
+   "Use AI tools today",
+   "Plan to cut a role",
+   "Plan a new role",
+   "Both",
+   "Neither"
+  ],
+  "rows": [
+   [
+    "20 to 49 workers",
+    "380",
+    "186 (49%)",
+    "99 (26%)",
+    "186 (49%)",
+    "69 (18%)",
+    "164 (43%)"
+   ],
+   [
+    "50 to 250 workers",
+    "270",
+    "178 (66%)",
+    "83 (31%)",
+    "170 (63%)",
+    "68 (25%)",
+    "85 (31%)"
+   ],
+   [
+    "more than 250 workers",
+    "150",
+    "124 (83%)",
+    "66 (44%)",
+    "108 (72%)",
+    "59 (39%)",
+    "35 (23%)"
+   ],
+   [
+    "All firms",
+    "800",
+    "488 (61%)",
+    "248 (31%)",
+    "464 (58%)",
+    "196 (24%)",
+    "284 (36%)"
+   ]
+  ],
+  "note": "Cut a role: at least one role, because AI tools can do its work. New role: at least one role that does not exist in the firm today.",
+  "widths": [
+   24,
+   9,
+   15,
+   15,
+   14,
+   11,
+   12
+  ]
+ },
+ "cutroles": {
+  "caption": "Roles that the 248 firms with plans to cut named.",
+  "header": [
+   "Role",
+   "Firms",
+   "Share of all 800 firms"
+  ],
+  "rows": [
+   [
+    "Data entry",
+    "114",
+    "14%"
+   ],
+   [
+    "First replies to customers",
+    "96",
+    "12%"
+   ],
+   [
+    "Simple translation",
+    "61",
+    "8%"
+   ],
+   [
+    "Bookkeeping entries",
+    "58",
+    "7%"
+   ],
+   [
+    "Scheduling and bookings",
+    "44",
+    "6%"
+   ],
+   [
+    "Writing standard reports",
+    "39",
+    "5%"
+   ],
+   [
+    "Other roles",
+    "30",
+    "4%"
+   ]
+  ],
+  "note": "More than one role could be named.",
+  "widths": [
+   50,
+   20,
+   30
+  ]
+ },
+ "newroles": {
+  "caption": "New roles that the 464 firms with plans for new roles named.",
+  "header": [
+   "New role",
+   "Firms",
+   "Share of all 800 firms"
+  ],
+  "rows": [
+   [
+    "Checking the output of AI tools",
+    "187",
+    "23%"
+   ],
+   [
+    "Looking after the firm's data",
+    "142",
+    "18%"
+   ],
+   [
+    "Training colleagues to work with AI",
+    "120",
+    "15%"
+   ],
+   [
+    "Managing the firm's AI tools",
+    "128",
+    "16%"
+   ],
+   [
+    "Data protection",
+    "89",
+    "11%"
+   ],
+   [
+    "Other new roles",
+    "66",
+    "8%"
+   ]
+  ],
+  "note": "More than one role could be named.",
+  "widths": [
+   50,
+   20,
+   30
+  ]
+ },
+ "posts": {
+  "caption": "Posts and workers in the 800 firms.",
+  "header": [
+   "",
+   "Number"
+  ],
+  "rows": [
+   [
+    "Workers in the 800 firms, early 2026",
+    "168,733"
+   ],
+   [
+    "Posts that firms plan to cut because of AI",
+    "3,503"
+   ],
+   [
+    "Posts in new roles that firms plan",
+    "2,445"
+   ],
+   [
+    "Workers that firms expect in 2029",
+    "173,795"
+   ],
+   [
+    "Expected change, 2026 to 2029",
+    "+5,062 (+3.0%)"
+   ]
+  ],
+  "note": "The expected change includes all reasons for growth or decline, not only AI.",
+  "widths": [
+   70,
+   30
+  ]
+ },
+ "sectors": {
+  "caption": "Plans by sector.",
+  "header": [
+   "Sector",
+   "Firms",
+   "Plan to cut a role",
+   "Plan a new role",
+   "Expected change in workers"
+  ],
+  "rows": [
+   [
+    "Manufacturing",
+    "90",
+    "23%",
+    "51%",
+    "+1.0%"
+   ],
+   [
+    "Building",
+    "94",
+    "17%",
+    "48%",
+    "+2.0%"
+   ],
+   [
+    "Shops and wholesale",
+    "110",
+    "30%",
+    "55%",
+    "+1.8%"
+   ],
+   [
+    "Transport and harbor",
+    "83",
+    "29%",
+    "59%",
+    "+1.8%"
+   ],
+   [
+    "Finance and insurance",
+    "59",
+    "46%",
+    "76%",
+    "+4.4%"
+   ],
+   [
+    "Business services",
+    "101",
+    "52%",
+    "60%",
+    "+3.3%"
+   ],
+   [
+    "Health and care",
+    "87",
+    "20%",
+    "53%",
+    "+9.9%"
+   ],
+   [
+    "Education",
+    "41",
+    "29%",
+    "49%",
+    "+4.7%"
+   ],
+   [
+    "Public offices",
+    "47",
+    "38%",
+    "77%",
+    "+1.3%"
+   ],
+   [
+    "Hotels and food",
+    "58",
+    "26%",
+    "62%",
+    "+0.4%"
+   ],
+   [
+    "Media and communication",
+    "30",
+    "40%",
+    "67%",
+    "+5.7%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   32,
+   10,
+   19,
+   19,
+   20
+  ]
+ },
+ "old": {
+  "caption": "The check of old plans: what 512 firms expected in 2023 for 2026, and what their staff reports of 2026 show.",
+  "header": [
+   "Size of firm",
+   "Firms",
+   "Workers 2023",
+   "Expected for 2026",
+   "Staff reports 2026",
+   "Expected more than they had"
+  ],
+  "rows": [
+   [
+    "20 to 49 workers",
+    "230",
+    "6,617",
+    "7,047 (+6%)",
+    "6,690 (+1%)",
+    "137 (60%)"
+   ],
+   [
+    "50 to 250 workers",
+    "180",
+    "19,073",
+    "20,233 (+6%)",
+    "19,491 (+2%)",
+    "109 (61%)"
+   ],
+   [
+    "more than 250 workers",
+    "102",
+    "92,449",
+    "97,925 (+6%)",
+    "93,159 (+1%)",
+    "63 (62%)"
+   ],
+   [
+    "All firms",
+    "512",
+    "118,139",
+    "125,205 (+6%)",
+    "119,340 (+1%)",
+    "309 (60%)"
+   ]
+  ],
+  "note": "Firms that we asked in spring 2023 and whose staff reports of 2026 we could find.",
+  "widths": [
+   24,
+   8,
+   14,
+   18,
+   18,
+   18
+  ]
+ },
+ "limits": {
+  "caption": "What holds firms back from using AI tools more.",
+  "header": [
+   "Answer",
+   "Firms",
+   "Share"
+  ],
+  "rows": [
+   [
+    "Cost of the tools",
+    "320",
+    "40%"
+   ],
+   [
+    "Mistakes made by the tools",
+    "366",
+    "46%"
+   ],
+   [
+    "Rules on customers' data",
+    "320",
+    "40%"
+   ],
+   [
+    "Staff lack the skills",
+    "244",
+    "30%"
+   ],
+   [
+    "Customers do not want it",
+    "130",
+    "16%"
+   ],
+   [
+    "Unions or staff councils",
+    "79",
+    "10%"
+   ],
+   [
+    "Nothing holds us back",
+    "56",
+    "7%"
+   ]
+  ],
+  "note": "More than one answer was possible.",
+  "widths": [
+   56,
+   20,
+   24
+  ]
+ },
+ "byuse": {
+  "caption": "Plans of firms that use AI tools today and of firms that do not.",
+  "header": [
+   "Firms",
+   "n",
+   "Plan to cut a role",
+   "Plan a new role",
+   "Both"
+  ],
+  "rows": [
+   [
+    "Use AI tools today",
+    "488",
+    "205 (42%)",
+    "364 (75%)",
+    "169 (35%)"
+   ],
+   [
+    "Do not use AI tools yet",
+    "312",
+    "43 (14%)",
+    "100 (32%)",
+    "27 (9%)"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   34,
+   10,
+   19,
+   19,
+   18
+  ]
+ },
+ "sizeposts": {
+  "caption": "Workers, planned posts and expected workers, by size of firm.",
+  "header": [
+   "Size of firm",
+   "Workers 2026",
+   "Posts to cut",
+   "New posts",
+   "Expected 2029",
+   "Change"
+  ],
+  "rows": [
+   [
+    "20 to 49 workers",
+    "10,977",
+    "122 (1.1%)",
+    "189 (1.7%)",
+    "11,447",
+    "+4.3%"
+   ],
+   [
+    "50 to 250 workers",
+    "25,875",
+    "294 (1.1%)",
+    "275 (1.1%)",
+    "26,912",
+    "+4.0%"
+   ],
+   [
+    "more than 250 workers",
+    "131,881",
+    "3,087 (2.3%)",
+    "1,981 (1.5%)",
+    "135,436",
+    "+2.7%"
+   ],
+   [
+    "All firms",
+    "168,733",
+    "3,503 (2.1%)",
+    "2,445 (1.4%)",
+    "173,795",
+    "+3.0%"
+   ]
+  ],
+  "note": "Per cent of the workers of 2026 in brackets.",
+  "widths": [
+   24,
+   15,
+   16,
+   16,
+   15,
+   14
+  ]
+ },
+ "firmlist": {
+  "caption": "Sixty of the 800 firms, drawn by lot: their answers in short.",
+  "header": [
+   "No.",
+   "Sector",
+   "Workers",
+   "AI today",
+   "Roles to cut",
+   "New roles",
+   "Expected change"
+  ],
+  "rows": [
+   [
+    "F01",
+    "Business services",
+    "24",
+    "no",
+    "none",
+    "none",
+    "+4%"
+   ],
+   [
+    "F02",
+    "Education",
+    "24",
+    "no",
+    "none",
+    "none",
+    "+0%"
+   ],
+   [
+    "F03",
+    "Finance and insurance",
+    "22",
+    "yes",
+    "first replies",
+    "data care, training colleagues",
+    "-9%"
+   ],
+   [
+    "F04",
+    "Building",
+    "33",
+    "yes",
+    "none",
+    "other",
+    "+3%"
+   ],
+   [
+    "F05",
+    "Finance and insurance",
+    "20",
+    "yes",
+    "bookkeeping",
+    "none",
+    "+5%"
+   ],
+   [
+    "F06",
+    "Education",
+    "27",
+    "yes",
+    "none",
+    "training colleagues",
+    "+4%"
+   ],
+   [
+    "F07",
+    "Finance and insurance",
+    "22",
+    "yes",
+    "translation",
+    "other",
+    "+0%"
+   ],
+   [
+    "F08",
+    "Building",
+    "49",
+    "yes",
+    "none",
+    "data care",
+    "+10%"
+   ],
+   [
+    "F09",
+    "Health and care",
+    "22",
+    "no",
+    "none",
+    "none",
+    "+5%"
+   ],
+   [
+    "F10",
+    "Transport and harbor",
+    "37",
+    "yes",
+    "none",
+    "data protection",
+    "+3%"
+   ],
+   [
+    "F11",
+    "Hotels and food",
+    "49",
+    "no",
+    "none",
+    "none",
+    "-2%"
+   ],
+   [
+    "F12",
+    "Building",
+    "40",
+    "no",
+    "none",
+    "other",
+    "+12%"
+   ],
+   [
+    "F13",
+    "Public offices",
+    "22",
+    "yes",
+    "data entry, first replies",
+    "checking AI output",
+    "+18%"
+   ],
+   [
+    "F14",
+    "Building",
+    "21",
+    "yes",
+    "none",
+    "managing AI tools",
+    "+14%"
+   ],
+   [
+    "F15",
+    "Finance and insurance",
+    "49",
+    "no",
+    "none",
+    "checking AI output, data care, other",
+    "+4%"
+   ],
+   [
+    "F16",
+    "Public offices",
+    "22",
+    "no",
+    "none",
+    "managing AI tools",
+    "-5%"
+   ],
+   [
+    "F17",
+    "Health and care",
+    "21",
+    "yes",
+    "data entry, first replies, bookkeeping, scheduling",
+    "none",
+    "+0%"
+   ],
+   [
+    "F18",
+    "Hotels and food",
+    "20",
+    "yes",
+    "none",
+    "managing AI tools",
+    "-5%"
+   ],
+   [
+    "F19",
+    "Business services",
+    "25",
+    "yes",
+    "bookkeeping",
+    "other",
+    "-4%"
+   ],
+   [
+    "F20",
+    "Business services",
+    "27",
+    "no",
+    "first replies",
+    "none",
+    "+4%"
+   ],
+   [
+    "F21",
+    "Health and care",
+    "22",
+    "yes",
+    "first replies",
+    "managing AI tools",
+    "-5%"
+   ],
+   [
+    "F22",
+    "Transport and harbor",
+    "25",
+    "no",
+    "other",
+    "none",
+    "-4%"
+   ],
+   [
+    "F23",
+    "Health and care",
+    "24",
+    "no",
+    "none",
+    "none",
+    "+17%"
+   ],
+   [
+    "F24",
+    "Education",
+    "49",
+    "no",
+    "first replies",
+    "none",
+    "+0%"
+   ],
+   [
+    "F25",
+    "Transport and harbor",
+    "24",
+    "no",
+    "none",
+    "none",
+    "+4%"
+   ],
+   [
+    "F26",
+    "Building",
+    "28",
+    "yes",
+    "none",
+    "none",
+    "+4%"
+   ],
+   [
+    "F27",
+    "Shops and wholesale",
+    "59",
+    "no",
+    "none",
+    "none",
+    "+17%"
+   ],
+   [
+    "F28",
+    "Shops and wholesale",
+    "56",
+    "yes",
+    "data entry, translation, scheduling",
+    "checking AI output, data care, managing AI tools",
+    "+2%"
+   ],
+   [
+    "F29",
+    "Business services",
+    "104",
+    "no",
+    "standard reports",
+    "data care",
+    "+4%"
+   ],
+   [
+    "F30",
+    "Building",
+    "54",
+    "yes",
+    "data entry",
+    "none",
+    "+7%"
+   ],
+   [
+    "F31",
+    "Business services",
+    "250",
+    "yes",
+    "other",
+    "checking AI output",
+    "-4%"
+   ],
+   [
+    "F32",
+    "Health and care",
+    "93",
+    "no",
+    "none",
+    "none",
+    "+5%"
+   ],
+   [
+    "F33",
+    "Shops and wholesale",
+    "64",
+    "yes",
+    "none",
+    "checking AI output, training colleagues",
+    "+6%"
+   ],
+   [
+    "F34",
+    "Manufacturing",
+    "80",
+    "yes",
+    "none",
+    "checking AI output",
+    "+0%"
+   ],
+   [
+    "F35",
+    "Building",
+    "142",
+    "no",
+    "none",
+    "none",
+    "+2%"
+   ],
+   [
+    "F36",
+    "Shops and wholesale",
+    "60",
+    "yes",
+    "none",
+    "checking AI output",
+    "+12%"
+   ],
+   [
+    "F37",
+    "Manufacturing",
+    "67",
+    "yes",
+    "none",
+    "none",
+    "-6%"
+   ],
+   [
+    "F38",
+    "Building",
+    "157",
+    "yes",
+    "first replies",
+    "checking AI output",
+    "+11%"
+   ],
+   [
+    "F39",
+    "Shops and wholesale",
+    "156",
+    "no",
+    "none",
+    "none",
+    "+6%"
+   ],
+   [
+    "F40",
+    "Hotels and food",
+    "96",
+    "yes",
+    "none",
+    "none",
+    "+1%"
+   ],
+   [
+    "F41",
+    "Manufacturing",
+    "69",
+    "no",
+    "none",
+    "none",
+    "+1%"
+   ],
+   [
+    "F42",
+    "Manufacturing",
+    "59",
+    "no",
+    "none",
+    "none",
+    "+7%"
+   ],
+   [
+    "F43",
+    "Health and care",
+    "54",
+    "yes",
+    "none",
+    "training colleagues, managing AI tools",
+    "+4%"
+   ],
+   [
+    "F44",
+    "Transport and harbor",
+    "68",
+    "yes",
+    "none",
+    "checking AI output",
+    "+12%"
+   ],
+   [
+    "F45",
+    "Education",
+    "109",
+    "no",
+    "data entry, first replies, bookkeeping",
+    "checking AI output, training colleagues",
+    "+3%"
+   ],
+   [
+    "F46",
+    "Business services",
+    "131",
+    "no",
+    "none",
+    "none",
+    "-11%"
+   ],
+   [
+    "F47",
+    "Education",
+    "55",
+    "yes",
+    "bookkeeping",
+    "data care",
+    "+4%"
+   ],
+   [
+    "F48",
+    "Finance and insurance",
+    "339",
+    "yes",
+    "data entry, first replies, translation, scheduling, other",
+    "checking AI output, managing AI tools",
+    "-12%"
+   ],
+   [
+    "F49",
+    "Hotels and food",
+    "348",
+    "yes",
+    "data entry, scheduling",
+    "training colleagues",
+    "+6%"
+   ],
+   [
+    "F50",
+    "Business services",
+    "292",
+    "yes",
+    "data entry, first replies, translation",
+    "checking AI output, data care, training colleagues",
+    "+3%"
+   ],
+   [
+    "F51",
+    "Business services",
+    "903",
+    "yes",
+    "none",
+    "data protection",
+    "+5%"
+   ],
+   [
+    "F52",
+    "Building",
+    "613",
+    "yes",
+    "none",
+    "none",
+    "-3%"
+   ],
+   [
+    "F53",
+    "Shops and wholesale",
+    "480",
+    "no",
+    "none",
+    "none",
+    "+6%"
+   ],
+   [
+    "F54",
+    "Building",
+    "429",
+    "yes",
+    "none",
+    "other",
+    "-3%"
+   ],
+   [
+    "F55",
+    "Shops and wholesale",
+    "284",
+    "yes",
+    "none",
+    "data care",
+    "+11%"
+   ],
+   [
+    "F56",
+    "Business services",
+    "1,473",
+    "yes",
+    "none",
+    "none",
+    "+4%"
+   ],
+   [
+    "F57",
+    "Business services",
+    "5,075",
+    "yes",
+    "data entry, first replies",
+    "checking AI output, data care, training colleagues, managing AI tools",
+    "+2%"
+   ],
+   [
+    "F58",
+    "Business services",
+    "378",
+    "yes",
+    "none",
+    "none",
+    "+1%"
+   ],
+   [
+    "F59",
+    "Hotels and food",
+    "348",
+    "yes",
+    "none",
+    "data care, managing AI tools, data protection",
+    "+7%"
+   ],
+   [
+    "F60",
+    "Transport and harbor",
+    "854",
+    "yes",
+    "none",
+    "none",
+    "+0%"
+   ]
+  ],
+  "note": "Expected change: workers that the firm expects in 2029 compared with early 2026.",
+  "small": true,
+  "widths": [
+   6,
+   21,
+   9,
+   8,
+   22,
+   24,
+   10
+  ]
+ },
+ "fieldwork": {
+  "caption": "The survey in numbers: answers, missing answers and the firms of the check.",
+  "header": [
+   "",
+   "Firms"
+  ],
+  "rows": [
+   [
+    "Firms drawn from the trade register, December 2025",
+    "2,350"
+   ],
+   [
+    "Firms that answered after the first letter",
+    "412"
+   ],
+   [
+    "Firms that answered after the first reminder",
+    "246"
+   ],
+   [
+    "Firms that answered after the second reminder",
+    "142"
+   ],
+   [
+    "Firms that answered in all",
+    "800"
+   ],
+   [
+    "Firms that tried the questionnaire in November 2025 (not in the sample)",
+    "25"
+   ],
+   [
+    "Firms that answered \"do not know\" to Q5",
+    "48 (6%)"
+   ],
+   [
+    "Firms that answered \"do not know\" to Q7",
+    "40 (5%)"
+   ],
+   [
+    "Firms that did not answer Q9 (workers expected in three years)",
+    "23"
+   ],
+   [
+    "Firms that wrote something in Q10",
+    "311"
+   ],
+   [
+    "Firms asked in spring 2023 about their workers in 2026",
+    "640"
+   ],
+   [
+    "  of these: closed",
+    "41"
+   ],
+   [
+    "  of these: merged with another firm",
+    "33"
+   ],
+   [
+    "  of these: no staff report of 2026 yet",
+    "54"
+   ],
+   [
+    "  of these: staff report of 2026 found (the check of old plans)",
+    "512"
+   ]
+  ],
+  "note": "\"Do not know\" was counted as no. For firms that did not answer Q9, the number of workers today was used.",
+  "widths": [
+   78,
+   22
+  ]
+ },
+ "weighted": {
+  "caption": "Main results without and with weights.",
+  "header": [
+   "Answer",
+   "Unweighted",
+   "Weighted"
+  ],
+  "rows": [
+   [
+    "Use AI tools today",
+    "61.0%",
+    "59.5%"
+   ],
+   [
+    "Plan to cut at least one role",
+    "31.0%",
+    "30.2%"
+   ],
+   [
+    "Plan at least one new role",
+    "58.0%",
+    "56.9%"
+   ]
+  ],
+  "note": "Weights: the number of firms drawn in each size class divided by the number that answered, so that the sizes match the trade register.",
+  "widths": [
+   56,
+   22,
+   22
+  ]
+ }
+}

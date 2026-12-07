@@ -1,0 +1,396 @@
+{
+ "sample": {
+  "caption": "Who answered.",
+  "header": [
+   "",
+   "Number",
+   "Share of usable forms"
+  ],
+  "rows": [
+   [
+    "Schools / classes",
+    "31 / 62",
+    ""
+   ],
+   [
+    "Students on the class lists",
+    "1,119",
+    ""
+   ],
+   [
+    "Students present on the day",
+    "1,010",
+    ""
+   ],
+   [
+    "Usable forms",
+    "900",
+    ""
+   ],
+   [
+    "Age 13",
+    "149",
+    "17%"
+   ],
+   [
+    "Age 14",
+    "186",
+    "21%"
+   ],
+   [
+    "Age 15",
+    "179",
+    "20%"
+   ],
+   [
+    "Age 16",
+    "141",
+    "16%"
+   ],
+   [
+    "Age 17",
+    "148",
+    "16%"
+   ],
+   [
+    "Age 18",
+    "97",
+    "11%"
+   ],
+   [
+    "Girls",
+    "437",
+    "49%"
+   ],
+   [
+    "District of the school: Neon School",
+    "218",
+    "24%"
+   ],
+   [
+    "District of the school: Arcade Harbor",
+    "104",
+    "12%"
+   ],
+   [
+    "District of the school: Flood Street",
+    "161",
+    "18%"
+   ],
+   [
+    "District of the school: Lantern Hill",
+    "127",
+    "14%"
+   ],
+   [
+    "District of the school: Old Mill",
+    "181",
+    "20%"
+   ],
+   [
+    "District of the school: Tin Roof",
+    "109",
+    "12%"
+   ]
+  ],
+  "note": "Usable forms: all forms except those left empty, with fewer than half of the questions answered, or with joke answers (Section 2.4)."
+ },
+ "freq": {
+  "caption": "How often students use AI for schoolwork.",
+  "header": [
+   "",
+   "Age 13 to 15 (514)",
+   "Age 16 to 18 (386)",
+   "All (900)"
+  ],
+  "rows": [
+   [
+    "Never",
+    "124 (24%)",
+    "38 (10%)",
+    "162 (18%)"
+   ],
+   [
+    "Less than once a month",
+    "66 (13%)",
+    "24 (6%)",
+    "90 (10%)"
+   ],
+   [
+    "At least once a month, not every week",
+    "192 (37%)",
+    "114 (30%)",
+    "306 (34%)"
+   ],
+   [
+    "Every week, not every day",
+    "90 (18%)",
+    "153 (40%)",
+    "243 (27%)"
+   ],
+   [
+    "Every day or almost",
+    "42 (8%)",
+    "57 (15%)",
+    "99 (11%)"
+   ],
+   [
+    "At least once a month",
+    "324 (63%)",
+    "324 (84%)",
+    "648 (72%)"
+   ],
+   [
+    "At least every week",
+    "132 (26%)",
+    "210 (54%)",
+    "342 (38%)"
+   ]
+  ],
+  "note": "Question: How often have you used an AI (for example a chat assistant) for schoolwork since the start of this school year?"
+ },
+ "uses": {
+  "caption": "What students use AI for: students who use it at least once a month.",
+  "header": [
+   "Use",
+   "Age 13 to 15 (324)",
+   "Age 16 to 18 (324)",
+   "All (648)"
+  ],
+  "rows": [
+   [
+    "To explain something I did not understand",
+    "57%",
+    "65%",
+    "395 (61%)"
+   ],
+   [
+    "To get ideas for a project or a text",
+    "39%",
+    "54%",
+    "301 (46%)"
+   ],
+   [
+    "To check my answers",
+    "40%",
+    "56%",
+    "311 (48%)"
+   ],
+   [
+    "To summarise something I had to read",
+    "29%",
+    "51%",
+    "259 (40%)"
+   ],
+   [
+    "To solve mathematics or science problems",
+    "29%",
+    "39%",
+    "220 (34%)"
+   ],
+   [
+    "To write texts or parts of texts that I handed in",
+    "19%",
+    "39%",
+    "188 (29%)"
+   ],
+   [
+    "To translate",
+    "20%",
+    "24%",
+    "143 (22%)"
+   ],
+   [
+    "To quiz me before a test",
+    "16%",
+    "18%",
+    "110 (17%)"
+   ]
+  ],
+  "note": "Students could tick any number of uses."
+ },
+ "checks": {
+  "caption": "Checking the AI: students who use it at least once a month.",
+  "header": [
+   "Statement",
+   "Age 13 to 15",
+   "Age 16 to 18",
+   "All (648)"
+  ],
+  "rows": [
+   [
+    "I check answers of the AI with another source, such as the textbook",
+    "49%",
+    "55%",
+    "337 (52%)"
+   ],
+   [
+    "I have noticed at least once that the AI gave a wrong answer",
+    "19%",
+    "33%",
+    "168 (26%)"
+   ],
+   [
+    "I have handed in work from the AI without reading it through",
+    "15%",
+    "21%",
+    "117 (18%)"
+   ]
+  ],
+  "note": "Share of the students who answered yes."
+ },
+ "views": {
+  "caption": "What students who use AI think about it: share who agree.",
+  "header": [
+   "Statement",
+   "All users (648)",
+   "Monthly, not weekly (306)",
+   "Weekly (342)",
+   "AI does not write their texts (460)",
+   "AI writes their texts (188)"
+  ],
+  "rows": [
+   [
+    "I think less about my homework since I use AI",
+    "240 (37%)",
+    "22%",
+    "51%",
+    "24%",
+    "69%"
+   ],
+   [
+    "AI explains things better than my textbook",
+    "285 (44%)",
+    "33%",
+    "54%",
+    "39%",
+    "56%"
+   ],
+   [
+    "I learn more with AI than without it",
+    "252 (39%)",
+    "30%",
+    "47%",
+    "37%",
+    "44%"
+   ],
+   [
+    "AI makes too many mistakes to trust it",
+    "214 (33%)",
+    "37%",
+    "30%",
+    "34%",
+    "30%"
+   ],
+   [
+    "I would not want my teacher to know how I use AI",
+    "201 (31%)",
+    "16%",
+    "45%",
+    "20%",
+    "58%"
+   ]
+  ],
+  "note": "Agree: the answers 'agree' and 'strongly agree' on a scale of five. AI writes their texts: students who ticked the use 'to write texts or parts of texts that I handed in'.",
+  "small": true
+ },
+ "views_by": {
+  "caption": "What students who use AI think about it, by age and sex: share who agree.",
+  "header": [
+   "Statement",
+   "Age 13 to 15 (324)",
+   "Age 16 to 18 (324)",
+   "Girls (310)",
+   "Boys (338)"
+  ],
+  "rows": [
+   [
+    "I think less about my homework since I use AI",
+    "31%",
+    "43%",
+    "34%",
+    "40%"
+   ],
+   [
+    "AI explains things better than my textbook",
+    "33%",
+    "55%",
+    "44%",
+    "44%"
+   ],
+   [
+    "I learn more with AI than without it",
+    "38%",
+    "40%",
+    "35%",
+    "42%"
+   ],
+   [
+    "AI makes too many mistakes to trust it",
+    "28%",
+    "38%",
+    "34%",
+    "32%"
+   ],
+   [
+    "I would not want my teacher to know how I use AI",
+    "24%",
+    "38%",
+    "28%",
+    "34%"
+   ]
+  ],
+  "note": "Students who use AI at least once a month. Boys: all students who did not tick 'girl', including the few who did not want to say."
+ },
+ "rules": {
+  "caption": "School rules, and why some students do not use AI.",
+  "header": [
+   "Question and answer",
+   "Students",
+   "Share"
+  ],
+  "rows": [
+   [
+    "My school has clear rules on AI for schoolwork: yes",
+    "353",
+    "39% of 900"
+   ],
+   [
+    "My school has clear rules on AI for schoolwork: no",
+    "259",
+    "29% of 900"
+   ],
+   [
+    "My school has clear rules on AI for schoolwork: I do not know",
+    "288",
+    "32% of 900"
+   ],
+   [
+    "Why do you not use AI? I do not need it",
+    "121",
+    "48% of 252"
+   ],
+   [
+    "Why do you not use AI? It is not allowed at my school or by my parents",
+    "61",
+    "24% of 252"
+   ],
+   [
+    "Why do you not use AI? I do not trust it",
+    "60",
+    "24% of 252"
+   ],
+   [
+    "Why do you not use AI? I do not know how",
+    "38",
+    "15% of 252"
+   ],
+   [
+    "Why do you not use AI? I have no device of my own",
+    "15",
+    "6% of 252"
+   ]
+  ],
+  "note": "The question on rules was answered by all 900 students; the question why not by the 252 students who use AI less than once a month or never, who could tick any number of reasons."
+ }
+}

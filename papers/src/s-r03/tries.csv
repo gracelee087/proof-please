@@ -1,0 +1,601 @@
+robot,task,trade,try,passed,items_met,items,reason,stopped_for_safety,minutes,apprentice_limit
+Robot 1,Change the washer of a dripping tap,P,1,False,5,7,Too much or too little force,False,179,69
+Robot 1,Change the washer of a dripping tap,P,2,False,2,7,Ran out of time,False,207,69
+Robot 1,Change the washer of a dripping tap,P,3,False,6,7,Too much or too little force,False,206,69
+Robot 1,Change the washer of a dripping tap,P,4,False,2,7,Lost track after something unexpected,False,206,69
+Robot 1,Change the washer of a dripping tap,P,5,False,0,7,Could not see the part well enough,False,85,69
+Robot 1,Fit a new siphon under a basin,P,1,False,2,6,Soft or bendy parts,False,179,60
+Robot 1,Fit a new siphon under a basin,P,2,False,1,6,Ran out of time,False,180,60
+Robot 1,Fit a new siphon under a basin,P,3,False,2,6,Could not see the part well enough,False,116,60
+Robot 1,Fit a new siphon under a basin,P,4,False,3,6,Lost track after something unexpected,False,150,60
+Robot 1,Fit a new siphon under a basin,P,5,False,4,6,Lost track after something unexpected,False,173,60
+Robot 1,Cut and join two copper pipes with a press fitting,P,1,False,5,8,Ran out of time,False,231,77
+Robot 1,Cut and join two copper pipes with a press fitting,P,2,True,8,8,,False,147,77
+Robot 1,Cut and join two copper pipes with a press fitting,P,3,False,7,8,Lost track after something unexpected,False,208,77
+Robot 1,Cut and join two copper pipes with a press fitting,P,4,False,3,8,Followed a wrong step of the plan,False,111,77
+Robot 1,Cut and join two copper pipes with a press fitting,P,5,False,4,8,Ran out of time,False,231,77
+Robot 1,Bend a copper pipe to a drawn angle,P,1,False,3,5,Too much or too little force,False,194,65
+Robot 1,Bend a copper pipe to a drawn angle,P,2,False,4,5,Too much or too little force,False,168,65
+Robot 1,Bend a copper pipe to a drawn angle,P,3,False,3,5,Lost track after something unexpected,False,89,65
+Robot 1,Bend a copper pipe to a drawn angle,P,4,False,1,5,Lost track after something unexpected,False,161,65
+Robot 1,Bend a copper pipe to a drawn angle,P,5,False,1,5,Lost track after something unexpected,True,139,65
+Robot 1,Replace the flush valve in a toilet cistern,P,1,False,4,7,Lost track after something unexpected,False,121,64
+Robot 1,Replace the flush valve in a toilet cistern,P,2,False,1,7,Too much or too little force,False,125,64
+Robot 1,Replace the flush valve in a toilet cistern,P,3,False,0,7,Lost track after something unexpected,False,191,64
+Robot 1,Replace the flush valve in a toilet cistern,P,4,False,1,7,Soft or bendy parts,False,138,64
+Robot 1,Replace the flush valve in a toilet cistern,P,5,False,2,7,Too much or too little force,False,191,64
+Robot 1,Fit a flexible hose to a washing machine tap,P,1,False,1,5,Soft or bendy parts,False,86,51
+Robot 1,Fit a flexible hose to a washing machine tap,P,2,False,1,5,Soft or bendy parts,False,114,51
+Robot 1,Fit a flexible hose to a washing machine tap,P,3,False,2,5,Soft or bendy parts,False,126,51
+Robot 1,Fit a flexible hose to a washing machine tap,P,4,False,2,5,Soft or bendy parts,False,50,51
+Robot 1,Fit a flexible hose to a washing machine tap,P,5,False,2,5,Soft or bendy parts,False,92,51
+Robot 1,Seal a basin to the wall with silicone,P,1,False,1,6,Soft or bendy parts,False,147,57
+Robot 1,Seal a basin to the wall with silicone,P,2,False,1,6,Soft or bendy parts,False,75,57
+Robot 1,Seal a basin to the wall with silicone,P,3,False,2,6,Too much or too little force,False,143,57
+Robot 1,Seal a basin to the wall with silicone,P,4,False,2,6,Soft or bendy parts,True,170,57
+Robot 1,Seal a basin to the wall with silicone,P,5,False,2,6,Soft or bendy parts,False,119,57
+Robot 1,Fit a shower head and hose,P,1,False,1,5,Soft or bendy parts,False,95,47
+Robot 1,Fit a shower head and hose,P,2,False,1,5,Soft or bendy parts,False,52,47
+Robot 1,Fit a shower head and hose,P,3,False,2,5,Lost track after something unexpected,True,64,47
+Robot 1,Fit a shower head and hose,P,4,False,0,5,Soft or bendy parts,False,57,47
+Robot 1,Fit a shower head and hose,P,5,False,3,5,Lost track after something unexpected,False,105,47
+Robot 1,Find and fix a leak at a screwed joint,P,1,False,3,8,Could not see the part well enough,False,130,78
+Robot 1,Find and fix a leak at a screwed joint,P,2,False,3,8,Lost track after something unexpected,True,130,78
+Robot 1,Find and fix a leak at a screwed joint,P,3,False,2,8,Soft or bendy parts,False,198,78
+Robot 1,Find and fix a leak at a screwed joint,P,4,False,3,8,Lost track after something unexpected,False,151,78
+Robot 1,Find and fix a leak at a screwed joint,P,5,False,3,8,Soft or bendy parts,False,181,78
+Robot 1,Fit a radiator valve,P,1,False,2,8,Too much or too little force,True,183,77
+Robot 1,Fit a radiator valve,P,2,False,2,8,Lost track after something unexpected,True,159,77
+Robot 1,Fit a radiator valve,P,3,False,4,8,Lost track after something unexpected,False,191,77
+Robot 1,Fit a radiator valve,P,4,False,1,8,Lost track after something unexpected,False,184,77
+Robot 1,Fit a radiator valve,P,5,False,3,8,Could not see the part well enough,False,212,77
+Robot 1,Clear a blocked sink trap,P,1,False,3,6,Soft or bendy parts,False,159,62
+Robot 1,Clear a blocked sink trap,P,2,False,4,6,Lost track after something unexpected,False,117,62
+Robot 1,Clear a blocked sink trap,P,3,False,2,6,Soft or bendy parts,False,123,62
+Robot 1,Clear a blocked sink trap,P,4,False,2,6,Soft or bendy parts,False,149,62
+Robot 1,Clear a blocked sink trap,P,5,False,2,6,Soft or bendy parts,True,172,62
+Robot 1,Mount a basin on two wall brackets,P,1,False,2,7,Lost track after something unexpected,False,180,67
+Robot 1,Mount a basin on two wall brackets,P,2,True,7,7,,False,140,67
+Robot 1,Mount a basin on two wall brackets,P,3,False,3,7,Lost track after something unexpected,False,145,67
+Robot 1,Mount a basin on two wall brackets,P,4,False,3,7,Lost track after something unexpected,False,119,67
+Robot 1,Mount a basin on two wall brackets,P,5,True,7,7,,False,142,67
+Robot 1,Cut a plastic waste pipe and join it with a sleeve,P,1,False,2,6,Lost track after something unexpected,False,140,58
+Robot 1,Cut a plastic waste pipe and join it with a sleeve,P,2,False,2,6,Soft or bendy parts,False,173,58
+Robot 1,Cut a plastic waste pipe and join it with a sleeve,P,3,False,2,6,Too much or too little force,False,130,58
+Robot 1,Cut a plastic waste pipe and join it with a sleeve,P,4,False,2,6,Soft or bendy parts,False,103,58
+Robot 1,Cut a plastic waste pipe and join it with a sleeve,P,5,False,3,6,Soft or bendy parts,False,150,58
+Robot 1,Fit a mixer tap to a sink,P,1,False,1,8,Lost track after something unexpected,False,159,81
+Robot 1,Fit a mixer tap to a sink,P,2,False,5,8,Lost track after something unexpected,False,98,81
+Robot 1,Fit a mixer tap to a sink,P,3,False,3,8,Soft or bendy parts,False,127,81
+Robot 1,Fit a mixer tap to a sink,P,4,False,3,8,Ran out of time,False,243,81
+Robot 1,Fit a mixer tap to a sink,P,5,False,3,8,Followed a wrong step of the plan,True,146,81
+Robot 1,Sort a box of mixed screws by size,E,1,True,5,5,,False,93,40
+Robot 1,Sort a box of mixed screws by size,E,2,False,2,5,Ran out of time,False,120,40
+Robot 1,Sort a box of mixed screws by size,E,3,True,5,5,,False,98,40
+Robot 1,Sort a box of mixed screws by size,E,4,True,5,5,,False,103,40
+Robot 1,Sort a box of mixed screws by size,E,5,True,5,5,,False,54,40
+Robot 1,Wire a lamp with a switch,E,1,False,1,8,Soft or bendy parts,False,141,73
+Robot 1,Wire a lamp with a switch,E,2,False,5,8,Soft or bendy parts,False,138,73
+Robot 1,Wire a lamp with a switch,E,3,False,2,8,Soft or bendy parts,False,161,73
+Robot 1,Wire a lamp with a switch,E,4,False,5,8,Soft or bendy parts,True,131,73
+Robot 1,Wire a lamp with a switch,E,5,False,3,8,Soft or bendy parts,False,208,73
+Robot 1,Fit a plug to a cable,E,1,False,2,7,Soft or bendy parts,False,96,66
+Robot 1,Fit a plug to a cable,E,2,False,1,7,Soft or bendy parts,False,108,66
+Robot 1,Fit a plug to a cable,E,3,False,5,7,Soft or bendy parts,False,92,66
+Robot 1,Fit a plug to a cable,E,4,False,3,7,Soft or bendy parts,True,115,66
+Robot 1,Fit a plug to a cable,E,5,False,2,7,Soft or bendy parts,False,168,66
+Robot 1,Wire a two-way switch for a stair light,E,1,False,3,9,Soft or bendy parts,True,167,74
+Robot 1,Wire a two-way switch for a stair light,E,2,False,5,9,Too much or too little force,False,221,74
+Robot 1,Wire a two-way switch for a stair light,E,3,False,3,9,Soft or bendy parts,True,103,74
+Robot 1,Wire a two-way switch for a stair light,E,4,False,4,9,Lost track after something unexpected,False,162,74
+Robot 1,Wire a two-way switch for a stair light,E,5,True,9,9,,False,143,74
+Robot 1,Mount a socket box and connect a socket,E,1,False,3,9,Soft or bendy parts,False,193,83
+Robot 1,Mount a socket box and connect a socket,E,2,False,3,9,Soft or bendy parts,True,122,83
+Robot 1,Mount a socket box and connect a socket,E,3,False,3,9,Lost track after something unexpected,False,228,83
+Robot 1,Mount a socket box and connect a socket,E,4,False,4,9,Soft or bendy parts,False,212,83
+Robot 1,Mount a socket box and connect a socket,E,5,False,2,9,Soft or bendy parts,False,151,83
+Robot 1,Strip and join cables in a junction box,E,1,False,3,7,Soft or bendy parts,False,150,71
+Robot 1,Strip and join cables in a junction box,E,2,False,3,7,Soft or bendy parts,False,143,71
+Robot 1,Strip and join cables in a junction box,E,3,False,3,7,Soft or bendy parts,False,212,71
+Robot 1,Strip and join cables in a junction box,E,4,False,1,7,Soft or bendy parts,False,106,71
+Robot 1,Strip and join cables in a junction box,E,5,False,4,7,Soft or bendy parts,True,91,71
+Robot 1,Replace a fuse and test the circuit,E,1,False,0,6,Followed a wrong step of the plan,False,125,59
+Robot 1,Replace a fuse and test the circuit,E,2,False,3,6,Followed a wrong step of the plan,False,134,59
+Robot 1,Replace a fuse and test the circuit,E,3,False,1,6,Could not see the part well enough,False,132,59
+Robot 1,Replace a fuse and test the circuit,E,4,False,2,6,Followed a wrong step of the plan,True,176,59
+Robot 1,Replace a fuse and test the circuit,E,5,False,1,6,Followed a wrong step of the plan,False,102,59
+Robot 1,Lay a cable in a duct and fix the cover,E,1,False,3,6,Soft or bendy parts,True,124,47
+Robot 1,Lay a cable in a duct and fix the cover,E,2,False,4,6,Soft or bendy parts,False,99,47
+Robot 1,Lay a cable in a duct and fix the cover,E,3,False,2,6,Soft or bendy parts,False,104,47
+Robot 1,Lay a cable in a duct and fix the cover,E,4,False,1,6,Soft or bendy parts,True,90,47
+Robot 1,Lay a cable in a duct and fix the cover,E,5,False,2,6,Could not see the part well enough,False,55,47
+Robot 1,Fit a ceiling lamp holder,E,1,False,3,7,Soft or bendy parts,False,107,67
+Robot 1,Fit a ceiling lamp holder,E,2,False,1,7,Soft or bendy parts,True,159,67
+Robot 1,Fit a ceiling lamp holder,E,3,False,0,7,Lost track after something unexpected,True,165,67
+Robot 1,Fit a ceiling lamp holder,E,4,False,4,7,Lost track after something unexpected,False,125,67
+Robot 1,Fit a ceiling lamp holder,E,5,False,3,7,Soft or bendy parts,False,115,67
+Robot 1,Connect a doorbell with a transformer,E,1,False,4,8,Soft or bendy parts,False,103,74
+Robot 1,Connect a doorbell with a transformer,E,2,False,3,8,Soft or bendy parts,False,159,74
+Robot 1,Connect a doorbell with a transformer,E,3,False,3,8,Soft or bendy parts,True,145,74
+Robot 1,Connect a doorbell with a transformer,E,4,False,4,8,Soft or bendy parts,False,182,74
+Robot 1,Connect a doorbell with a transformer,E,5,False,1,8,Soft or bendy parts,False,221,74
+Robot 1,Measure and record the resistance of three circuits,E,1,False,4,6,Lost track after something unexpected,False,185,62
+Robot 1,Measure and record the resistance of three circuits,E,2,False,3,6,Lost track after something unexpected,False,185,62
+Robot 1,Measure and record the resistance of three circuits,E,3,False,1,6,Soft or bendy parts,False,185,62
+Robot 1,Measure and record the resistance of three circuits,E,4,False,2,6,Too much or too little force,False,155,62
+Robot 1,Measure and record the resistance of three circuits,E,5,False,1,6,Could not see the part well enough,False,80,62
+Robot 1,Fit a cable gland and connect a motor terminal box,E,1,False,2,9,Soft or bendy parts,False,171,87
+Robot 1,Fit a cable gland and connect a motor terminal box,E,2,False,4,9,Soft or bendy parts,True,180,87
+Robot 1,Fit a cable gland and connect a motor terminal box,E,3,False,2,9,Soft or bendy parts,True,157,87
+Robot 1,Fit a cable gland and connect a motor terminal box,E,4,False,3,9,Soft or bendy parts,True,195,87
+Robot 1,Fit a cable gland and connect a motor terminal box,E,5,False,4,9,Soft or bendy parts,False,179,87
+Robot 1,Find the fault in a wired board,E,1,False,1,6,Lost track after something unexpected,False,76,61
+Robot 1,Find the fault in a wired board,E,2,False,2,6,Too much or too little force,False,130,61
+Robot 1,Find the fault in a wired board,E,3,False,1,6,Lost track after something unexpected,False,80,61
+Robot 1,Find the fault in a wired board,E,4,False,0,6,Soft or bendy parts,False,110,61
+Robot 1,Find the fault in a wired board,E,5,False,3,6,Followed a wrong step of the plan,False,114,61
+Robot 1,Tighten a loose bolt on a bike rack,B,1,False,3,5,Too much or too little force,False,82,57
+Robot 1,Tighten a loose bolt on a bike rack,B,2,False,2,5,Could not see the part well enough,False,77,57
+Robot 1,Tighten a loose bolt on a bike rack,B,3,True,5,5,,False,146,57
+Robot 1,Tighten a loose bolt on a bike rack,B,4,True,5,5,,False,90,57
+Robot 1,Tighten a loose bolt on a bike rack,B,5,True,5,5,,False,87,57
+Robot 1,Change a tyre and inner tube,B,1,False,3,8,Soft or bendy parts,True,103,72
+Robot 1,Change a tyre and inner tube,B,2,False,2,8,Soft or bendy parts,True,215,72
+Robot 1,Change a tyre and inner tube,B,3,False,3,8,Soft or bendy parts,False,182,72
+Robot 1,Change a tyre and inner tube,B,4,False,2,8,Lost track after something unexpected,False,215,72
+Robot 1,Change a tyre and inner tube,B,5,False,4,8,Soft or bendy parts,False,207,72
+Robot 1,Mend a puncture,B,1,False,0,7,Soft or bendy parts,False,119,64
+Robot 1,Mend a puncture,B,2,False,4,7,Soft or bendy parts,False,191,64
+Robot 1,Mend a puncture,B,3,False,1,7,Soft or bendy parts,False,191,64
+Robot 1,Mend a puncture,B,4,False,5,7,Soft or bendy parts,False,191,64
+Robot 1,Mend a puncture,B,5,False,5,7,Soft or bendy parts,False,191,64
+Robot 1,Adjust the rear brake,B,1,False,2,6,Soft or bendy parts,False,81,67
+Robot 1,Adjust the rear brake,B,2,False,5,6,Ran out of time,False,201,67
+Robot 1,Adjust the rear brake,B,3,False,2,6,Lost track after something unexpected,False,80,67
+Robot 1,Adjust the rear brake,B,4,False,4,6,Ran out of time,False,201,67
+Robot 1,Adjust the rear brake,B,5,False,4,6,Could not see the part well enough,True,200,67
+Robot 1,Replace a brake cable,B,1,False,6,8,Too much or too little force,False,139,84
+Robot 1,Replace a brake cable,B,2,False,6,8,Soft or bendy parts,True,244,84
+Robot 1,Replace a brake cable,B,3,False,1,8,Lost track after something unexpected,False,209,84
+Robot 1,Replace a brake cable,B,4,False,1,8,Soft or bendy parts,False,104,84
+Robot 1,Replace a brake cable,B,5,False,4,8,Too much or too little force,False,251,84
+Robot 1,Adjust the rear gears,B,1,False,2,7,Soft or bendy parts,False,120,71
+Robot 1,Adjust the rear gears,B,2,False,3,7,Followed a wrong step of the plan,False,178,71
+Robot 1,Adjust the rear gears,B,3,False,2,7,Lost track after something unexpected,False,51,71
+Robot 1,Adjust the rear gears,B,4,False,5,7,Soft or bendy parts,False,84,71
+Robot 1,Adjust the rear gears,B,5,False,3,7,Soft or bendy parts,False,211,71
+Robot 1,Replace a chain and set its length,B,1,False,1,7,Soft or bendy parts,False,120,74
+Robot 1,Replace a chain and set its length,B,2,False,3,7,Soft or bendy parts,False,88,74
+Robot 1,Replace a chain and set its length,B,3,False,1,7,Soft or bendy parts,False,168,74
+Robot 1,Replace a chain and set its length,B,4,False,3,7,Soft or bendy parts,True,132,74
+Robot 1,Replace a chain and set its length,B,5,False,4,7,Soft or bendy parts,False,120,74
+Robot 1,Fit new brake pads,B,1,False,2,6,Lost track after something unexpected,False,131,74
+Robot 1,Fit new brake pads,B,2,False,1,6,Could not see the part well enough,False,132,74
+Robot 1,Fit new brake pads,B,3,True,6,6,,False,221,74
+Robot 1,Fit new brake pads,B,4,False,3,6,Lost track after something unexpected,False,198,74
+Robot 1,Fit new brake pads,B,5,False,3,6,Too much or too little force,False,221,74
+Robot 1,True a wheel with a spoke key,B,1,False,5,7,Lost track after something unexpected,False,120,79
+Robot 1,True a wheel with a spoke key,B,2,False,2,7,Followed a wrong step of the plan,False,128,79
+Robot 1,True a wheel with a spoke key,B,3,False,3,7,Soft or bendy parts,False,131,79
+Robot 1,True a wheel with a spoke key,B,4,False,4,7,Soft or bendy parts,True,145,79
+Robot 1,True a wheel with a spoke key,B,5,False,2,7,Soft or bendy parts,False,236,79
+Robot 1,Adjust the headset,B,1,False,1,6,Lost track after something unexpected,True,200,67
+Robot 1,Adjust the headset,B,2,False,4,6,Too much or too little force,False,86,67
+Robot 1,Adjust the headset,B,3,False,5,6,Could not see the part well enough,False,185,67
+Robot 1,Adjust the headset,B,4,False,1,6,Ran out of time,False,201,67
+Robot 1,Adjust the headset,B,5,False,5,6,Lost track after something unexpected,False,98,67
+Robot 1,Fit pedals,B,1,False,1,5,Followed a wrong step of the plan,False,83,50
+Robot 1,Fit pedals,B,2,False,0,5,Ran out of time,False,150,50
+Robot 1,Fit pedals,B,3,False,4,5,Lost track after something unexpected,False,124,50
+Robot 1,Fit pedals,B,4,False,2,5,Ran out of time,False,150,50
+Robot 1,Fit pedals,B,5,False,4,5,Too much or too little force,True,110,50
+Robot 1,Grease and adjust a wheel hub bearing,B,1,False,3,8,Too much or too little force,False,151,75
+Robot 1,Grease and adjust a wheel hub bearing,B,2,False,2,8,Could not see the part well enough,False,214,75
+Robot 1,Grease and adjust a wheel hub bearing,B,3,False,5,8,Lost track after something unexpected,False,215,75
+Robot 1,Grease and adjust a wheel hub bearing,B,4,False,3,8,Soft or bendy parts,False,224,75
+Robot 1,Grease and adjust a wheel hub bearing,B,5,False,1,8,Soft or bendy parts,False,109,75
+Robot 1,Fit mudguards,B,1,False,4,7,Lost track after something unexpected,False,179,60
+Robot 1,Fit mudguards,B,2,False,3,7,Ran out of time,False,180,60
+Robot 1,Fit mudguards,B,3,False,3,7,Soft or bendy parts,False,133,60
+Robot 1,Fit mudguards,B,4,False,5,7,Soft or bendy parts,False,179,60
+Robot 1,Fit mudguards,B,5,False,2,7,Lost track after something unexpected,False,112,60
+Robot 2,Change the washer of a dripping tap,P,1,False,2,7,Lost track after something unexpected,False,112,69
+Robot 2,Change the washer of a dripping tap,P,2,False,4,7,Could not see the part well enough,False,192,69
+Robot 2,Change the washer of a dripping tap,P,3,False,6,7,Lost track after something unexpected,False,206,69
+Robot 2,Change the washer of a dripping tap,P,4,False,5,7,Lost track after something unexpected,True,183,69
+Robot 2,Change the washer of a dripping tap,P,5,False,2,7,Lost track after something unexpected,False,176,69
+Robot 2,Fit a new siphon under a basin,P,1,False,4,6,Too much or too little force,True,162,60
+Robot 2,Fit a new siphon under a basin,P,2,False,3,6,Lost track after something unexpected,False,107,60
+Robot 2,Fit a new siphon under a basin,P,3,False,4,6,Ran out of time,False,180,60
+Robot 2,Fit a new siphon under a basin,P,4,False,4,6,Lost track after something unexpected,False,101,60
+Robot 2,Fit a new siphon under a basin,P,5,False,3,6,Lost track after something unexpected,False,143,60
+Robot 2,Cut and join two copper pipes with a press fitting,P,1,False,5,8,Could not see the part well enough,False,85,77
+Robot 2,Cut and join two copper pipes with a press fitting,P,2,False,6,8,Lost track after something unexpected,False,88,77
+Robot 2,Cut and join two copper pipes with a press fitting,P,3,False,1,8,Lost track after something unexpected,False,175,77
+Robot 2,Cut and join two copper pipes with a press fitting,P,4,False,1,8,Could not see the part well enough,False,153,77
+Robot 2,Cut and join two copper pipes with a press fitting,P,5,False,4,8,Lost track after something unexpected,False,181,77
+Robot 2,Bend a copper pipe to a drawn angle,P,1,False,1,5,Soft or bendy parts,False,142,65
+Robot 2,Bend a copper pipe to a drawn angle,P,2,False,1,5,Lost track after something unexpected,False,194,65
+Robot 2,Bend a copper pipe to a drawn angle,P,3,False,3,5,Too much or too little force,False,104,65
+Robot 2,Bend a copper pipe to a drawn angle,P,4,False,1,5,Lost track after something unexpected,False,112,65
+Robot 2,Bend a copper pipe to a drawn angle,P,5,False,0,5,Ran out of time,False,195,65
+Robot 2,Replace the flush valve in a toilet cistern,P,1,False,5,7,Could not see the part well enough,False,70,64
+Robot 2,Replace the flush valve in a toilet cistern,P,2,False,2,7,Soft or bendy parts,False,159,64
+Robot 2,Replace the flush valve in a toilet cistern,P,3,False,3,7,Lost track after something unexpected,False,98,64
+Robot 2,Replace the flush valve in a toilet cistern,P,4,False,2,7,Lost track after something unexpected,False,105,64
+Robot 2,Replace the flush valve in a toilet cistern,P,5,False,5,7,Soft or bendy parts,False,144,64
+Robot 2,Fit a flexible hose to a washing machine tap,P,1,False,2,5,Soft or bendy parts,False,108,51
+Robot 2,Fit a flexible hose to a washing machine tap,P,2,False,1,5,Soft or bendy parts,False,76,51
+Robot 2,Fit a flexible hose to a washing machine tap,P,3,False,1,5,Soft or bendy parts,False,98,51
+Robot 2,Fit a flexible hose to a washing machine tap,P,4,False,2,5,Could not see the part well enough,False,152,51
+Robot 2,Fit a flexible hose to a washing machine tap,P,5,False,2,5,Ran out of time,False,153,51
+Robot 2,Seal a basin to the wall with silicone,P,1,False,2,6,Could not see the part well enough,False,170,57
+Robot 2,Seal a basin to the wall with silicone,P,2,False,3,6,Soft or bendy parts,False,108,57
+Robot 2,Seal a basin to the wall with silicone,P,3,False,1,6,Lost track after something unexpected,False,101,57
+Robot 2,Seal a basin to the wall with silicone,P,4,False,1,6,Soft or bendy parts,True,170,57
+Robot 2,Seal a basin to the wall with silicone,P,5,False,1,6,Soft or bendy parts,False,65,57
+Robot 2,Fit a shower head and hose,P,1,False,2,5,Soft or bendy parts,False,117,47
+Robot 2,Fit a shower head and hose,P,2,False,2,5,Soft or bendy parts,False,70,47
+Robot 2,Fit a shower head and hose,P,3,False,2,5,Soft or bendy parts,False,74,47
+Robot 2,Fit a shower head and hose,P,4,False,3,5,Could not see the part well enough,False,136,47
+Robot 2,Fit a shower head and hose,P,5,False,2,5,Soft or bendy parts,False,140,47
+Robot 2,Find and fix a leak at a screwed joint,P,1,False,5,8,Followed a wrong step of the plan,False,122,78
+Robot 2,Find and fix a leak at a screwed joint,P,2,False,2,8,Soft or bendy parts,False,116,78
+Robot 2,Find and fix a leak at a screwed joint,P,3,False,4,8,Lost track after something unexpected,False,103,78
+Robot 2,Find and fix a leak at a screwed joint,P,4,False,5,8,Lost track after something unexpected,False,101,78
+Robot 2,Find and fix a leak at a screwed joint,P,5,False,1,8,Followed a wrong step of the plan,False,123,78
+Robot 2,Fit a radiator valve,P,1,False,2,8,Lost track after something unexpected,False,150,77
+Robot 2,Fit a radiator valve,P,2,False,4,8,Too much or too little force,False,116,77
+Robot 2,Fit a radiator valve,P,3,False,2,8,Lost track after something unexpected,False,199,77
+Robot 2,Fit a radiator valve,P,4,False,2,8,Could not see the part well enough,False,122,77
+Robot 2,Fit a radiator valve,P,5,False,4,8,Lost track after something unexpected,True,187,77
+Robot 2,Clear a blocked sink trap,P,1,False,2,6,Soft or bendy parts,False,180,62
+Robot 2,Clear a blocked sink trap,P,2,False,1,6,Soft or bendy parts,False,185,62
+Robot 2,Clear a blocked sink trap,P,3,False,2,6,Soft or bendy parts,False,112,62
+Robot 2,Clear a blocked sink trap,P,4,False,2,6,Soft or bendy parts,True,58,62
+Robot 2,Clear a blocked sink trap,P,5,False,1,6,Soft or bendy parts,False,110,62
+Robot 2,Mount a basin on two wall brackets,P,1,False,1,7,Lost track after something unexpected,True,175,67
+Robot 2,Mount a basin on two wall brackets,P,2,False,3,7,Too much or too little force,False,191,67
+Robot 2,Mount a basin on two wall brackets,P,3,False,4,7,Could not see the part well enough,True,159,67
+Robot 2,Mount a basin on two wall brackets,P,4,False,2,7,Lost track after something unexpected,False,200,67
+Robot 2,Mount a basin on two wall brackets,P,5,False,4,7,Lost track after something unexpected,True,172,67
+Robot 2,Cut a plastic waste pipe and join it with a sleeve,P,1,False,3,6,Lost track after something unexpected,True,164,58
+Robot 2,Cut a plastic waste pipe and join it with a sleeve,P,2,False,3,6,Soft or bendy parts,False,173,58
+Robot 2,Cut a plastic waste pipe and join it with a sleeve,P,3,False,3,6,Lost track after something unexpected,False,157,58
+Robot 2,Cut a plastic waste pipe and join it with a sleeve,P,4,False,1,6,Ran out of time,False,174,58
+Robot 2,Cut a plastic waste pipe and join it with a sleeve,P,5,False,3,6,Soft or bendy parts,False,150,58
+Robot 2,Fit a mixer tap to a sink,P,1,False,1,8,Soft or bendy parts,False,148,81
+Robot 2,Fit a mixer tap to a sink,P,2,False,4,8,Ran out of time,False,243,81
+Robot 2,Fit a mixer tap to a sink,P,3,False,1,8,Lost track after something unexpected,False,175,81
+Robot 2,Fit a mixer tap to a sink,P,4,False,4,8,Soft or bendy parts,True,225,81
+Robot 2,Fit a mixer tap to a sink,P,5,False,2,8,Lost track after something unexpected,True,144,81
+Robot 2,Sort a box of mixed screws by size,E,1,True,5,5,,False,98,40
+Robot 2,Sort a box of mixed screws by size,E,2,True,5,5,,False,82,40
+Robot 2,Sort a box of mixed screws by size,E,3,True,5,5,,False,81,40
+Robot 2,Sort a box of mixed screws by size,E,4,False,2,5,Lost track after something unexpected,False,45,40
+Robot 2,Sort a box of mixed screws by size,E,5,False,0,5,Followed a wrong step of the plan,False,78,40
+Robot 2,Wire a lamp with a switch,E,1,False,5,8,Soft or bendy parts,False,143,73
+Robot 2,Wire a lamp with a switch,E,2,False,5,8,Lost track after something unexpected,False,126,73
+Robot 2,Wire a lamp with a switch,E,3,False,1,8,Soft or bendy parts,False,122,73
+Robot 2,Wire a lamp with a switch,E,4,False,5,8,Soft or bendy parts,False,181,73
+Robot 2,Wire a lamp with a switch,E,5,False,5,8,Lost track after something unexpected,True,169,73
+Robot 2,Fit a plug to a cable,E,1,False,3,7,Too much or too little force,False,146,66
+Robot 2,Fit a plug to a cable,E,2,False,1,7,Soft or bendy parts,False,138,66
+Robot 2,Fit a plug to a cable,E,3,False,2,7,Soft or bendy parts,True,164,66
+Robot 2,Fit a plug to a cable,E,4,False,3,7,Soft or bendy parts,False,101,66
+Robot 2,Fit a plug to a cable,E,5,False,1,7,Soft or bendy parts,False,197,66
+Robot 2,Wire a two-way switch for a stair light,E,1,False,5,9,Too much or too little force,False,91,74
+Robot 2,Wire a two-way switch for a stair light,E,2,False,3,9,Soft or bendy parts,True,171,74
+Robot 2,Wire a two-way switch for a stair light,E,3,False,1,9,Soft or bendy parts,False,149,74
+Robot 2,Wire a two-way switch for a stair light,E,4,False,4,9,Soft or bendy parts,False,221,74
+Robot 2,Wire a two-way switch for a stair light,E,5,False,1,9,Soft or bendy parts,False,221,74
+Robot 2,Mount a socket box and connect a socket,E,1,False,2,9,Soft or bendy parts,False,174,83
+Robot 2,Mount a socket box and connect a socket,E,2,False,1,9,Soft or bendy parts,False,118,83
+Robot 2,Mount a socket box and connect a socket,E,3,False,3,9,Soft or bendy parts,False,166,83
+Robot 2,Mount a socket box and connect a socket,E,4,False,3,9,Soft or bendy parts,False,157,83
+Robot 2,Mount a socket box and connect a socket,E,5,False,2,9,Soft or bendy parts,False,170,83
+Robot 2,Strip and join cables in a junction box,E,1,False,2,7,Soft or bendy parts,False,133,71
+Robot 2,Strip and join cables in a junction box,E,2,False,2,7,Could not see the part well enough,False,114,71
+Robot 2,Strip and join cables in a junction box,E,3,False,3,7,Soft or bendy parts,False,212,71
+Robot 2,Strip and join cables in a junction box,E,4,False,1,7,Soft or bendy parts,False,149,71
+Robot 2,Strip and join cables in a junction box,E,5,False,4,7,Soft or bendy parts,False,76,71
+Robot 2,Replace a fuse and test the circuit,E,1,False,4,6,Could not see the part well enough,False,85,59
+Robot 2,Replace a fuse and test the circuit,E,2,False,5,6,Lost track after something unexpected,False,176,59
+Robot 2,Replace a fuse and test the circuit,E,3,False,2,6,Lost track after something unexpected,False,87,59
+Robot 2,Replace a fuse and test the circuit,E,4,True,6,6,,False,106,59
+Robot 2,Replace a fuse and test the circuit,E,5,False,4,6,Ran out of time,False,177,59
+Robot 2,Lay a cable in a duct and fix the cover,E,1,False,2,6,Too much or too little force,False,140,47
+Robot 2,Lay a cable in a duct and fix the cover,E,2,False,2,6,Lost track after something unexpected,False,111,47
+Robot 2,Lay a cable in a duct and fix the cover,E,3,False,3,6,Soft or bendy parts,False,139,47
+Robot 2,Lay a cable in a duct and fix the cover,E,4,False,1,6,Soft or bendy parts,True,111,47
+Robot 2,Lay a cable in a duct and fix the cover,E,5,False,2,6,Soft or bendy parts,False,82,47
+Robot 2,Fit a ceiling lamp holder,E,1,False,2,7,Soft or bendy parts,False,200,67
+Robot 2,Fit a ceiling lamp holder,E,2,False,3,7,Soft or bendy parts,False,134,67
+Robot 2,Fit a ceiling lamp holder,E,3,False,3,7,Lost track after something unexpected,False,109,67
+Robot 2,Fit a ceiling lamp holder,E,4,False,1,7,Soft or bendy parts,False,142,67
+Robot 2,Fit a ceiling lamp holder,E,5,False,2,7,Soft or bendy parts,False,145,67
+Robot 2,Connect a doorbell with a transformer,E,1,False,3,8,Lost track after something unexpected,False,157,74
+Robot 2,Connect a doorbell with a transformer,E,2,False,2,8,Soft or bendy parts,True,210,74
+Robot 2,Connect a doorbell with a transformer,E,3,False,1,8,Soft or bendy parts,False,221,74
+Robot 2,Connect a doorbell with a transformer,E,4,False,1,8,Soft or bendy parts,False,138,74
+Robot 2,Connect a doorbell with a transformer,E,5,False,3,8,Soft or bendy parts,False,221,74
+Robot 2,Measure and record the resistance of three circuits,E,1,False,3,6,Followed a wrong step of the plan,False,130,62
+Robot 2,Measure and record the resistance of three circuits,E,2,False,3,6,Soft or bendy parts,False,138,62
+Robot 2,Measure and record the resistance of three circuits,E,3,False,4,6,Soft or bendy parts,False,102,62
+Robot 2,Measure and record the resistance of three circuits,E,4,False,3,6,Lost track after something unexpected,False,103,62
+Robot 2,Measure and record the resistance of three circuits,E,5,False,2,6,Soft or bendy parts,False,100,62
+Robot 2,Fit a cable gland and connect a motor terminal box,E,1,False,2,9,Lost track after something unexpected,False,109,87
+Robot 2,Fit a cable gland and connect a motor terminal box,E,2,False,1,9,Soft or bendy parts,False,259,87
+Robot 2,Fit a cable gland and connect a motor terminal box,E,3,False,6,9,Soft or bendy parts,False,260,87
+Robot 2,Fit a cable gland and connect a motor terminal box,E,4,False,1,9,Soft or bendy parts,False,178,87
+Robot 2,Fit a cable gland and connect a motor terminal box,E,5,False,4,9,Soft or bendy parts,False,210,87
+Robot 2,Find the fault in a wired board,E,1,False,2,6,Lost track after something unexpected,False,146,61
+Robot 2,Find the fault in a wired board,E,2,False,1,6,Too much or too little force,False,130,61
+Robot 2,Find the fault in a wired board,E,3,False,1,6,Lost track after something unexpected,False,95,61
+Robot 2,Find the fault in a wired board,E,4,False,3,6,Lost track after something unexpected,False,82,61
+Robot 2,Find the fault in a wired board,E,5,False,4,6,Lost track after something unexpected,True,88,61
+Robot 2,Tighten a loose bolt on a bike rack,B,1,False,3,5,Could not see the part well enough,False,128,57
+Robot 2,Tighten a loose bolt on a bike rack,B,2,False,2,5,Lost track after something unexpected,False,170,57
+Robot 2,Tighten a loose bolt on a bike rack,B,3,False,1,5,Lost track after something unexpected,False,156,57
+Robot 2,Tighten a loose bolt on a bike rack,B,4,False,2,5,Lost track after something unexpected,False,111,57
+Robot 2,Tighten a loose bolt on a bike rack,B,5,False,1,5,Lost track after something unexpected,False,73,57
+Robot 2,Change a tyre and inner tube,B,1,False,4,8,Soft or bendy parts,False,215,72
+Robot 2,Change a tyre and inner tube,B,2,False,1,8,Soft or bendy parts,False,154,72
+Robot 2,Change a tyre and inner tube,B,3,False,5,8,Soft or bendy parts,True,215,72
+Robot 2,Change a tyre and inner tube,B,4,False,0,8,Soft or bendy parts,False,130,72
+Robot 2,Change a tyre and inner tube,B,5,False,2,8,Soft or bendy parts,True,99,72
+Robot 2,Mend a puncture,B,1,False,2,7,Soft or bendy parts,False,123,64
+Robot 2,Mend a puncture,B,2,False,1,7,Soft or bendy parts,False,191,64
+Robot 2,Mend a puncture,B,3,False,3,7,Soft or bendy parts,False,136,64
+Robot 2,Mend a puncture,B,4,False,0,7,Soft or bendy parts,False,153,64
+Robot 2,Mend a puncture,B,5,False,2,7,Soft or bendy parts,False,179,64
+Robot 2,Adjust the rear brake,B,1,False,1,6,Ran out of time,False,201,67
+Robot 2,Adjust the rear brake,B,2,False,2,6,Lost track after something unexpected,False,200,67
+Robot 2,Adjust the rear brake,B,3,False,3,6,Lost track after something unexpected,False,200,67
+Robot 2,Adjust the rear brake,B,4,False,2,6,Too much or too little force,True,163,67
+Robot 2,Adjust the rear brake,B,5,False,3,6,Soft or bendy parts,False,124,67
+Robot 2,Replace a brake cable,B,1,False,5,8,Soft or bendy parts,False,251,84
+Robot 2,Replace a brake cable,B,2,True,8,8,,False,119,84
+Robot 2,Replace a brake cable,B,3,False,2,8,Soft or bendy parts,False,121,84
+Robot 2,Replace a brake cable,B,4,False,2,8,Soft or bendy parts,False,184,84
+Robot 2,Replace a brake cable,B,5,False,1,8,Soft or bendy parts,False,162,84
+Robot 2,Adjust the rear gears,B,1,False,5,7,Soft or bendy parts,False,145,71
+Robot 2,Adjust the rear gears,B,2,False,3,7,Soft or bendy parts,False,201,71
+Robot 2,Adjust the rear gears,B,3,False,2,7,Lost track after something unexpected,False,182,71
+Robot 2,Adjust the rear gears,B,4,False,2,7,Lost track after something unexpected,False,104,71
+Robot 2,Adjust the rear gears,B,5,False,2,7,Soft or bendy parts,False,105,71
+Robot 2,Replace a chain and set its length,B,1,False,2,7,Soft or bendy parts,False,172,74
+Robot 2,Replace a chain and set its length,B,2,False,3,7,Lost track after something unexpected,False,125,74
+Robot 2,Replace a chain and set its length,B,3,False,3,7,Soft or bendy parts,False,109,74
+Robot 2,Replace a chain and set its length,B,4,False,1,7,Lost track after something unexpected,False,124,74
+Robot 2,Replace a chain and set its length,B,5,False,3,7,Soft or bendy parts,False,173,74
+Robot 2,Fit new brake pads,B,1,False,1,6,Lost track after something unexpected,True,191,74
+Robot 2,Fit new brake pads,B,2,False,1,6,Lost track after something unexpected,False,142,74
+Robot 2,Fit new brake pads,B,3,False,2,6,Ran out of time,False,222,74
+Robot 2,Fit new brake pads,B,4,False,5,6,Lost track after something unexpected,False,202,74
+Robot 2,Fit new brake pads,B,5,False,4,6,Lost track after something unexpected,False,190,74
+Robot 2,True a wheel with a spoke key,B,1,False,1,7,Ran out of time,False,237,79
+Robot 2,True a wheel with a spoke key,B,2,False,1,7,Lost track after something unexpected,True,204,79
+Robot 2,True a wheel with a spoke key,B,3,False,2,7,Lost track after something unexpected,False,188,79
+Robot 2,True a wheel with a spoke key,B,4,False,2,7,Soft or bendy parts,False,176,79
+Robot 2,True a wheel with a spoke key,B,5,False,4,7,Too much or too little force,False,236,79
+Robot 2,Adjust the headset,B,1,False,4,6,Lost track after something unexpected,True,156,67
+Robot 2,Adjust the headset,B,2,False,2,6,Too much or too little force,False,152,67
+Robot 2,Adjust the headset,B,3,False,2,6,Lost track after something unexpected,False,143,67
+Robot 2,Adjust the headset,B,4,False,4,6,Lost track after something unexpected,False,162,67
+Robot 2,Adjust the headset,B,5,False,2,6,Lost track after something unexpected,False,173,67
+Robot 2,Fit pedals,B,1,False,4,5,Could not see the part well enough,False,89,50
+Robot 2,Fit pedals,B,2,False,4,5,Lost track after something unexpected,True,64,50
+Robot 2,Fit pedals,B,3,False,3,5,Ran out of time,False,150,50
+Robot 2,Fit pedals,B,4,False,2,5,Soft or bendy parts,False,63,50
+Robot 2,Fit pedals,B,5,False,2,5,Too much or too little force,False,119,50
+Robot 2,Grease and adjust a wheel hub bearing,B,1,False,1,8,Too much or too little force,False,213,75
+Robot 2,Grease and adjust a wheel hub bearing,B,2,False,3,8,Soft or bendy parts,False,142,75
+Robot 2,Grease and adjust a wheel hub bearing,B,3,False,4,8,Lost track after something unexpected,False,103,75
+Robot 2,Grease and adjust a wheel hub bearing,B,4,False,2,8,Lost track after something unexpected,False,165,75
+Robot 2,Grease and adjust a wheel hub bearing,B,5,False,5,8,Too much or too little force,False,215,75
+Robot 2,Fit mudguards,B,1,False,2,7,Lost track after something unexpected,False,94,60
+Robot 2,Fit mudguards,B,2,True,7,7,,False,130,60
+Robot 2,Fit mudguards,B,3,False,1,7,Ran out of time,False,180,60
+Robot 2,Fit mudguards,B,4,False,3,7,Soft or bendy parts,False,179,60
+Robot 2,Fit mudguards,B,5,False,4,7,Lost track after something unexpected,False,100,60
+Robot 3,Change the washer of a dripping tap,P,1,False,4,7,Lost track after something unexpected,False,88,69
+Robot 3,Change the washer of a dripping tap,P,2,False,3,7,Lost track after something unexpected,False,130,69
+Robot 3,Change the washer of a dripping tap,P,3,False,4,7,Could not see the part well enough,False,106,69
+Robot 3,Change the washer of a dripping tap,P,4,False,2,7,Could not see the part well enough,False,100,69
+Robot 3,Change the washer of a dripping tap,P,5,False,5,7,Lost track after something unexpected,False,128,69
+Robot 3,Fit a new siphon under a basin,P,1,False,4,6,Lost track after something unexpected,True,96,60
+Robot 3,Fit a new siphon under a basin,P,2,False,3,6,Soft or bendy parts,False,179,60
+Robot 3,Fit a new siphon under a basin,P,3,False,1,6,Lost track after something unexpected,False,114,60
+Robot 3,Fit a new siphon under a basin,P,4,False,3,6,Soft or bendy parts,False,114,60
+Robot 3,Fit a new siphon under a basin,P,5,False,2,6,Lost track after something unexpected,False,135,60
+Robot 3,Cut and join two copper pipes with a press fitting,P,1,False,3,8,Lost track after something unexpected,False,155,77
+Robot 3,Cut and join two copper pipes with a press fitting,P,2,False,2,8,Could not see the part well enough,True,209,77
+Robot 3,Cut and join two copper pipes with a press fitting,P,3,False,3,8,Could not see the part well enough,False,188,77
+Robot 3,Cut and join two copper pipes with a press fitting,P,4,False,3,8,Lost track after something unexpected,False,98,77
+Robot 3,Cut and join two copper pipes with a press fitting,P,5,False,4,8,Lost track after something unexpected,False,225,77
+Robot 3,Bend a copper pipe to a drawn angle,P,1,False,2,5,Lost track after something unexpected,False,194,65
+Robot 3,Bend a copper pipe to a drawn angle,P,2,False,3,5,Too much or too little force,False,157,65
+Robot 3,Bend a copper pipe to a drawn angle,P,3,False,3,5,Followed a wrong step of the plan,False,194,65
+Robot 3,Bend a copper pipe to a drawn angle,P,4,False,1,5,Soft or bendy parts,False,79,65
+Robot 3,Bend a copper pipe to a drawn angle,P,5,False,1,5,Could not see the part well enough,False,194,65
+Robot 3,Replace the flush valve in a toilet cistern,P,1,False,2,7,Lost track after something unexpected,False,88,64
+Robot 3,Replace the flush valve in a toilet cistern,P,2,False,3,7,Too much or too little force,False,191,64
+Robot 3,Replace the flush valve in a toilet cistern,P,3,False,3,7,Followed a wrong step of the plan,False,128,64
+Robot 3,Replace the flush valve in a toilet cistern,P,4,False,4,7,Too much or too little force,False,173,64
+Robot 3,Replace the flush valve in a toilet cistern,P,5,False,1,7,Lost track after something unexpected,False,191,64
+Robot 3,Fit a flexible hose to a washing machine tap,P,1,False,1,5,Soft or bendy parts,True,113,51
+Robot 3,Fit a flexible hose to a washing machine tap,P,2,False,1,5,Soft or bendy parts,False,152,51
+Robot 3,Fit a flexible hose to a washing machine tap,P,3,False,1,5,Soft or bendy parts,False,104,51
+Robot 3,Fit a flexible hose to a washing machine tap,P,4,False,2,5,Lost track after something unexpected,False,75,51
+Robot 3,Fit a flexible hose to a washing machine tap,P,5,False,1,5,Soft or bendy parts,True,69,51
+Robot 3,Seal a basin to the wall with silicone,P,1,False,2,6,Soft or bendy parts,False,129,57
+Robot 3,Seal a basin to the wall with silicone,P,2,False,1,6,Soft or bendy parts,False,169,57
+Robot 3,Seal a basin to the wall with silicone,P,3,False,2,6,Soft or bendy parts,False,111,57
+Robot 3,Seal a basin to the wall with silicone,P,4,False,2,6,Soft or bendy parts,True,49,57
+Robot 3,Seal a basin to the wall with silicone,P,5,False,2,6,Soft or bendy parts,False,67,57
+Robot 3,Fit a shower head and hose,P,1,False,3,5,Soft or bendy parts,False,109,47
+Robot 3,Fit a shower head and hose,P,2,False,0,5,Soft or bendy parts,True,103,47
+Robot 3,Fit a shower head and hose,P,3,False,2,5,Soft or bendy parts,False,136,47
+Robot 3,Fit a shower head and hose,P,4,False,2,5,Soft or bendy parts,False,60,47
+Robot 3,Fit a shower head and hose,P,5,False,2,5,Soft or bendy parts,False,87,47
+Robot 3,Find and fix a leak at a screwed joint,P,1,False,1,8,Followed a wrong step of the plan,False,142,78
+Robot 3,Find and fix a leak at a screwed joint,P,2,False,2,8,Lost track after something unexpected,False,115,78
+Robot 3,Find and fix a leak at a screwed joint,P,3,False,0,8,Lost track after something unexpected,True,111,78
+Robot 3,Find and fix a leak at a screwed joint,P,4,False,1,8,Lost track after something unexpected,False,202,78
+Robot 3,Find and fix a leak at a screwed joint,P,5,False,1,8,Soft or bendy parts,False,140,78
+Robot 3,Fit a radiator valve,P,1,False,7,8,Lost track after something unexpected,False,230,77
+Robot 3,Fit a radiator valve,P,2,False,7,8,Could not see the part well enough,False,185,77
+Robot 3,Fit a radiator valve,P,3,False,1,8,Lost track after something unexpected,False,145,77
+Robot 3,Fit a radiator valve,P,4,False,2,8,Lost track after something unexpected,False,228,77
+Robot 3,Fit a radiator valve,P,5,False,4,8,Lost track after something unexpected,False,136,77
+Robot 3,Clear a blocked sink trap,P,1,False,3,6,Lost track after something unexpected,True,116,62
+Robot 3,Clear a blocked sink trap,P,2,False,2,6,Soft or bendy parts,False,185,62
+Robot 3,Clear a blocked sink trap,P,3,False,1,6,Soft or bendy parts,False,163,62
+Robot 3,Clear a blocked sink trap,P,4,False,2,6,Soft or bendy parts,False,94,62
+Robot 3,Clear a blocked sink trap,P,5,False,1,6,Soft or bendy parts,False,105,62
+Robot 3,Mount a basin on two wall brackets,P,1,False,3,7,Lost track after something unexpected,True,110,67
+Robot 3,Mount a basin on two wall brackets,P,2,False,4,7,Lost track after something unexpected,False,55,67
+Robot 3,Mount a basin on two wall brackets,P,3,False,2,7,Ran out of time,False,201,67
+Robot 3,Mount a basin on two wall brackets,P,4,False,6,7,Lost track after something unexpected,False,200,67
+Robot 3,Mount a basin on two wall brackets,P,5,False,2,7,Too much or too little force,False,148,67
+Robot 3,Cut a plastic waste pipe and join it with a sleeve,P,1,False,2,6,Ran out of time,False,174,58
+Robot 3,Cut a plastic waste pipe and join it with a sleeve,P,2,False,1,6,Too much or too little force,False,70,58
+Robot 3,Cut a plastic waste pipe and join it with a sleeve,P,3,False,3,6,Too much or too little force,True,135,58
+Robot 3,Cut a plastic waste pipe and join it with a sleeve,P,4,False,4,6,Lost track after something unexpected,False,109,58
+Robot 3,Cut a plastic waste pipe and join it with a sleeve,P,5,False,2,6,Lost track after something unexpected,True,83,58
+Robot 3,Fit a mixer tap to a sink,P,1,False,1,8,Could not see the part well enough,True,152,81
+Robot 3,Fit a mixer tap to a sink,P,2,False,5,8,Lost track after something unexpected,False,227,81
+Robot 3,Fit a mixer tap to a sink,P,3,False,5,8,Lost track after something unexpected,False,157,81
+Robot 3,Fit a mixer tap to a sink,P,4,False,4,8,Lost track after something unexpected,False,242,81
+Robot 3,Fit a mixer tap to a sink,P,5,False,3,8,Lost track after something unexpected,False,194,81
+Robot 3,Sort a box of mixed screws by size,E,1,False,3,5,Lost track after something unexpected,False,82,40
+Robot 3,Sort a box of mixed screws by size,E,2,False,2,5,Too much or too little force,False,82,40
+Robot 3,Sort a box of mixed screws by size,E,3,False,4,5,Too much or too little force,False,63,40
+Robot 3,Sort a box of mixed screws by size,E,4,False,4,5,Could not see the part well enough,False,90,40
+Robot 3,Sort a box of mixed screws by size,E,5,False,4,5,Too much or too little force,False,68,40
+Robot 3,Wire a lamp with a switch,E,1,False,2,8,Could not see the part well enough,False,150,73
+Robot 3,Wire a lamp with a switch,E,2,False,3,8,Too much or too little force,True,187,73
+Robot 3,Wire a lamp with a switch,E,3,False,4,8,Soft or bendy parts,False,208,73
+Robot 3,Wire a lamp with a switch,E,4,False,1,8,Soft or bendy parts,False,148,73
+Robot 3,Wire a lamp with a switch,E,5,False,2,8,Soft or bendy parts,False,101,73
+Robot 3,Fit a plug to a cable,E,1,False,2,7,Soft or bendy parts,False,94,66
+Robot 3,Fit a plug to a cable,E,2,False,3,7,Soft or bendy parts,False,88,66
+Robot 3,Fit a plug to a cable,E,3,False,3,7,Lost track after something unexpected,False,156,66
+Robot 3,Fit a plug to a cable,E,4,False,2,7,Soft or bendy parts,False,114,66
+Robot 3,Fit a plug to a cable,E,5,False,0,7,Soft or bendy parts,False,192,66
+Robot 3,Wire a two-way switch for a stair light,E,1,False,1,9,Soft or bendy parts,False,82,74
+Robot 3,Wire a two-way switch for a stair light,E,2,False,4,9,Soft or bendy parts,True,221,74
+Robot 3,Wire a two-way switch for a stair light,E,3,False,3,9,Soft or bendy parts,False,157,74
+Robot 3,Wire a two-way switch for a stair light,E,4,False,5,9,Soft or bendy parts,False,221,74
+Robot 3,Wire a two-way switch for a stair light,E,5,False,1,9,Soft or bendy parts,False,169,74
+Robot 3,Mount a socket box and connect a socket,E,1,False,4,9,Soft or bendy parts,False,238,83
+Robot 3,Mount a socket box and connect a socket,E,2,False,4,9,Soft or bendy parts,False,226,83
+Robot 3,Mount a socket box and connect a socket,E,3,False,1,9,Lost track after something unexpected,True,209,83
+Robot 3,Mount a socket box and connect a socket,E,4,False,3,9,Lost track after something unexpected,False,115,83
+Robot 3,Mount a socket box and connect a socket,E,5,False,2,9,Soft or bendy parts,True,167,83
+Robot 3,Strip and join cables in a junction box,E,1,False,1,7,Soft or bendy parts,False,158,71
+Robot 3,Strip and join cables in a junction box,E,2,False,2,7,Soft or bendy parts,True,160,71
+Robot 3,Strip and join cables in a junction box,E,3,False,2,7,Soft or bendy parts,False,82,71
+Robot 3,Strip and join cables in a junction box,E,4,False,4,7,Soft or bendy parts,False,203,71
+Robot 3,Strip and join cables in a junction box,E,5,False,1,7,Too much or too little force,False,182,71
+Robot 3,Replace a fuse and test the circuit,E,1,False,1,6,Could not see the part well enough,False,83,59
+Robot 3,Replace a fuse and test the circuit,E,2,False,4,6,Too much or too little force,False,140,59
+Robot 3,Replace a fuse and test the circuit,E,3,False,2,6,Too much or too little force,False,147,59
+Robot 3,Replace a fuse and test the circuit,E,4,False,2,6,Lost track after something unexpected,False,83,59
+Robot 3,Replace a fuse and test the circuit,E,5,False,1,6,Lost track after something unexpected,False,101,59
+Robot 3,Lay a cable in a duct and fix the cover,E,1,False,1,6,Could not see the part well enough,False,104,47
+Robot 3,Lay a cable in a duct and fix the cover,E,2,False,3,6,Soft or bendy parts,False,73,47
+Robot 3,Lay a cable in a duct and fix the cover,E,3,False,2,6,Soft or bendy parts,False,140,47
+Robot 3,Lay a cable in a duct and fix the cover,E,4,False,2,6,Too much or too little force,False,129,47
+Robot 3,Lay a cable in a duct and fix the cover,E,5,False,2,6,Soft or bendy parts,False,80,47
+Robot 3,Fit a ceiling lamp holder,E,1,False,3,7,Soft or bendy parts,False,162,67
+Robot 3,Fit a ceiling lamp holder,E,2,False,2,7,Soft or bendy parts,True,151,67
+Robot 3,Fit a ceiling lamp holder,E,3,False,1,7,Lost track after something unexpected,False,181,67
+Robot 3,Fit a ceiling lamp holder,E,4,False,3,7,Soft or bendy parts,False,198,67
+Robot 3,Fit a ceiling lamp holder,E,5,False,3,7,Soft or bendy parts,False,145,67
+Robot 3,Connect a doorbell with a transformer,E,1,False,2,8,Soft or bendy parts,False,155,74
+Robot 3,Connect a doorbell with a transformer,E,2,False,1,8,Lost track after something unexpected,False,199,74
+Robot 3,Connect a doorbell with a transformer,E,3,False,3,8,Soft or bendy parts,False,118,74
+Robot 3,Connect a doorbell with a transformer,E,4,False,2,8,Soft or bendy parts,False,221,74
+Robot 3,Connect a doorbell with a transformer,E,5,False,3,8,Soft or bendy parts,False,114,74
+Robot 3,Measure and record the resistance of three circuits,E,1,False,2,6,Could not see the part well enough,True,89,62
+Robot 3,Measure and record the resistance of three circuits,E,2,False,3,6,Soft or bendy parts,True,63,62
+Robot 3,Measure and record the resistance of three circuits,E,3,False,3,6,Too much or too little force,False,113,62
+Robot 3,Measure and record the resistance of three circuits,E,4,False,0,6,Soft or bendy parts,False,107,62
+Robot 3,Measure and record the resistance of three circuits,E,5,False,2,6,Lost track after something unexpected,False,75,62
+Robot 3,Fit a cable gland and connect a motor terminal box,E,1,False,3,9,Soft or bendy parts,False,110,87
+Robot 3,Fit a cable gland and connect a motor terminal box,E,2,False,0,9,Soft or bendy parts,False,95,87
+Robot 3,Fit a cable gland and connect a motor terminal box,E,3,False,2,9,Soft or bendy parts,False,174,87
+Robot 3,Fit a cable gland and connect a motor terminal box,E,4,False,0,9,Soft or bendy parts,False,156,87
+Robot 3,Fit a cable gland and connect a motor terminal box,E,5,False,5,9,Lost track after something unexpected,True,167,87
+Robot 3,Find the fault in a wired board,E,1,False,2,6,Too much or too little force,False,166,61
+Robot 3,Find the fault in a wired board,E,2,False,2,6,Lost track after something unexpected,False,171,61
+Robot 3,Find the fault in a wired board,E,3,False,2,6,Lost track after something unexpected,True,145,61
+Robot 3,Find the fault in a wired board,E,4,False,2,6,Soft or bendy parts,False,90,61
+Robot 3,Find the fault in a wired board,E,5,False,1,6,Soft or bendy parts,False,182,61
+Robot 3,Tighten a loose bolt on a bike rack,B,1,False,4,5,Lost track after something unexpected,False,114,57
+Robot 3,Tighten a loose bolt on a bike rack,B,2,False,3,5,Lost track after something unexpected,False,131,57
+Robot 3,Tighten a loose bolt on a bike rack,B,3,False,1,5,Ran out of time,False,171,57
+Robot 3,Tighten a loose bolt on a bike rack,B,4,False,1,5,Ran out of time,False,171,57
+Robot 3,Tighten a loose bolt on a bike rack,B,5,False,1,5,Could not see the part well enough,False,87,57
+Robot 3,Change a tyre and inner tube,B,1,False,1,8,Lost track after something unexpected,False,105,72
+Robot 3,Change a tyre and inner tube,B,2,False,2,8,Soft or bendy parts,False,215,72
+Robot 3,Change a tyre and inner tube,B,3,False,3,8,Too much or too little force,False,173,72
+Robot 3,Change a tyre and inner tube,B,4,False,1,8,Soft or bendy parts,False,99,72
+Robot 3,Change a tyre and inner tube,B,5,False,2,8,Lost track after something unexpected,False,156,72
+Robot 3,Mend a puncture,B,1,False,2,7,Soft or bendy parts,False,181,64
+Robot 3,Mend a puncture,B,2,False,3,7,Soft or bendy parts,True,156,64
+Robot 3,Mend a puncture,B,3,False,2,7,Soft or bendy parts,False,191,64
+Robot 3,Mend a puncture,B,4,False,1,7,Soft or bendy parts,False,191,64
+Robot 3,Mend a puncture,B,5,False,1,7,Lost track after something unexpected,False,85,64
+Robot 3,Adjust the rear brake,B,1,False,2,6,Lost track after something unexpected,False,134,67
+Robot 3,Adjust the rear brake,B,2,False,1,6,Followed a wrong step of the plan,False,187,67
+Robot 3,Adjust the rear brake,B,3,False,3,6,Lost track after something unexpected,False,167,67
+Robot 3,Adjust the rear brake,B,4,False,2,6,Lost track after something unexpected,False,186,67
+Robot 3,Adjust the rear brake,B,5,False,2,6,Lost track after something unexpected,False,200,67
+Robot 3,Replace a brake cable,B,1,False,1,8,Lost track after something unexpected,False,186,84
+Robot 3,Replace a brake cable,B,2,False,2,8,Soft or bendy parts,True,251,84
+Robot 3,Replace a brake cable,B,3,False,3,8,Soft or bendy parts,False,251,84
+Robot 3,Replace a brake cable,B,4,False,5,8,Soft or bendy parts,True,157,84
+Robot 3,Replace a brake cable,B,5,False,2,8,Soft or bendy parts,True,244,84
+Robot 3,Adjust the rear gears,B,1,False,3,7,Soft or bendy parts,False,168,71
+Robot 3,Adjust the rear gears,B,2,False,3,7,Ran out of time,False,213,71
+Robot 3,Adjust the rear gears,B,3,False,4,7,Lost track after something unexpected,True,179,71
+Robot 3,Adjust the rear gears,B,4,False,4,7,Soft or bendy parts,False,156,71
+Robot 3,Adjust the rear gears,B,5,False,3,7,Lost track after something unexpected,False,166,71
+Robot 3,Replace a chain and set its length,B,1,False,4,7,Soft or bendy parts,False,139,74
+Robot 3,Replace a chain and set its length,B,2,False,1,7,Soft or bendy parts,True,198,74
+Robot 3,Replace a chain and set its length,B,3,False,3,7,Lost track after something unexpected,False,113,74
+Robot 3,Replace a chain and set its length,B,4,False,1,7,Too much or too little force,True,150,74
+Robot 3,Replace a chain and set its length,B,5,False,2,7,Soft or bendy parts,False,131,74
+Robot 3,Fit new brake pads,B,1,False,2,6,Lost track after something unexpected,True,218,74
+Robot 3,Fit new brake pads,B,2,False,3,6,Lost track after something unexpected,False,221,74
+Robot 3,Fit new brake pads,B,3,False,3,6,Lost track after something unexpected,False,156,74
+Robot 3,Fit new brake pads,B,4,False,5,6,Followed a wrong step of the plan,False,221,74
+Robot 3,Fit new brake pads,B,5,False,2,6,Ran out of time,False,222,74
+Robot 3,True a wheel with a spoke key,B,1,False,2,7,Too much or too little force,False,135,79
+Robot 3,True a wheel with a spoke key,B,2,False,3,7,Too much or too little force,False,219,79
+Robot 3,True a wheel with a spoke key,B,3,False,0,7,Followed a wrong step of the plan,False,154,79
+Robot 3,True a wheel with a spoke key,B,4,False,3,7,Could not see the part well enough,False,108,79
+Robot 3,True a wheel with a spoke key,B,5,False,2,7,Soft or bendy parts,False,117,79
+Robot 3,Adjust the headset,B,1,False,1,6,Lost track after something unexpected,False,200,67
+Robot 3,Adjust the headset,B,2,False,3,6,Lost track after something unexpected,False,176,67
+Robot 3,Adjust the headset,B,3,False,1,6,Followed a wrong step of the plan,False,200,67
+Robot 3,Adjust the headset,B,4,False,1,6,Lost track after something unexpected,False,200,67
+Robot 3,Adjust the headset,B,5,False,4,6,Lost track after something unexpected,False,124,67
+Robot 3,Fit pedals,B,1,True,5,5,,False,106,50
+Robot 3,Fit pedals,B,2,False,1,5,Lost track after something unexpected,False,138,50
+Robot 3,Fit pedals,B,3,False,2,5,Lost track after something unexpected,False,57,50
+Robot 3,Fit pedals,B,4,False,2,5,Lost track after something unexpected,False,59,50
+Robot 3,Fit pedals,B,5,False,2,5,Lost track after something unexpected,False,149,50
+Robot 3,Grease and adjust a wheel hub bearing,B,1,False,2,8,Ran out of time,False,225,75
+Robot 3,Grease and adjust a wheel hub bearing,B,2,False,2,8,Soft or bendy parts,True,172,75
+Robot 3,Grease and adjust a wheel hub bearing,B,3,False,2,8,Ran out of time,False,225,75
+Robot 3,Grease and adjust a wheel hub bearing,B,4,False,2,8,Lost track after something unexpected,False,224,75
+Robot 3,Grease and adjust a wheel hub bearing,B,5,False,2,8,Could not see the part well enough,False,181,75
+Robot 3,Fit mudguards,B,1,True,7,7,,False,111,60
+Robot 3,Fit mudguards,B,2,False,1,7,Soft or bendy parts,False,135,60
+Robot 3,Fit mudguards,B,3,False,3,7,Lost track after something unexpected,True,149,60
+Robot 3,Fit mudguards,B,4,False,2,7,Lost track after something unexpected,False,102,60
+Robot 3,Fit mudguards,B,5,False,1,7,Lost track after something unexpected,False,81,60

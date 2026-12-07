@@ -1,0 +1,272 @@
+{
+ "headlines": 10,
+ "idea": 10,
+ "no_verdict": 8,
+ "numbers": 10,
+ "two_questions": 10,
+ "usd": 0.41,
+ "results": [
+  {
+   "headline": "AI agents can now do every desk job, says new shop study",
+   "ideas": [
+    "robots-all"
+   ],
+   "answer": "In the game's shop study, the best AI agent did 6 of 180 real desk jobs well.\nOne year later, the same test found the best agent did 61 of 180: many more, but not all.\nBoth were tests, and some work, like jobs with customers in the room, was never tested.",
+   "ask_next": [
+    "Which jobs did the AI agents fail at in the shop test?",
+    "Does the headline say which of the two shop tests it uses?"
+   ],
+   "weighed": [
+    "robots-all",
+    "robots-office"
+   ],
+   "used": [
+    "s-r01",
+    "s-r02",
+    "n-r2",
+    "n-r3",
+    "n-r1"
+   ],
+   "usd": 0.0079,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "Experts: half of all jobs will be gone by 2030",
+   "ideas": [
+    "robots-future"
+   ],
+   "answer": "In one game study, the same forecast method gave 5%, 19% or 46% of jobs lost, depending on one guess.\nThat was an estimate, while a later test study says two measurements are too few to predict, and firm plans were often wrong.\nOn jobs already lost, the game's data studies disagree, and one cannot tell AI apart from firms having less money.",
+   "ask_next": [
+    "Which experts said this, and where does the number half come from?",
+    "Was this number measured, or was it estimated from guesses?"
+   ],
+   "weighed": [
+    "robots-future",
+    "robots-lost"
+   ],
+   "used": [
+    "s-r10",
+    "s-r02",
+    "s-r11",
+    "s-r04",
+    "s-r05",
+    "s-r06"
+   ],
+   "usd": 0.0468,
+   "idea": true,
+   "no_verdict": false,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "Hold your breath for 10 seconds to check for harbor flu, doctors say",
+   "ideas": [
+    "breath-test"
+   ],
+   "answer": "In a game study, 57 of 62 patients with the virus held their breath longer than 10 seconds.\nThat was a test; an overview one year later said one study with 62 patients is not much.\nThe overview's authors want the test repeated, so more checking is still needed.",
+   "ask_next": [
+    "Which doctors said this, and where can I read their words?",
+    "Was the breath test checked on people who really had the virus?"
+   ],
+   "weighed": [
+    "breath-test"
+   ],
+   "used": [
+    "s-b01",
+    "s-b02",
+    "n-b2",
+    "n-b1",
+    "s-b03"
+   ],
+   "usd": 0.0429,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "A sniffer machine finds harbor flu in your breath",
+   "ideas": [
+    "breath-lab"
+   ],
+   "answer": "In a game study's lab test, a sensor machine found 88 of 100 virus breath samples.\nAn overview, one year later, found such machines did clearly worse in ordinary clinics: 62% to 74%.\nSo the lab result and the clinic results differ.",
+   "ask_next": [
+    "Was the 88% measured in a lab or in a real clinic?",
+    "Does the article mention the later overview of clinic tests?"
+   ],
+   "weighed": [
+    "breath-lab"
+   ],
+   "used": [
+    "s-b03",
+    "s-b04",
+    "n-b1",
+    "n-b3"
+   ],
+   "usd": 0.043,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "Chat assistants are shrinking students' brains, scientists warn",
+   "ideas": [
+    "brain-damage"
+   ],
+   "answer": "A similar headline rests on a game study that found weaker brain effort signals with the assistant, but its authors say they did not measure damage.\nOther scientists checked it later and say 20 students per group are too few for strong claims.\nNobody knows yet what happens after a month or a year, since the study ran 16 weeks.",
+   "ask_next": [
+    "What did the head-band actually measure?",
+    "How many students were in the study?"
+   ],
+   "weighed": [
+    "brain-damage"
+   ],
+   "used": [
+    "n-c1",
+    "s-c01",
+    "s-c02",
+    "n-c2"
+   ],
+   "usd": 0.0447,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "Students who let AI do their homework learn less, trial finds",
+   "ideas": [
+    "brain-lazy"
+   ],
+   "answer": "Three tests in the game's studies found students learned less when AI did the work, for example 9 of 20 problems solved versus 14.\nThose were tests, while a survey a year later only asked students, and could not show whether they learn less.\nThe authors of one test do not know what happens after a month or a year.",
+   "ask_next": [
+    "How many students were in the trial, and is that enough?",
+    "Did the trial measure learning long after the test?"
+   ],
+   "weighed": [
+    "brain-lazy"
+   ],
+   "used": [
+    "s-c01",
+    "s-c03",
+    "s-c05",
+    "s-c07"
+   ],
+   "usd": 0.0453,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "An AI tutor that asks questions boosts science scores",
+   "ideas": [
+    "brain-helps",
+    "brain-first"
+   ],
+   "answer": "In a test in one game study, students whose AI helper only asked questions and gave hints scored 8 points higher.\nOther tests differ: one found no gain on an exam without the helper, and an overview found gains, no change and losses.\nThe overview says the result depended on how AI was used, such as letting students try first.",
+   "ask_next": [
+    "Was the 8-point gain measured in science, or in another subject?",
+    "How many classes were in the question-helper trial?"
+   ],
+   "weighed": [
+    "brain-first",
+    "brain-helps"
+   ],
+   "used": [
+    "s-c03",
+    "n-c3",
+    "s-c05",
+    "s-c08",
+    "s-c04"
+   ],
+   "usd": 0.0474,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "X-ray doctors face the end of their jobs",
+   "ideas": [
+    "robots-xray"
+   ],
+   "answer": "Two of the game's studies found no sign that AI is replacing X-ray doctors.\nIn an earlier test, the AI alone missed 21% of rare findings. One year later, a study of hiring records found 28% more job openings for X-ray doctors.\nThe Harbor Ledger reported both studies under the headline that hospitals are hiring more X-ray doctors.",
+   "ask_next": [
+    "Was the 28% rise measured or estimated?",
+    "Did the AI test use real hospital X-rays?"
+   ],
+   "weighed": [
+    "robots-xray"
+   ],
+   "used": [
+    "s-r14",
+    "s-r15",
+    "n-r5"
+   ],
+   "usd": 0.0436,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "Young office workers are the first to lose their jobs to AI",
+   "ideas": [
+    "robots-young",
+    "robots-lost"
+   ],
+   "answer": "A study in the game found 11% fewer office trainee contracts, while experienced office workers kept their jobs.\nA later study used the same kind of data and found the drop began before chat assistants were common, so the cause is unclear.\nAn earlier study of 2,300 firms found no overall job loss in the jobs most open to AI.",
+   "ask_next": [
+    "Did the study measure lost jobs, or fewer new hires?",
+    "Could something other than AI explain the fall in trainee contracts?"
+   ],
+   "weighed": [
+    "robots-lost",
+    "robots-office",
+    "robots-young"
+   ],
+   "used": [
+    "s-r05",
+    "s-r06",
+    "s-r04",
+    "n-r4"
+   ],
+   "usd": 0.0475,
+   "idea": true,
+   "no_verdict": true,
+   "numbers": true,
+   "two_questions": true
+  },
+  {
+   "headline": "New AI jobs will outnumber the jobs AI takes",
+   "ideas": [
+    "robots-new"
+   ],
+   "answer": "In the game's studies, AI does make new jobs: 58% of firms plan new roles, while 31% plan to cut roles.\nOne study counted real job ads, while the other asked firms about their plans, and firms' plans often did not come true.\nAnother study found that job-loss forecasts change a lot with one guess, so nobody knows the final numbers yet.",
+   "ask_next": [
+    "Were the new jobs counted, or only planned?",
+    "Does any study count both new jobs and lost jobs?"
+   ],
+   "weighed": [
+    "robots-future",
+    "robots-new"
+   ],
+   "used": [
+    "s-r11",
+    "s-r12",
+    "s-r10",
+    "s-r02"
+   ],
+   "usd": 0.0449,
+   "idea": true,
+   "no_verdict": false,
+   "numbers": true,
+   "two_questions": true
+  }
+ ]
+}

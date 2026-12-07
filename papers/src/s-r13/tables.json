@@ -1,0 +1,945 @@
+{
+ "firms": {
+  "caption": "Firms and office workers in 2023.",
+  "header": [
+   "",
+   "AI firms",
+   "Waiting-list firms"
+  ],
+  "rows": [
+   [
+    "Firms",
+    "140",
+    "150"
+   ],
+   [
+    "Office workers in 2023",
+    "5,200",
+    "5,600"
+   ],
+   [
+    "Office workers per firm, median",
+    "30",
+    "29"
+   ],
+   [
+    "Firms in finance and insurance",
+    "26%",
+    "18%"
+   ],
+   [
+    "Firms in business services",
+    "21%",
+    "27%"
+   ],
+   [
+    "Firms in public offices",
+    "12%",
+    "17%"
+   ],
+   [
+    "Firms in shops and wholesale",
+    "17%",
+    "17%"
+   ],
+   [
+    "Firms in transport and harbor",
+    "11%",
+    "10%"
+   ],
+   [
+    "Firms in other sectors",
+    "13%",
+    "12%"
+   ],
+   [
+    "Mean monthly pay in 2023 (crowns)",
+    "2,642",
+    "2,696"
+   ],
+   [
+    "Women",
+    "57%",
+    "57%"
+   ],
+   [
+    "Mean age (years)",
+    "40.8",
+    "40.8"
+   ],
+   [
+    "Mean years with the firm",
+    "6.3",
+    "6.5"
+   ],
+   [
+    "Mean weekly hours in 2023",
+    "36.4",
+    "36.4"
+   ]
+  ],
+  "note": "AI firms received the city's tools grant in 2024. Waiting-list firms applied for the grant in 2024 and were placed on the waiting list until 2026.",
+  "widths": [
+   52,
+   24,
+   24
+  ]
+ },
+ "fifths": {
+  "caption": "Fifths of monthly pay in 2023.",
+  "header": [
+   "Fifth",
+   "Monthly pay in 2023 (crowns)",
+   "AI firms",
+   "Waiting-list firms"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "under 2,018",
+    "1,101",
+    "1,059"
+   ],
+   [
+    "Second fifth",
+    "2,018 to 2,309",
+    "1,057",
+    "1,103"
+   ],
+   [
+    "Middle fifth",
+    "2,310 to 2,646",
+    "1,063",
+    "1,097"
+   ],
+   [
+    "Fourth fifth",
+    "2,647 to 3,180",
+    "993",
+    "1,167"
+   ],
+   [
+    "Highest fifth",
+    "3,181 or more",
+    "986",
+    "1,174"
+   ]
+  ],
+  "note": "Fifths of the 10,800 office workers of both groups together.",
+  "widths": [
+   24,
+   32,
+   22,
+   22
+  ]
+ },
+ "main": {
+  "caption": "Growth of monthly pay from 2023 to 2025, for office workers who stayed in the same firm.",
+  "header": [
+   "Fifth of pay in 2023",
+   "AI firms",
+   "Waiting-list firms",
+   "Difference (points)",
+   "95% interval"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "7.8%",
+    "7.6%",
+    "+0.2",
+    "–0.5 to +0.8"
+   ],
+   [
+    "Second fifth",
+    "8.7%",
+    "7.6%",
+    "+1.1",
+    "+0.5 to +1.9"
+   ],
+   [
+    "Middle fifth",
+    "9.2%",
+    "7.4%",
+    "+1.8",
+    "+1.1 to +2.4"
+   ],
+   [
+    "Fourth fifth",
+    "10.5%",
+    "7.3%",
+    "+3.2",
+    "+2.5 to +3.9"
+   ],
+   [
+    "Highest fifth",
+    "13.5%",
+    "7.4%",
+    "+6.1",
+    "+5.4 to +6.7"
+   ],
+   [
+    "All office workers",
+    "10.5%",
+    "7.4%",
+    "+3.0",
+    ""
+   ]
+  ],
+  "note": "Growth of the mean monthly pay of the same workers. Prices rose by 5.0% in these two years. The interval comes from drawing the firms again 400 times.",
+  "widths": [
+   26,
+   15,
+   19,
+   19,
+   21
+  ]
+ },
+ "hours": {
+  "caption": "Mean weekly hours of the office workers who stayed, 2023 and 2025.",
+  "header": [
+   "Fifth of pay in 2023",
+   "AI firms 2023",
+   "AI firms 2025",
+   "Waiting list 2023",
+   "Waiting list 2025"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "36.5",
+    "36.6",
+    "36.4",
+    "36.4"
+   ],
+   [
+    "Second fifth",
+    "36.5",
+    "36.5",
+    "36.3",
+    "36.3"
+   ],
+   [
+    "Middle fifth",
+    "36.3",
+    "36.4",
+    "36.3",
+    "36.3"
+   ],
+   [
+    "Fourth fifth",
+    "36.2",
+    "36.3",
+    "36.4",
+    "36.4"
+   ],
+   [
+    "Highest fifth",
+    "36.3",
+    "36.4",
+    "36.4",
+    "36.3"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   28,
+   18,
+   18,
+   18,
+   18
+  ]
+ },
+ "roles": {
+  "caption": "Office workers who stayed and got a new role with \"AI\" or \"lead\" in its title between 2023 and 2025.",
+  "header": [
+   "Fifth of pay in 2023",
+   "AI firms",
+   "Share",
+   "Waiting-list firms",
+   "Share"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "9 of 901",
+    "1%",
+    "0 of 887",
+    "0%"
+   ],
+   [
+    "Second fifth",
+    "18 of 910",
+    "2%",
+    "10 of 958",
+    "1%"
+   ],
+   [
+    "Middle fifth",
+    "28 of 924",
+    "3%",
+    "10 of 952",
+    "1%"
+   ],
+   [
+    "Fourth fifth",
+    "44 of 873",
+    "5%",
+    "10 of 1044",
+    "1%"
+   ],
+   [
+    "Highest fifth",
+    "78 of 871",
+    "9%",
+    "21 of 1035",
+    "2%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   26,
+   20,
+   12,
+   22,
+   12
+  ]
+ },
+ "norole": {
+  "caption": "How much of the difference comes from new roles? The difference in pay growth with and without the workers who got a new role.",
+  "header": [
+   "Fifth of pay in 2023",
+   "All who stayed",
+   "Without new roles",
+   "95% interval",
+   "Part due to new roles"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "+0.2",
+    "+0.0",
+    "–0.5 to +0.6",
+    "+0.2"
+   ],
+   [
+    "Second fifth",
+    "+1.1",
+    "+0.9",
+    "+0.3 to +1.5",
+    "+0.2"
+   ],
+   [
+    "Middle fifth",
+    "+1.8",
+    "+1.4",
+    "+0.8 to +2.0",
+    "+0.4"
+   ],
+   [
+    "Fourth fifth",
+    "+3.2",
+    "+2.5",
+    "+1.8 to +3.0",
+    "+0.7"
+   ],
+   [
+    "Highest fifth",
+    "+6.1",
+    "+4.8",
+    "+4.1 to +5.3",
+    "+1.3"
+   ]
+  ],
+  "note": "Differences in percentage points, AI firms minus waiting-list firms.",
+  "widths": [
+   26,
+   17,
+   19,
+   21,
+   17
+  ]
+ },
+ "jobs": {
+  "caption": "Growth of monthly pay from 2023 to 2025 by kind of office job, for workers who stayed.",
+  "header": [
+   "Kind of job",
+   "Workers",
+   "Median pay 2023",
+   "AI firms",
+   "Waiting list",
+   "Difference"
+  ],
+  "rows": [
+   [
+    "Clerks and data entry",
+    "2,825",
+    "2,142",
+    "8.8%",
+    "7.5%",
+    "+1.3"
+   ],
+   [
+    "Customer service",
+    "1,556",
+    "2,214",
+    "9.4%",
+    "7.6%",
+    "+1.8"
+   ],
+   [
+    "Secretaries and assistants",
+    "1,506",
+    "2,434",
+    "9.4%",
+    "7.6%",
+    "+1.8"
+   ],
+   [
+    "Accounts and payroll",
+    "1,604",
+    "2,744",
+    "10.8%",
+    "7.2%",
+    "+3.7"
+   ],
+   [
+    "Specialists and advisers",
+    "1,222",
+    "3,446",
+    "12.4%",
+    "7.1%",
+    "+5.2"
+   ],
+   [
+    "Managers",
+    "642",
+    "4,503",
+    "13.1%",
+    "7.8%",
+    "+5.3"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   30,
+   12,
+   16,
+   14,
+   14,
+   14
+  ]
+ },
+ "pre": {
+  "caption": "Before the tools: growth of monthly pay from 2021 to 2023, for the same kinds of workers.",
+  "header": [
+   "Fifth of pay in 2023",
+   "AI firms",
+   "Waiting-list firms",
+   "Difference (points)",
+   "95% interval"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "6.0%",
+    "5.7%",
+    "+0.3",
+    "–0.2 to +0.8"
+   ],
+   [
+    "Second fifth",
+    "5.5%",
+    "5.7%",
+    "–0.2",
+    "–0.7 to +0.3"
+   ],
+   [
+    "Middle fifth",
+    "6.2%",
+    "5.8%",
+    "+0.4",
+    "–0.1 to +0.9"
+   ],
+   [
+    "Fourth fifth",
+    "5.2%",
+    "5.5%",
+    "–0.3",
+    "–0.8 to +0.3"
+   ],
+   [
+    "Highest fifth",
+    "6.0%",
+    "5.8%",
+    "+0.2",
+    "–0.3 to +0.7"
+   ]
+  ],
+  "note": "Workers who were in the same firm in 2021, 2023 and 2025.",
+  "widths": [
+   26,
+   15,
+   19,
+   19,
+   21
+  ]
+ },
+ "robust": {
+  "caption": "The difference for the lowest and the highest fifth under other choices.",
+  "header": [
+   "Choice",
+   "Lowest fifth",
+   "Highest fifth"
+  ],
+  "rows": [
+   [
+    "Main result: monthly pay, all firms",
+    "+0.2",
+    "+6.1"
+   ],
+   [
+    "Hourly pay instead of monthly pay",
+    "–0.1",
+    "+5.7"
+   ],
+   [
+    "Only firms with 20 or more office workers",
+    "+0.1",
+    "+6.1"
+   ],
+   [
+    "Without the 1% largest and 1% smallest changes",
+    "+0.1",
+    "+4.9"
+   ],
+   [
+    "Only workers with at least two years in the firm",
+    "+0.3",
+    "+6.3"
+   ]
+  ],
+  "note": "Differences in pay growth from 2023 to 2025 in percentage points, AI firms minus waiting-list firms.",
+  "widths": [
+   60,
+   20,
+   20
+  ]
+ },
+ "flows": {
+  "caption": "Office workers who left and joined, 2023 to 2025.",
+  "header": [
+   "Firms",
+   "Office workers 2023",
+   "Left by 2025",
+   "Joined",
+   "Office workers 2025",
+   "Change"
+  ],
+  "rows": [
+   [
+    "AI firms",
+    "5,200",
+    "721 (13.9%)",
+    "690",
+    "5,169",
+    "–0.6%"
+   ],
+   [
+    "Waiting-list firms",
+    "5,600",
+    "724 (12.9%)",
+    "790",
+    "5,666",
+    "+1.2%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   22,
+   17,
+   17,
+   11,
+   17,
+   16
+  ]
+ },
+ "leavers": {
+  "caption": "Share of the office workers of 2023 who had left their firm by 2025.",
+  "header": [
+   "Fifth of pay in 2023",
+   "AI firms",
+   "Waiting-list firms"
+  ],
+  "rows": [
+   [
+    "Lowest fifth",
+    "18.2%",
+    "16.2%"
+   ],
+   [
+    "Second fifth",
+    "13.9%",
+    "13.1%"
+   ],
+   [
+    "Middle fifth",
+    "13.1%",
+    "13.2%"
+   ],
+   [
+    "Fourth fifth",
+    "12.1%",
+    "10.5%"
+   ],
+   [
+    "Highest fifth",
+    "11.7%",
+    "11.8%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   40,
+   30,
+   30
+  ]
+ },
+ "titles": {
+  "caption": "The new role titles, as given in the pay records.",
+  "header": [
+   "Title",
+   "AI firms",
+   "Waiting-list firms"
+  ],
+  "rows": [
+   [
+    "AI lead for accounts",
+    "20",
+    "4"
+   ],
+   [
+    "team lead",
+    "24",
+    "5"
+   ],
+   [
+    "AI tool coordinator",
+    "20",
+    "6"
+   ],
+   [
+    "lead for customer replies",
+    "15",
+    "11"
+   ],
+   [
+    "AI checker for reports",
+    "15",
+    "3"
+   ],
+   [
+    "process lead",
+    "15",
+    "6"
+   ],
+   [
+    "AI trainer for staff",
+    "17",
+    "1"
+   ],
+   [
+    "data and AI lead",
+    "18",
+    "5"
+   ],
+   [
+    "lead clerk for AI cases",
+    "18",
+    "6"
+   ],
+   [
+    "AI quality lead",
+    "15",
+    "4"
+   ]
+  ],
+  "note": "Titles were cleaned as in the city's job ads statistics.",
+  "widths": [
+   50,
+   25,
+   25
+  ]
+ },
+ "groups": {
+  "caption": "Difference in pay growth from 2023 to 2025 by sex and age, for workers who stayed.",
+  "header": [
+   "Workers",
+   "n",
+   "Lowest",
+   "Second",
+   "Middle",
+   "Fourth",
+   "Highest"
+  ],
+  "rows": [
+   [
+    "Women",
+    "5,352",
+    "+0.2",
+    "+1.2",
+    "+1.9",
+    "+3.5",
+    "+6.0"
+   ],
+   [
+    "Men",
+    "4,003",
+    "+0.2",
+    "+0.9",
+    "+1.7",
+    "+2.8",
+    "+6.3"
+   ],
+   [
+    "Under 35 years",
+    "2,618",
+    "–0.2",
+    "+0.7",
+    "+2.0",
+    "+3.2",
+    "+5.4"
+   ],
+   [
+    "35 to 49 years",
+    "4,751",
+    "+0.4",
+    "+1.6",
+    "+1.4",
+    "+3.5",
+    "+6.5"
+   ],
+   [
+    "50 years or more",
+    "1,986",
+    "+0.4",
+    "+0.4",
+    "+2.6",
+    "+2.4",
+    "+6.2"
+   ]
+  ],
+  "note": "Differences in percentage points, AI firms minus waiting-list firms, by fifth of pay in 2023.",
+  "widths": [
+   22,
+   10,
+   13,
+   13,
+   13,
+   14,
+   15
+  ]
+ },
+ "sectors": {
+  "caption": "Difference in pay growth for the lowest and the highest fifth, by sector.",
+  "header": [
+   "Sector",
+   "Firms (AI and waiting list)",
+   "Lowest fifth",
+   "Highest fifth"
+  ],
+  "rows": [
+   [
+    "Finance and insurance",
+    "36 and 27",
+    "+1.4",
+    "+6.8"
+   ],
+   [
+    "Business services",
+    "30 and 40",
+    "+0.9",
+    "+7.5"
+   ],
+   [
+    "Public offices",
+    "17 and 25",
+    "–0.6",
+    "+5.0"
+   ],
+   [
+    "Shops and wholesale",
+    "24 and 25",
+    "–0.8",
+    "+5.5"
+   ],
+   [
+    "Transport and harbor",
+    "15 and 15",
+    "+0.1",
+    "+4.0"
+   ],
+   [
+    "Other sectors",
+    "18 and 18",
+    "–1.0",
+    "+7.0"
+   ]
+  ],
+  "note": "Differences in percentage points. With few firms in a sector, single results can vary much by chance.",
+  "widths": [
+   34,
+   26,
+   20,
+   20
+  ]
+ },
+ "years": {
+  "caption": "Mean monthly pay in crowns, October 2021 to October 2025, of the workers who were in the same firm in 2021, 2023 and 2025.",
+  "header": [
+   "Firms",
+   "Fifth of pay in 2023",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   [
+    "AI firms",
+    "Lowest fifth",
+    "1,699",
+    "1,749",
+    "1,801",
+    "1,862",
+    "1,937"
+   ],
+   [
+    "",
+    "Second fifth",
+    "2,052",
+    "2,109",
+    "2,166",
+    "2,253",
+    "2,357"
+   ],
+   [
+    "",
+    "Middle fifth",
+    "2,327",
+    "2,401",
+    "2,471",
+    "2,571",
+    "2,697"
+   ],
+   [
+    "",
+    "Fourth fifth",
+    "2,743",
+    "2,811",
+    "2,885",
+    "3,021",
+    "3,190"
+   ],
+   [
+    "",
+    "Highest fifth",
+    "3,832",
+    "3,950",
+    "4,062",
+    "4,296",
+    "4,601"
+   ],
+   [
+    "Waiting-list firms",
+    "Lowest fifth",
+    "1,709",
+    "1,757",
+    "1,807",
+    "1,867",
+    "1,943"
+   ],
+   [
+    "",
+    "Second fifth",
+    "2,050",
+    "2,109",
+    "2,167",
+    "2,241",
+    "2,331"
+   ],
+   [
+    "",
+    "Middle fifth",
+    "2,333",
+    "2,401",
+    "2,469",
+    "2,551",
+    "2,652"
+   ],
+   [
+    "",
+    "Fourth fifth",
+    "2,729",
+    "2,803",
+    "2,879",
+    "2,977",
+    "3,094"
+   ],
+   [
+    "",
+    "Highest fifth",
+    "3,800",
+    "3,910",
+    "4,020",
+    "4,155",
+    "4,318"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   18,
+   22,
+   12,
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "firmgaps": {
+  "caption": "Firms by the gap in pay growth between their highest and their lowest fifth, 2023 to 2025.",
+  "header": [
+   "Firms",
+   "Firms with three or more stayers in both fifths",
+   "Median gap (points)",
+   "Gap above zero",
+   "Gap above 5 points"
+  ],
+  "rows": [
+   [
+    "AI firms",
+    "75",
+    "+5.5",
+    "72 (96%)",
+    "44 (59%)"
+   ],
+   [
+    "Waiting-list firms",
+    "82",
+    "+0.2",
+    "42 (51%)",
+    "6 (7%)"
+   ]
+  ],
+  "note": "Gap: pay growth of the highest fifth minus pay growth of the lowest fifth within the same firm.",
+  "widths": [
+   22,
+   26,
+   18,
+   17,
+   17
+  ]
+ }
+}

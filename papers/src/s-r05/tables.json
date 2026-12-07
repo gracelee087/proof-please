@@ -1,0 +1,990 @@
+{
+ "trades": {
+  "caption": "New trainee contracts per year, before and after spring 2023, by trade.",
+  "header": [
+   "Trade",
+   "Group",
+   "Per year, 2019 to 2022",
+   "Per year, 2023 to 2025",
+   "Change",
+   "All contracts 2019 to 2025"
+  ],
+  "rows": [
+   [
+    "Office clerk",
+    "Office trades",
+    "856",
+    "736",
+    "-14%",
+    "5,634"
+   ],
+   [
+    "Bank clerk",
+    "Office trades",
+    "272",
+    "271",
+    "0%",
+    "1,901"
+   ],
+   [
+    "Insurance clerk",
+    "Office trades",
+    "220",
+    "200",
+    "-9%",
+    "1,482"
+   ],
+   [
+    "Media designer",
+    "Office trades",
+    "250",
+    "203",
+    "-19%",
+    "1,606"
+   ],
+   [
+    "Tax office assistant",
+    "Office trades",
+    "190",
+    "179",
+    "-6%",
+    "1,298"
+   ],
+   [
+    "Wholesale clerk",
+    "Office trades",
+    "407",
+    "362",
+    "-11%",
+    "2,714"
+   ],
+   [
+    "Travel clerk",
+    "Office trades",
+    "126",
+    "110",
+    "-13%",
+    "834"
+   ],
+   [
+    "Legal office clerk",
+    "Office trades",
+    "311",
+    "280",
+    "-10%",
+    "2,085"
+   ],
+   [
+    "All office trades",
+    "",
+    "2,632",
+    "2,342",
+    "-11.0%",
+    "17,554"
+   ],
+   [
+    "Electrician",
+    "Hands-on trades",
+    "859",
+    "911",
+    "+6%",
+    "6,168"
+   ],
+   [
+    "Plumber",
+    "Hands-on trades",
+    "548",
+    "569",
+    "+4%",
+    "3,900"
+   ],
+   [
+    "Cook",
+    "Hands-on trades",
+    "711",
+    "704",
+    "-1%",
+    "4,957"
+   ],
+   [
+    "Carer",
+    "Hands-on trades",
+    "1,204",
+    "1,290",
+    "+7%",
+    "8,688"
+   ],
+   [
+    "Baker",
+    "Hands-on trades",
+    "325",
+    "315",
+    "-3%",
+    "2,245"
+   ],
+   [
+    "Bike mechanic",
+    "Hands-on trades",
+    "178",
+    "183",
+    "+3%",
+    "1,260"
+   ],
+   [
+    "Roofer",
+    "Hands-on trades",
+    "270",
+    "278",
+    "+3%",
+    "1,912"
+   ],
+   [
+    "Hairdresser",
+    "Hands-on trades",
+    "543",
+    "531",
+    "-2%",
+    "3,765"
+   ],
+   [
+    "Joiner",
+    "Hands-on trades",
+    "397",
+    "413",
+    "+4%",
+    "2,828"
+   ],
+   [
+    "Motor mechanic",
+    "Hands-on trades",
+    "802",
+    "827",
+    "+3%",
+    "5,691"
+   ],
+   [
+    "Painter",
+    "Hands-on trades",
+    "346",
+    "349",
+    "+1%",
+    "2,432"
+   ],
+   [
+    "All hands-on trades",
+    "",
+    "6,184",
+    "6,370",
+    "+3.0%",
+    "43,846"
+   ],
+   [
+    "All trades",
+    "",
+    "8,816",
+    "8,712",
+    "-1.2%",
+    "61,400"
+   ]
+  ],
+  "note": "Contracts counted by the year in which they were signed. Change: mean per year after minus mean per year before, in per cent of the mean before."
+ },
+ "years": {
+  "caption": "New trainee contracts by year of signing.",
+  "header": [
+   "Year",
+   "Office trades",
+   "Office: difference from mean 2019 to 2022",
+   "Hands-on trades",
+   "Hands-on: difference from mean 2019 to 2022",
+   "All trades"
+  ],
+  "rows": [
+   [
+    "2019",
+    "2,669",
+    "+1.4%",
+    "6,264",
+    "+1.3%",
+    "8,933"
+   ],
+   [
+    "2020",
+    "2,535",
+    "-3.7%",
+    "5,949",
+    "-3.8%",
+    "8,484"
+   ],
+   [
+    "2021",
+    "2,670",
+    "+1.4%",
+    "6,262",
+    "+1.3%",
+    "8,932"
+   ],
+   [
+    "2022",
+    "2,655",
+    "+0.9%",
+    "6,260",
+    "+1.2%",
+    "8,915"
+   ],
+   [
+    "2023",
+    "2,420",
+    "-8.1%",
+    "6,318",
+    "+2.2%",
+    "8,738"
+   ],
+   [
+    "2024",
+    "2,303",
+    "-12.5%",
+    "6,386",
+    "+3.3%",
+    "8,689"
+   ],
+   [
+    "2025",
+    "2,302",
+    "-12.5%",
+    "6,407",
+    "+3.6%",
+    "8,709"
+   ],
+   [
+    "All years",
+    "17,554",
+    "",
+    "43,846",
+    "",
+    "61,400"
+   ]
+  ],
+  "note": "54% of all contracts were signed in April to July, and 18% in September to December."
+ },
+ "district": {
+  "caption": "New trainee contracts per year in office trades, by district of the firm.",
+  "header": [
+   "District",
+   "Office: per year before",
+   "Office: per year after",
+   "Office: change",
+   "Hands-on: change"
+  ],
+  "rows": [
+   [
+    "Neon School",
+    "659",
+    "590",
+    "-11%",
+    "0%"
+   ],
+   [
+    "Arcade Harbor",
+    "514",
+    "447",
+    "-13%",
+    "+4%"
+   ],
+   [
+    "Flood Street",
+    "337",
+    "298",
+    "-11%",
+    "+8%"
+   ],
+   [
+    "Lantern Hill",
+    "412",
+    "365",
+    "-11%",
+    "0%"
+   ],
+   [
+    "Old Mill",
+    "364",
+    "326",
+    "-11%",
+    "+3%"
+   ],
+   [
+    "Tin Roof",
+    "346",
+    "316",
+    "-9%",
+    "+6%"
+   ]
+  ],
+  "note": ""
+ },
+ "size": {
+  "caption": "New trainee contracts per year in office trades, by size of the firm.",
+  "header": [
+   "Workers in the firm",
+   "Firms with office trainees",
+   "Office: per year before",
+   "Office: per year after",
+   "Office: change",
+   "Hands-on: change"
+  ],
+  "rows": [
+   [
+    "1 to 9",
+    "421",
+    "171",
+    "153",
+    "-10%",
+    "+6%"
+   ],
+   [
+    "10 to 49",
+    "612",
+    "546",
+    "515",
+    "-6%",
+    "+3%"
+   ],
+   [
+    "50 to 249",
+    "378",
+    "820",
+    "710",
+    "-13%",
+    "+3%"
+   ],
+   [
+    "250 or more",
+    "149",
+    "1,095",
+    "964",
+    "-12%",
+    "+2%"
+   ]
+  ],
+  "note": "Size from the firm's entry in the register of firms in 2022."
+ },
+ "pay": {
+  "caption": "Agreed monthly pay of new trainees in the first year (crowns).",
+  "header": [
+   "Group",
+   "Before",
+   "After",
+   "Change",
+   "Before, in crowns of 2019",
+   "After, in crowns of 2019",
+   "Change after prices"
+  ],
+  "rows": [
+   [
+    "Office trades",
+    "993",
+    "1,122",
+    "+13.0%",
+    "960",
+    "960",
+    "0.0%"
+   ],
+   [
+    "Hands-on trades",
+    "941",
+    "1,064",
+    "+13.0%",
+    "910",
+    "910",
+    "0.0%"
+   ]
+  ],
+  "note": "Before: contracts signed 2019 to 2022; after: 2023 to 2025. Prices: the city's price index, 2019 = 100 (2025: 119.6)."
+ },
+ "tenure": {
+  "caption": "Office workers in the 1,560 firms that signed office trainee contracts, by years in the firm.",
+  "header": [
+   "Workers",
+   "31 December 2022",
+   "31 December 2025",
+   "Change"
+  ],
+  "rows": [
+   [
+    "More than 5 years in the firm",
+    "41,850",
+    "42,270",
+    "+1.0%"
+   ],
+   [
+    "1 to 5 years in the firm",
+    "30,120",
+    "29,640",
+    "-1.6%"
+   ],
+   [
+    "Less than 1 year in the firm (new staff)",
+    "9,870",
+    "8,980",
+    "-9.0%"
+   ],
+   [
+    "Trainees in training",
+    "7,810",
+    "7,020",
+    "-10.1%"
+   ],
+   [
+    "All office workers",
+    "89,650",
+    "87,910",
+    "-1.9%"
+   ]
+  ],
+  "note": "Source: the city's work insurance register, in which every job is recorded with its first day. Office workers: workers in office job groups."
+ },
+ "openness": {
+  "caption": "Each trade, the job group that it leads to, the openness score of that job group, and the change in new contracts.",
+  "header": [
+   "Trade",
+   "Job group",
+   "Openness score",
+   "Change in new contracts"
+  ],
+  "rows": [
+   [
+    "Office clerk",
+    "Office clerks, general",
+    "0.83",
+    "-14%"
+   ],
+   [
+    "Bank clerk",
+    "Bank counter clerks",
+    "0.83",
+    "0%"
+   ],
+   [
+    "Insurance clerk",
+    "Insurance claims clerks",
+    "0.83",
+    "-9%"
+   ],
+   [
+    "Media designer",
+    "(a job group outside the two outer fifths)",
+    "-",
+    "-19%"
+   ],
+   [
+    "Tax office assistant",
+    "Tax office clerks",
+    "0.83",
+    "-6%"
+   ],
+   [
+    "Wholesale clerk",
+    "Purchasing clerks",
+    "0.83",
+    "-11%"
+   ],
+   [
+    "Travel clerk",
+    "Travel booking clerks",
+    "0.83",
+    "-13%"
+   ],
+   [
+    "Legal office clerk",
+    "Legal secretaries",
+    "0.83",
+    "-10%"
+   ],
+   [
+    "Electrician",
+    "Electricians",
+    "0.15",
+    "+6%"
+   ],
+   [
+    "Plumber",
+    "Plumbers",
+    "0.16",
+    "+4%"
+   ],
+   [
+    "Cook",
+    "Cooks",
+    "0.04",
+    "-1%"
+   ],
+   [
+    "Carer",
+    "Carers",
+    "0.07",
+    "+7%"
+   ],
+   [
+    "Baker",
+    "Bakers",
+    "0.14",
+    "-3%"
+   ],
+   [
+    "Bike mechanic",
+    "Bike mechanics",
+    "0.11",
+    "+3%"
+   ],
+   [
+    "Roofer",
+    "Roofers",
+    "0.02",
+    "+3%"
+   ],
+   [
+    "Hairdresser",
+    "Hairdressers",
+    "0.15",
+    "-2%"
+   ],
+   [
+    "Joiner",
+    "Carpenters",
+    "0.10",
+    "+4%"
+   ],
+   [
+    "Motor mechanic",
+    "Car mechanics",
+    "0.11",
+    "+3%"
+   ],
+   [
+    "Painter",
+    "Painters and decorators",
+    "0.14",
+    "+1%"
+   ]
+  ],
+  "note": "Job groups and scores as in the staff count study of the City Work Office (2025): the most open fifth has scores from 0.66 to 0.91, the least open fifth from 0.02 to 0.17."
+ },
+ "appendix": {
+  "caption": "New trainee contracts by trade and year of signing.",
+  "header": [
+   "Trade",
+   "2019",
+   "2020",
+   "2021",
+   "2022",
+   "2023",
+   "2024",
+   "2025"
+  ],
+  "rows": [
+   [
+    "Office clerk",
+    "861",
+    "831",
+    "871",
+    "862",
+    "770",
+    "717",
+    "722"
+   ],
+   [
+    "Bank clerk",
+    "276",
+    "262",
+    "276",
+    "273",
+    "270",
+    "273",
+    "271"
+   ],
+   [
+    "Insurance clerk",
+    "224",
+    "215",
+    "222",
+    "220",
+    "204",
+    "199",
+    "198"
+   ],
+   [
+    "Media designer",
+    "256",
+    "242",
+    "252",
+    "248",
+    "212",
+    "198",
+    "198"
+   ],
+   [
+    "Tax office assistant",
+    "195",
+    "180",
+    "192",
+    "195",
+    "182",
+    "176",
+    "178"
+   ],
+   [
+    "Wholesale clerk",
+    "412",
+    "386",
+    "411",
+    "418",
+    "376",
+    "355",
+    "356"
+   ],
+   [
+    "Travel clerk",
+    "129",
+    "122",
+    "128",
+    "125",
+    "114",
+    "110",
+    "106"
+   ],
+   [
+    "Legal office clerk",
+    "316",
+    "297",
+    "318",
+    "314",
+    "292",
+    "275",
+    "273"
+   ],
+   [
+    "Electrician",
+    "871",
+    "826",
+    "872",
+    "867",
+    "890",
+    "914",
+    "928"
+   ],
+   [
+    "Plumber",
+    "554",
+    "533",
+    "553",
+    "553",
+    "564",
+    "570",
+    "573"
+   ],
+   [
+    "Cook",
+    "722",
+    "675",
+    "725",
+    "722",
+    "717",
+    "707",
+    "689"
+   ],
+   [
+    "Carer",
+    "1,226",
+    "1,161",
+    "1,217",
+    "1,214",
+    "1,236",
+    "1,298",
+    "1,336"
+   ],
+   [
+    "Baker",
+    "331",
+    "314",
+    "328",
+    "327",
+    "324",
+    "312",
+    "309"
+   ],
+   [
+    "Bike mechanic",
+    "178",
+    "172",
+    "182",
+    "180",
+    "183",
+    "185",
+    "180"
+   ],
+   [
+    "Roofer",
+    "271",
+    "256",
+    "275",
+    "277",
+    "277",
+    "277",
+    "279"
+   ],
+   [
+    "Hairdresser",
+    "549",
+    "522",
+    "549",
+    "551",
+    "545",
+    "523",
+    "526"
+   ],
+   [
+    "Joiner",
+    "403",
+    "381",
+    "399",
+    "405",
+    "415",
+    "415",
+    "410"
+   ],
+   [
+    "Motor mechanic",
+    "809",
+    "774",
+    "812",
+    "815",
+    "816",
+    "836",
+    "829"
+   ],
+   [
+    "Painter",
+    "350",
+    "335",
+    "350",
+    "349",
+    "351",
+    "349",
+    "348"
+   ]
+  ],
+  "note": "",
+  "small": true
+ },
+ "checks": {
+  "caption": "Change in new trainee contracts per year under other choices.",
+  "header": [
+   "Choice",
+   "Office trades",
+   "Hands-on trades"
+  ],
+  "rows": [
+   [
+    "Main comparison: 2023 to 2025 against 2019 to 2022",
+    "-11.0%",
+    "+3.0%"
+   ],
+   [
+    "Without 2020 in the years before",
+    "-12.1%",
+    "+1.7%"
+   ],
+   [
+    "Only 2022 as the year before",
+    "-11.8%",
+    "+1.8%"
+   ],
+   [
+    "Office trades without office clerks",
+    "-9.6%",
+    "-"
+   ],
+   [
+    "Hands-on trades without carers and electricians",
+    "-",
+    "+1.2%"
+   ],
+   [
+    "Only the 452 firms that signed office contracts in every year from 2019 to 2022",
+    "-17.4%",
+    "-"
+   ]
+  ],
+  "note": ""
+ },
+ "firms": {
+  "caption": "Where the fall in office contracts came from: firms grouped by what they did after spring 2023.",
+  "header": [
+   "Firms",
+   "Number of firms",
+   "Contracts per year before",
+   "Contracts per year after",
+   "Difference per year"
+  ],
+  "rows": [
+   [
+    "Signed office contracts before, none after",
+    "192",
+    "112",
+    "0",
+    "-112"
+   ],
+   [
+    "Signed fewer per year after",
+    "676",
+    "1,785",
+    "1,208",
+    "-577"
+   ],
+   [
+    "Signed the same number per year",
+    "40",
+    "62",
+    "62",
+    "+0"
+   ],
+   [
+    "Signed more per year after",
+    "552",
+    "673",
+    "1,012",
+    "+340"
+   ],
+   [
+    "Signed none before, some after",
+    "100",
+    "0",
+    "59",
+    "+59"
+   ],
+   [
+    "All firms",
+    "1,560",
+    "2,632",
+    "2,342",
+    "-291"
+   ]
+  ],
+  "note": "Before: mean per year 2019 to 2022; after: mean per year 2023 to 2025. Most firms sign few office contracts, so many firms move between groups by chance."
+ },
+ "ended": {
+  "caption": "Contracts that ended in the first year of training.",
+  "header": [
+   "Group",
+   "Contracts signed 2019 to 2022",
+   "Ended in the first year",
+   "Contracts signed 2023 and 2024",
+   "Ended in the first year"
+  ],
+  "rows": [
+   [
+    "Office trades",
+    "10,529",
+    "8.6%",
+    "4,723",
+    "8.7%"
+   ],
+   [
+    "Hands-on trades",
+    "24,735",
+    "12.0%",
+    "12,704",
+    "12.6%"
+   ]
+  ],
+  "note": "Contracts signed in 2025 are left out, because their first year was not over when the data were drawn."
+ },
+ "tradedistrict": {
+  "caption": "Change in new office trainee contracts per year, by trade and district.",
+  "header": [
+   "Trade",
+   "Neon School",
+   "Arcade Harbor",
+   "Flood Street",
+   "Lantern Hill",
+   "Old Mill",
+   "Tin Roof"
+  ],
+  "rows": [
+   [
+    "Office clerk",
+    "-17%",
+    "-14%",
+    "-13%",
+    "-10%",
+    "-16%",
+    "-12%"
+   ],
+   [
+    "Bank clerk",
+    "-2%",
+    "-2%",
+    "-9%",
+    "+3%",
+    "-9%",
+    "+25%"
+   ],
+   [
+    "Insurance clerk",
+    "-15%",
+    "-17%",
+    "-1%",
+    "+2%",
+    "-14%",
+    "+1%"
+   ],
+   [
+    "Media designer",
+    "+5%",
+    "-23%",
+    "-16%",
+    "-31%",
+    "-25%",
+    "-32%"
+   ],
+   [
+    "Tax office assistant",
+    "-2%",
+    "-16%",
+    "-4%",
+    "-12%",
+    "+9%",
+    "-9%"
+   ],
+   [
+    "Wholesale clerk",
+    "-3%",
+    "-18%",
+    "-18%",
+    "-18%",
+    "0%",
+    "-10%"
+   ],
+   [
+    "Travel clerk",
+    "-20%",
+    "-10%",
+    "-24%",
+    "+1%",
+    "-18%",
+    "-3%"
+   ],
+   [
+    "Legal office clerk",
+    "-20%",
+    "0%",
+    "-3%",
+    "-14%",
+    "-6%",
+    "-12%"
+   ]
+  ],
+  "note": "Small trades in small districts have few contracts per year, so single cells carry much chance.",
+  "small": true
+ }
+}

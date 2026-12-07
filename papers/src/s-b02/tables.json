@@ -1,0 +1,438 @@
+{
+ "tips": {
+  "caption": "The 14 home tips in the 2,300 forwarded messages.",
+  "header": [
+   "Tip",
+   "What the message claims",
+   "Messages",
+   "Share",
+   "First seen",
+   "Names a source",
+   "Studies found"
+  ],
+  "rows": [
+   [
+    "Holding the breath",
+    "hold the breath for 10 seconds without coughing: free of the virus",
+    "874",
+    "38%",
+    "Apr 2020",
+    "78%",
+    "1"
+   ],
+   [
+    "Smelling garlic",
+    "smell a crushed clove of garlic: free of the virus",
+    "253",
+    "11%",
+    "May 2020",
+    "56%",
+    "none"
+   ],
+   [
+    "Pressing a fingernail",
+    "colour comes back within two seconds: free of the virus",
+    "187",
+    "8%",
+    "Jun 2020",
+    "60%",
+    "none"
+   ],
+   [
+    "Fog on a mirror",
+    "breath fog on a cold mirror vanishes within three seconds: free of the virus",
+    "150",
+    "7%",
+    "Sep 2020",
+    "51%",
+    "none"
+   ],
+   [
+    "Climbing stairs",
+    "climb two floors without stopping: free of the virus",
+    "132",
+    "6%",
+    "Jul 2020",
+    "48%",
+    "none"
+   ],
+   [
+    "Sugar on the tongue",
+    "sugar tastes sweet at once: free of the virus",
+    "118",
+    "5%",
+    "Oct 2020",
+    "34%",
+    "none"
+   ],
+   [
+    "Humming",
+    "hum one note for 20 seconds without a break: free of the virus",
+    "104",
+    "5%",
+    "Nov 2020",
+    "51%",
+    "none"
+   ],
+   [
+    "Pulse after standing up",
+    "pulse rises by fewer than ten beats: free of the virus",
+    "96",
+    "4%",
+    "Aug 2020",
+    "64%",
+    "none"
+   ],
+   [
+    "Tasting lemon juice",
+    "lemon juice tastes sour at once: free of the virus",
+    "88",
+    "4%",
+    "Dec 2020",
+    "24%",
+    "none"
+   ],
+   [
+    "Cold ears",
+    "ears feel cold in the evening: a sign of the virus",
+    "77",
+    "3%",
+    "Jan 2021",
+    "21%",
+    "none"
+   ],
+   [
+    "Pink eyes",
+    "whites of the eyes look pink in the morning: a sign of the virus",
+    "69",
+    "3%",
+    "Mar 2021",
+    "41%",
+    "none"
+   ],
+   [
+    "Spoon on the forehead",
+    "a cold spoon on the forehead warms within 30 seconds: a sign of the virus",
+    "58",
+    "3%",
+    "May 2021",
+    "36%",
+    "none"
+   ],
+   [
+    "Blowing up a balloon",
+    "blow up a balloon in three breaths: free of the virus",
+    "52",
+    "2%",
+    "Feb 2021",
+    "46%",
+    "none"
+   ],
+   [
+    "Whistling",
+    "whistle a tune for 15 seconds: free of the virus",
+    "42",
+    "2%",
+    "Jul 2021",
+    "45%",
+    "none"
+   ]
+  ],
+  "note": "Each message was sorted under the one tip it describes. 'First seen': month in which the question line first received the tip. Studies found: studies that compared the tip with a lab test.",
+  "small": true,
+  "widths": [
+   17,
+   38,
+   9,
+   7,
+   10,
+   10,
+   9
+  ]
+ },
+ "kinds": {
+  "caption": "Kinds of source named in the messages.",
+  "header": [
+   "Kind of source",
+   "Breath tip",
+   "Other 13 tips",
+   "All messages"
+  ],
+  "rows": [
+   [
+    "hospital or its doctors",
+    "361",
+    "224",
+    "585"
+   ],
+   [
+    "single named doctor or nurse",
+    "138",
+    "197",
+    "335"
+   ],
+   [
+    "university or school",
+    "127",
+    "103",
+    "230"
+   ],
+   [
+    "health office",
+    "26",
+    "65",
+    "91"
+   ],
+   [
+    "other named source",
+    "31",
+    "87",
+    "118"
+   ],
+   [
+    "any named source",
+    "683",
+    "676",
+    "1359"
+   ],
+   [
+    "no source named",
+    "191",
+    "750",
+    "941"
+   ]
+  ],
+  "note": "Each message counted once, under the first source it names."
+ },
+ "features": {
+  "caption": "Features of the messages, per cent (95% interval).",
+  "header": [
+   "Feature",
+   "Breath tip (874)",
+   "Other 13 tips (1426)",
+   "All (2300)"
+  ],
+  "rows": [
+   [
+    "Names a source",
+    "78.1 (75.3 to 80.8)",
+    "47.4 (44.8 to 50.0)",
+    "59.1 (57.1 to 61.1)"
+   ],
+   [
+    "Gives a link to the named source",
+    "5.8 (4.5 to 7.6)",
+    "2.9 (2.1 to 3.9)",
+    "4.0 (3.3 to 4.9)"
+   ],
+   [
+    "Asks the reader to send it to everyone",
+    "61.9 (58.6 to 65.1)",
+    "42.1 (39.6 to 44.7)",
+    "49.7 (47.6 to 51.7)"
+   ],
+   [
+    "Uses words of urgency, such as 'now' or 'before it is too late'",
+    "40.3 (37.1 to 43.6)",
+    "37.2 (34.8 to 39.8)",
+    "38.4 (36.4 to 40.4)"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   37,
+   21,
+   21,
+   21
+  ]
+ },
+ "sources": {
+  "caption": "The nine sources named most often, and their answers.",
+  "header": [
+   "Source",
+   "Kind",
+   "Messages naming it",
+   "Answered our letter",
+   "Said the message was theirs",
+   "Notice already posted"
+  ],
+  "rows": [
+   [
+    "Lantern Hill Hospital",
+    "hospital or its doctors",
+    "349",
+    "yes",
+    "no",
+    "December 2020"
+   ],
+   [
+    "Neon School of Science",
+    "university or school",
+    "86",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "The city's health office",
+    "health office",
+    "73",
+    "yes",
+    "no",
+    "February 2021"
+   ],
+   [
+    "Doctor B, a lung doctor in Old Mill",
+    "single named doctor or nurse",
+    "63",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "Arcade Harbor University",
+    "university or school",
+    "62",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "Old Mill Polytechnic, nursing course",
+    "university or school",
+    "60",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "Doctor A, a children's doctor in Flood Street",
+    "single named doctor or nurse",
+    "54",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "Nurse C, a ward nurse in Tin Roof",
+    "single named doctor or nurse",
+    "44",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "The nurses' union of the city",
+    "other named source",
+    "43",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "72 other sources",
+    "all kinds",
+    "525",
+    "not asked",
+    "",
+    ""
+   ]
+  ],
+  "note": "Letters sent on 10 January 2022; the last answer arrived on 22 February 2022. Persons named in messages are not named here. None of the other sources was named in more than 13 messages.",
+  "small": true,
+  "widths": [
+   30,
+   22,
+   11,
+   12,
+   12,
+   13
+  ]
+ },
+ "search": {
+  "caption": "The search of the health journals of the Harbor Lands.",
+  "header": [
+   "Step",
+   "Articles"
+  ],
+  "rows": [
+   [
+    "Articles in the 11 health journals of the Harbor Lands, 2018 to 2021",
+    "4,812"
+   ],
+   [
+    "Found by the search words for at least one tip",
+    "236"
+   ],
+   [
+    "Left after reading the title",
+    "87"
+   ],
+   [
+    "Left after reading the abstract, and read in full",
+    "41"
+   ],
+   [
+    "Studies that compared a tip with a lab test",
+    "1"
+   ],
+   [
+    "Articles that only mention a tip without checking it",
+    "9"
+   ]
+  ],
+  "note": "The search words for each tip are listed in Appendix B. The one study is the breath-holding study of Lantern Hill Hospital.",
+  "widths": [
+   75,
+   25
+  ]
+ },
+ "heads": {
+  "caption": "Answers of the heads of medicine of six hospitals.",
+  "header": [
+   "Hospital",
+   "Answered",
+   "Knew of a study of the breath tip",
+   "Knew of a study of any other tip"
+  ],
+  "rows": [
+   [
+    "Hospital 1 (our own)",
+    "yes",
+    "yes, our own",
+    "no"
+   ],
+   [
+    "Hospital 2",
+    "yes",
+    "yes, the same study",
+    "no"
+   ],
+   [
+    "Hospital 3",
+    "yes",
+    "yes, the same study",
+    "no"
+   ],
+   [
+    "Hospital 4",
+    "yes",
+    "yes, the same study",
+    "no"
+   ],
+   [
+    "Hospital 5",
+    "yes",
+    "no",
+    "no"
+   ],
+   [
+    "Hospital 6",
+    "yes",
+    "yes, the same study",
+    "no"
+   ]
+  ],
+  "note": "Asked in December 2021 and January 2022. Hospitals 2 to 6 are not named, as agreed with their heads."
+ }
+}

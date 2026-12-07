@@ -1,0 +1,1103 @@
+{
+ "use": {
+  "caption": "Use of AI tools at work, by job family.",
+  "header": [
+   "Job family",
+   "Workers",
+   "Daily",
+   "At least weekly",
+   "Never"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "456",
+    "118",
+    "264 (58%)",
+    "87 (19%)"
+   ],
+   [
+    "Sales and service",
+    "176",
+    "34",
+    "77 (44%)",
+    "49 (28%)"
+   ],
+   [
+    "Teaching, care and health",
+    "186",
+    "35",
+    "79 (42%)",
+    "67 (36%)"
+   ],
+   [
+    "Technical, science and media",
+    "86",
+    "16",
+    "36 (42%)",
+    "29 (34%)"
+   ],
+   [
+    "Hands-on work",
+    "296",
+    "16",
+    "36 (12%)",
+    "157 (53%)"
+   ],
+   [
+    "All workers",
+    "1200",
+    "219",
+    "492 (41%)",
+    "389 (32%)"
+   ]
+  ],
+  "note": "At least weekly includes daily use. Unweighted counts.",
+  "widths": [
+   34,
+   13,
+   13,
+   22,
+   18
+  ]
+ },
+ "changed": {
+  "caption": "What changed in the working day, in open jobs and in other jobs.",
+  "header": [
+   "Workers",
+   "n",
+   "Tasks changed a lot",
+   "A little",
+   "Changed in all",
+   "New tasks",
+   "Fear losing the job within a year"
+  ],
+  "rows": [
+   [
+    "Open jobs (score above 0.6)",
+    "310",
+    "67",
+    "131",
+    "198 (64%)",
+    "68 (22%)",
+    "16 (5%)"
+   ],
+   [
+    "Other jobs (0.6 or less)",
+    "890",
+    "81",
+    "196",
+    "277 (31%)",
+    "71 (8%)",
+    "27 (3%)"
+   ]
+  ],
+  "note": "Open jobs: jobs with an openness score above 0.6 in the city job register (2023). New tasks: tasks that the worker did not do before AI tools came.",
+  "widths": [
+   26,
+   7,
+   13,
+   10,
+   14,
+   13,
+   17
+  ]
+ },
+ "colleague": {
+  "caption": "Reports about colleagues.",
+  "header": [
+   "Report",
+   "All 1,200 workers",
+   "In open jobs (310)",
+   "In other jobs (890)"
+  ],
+  "rows": [
+   [
+    "A colleague lost a job because of AI",
+    "36 (3%)",
+    "19",
+    "17"
+   ],
+   [
+    "  of these: the firm had said so",
+    "21",
+    "12",
+    "9"
+   ],
+   [
+    "  of these: the worker assumed it",
+    "15",
+    "7",
+    "8"
+   ],
+   [
+    "The firm did not replace a colleague who left and gave the work to an AI tool",
+    "84 (7%)",
+    "33",
+    "51"
+   ]
+  ],
+  "note": "Nobody checked these reports with the firms.",
+  "widths": [
+   52,
+   16,
+   16,
+   16
+  ]
+ },
+ "uses": {
+  "caption": "What the 492 weekly users use AI tools for.",
+  "header": [
+   "Use",
+   "Workers",
+   "Share of weekly users"
+  ],
+  "rows": [
+   [
+    "Writing or rewriting texts",
+    "307",
+    "62%"
+   ],
+   [
+    "Searching for information",
+    "274",
+    "56%"
+   ],
+   [
+    "Summing up long texts",
+    "173",
+    "35%"
+   ],
+   [
+    "Translating",
+    "105",
+    "21%"
+   ],
+   [
+    "Working with numbers and tables",
+    "70",
+    "14%"
+   ],
+   [
+    "Planning and scheduling",
+    "65",
+    "13%"
+   ],
+   [
+    "Something else",
+    "50",
+    "10%"
+   ]
+  ],
+  "note": "More than one answer was possible.",
+  "widths": [
+   50,
+   25,
+   25
+  ]
+ },
+ "bands": {
+  "caption": "Answers by the openness score of the worker's job.",
+  "header": [
+   "Score of the job",
+   "Workers",
+   "Weekly use",
+   "Tasks changed",
+   "New tasks",
+   "Fear",
+   "Colleague lost job"
+  ],
+  "rows": [
+   [
+    "0.0 to 0.2",
+    "366",
+    "16%",
+    "23%",
+    "6%",
+    "3%",
+    "1.9%"
+   ],
+   [
+    "0.2 to 0.4",
+    "309",
+    "41%",
+    "34%",
+    "9%",
+    "4%",
+    "2.6%"
+   ],
+   [
+    "0.4 to 0.6",
+    "215",
+    "53%",
+    "42%",
+    "10%",
+    "2%",
+    "0.9%"
+   ],
+   [
+    "0.6 to 0.8",
+    "246",
+    "61%",
+    "63%",
+    "21%",
+    "4%",
+    "5.3%"
+   ],
+   [
+    "0.8 to 1.0",
+    "64",
+    "66%",
+    "66%",
+    "27%",
+    "8%",
+    "9.4%"
+   ]
+  ],
+  "note": "Unweighted shares.",
+  "widths": [
+   18,
+   12,
+   14,
+   14,
+   14,
+   12,
+   16
+  ]
+ },
+ "weighted": {
+  "caption": "Main results without and with weights.",
+  "header": [
+   "Answer",
+   "Unweighted",
+   "Weighted"
+  ],
+  "rows": [
+   [
+    "Use AI at least weekly",
+    "41.0%",
+    "38.3%"
+   ],
+   [
+    "Tasks changed a little or a lot",
+    "39.6%",
+    "37.7%"
+   ],
+   [
+    "Do new tasks",
+    "11.6%",
+    "10.9%"
+   ],
+   [
+    "Fear losing the job within a year",
+    "3.6%",
+    "3.5%"
+   ],
+   [
+    "A colleague lost a job because of AI",
+    "3.0%",
+    "2.9%"
+   ],
+   [
+    "A leaver was not replaced",
+    "7.0%",
+    "6.8%"
+   ]
+  ],
+  "note": "Weights make the shares of the five job families match the workers of the city job register in 2024.",
+  "widths": [
+   56,
+   22,
+   22
+  ]
+ },
+ "families": {
+  "caption": "All main answers by job family.",
+  "header": [
+   "Job family",
+   "Workers",
+   "Weekly use",
+   "Tasks changed",
+   "New tasks",
+   "Fear",
+   "Colleague lost job",
+   "Leaver not replaced"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "456",
+    "58%",
+    "52%",
+    "17%",
+    "4%",
+    "17",
+    "37"
+   ],
+   [
+    "Sales and service",
+    "176",
+    "44%",
+    "38%",
+    "10%",
+    "4%",
+    "3",
+    "14"
+   ],
+   [
+    "Teaching, care and health",
+    "186",
+    "42%",
+    "35%",
+    "10%",
+    "3%",
+    "6",
+    "12"
+   ],
+   [
+    "Technical, science and media",
+    "86",
+    "42%",
+    "44%",
+    "13%",
+    "5%",
+    "3",
+    "9"
+   ],
+   [
+    "Hands-on work",
+    "296",
+    "12%",
+    "22%",
+    "6%",
+    "2%",
+    "7",
+    "12"
+   ]
+  ],
+  "note": "Per cent of the workers in each family, or numbers of workers.",
+  "widths": [
+   30,
+   10,
+   10,
+   10,
+   10,
+   8,
+   11,
+   11
+  ]
+ },
+ "districts": {
+  "caption": "Workers reached, by district.",
+  "header": [
+   "District",
+   "Workers",
+   "Share of the sample",
+   "Weekly use"
+  ],
+  "rows": [
+   [
+    "Neon School",
+    "218",
+    "18%",
+    "41%"
+   ],
+   [
+    "Arcade Harbor",
+    "245",
+    "20%",
+    "45%"
+   ],
+   [
+    "Flood Street",
+    "234",
+    "20%",
+    "37%"
+   ],
+   [
+    "Lantern Hill",
+    "169",
+    "14%",
+    "43%"
+   ],
+   [
+    "Old Mill",
+    "170",
+    "14%",
+    "38%"
+   ],
+   [
+    "Tin Roof",
+    "164",
+    "14%",
+    "42%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   34,
+   22,
+   22,
+   22
+  ]
+ },
+ "size": {
+  "caption": "Answers by the size of the workplace.",
+  "header": [
+   "People at the workplace",
+   "Workers",
+   "Weekly use",
+   "Tasks changed",
+   "Colleague lost job",
+   "Leaver not replaced"
+  ],
+  "rows": [
+   [
+    "fewer than 10",
+    "263",
+    "37%",
+    "33%",
+    "6 (2.3%)",
+    "20 (7.6%)"
+   ],
+   [
+    "10 to 49",
+    "366",
+    "40%",
+    "39%",
+    "9 (2.5%)",
+    "24 (6.6%)"
+   ],
+   [
+    "50 to 249",
+    "286",
+    "42%",
+    "45%",
+    "11 (3.8%)",
+    "19 (6.6%)"
+   ],
+   [
+    "250 or more",
+    "285",
+    "45%",
+    "41%",
+    "10 (3.5%)",
+    "21 (7.4%)"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   22,
+   12,
+   14,
+   14,
+   19,
+   19
+  ]
+ },
+ "newkinds": {
+  "caption": "The new tasks named by the 139 workers who do new tasks.",
+  "header": [
+   "New task",
+   "Workers",
+   "Share",
+   "Of these, in open jobs"
+  ],
+  "rows": [
+   [
+    "Checking texts that an AI wrote",
+    "55",
+    "40%",
+    "20"
+   ],
+   [
+    "Writing instructions for AI tools",
+    "35",
+    "25%",
+    "18"
+   ],
+   [
+    "Correcting tables or summaries made by AI tools",
+    "26",
+    "19%",
+    "18"
+   ],
+   [
+    "Showing colleagues how to use the tools",
+    "16",
+    "12%",
+    "7"
+   ],
+   [
+    "Other new tasks",
+    "7",
+    "5%",
+    "5"
+   ]
+  ],
+  "note": "The main new task named by each worker, sorted from the open answers to Q6.",
+  "widths": [
+   52,
+   16,
+   14,
+   18
+  ]
+ },
+ "fear": {
+  "caption": "Why the 43 workers who fear losing their job within a year fear it.",
+  "header": [
+   "Main reason given",
+   "Workers"
+  ],
+  "rows": [
+   [
+    "The firm is bringing in new AI tools",
+    "25"
+   ],
+   [
+    "Colleagues have already left and were not replaced",
+    "9"
+   ],
+   [
+    "Much of my work can be done by the tools",
+    "3"
+   ],
+   [
+    "The firm is doing badly for other reasons",
+    "2"
+   ],
+   [
+    "Other reasons",
+    "4"
+   ]
+  ],
+  "note": "Sorted from the open answers to Q7.",
+  "widths": [
+   75,
+   25
+  ]
+ },
+ "reports": {
+  "caption": "The 36 reports of a colleague who lost a job because of AI.",
+  "header": [
+   "No.",
+   "Job of the worker",
+   "Job family",
+   "Workplace size",
+   "Year",
+   "Colleagues",
+   "How known",
+   "Open job"
+  ],
+  "rows": [
+   [
+    "R01",
+    "Delivery driver",
+    "Hands-on work",
+    "fewer than 10",
+    "2024",
+    "4",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R02",
+    "Delivery driver",
+    "Hands-on work",
+    "10 to 49",
+    "2024",
+    "6",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R03",
+    "Plumber",
+    "Hands-on work",
+    "fewer than 10",
+    "2024",
+    "3",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R04",
+    "Register job J865",
+    "Hands-on work",
+    "50 to 249",
+    "2024",
+    "1",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R05",
+    "Register job J866",
+    "Hands-on work",
+    "250 or more",
+    "2024",
+    "2",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R06",
+    "Roofer",
+    "Hands-on work",
+    "10 to 49",
+    "2024",
+    "4",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R07",
+    "Warehouse worker",
+    "Hands-on work",
+    "250 or more",
+    "2023",
+    "1",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R08",
+    "Payroll clerk",
+    "Office and administration",
+    "50 to 249",
+    "2023",
+    "2",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R09",
+    "Purchasing clerk",
+    "Office and administration",
+    "50 to 249",
+    "2024",
+    "1",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R10",
+    "Register job J023",
+    "Office and administration",
+    "50 to 249",
+    "2023",
+    "2",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R11",
+    "Register job J023",
+    "Office and administration",
+    "250 or more",
+    "2023",
+    "3",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R12",
+    "Register job J072",
+    "Office and administration",
+    "10 to 49",
+    "2024",
+    "2",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R13",
+    "Register job J097",
+    "Office and administration",
+    "50 to 249",
+    "2024",
+    "6",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R14",
+    "Register job J139",
+    "Office and administration",
+    "50 to 249",
+    "2023",
+    "4",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R15",
+    "Register job J139",
+    "Office and administration",
+    "50 to 249",
+    "2024",
+    "1",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R16",
+    "Register job J162",
+    "Office and administration",
+    "250 or more",
+    "2024",
+    "4",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R17",
+    "Register job J179",
+    "Office and administration",
+    "10 to 49",
+    "2024",
+    "2",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R18",
+    "Register job J183",
+    "Office and administration",
+    "250 or more",
+    "2023",
+    "6",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R19",
+    "Register job J193",
+    "Office and administration",
+    "fewer than 10",
+    "2024",
+    "4",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R20",
+    "Register job J198",
+    "Office and administration",
+    "fewer than 10",
+    "2024",
+    "3",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R21",
+    "Register job J205",
+    "Office and administration",
+    "250 or more",
+    "2023",
+    "3",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R22",
+    "Register job J232",
+    "Office and administration",
+    "50 to 249",
+    "2024",
+    "2",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R23",
+    "Register job J263",
+    "Office and administration",
+    "10 to 49",
+    "2024",
+    "6",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R24",
+    "Register job J320",
+    "Office and administration",
+    "10 to 49",
+    "2023",
+    "1",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R25",
+    "Kindergarten teacher",
+    "Teaching, care and health",
+    "250 or more",
+    "2024",
+    "1",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R26",
+    "Kindergarten teacher",
+    "Teaching, care and health",
+    "250 or more",
+    "2024",
+    "3",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R27",
+    "Nurse",
+    "Teaching, care and health",
+    "fewer than 10",
+    "2023",
+    "3",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R28",
+    "Register job J506",
+    "Teaching, care and health",
+    "250 or more",
+    "2024",
+    "1",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R29",
+    "Register job J562",
+    "Teaching, care and health",
+    "50 to 249",
+    "2024",
+    "2",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R30",
+    "School teacher",
+    "Teaching, care and health",
+    "250 or more",
+    "2024",
+    "4",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R31",
+    "Register job J378",
+    "Sales and service",
+    "10 to 49",
+    "2023",
+    "1",
+    "assumed it",
+    "no"
+   ],
+   [
+    "R32",
+    "Register job J423",
+    "Sales and service",
+    "fewer than 10",
+    "2024",
+    "3",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R33",
+    "Waiter",
+    "Sales and service",
+    "10 to 49",
+    "2024",
+    "2",
+    "assumed it",
+    "yes"
+   ],
+   [
+    "R34",
+    "Register job J636",
+    "Technical, science and media",
+    "50 to 249",
+    "2024",
+    "3",
+    "the firm said so",
+    "no"
+   ],
+   [
+    "R35",
+    "Register job J674",
+    "Technical, science and media",
+    "50 to 249",
+    "2023",
+    "1",
+    "the firm said so",
+    "yes"
+   ],
+   [
+    "R36",
+    "Translator",
+    "Technical, science and media",
+    "10 to 49",
+    "2023",
+    "3",
+    "the firm said so",
+    "yes"
+   ]
+  ],
+  "note": "Colleagues: how many colleagues the worker said had lost their job. Nobody checked these reports. Jobs outside the 100 common jobs listed by name by Dunmarrow, Yarrowind and Okarell (2023) are shown by their number in the register.",
+  "small": true,
+  "widths": [
+   7,
+   24,
+   24,
+   13,
+   8,
+   10,
+   14,
+   9
+  ]
+ },
+ "agesex": {
+  "caption": "Main answers by age group and sex.",
+  "header": [
+   "Group",
+   "Workers",
+   "Weekly use",
+   "Tasks changed",
+   "New tasks",
+   "Fear"
+  ],
+  "rows": [
+   [
+    "18 to 29",
+    "248",
+    "38%",
+    "35%",
+    "11%",
+    "2.8%"
+   ],
+   [
+    "30 to 44",
+    "382",
+    "44%",
+    "42%",
+    "13%",
+    "2.6%"
+   ],
+   [
+    "45 to 59",
+    "410",
+    "39%",
+    "40%",
+    "10%",
+    "5.4%"
+   ],
+   [
+    "60 and over",
+    "160",
+    "45%",
+    "39%",
+    "12%",
+    "2.5%"
+   ],
+   [
+    "Women",
+    "662",
+    "39%",
+    "38%",
+    "12%",
+    "3.8%"
+   ],
+   [
+    "Men",
+    "538",
+    "43%",
+    "42%",
+    "12%",
+    "3.3%"
+   ]
+  ],
+  "note": "Age in years.",
+  "widths": [
+   24,
+   14,
+   15,
+   17,
+   15,
+   15
+  ]
+ },
+ "fieldwork": {
+  "caption": "The survey in numbers.",
+  "header": [
+   "",
+   "Number"
+  ],
+  "rows": [
+   [
+    "Workers in the jobs of the city job register, 2024",
+    "412,000"
+   ],
+   [
+    "  of these: with a phone number in the register of workers, August 2024",
+    "371,000"
+   ],
+   [
+    "Phone numbers drawn by lot",
+    "3,000"
+   ],
+   [
+    "  Talked to us",
+    "1,200 (40%)"
+   ],
+   [
+    "  Never answered after six calls",
+    "1,020 (34%)"
+   ],
+   [
+    "  Refused to take part",
+    "540 (18%)"
+   ],
+   [
+    "  Number no longer in use, or person left the register",
+    "240 (8%)"
+   ],
+   [
+    "Workers in the trial of the questions, August 2024 (not in the sample)",
+    "40"
+   ],
+   [
+    "Interviewers",
+    "14"
+   ],
+   [
+    "Workers who answered \"do not know\" to Q7",
+    "48 (4%)"
+   ],
+   [
+    "Workers who answered \"do not know\" to Q8",
+    "72 (6%)"
+   ],
+   [
+    "Workers who answered \"do not know\" to Q10",
+    "108 (9%)"
+   ],
+   [
+    "Workers who added something in Q11",
+    "742 (62%)"
+   ]
+  ],
+  "note": "\"Do not know\" was counted as no.",
+  "widths": [
+   78,
+   22
+  ]
+ }
+}

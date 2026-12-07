@@ -1,0 +1,52 @@
+{
+ "ledger": {
+  "name": "The Harbor Ledger",
+  "tagline": "The daily paper of the Harbor Lands",
+  "kind": "a calm daily paper",
+  "font": "Times-Bold",
+  "size": 30,
+  "colour": "#1b1b1b",
+  "band": null,
+  "caps": false
+ },
+ "flash": {
+  "name": "CITY FLASH",
+  "tagline": "Fast news for a fast city",
+  "kind": "a loud tabloid",
+  "font": "Helvetica-Bold",
+  "size": 34,
+  "colour": "#ffffff",
+  "band": "#c0161d",
+  "caps": true
+ },
+ "wire": {
+  "name": "Neon Wire",
+  "tagline": "Machines, money and what comes next",
+  "kind": "a technology news site",
+  "font": "Courier-Bold",
+  "size": 28,
+  "colour": "#0f6e78",
+  "band": null,
+  "caps": false
+ },
+ "courier": {
+  "name": "Flood Street Courier",
+  "tagline": "Your neighbourhood, every Thursday",
+  "kind": "a local weekly",
+  "font": "Times-BoldItalic",
+  "size": 28,
+  "colour": "#2f4f2f",
+  "band": null,
+  "caps": false
+ },
+ "lantern": {
+  "name": "Lantern Health",
+  "tagline": "The health magazine of Lantern Hill",
+  "kind": "a health magazine",
+  "font": "Helvetica-Bold",
+  "size": 28,
+  "colour": "#5a2d82",
+  "band": null,
+  "caps": false
+ }
+}

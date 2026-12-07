@@ -1,0 +1,1284 @@
+{
+ "inputs": {
+  "caption": "The inputs: jobs, workers in 2024 and openness scores.",
+  "header": [
+   "Job family",
+   "Jobs",
+   "Workers 2024",
+   "Share",
+   "Score 2023",
+   "Score 2035"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "330",
+    "129,539",
+    "31%",
+    "0.54",
+    "0.72"
+   ],
+   [
+    "Sales and service",
+    "130",
+    "60,496",
+    "15%",
+    "0.38",
+    "0.56"
+   ],
+   [
+    "Teaching, care and health",
+    "130",
+    "69,725",
+    "17%",
+    "0.26",
+    "0.38"
+   ],
+   [
+    "Technical, science and media",
+    "110",
+    "26,827",
+    "7%",
+    "0.41",
+    "0.60"
+   ],
+   [
+    "Hands-on work",
+    "200",
+    "125,413",
+    "30%",
+    "0.11",
+    "0.16"
+   ],
+   [
+    "All jobs",
+    "900",
+    "412,000",
+    "100%",
+    "0.33",
+    "0.46"
+   ]
+  ],
+  "note": "Scores are means weighted by the number of workers. Score 2023: as published, partly counts half. Score 2035: our assumption that every task labelled partly can be done fully by 2035."
+ },
+ "main": {
+  "caption": "The three forecasts: jobs counted as lost by 2035 under three thresholds.",
+  "header": [
+   "Score 2035 must be",
+   "Jobs",
+   "Workers",
+   "Share of all workers"
+  ],
+  "rows": [
+   [
+    "Above 0.9",
+    "110",
+    "20,600",
+    "5%"
+   ],
+   [
+    "Above 0.7",
+    "359",
+    "78,300",
+    "19%"
+   ],
+   [
+    "Above 0.5",
+    "517",
+    "189,500",
+    "46%"
+   ]
+  ],
+  "note": "All three runs use the same register, the same 412,000 workers and the same score for 2035. Only the threshold differs."
+ },
+ "grid": {
+  "caption": "Share of all workers counted as lost, by threshold and by what a partly task counts for in 2035.",
+  "header": [
+   "Score rule",
+   "Above 0.9",
+   "Above 0.8",
+   "Above 0.7",
+   "Above 0.6",
+   "Above 0.5"
+  ],
+  "rows": [
+   [
+    "Partly counts half (as in 2023)",
+    "0%",
+    "3%",
+    "10%",
+    "13%",
+    "19%"
+   ],
+   [
+    "Partly counts three quarters",
+    "1%",
+    "8%",
+    "14%",
+    "20%",
+    "35%"
+   ],
+   [
+    "Partly counts fully (main runs)",
+    "5%",
+    "14%",
+    "19%",
+    "35%",
+    "46%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   36,
+   12,
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "adopt": {
+  "caption": "Workers counted as lost when only some firms use the tools.",
+  "header": [
+   "Assumption",
+   "Above 0.9",
+   "Above 0.7",
+   "Above 0.5"
+  ],
+  "rows": [
+   [
+    "100% of firms use the tools by 2035",
+    "20,600 (5%)",
+    "78,300 (19%)",
+    "189,500 (46%)"
+   ],
+   [
+    "60% of firms use the tools by 2035",
+    "12,360 (3%)",
+    "46,980 (11%)",
+    "113,700 (28%)"
+   ],
+   [
+    "30% of firms use the tools by 2035",
+    "6,180 (2%)",
+    "23,490 (6%)",
+    "56,850 (14%)"
+   ]
+  ],
+  "note": "A firm that does not use the tools by 2035 is assumed to keep its jobs. Score 2035: partly counts fully.",
+  "widths": [
+   40,
+   20,
+   20,
+   20
+  ]
+ },
+ "families": {
+  "caption": "Which families the counted workers come from.",
+  "header": [
+   "Threshold",
+   "Office",
+   "Sales",
+   "Care",
+   "Technical",
+   "Hands-on"
+  ],
+  "rows": [
+   [
+    "Above 0.9",
+    "81%",
+    "10%",
+    "0%",
+    "9%",
+    "0%"
+   ],
+   [
+    "Above 0.7",
+    "78%",
+    "13%",
+    "0%",
+    "9%",
+    "0%"
+   ],
+   [
+    "Above 0.5",
+    "61%",
+    "18%",
+    "10%",
+    "11%",
+    "0%"
+   ]
+  ],
+  "note": "Per cent of the workers counted as lost under each threshold."
+ },
+ "backtest": {
+  "caption": "The test on the past: the forecast for 2000 made with the 1985 list, and the clerks counted in 2000.",
+  "header": [
+   "Clerk jobs",
+   "Jobs",
+   "Clerks 1985",
+   "Forecast lost by 2000",
+   "Clerks 2000",
+   "Change"
+  ],
+  "rows": [
+   [
+    "Computer-open share above 0.7",
+    "14",
+    "9,360",
+    "all",
+    "6,900",
+    "-26%"
+   ],
+   [
+    "Computer-open share 0.7 or less",
+    "32",
+    "21,840",
+    "none",
+    "25,548",
+    "+17%"
+   ],
+   [
+    "All clerk jobs",
+    "46",
+    "31,200",
+    "9,360 (30%)",
+    "32,448",
+    "+4%"
+   ]
+  ],
+  "note": "Computer-open share: share of a clerk job's hours in tasks that the 1985 list marked as possible for office computers.",
+  "widths": [
+   34,
+   8,
+   13,
+   17,
+   13,
+   10
+  ]
+ },
+ "advisers": {
+  "caption": "Forecasts when the labels of only one adviser are used.",
+  "header": [
+   "Labels",
+   "Above 0.9",
+   "Above 0.7",
+   "Above 0.5"
+  ],
+  "rows": [
+   [
+    "Final labels (main runs)",
+    "5%",
+    "19%",
+    "46%"
+   ],
+   [
+    "Labels of adviser 1 only",
+    "6%",
+    "23%",
+    "51%"
+   ],
+   [
+    "Labels of adviser 2 only",
+    "5%",
+    "22%",
+    "53%"
+   ]
+  ],
+  "note": "Share of all workers counted as lost by 2035. Score 2035: partly counts fully.",
+  "widths": [
+   40,
+   20,
+   20,
+   20
+  ]
+ },
+ "hours": {
+  "caption": "A different rule: jobs shrink by the hours that the tools free.",
+  "header": [
+   "Assumption",
+   "Jobs lost",
+   "Share of all workers"
+  ],
+  "rows": [
+   [
+    "100% of the freed hours are cut",
+    "188,870",
+    "46%"
+   ],
+   [
+    "50% of the freed hours are cut",
+    "94,435",
+    "23%"
+   ],
+   [
+    "25% of the freed hours are cut",
+    "47,217",
+    "11%"
+   ]
+  ],
+  "note": "Each job loses workers in proportion to its score in 2035 (partly counts fully), times the share of freed hours that firms cut.",
+  "widths": [
+   50,
+   25,
+   25
+  ]
+ },
+ "past": {
+  "caption": "The test on the past with three thresholds.",
+  "header": [
+   "Computer-open share",
+   "Jobs",
+   "Forecast lost by 2000",
+   "Clerks 2000 in these jobs",
+   "Change"
+  ],
+  "rows": [
+   [
+    "Above 0.9",
+    "3",
+    "2,076 (7%)",
+    "613",
+    "-70%"
+   ],
+   [
+    "Above 0.7",
+    "14",
+    "9,360 (30%)",
+    "6,900",
+    "-26%"
+   ],
+   [
+    "Above 0.5",
+    "33",
+    "24,574 (79%)",
+    "24,858",
+    "+1%"
+   ]
+  ],
+  "note": "All clerks: 31,200 in 1985 and 32,448 in 2000."
+ },
+ "examples": {
+  "caption": "Ten jobs under the three main runs.",
+  "header": [
+   "Job",
+   "Score 2023",
+   "Score 2035",
+   "Workers 2024",
+   "Above 0.9",
+   "Above 0.7",
+   "Above 0.5"
+  ],
+  "rows": [
+   [
+    "Translator",
+    "0.91",
+    "0.98",
+    "562",
+    "lost",
+    "lost",
+    "lost"
+   ],
+   [
+    "Payroll clerk",
+    "0.88",
+    "0.96",
+    "1,125",
+    "lost",
+    "lost",
+    "lost"
+   ],
+   [
+    "Call centre worker",
+    "0.84",
+    "0.94",
+    "2,021",
+    "lost",
+    "lost",
+    "lost"
+   ],
+   [
+    "Data entry clerk",
+    "0.75",
+    "0.95",
+    "900",
+    "lost",
+    "lost",
+    "lost"
+   ],
+   [
+    "Bank clerk",
+    "0.53",
+    "0.71",
+    "1,860",
+    "kept",
+    "lost",
+    "lost"
+   ],
+   [
+    "Journalist",
+    "0.49",
+    "0.79",
+    "465",
+    "kept",
+    "lost",
+    "lost"
+   ],
+   [
+    "School teacher",
+    "0.38",
+    "0.53",
+    "10,006",
+    "kept",
+    "kept",
+    "lost"
+   ],
+   [
+    "Nurse",
+    "0.32",
+    "0.38",
+    "8,027",
+    "kept",
+    "kept",
+    "kept"
+   ],
+   [
+    "Electrician",
+    "0.14",
+    "0.19",
+    "4,683",
+    "kept",
+    "kept",
+    "kept"
+   ],
+   [
+    "Roofer",
+    "0.02",
+    "0.04",
+    "1,672",
+    "kept",
+    "kept",
+    "kept"
+   ]
+  ],
+  "note": "Score 2035: partly counts fully. Lost: the job's score in 2035 is above the threshold, so all its workers count as lost.",
+  "widths": [
+   26,
+   12,
+   12,
+   14,
+   12,
+   12,
+   12
+  ]
+ },
+ "clerks": {
+  "caption": "The 46 clerk jobs of the 1985 list.",
+  "header": [
+   "Clerk job",
+   "Computer-open share",
+   "Clerks 1985",
+   "Clerks 2000",
+   "Change"
+  ],
+  "rows": [
+   [
+    "Rates clerk",
+    "0.95",
+    "387",
+    "335",
+    "-13%"
+   ],
+   [
+    "Punch card operator",
+    "0.94",
+    "976",
+    "0",
+    "-100%"
+   ],
+   [
+    "Typist",
+    "0.92",
+    "713",
+    "278",
+    "-61%"
+   ],
+   [
+    "Copy clerk",
+    "0.90",
+    "537",
+    "150",
+    "-72%"
+   ],
+   [
+    "Hospital records clerk",
+    "0.89",
+    "337",
+    "433",
+    "+28%"
+   ],
+   [
+    "Library clerk",
+    "0.89",
+    "762",
+    "521",
+    "-32%"
+   ],
+   [
+    "Shorthand writer",
+    "0.88",
+    "189",
+    "13",
+    "-93%"
+   ],
+   [
+    "Filing clerk",
+    "0.86",
+    "1,459",
+    "905",
+    "-38%"
+   ],
+   [
+    "Data clerk",
+    "0.78",
+    "297",
+    "698",
+    "+135%"
+   ],
+   [
+    "Water board clerk",
+    "0.75",
+    "1,774",
+    "1,313",
+    "-26%"
+   ],
+   [
+    "Statistics clerk",
+    "0.75",
+    "639",
+    "658",
+    "+3%"
+   ],
+   [
+    "Wages clerk",
+    "0.74",
+    "240",
+    "259",
+    "+8%"
+   ],
+   [
+    "Housing office clerk",
+    "0.74",
+    "831",
+    "1,048",
+    "+26%"
+   ],
+   [
+    "Gas board clerk",
+    "0.70",
+    "219",
+    "289",
+    "+32%"
+   ],
+   [
+    "Market office clerk",
+    "0.68",
+    "634",
+    "896",
+    "+41%"
+   ],
+   [
+    "Mail room clerk",
+    "0.65",
+    "255",
+    "309",
+    "+21%"
+   ],
+   [
+    "Insurance clerk",
+    "0.65",
+    "168",
+    "194",
+    "+15%"
+   ],
+   [
+    "Invoice clerk",
+    "0.63",
+    "480",
+    "780",
+    "+62%"
+   ],
+   [
+    "Accounts clerk",
+    "0.62",
+    "723",
+    "1,099",
+    "+52%"
+   ],
+   [
+    "Survey office clerk",
+    "0.62",
+    "858",
+    "1,198",
+    "+40%"
+   ],
+   [
+    "Tax office clerk",
+    "0.62",
+    "291",
+    "259",
+    "-11%"
+   ],
+   [
+    "Order clerk",
+    "0.61",
+    "2,606",
+    "2,388",
+    "-8%"
+   ],
+   [
+    "Telephone exchange clerk",
+    "0.61",
+    "1,185",
+    "533",
+    "-55%"
+   ],
+   [
+    "Harbor office clerk",
+    "0.61",
+    "1,597",
+    "1,755",
+    "+10%"
+   ],
+   [
+    "Purchasing clerk",
+    "0.61",
+    "281",
+    "316",
+    "+12%"
+   ],
+   [
+    "Planning office clerk",
+    "0.60",
+    "475",
+    "682",
+    "+44%"
+   ],
+   [
+    "Pension office clerk",
+    "0.60",
+    "953",
+    "1,228",
+    "+29%"
+   ],
+   [
+    "Parish records clerk",
+    "0.56",
+    "333",
+    "364",
+    "+9%"
+   ],
+   [
+    "Credit clerk",
+    "0.56",
+    "583",
+    "724",
+    "+24%"
+   ],
+   [
+    "Ticket office clerk",
+    "0.56",
+    "2,288",
+    "3,060",
+    "+34%"
+   ],
+   [
+    "Booking clerk",
+    "0.52",
+    "245",
+    "307",
+    "+25%"
+   ],
+   [
+    "School office clerk",
+    "0.51",
+    "505",
+    "578",
+    "+14%"
+   ],
+   [
+    "Shipping clerk",
+    "0.50",
+    "754",
+    "1,288",
+    "+71%"
+   ],
+   [
+    "Records clerk",
+    "0.47",
+    "209",
+    "205",
+    "-2%"
+   ],
+   [
+    "Claims clerk",
+    "0.44",
+    "473",
+    "528",
+    "+12%"
+   ],
+   [
+    "Licensing clerk",
+    "0.43",
+    "183",
+    "225",
+    "+23%"
+   ],
+   [
+    "Stock clerk",
+    "0.42",
+    "784",
+    "1,103",
+    "+41%"
+   ],
+   [
+    "Transport clerk",
+    "0.42",
+    "379",
+    "554",
+    "+46%"
+   ],
+   [
+    "Election office clerk",
+    "0.41",
+    "1,130",
+    "1,234",
+    "+9%"
+   ],
+   [
+    "Bank clerk",
+    "0.40",
+    "895",
+    "916",
+    "+2%"
+   ],
+   [
+    "Land registry clerk",
+    "0.40",
+    "117",
+    "167",
+    "+43%"
+   ],
+   [
+    "Court clerk",
+    "0.35",
+    "488",
+    "451",
+    "-8%"
+   ],
+   [
+    "Personnel clerk",
+    "0.32",
+    "102",
+    "163",
+    "+60%"
+   ],
+   [
+    "Reception clerk",
+    "0.18",
+    "277",
+    "333",
+    "+20%"
+   ],
+   [
+    "Post office counter clerk",
+    "0.14",
+    "957",
+    "816",
+    "-15%"
+   ],
+   [
+    "Customs clerk",
+    "0.12",
+    "632",
+    "895",
+    "+42%"
+   ]
+  ],
+  "note": "Clerks 1985 and 2000: city staff counts. A change of -100% means that the job no longer existed in 2000.",
+  "small": true,
+  "widths": [
+   38,
+   16,
+   14,
+   14,
+   12
+  ]
+ },
+ "statement_list": {
+  "caption": "The 57 statements.",
+  "header": [
+   "No.",
+   "Month",
+   "Where",
+   "Share stated",
+   "Guesses named"
+  ],
+  "rows": [
+   [
+    "S01",
+    "Feb 2023",
+    "Weekly business paper",
+    "4%",
+    "2"
+   ],
+   [
+    "S02",
+    "Feb 2023",
+    "Daily paper C",
+    "60%",
+    "none"
+   ],
+   [
+    "S03",
+    "Mar 2023",
+    "Daily paper B",
+    "60%",
+    "2"
+   ],
+   [
+    "S04",
+    "Apr 2023",
+    "Daily paper B",
+    "53%",
+    "1, 3"
+   ],
+   [
+    "S05",
+    "Apr 2023",
+    "Evening paper",
+    "26%",
+    "1, 2, 4"
+   ],
+   [
+    "S06",
+    "Apr 2023",
+    "City broadcaster",
+    "30%",
+    "none"
+   ],
+   [
+    "S07",
+    "May 2023",
+    "Daily paper A",
+    "12%",
+    "1, 2"
+   ],
+   [
+    "S08",
+    "May 2023",
+    "Evening paper",
+    "19%",
+    "none"
+   ],
+   [
+    "S09",
+    "May 2023",
+    "Daily paper B",
+    "29%",
+    "1"
+   ],
+   [
+    "S10",
+    "May 2023",
+    "City broadcaster",
+    "38%",
+    "1, 2"
+   ],
+   [
+    "S11",
+    "May 2023",
+    "Weekly business paper",
+    "15%",
+    "3"
+   ],
+   [
+    "S12",
+    "Jun 2023",
+    "City broadcaster",
+    "15%",
+    "none"
+   ],
+   [
+    "S13",
+    "Jun 2023",
+    "Daily paper B",
+    "33%",
+    "6"
+   ],
+   [
+    "S14",
+    "Jul 2023",
+    "Daily paper C",
+    "37%",
+    "1, 5"
+   ],
+   [
+    "S15",
+    "Aug 2023",
+    "Daily paper B",
+    "12%",
+    "3"
+   ],
+   [
+    "S16",
+    "Aug 2023",
+    "Evening paper",
+    "29%",
+    "1, 3"
+   ],
+   [
+    "S17",
+    "Aug 2023",
+    "City broadcaster",
+    "54%",
+    "6"
+   ],
+   [
+    "S18",
+    "Sep 2023",
+    "Daily paper A",
+    "24%",
+    "3"
+   ],
+   [
+    "S19",
+    "Sep 2023",
+    "Daily paper A",
+    "41%",
+    "1"
+   ],
+   [
+    "S20",
+    "Oct 2023",
+    "Daily paper C",
+    "45%",
+    "1"
+   ],
+   [
+    "S21",
+    "Oct 2023",
+    "City broadcaster",
+    "15%",
+    "2, 4"
+   ],
+   [
+    "S22",
+    "Dec 2023",
+    "Daily paper C",
+    "18%",
+    "none"
+   ],
+   [
+    "S23",
+    "Dec 2023",
+    "Daily paper B",
+    "11%",
+    "1, 6"
+   ],
+   [
+    "S24",
+    "Jan 2024",
+    "Weekly business paper",
+    "12%",
+    "1, 2, 4"
+   ],
+   [
+    "S25",
+    "Jan 2024",
+    "Weekly business paper",
+    "21%",
+    "none"
+   ],
+   [
+    "S26",
+    "Jan 2024",
+    "Daily paper C",
+    "36%",
+    "4"
+   ],
+   [
+    "S27",
+    "Jan 2024",
+    "Daily paper B",
+    "33%",
+    "1"
+   ],
+   [
+    "S28",
+    "Feb 2024",
+    "City broadcaster",
+    "18%",
+    "1, 6"
+   ],
+   [
+    "S29",
+    "Mar 2024",
+    "City broadcaster",
+    "8%",
+    "6"
+   ],
+   [
+    "S30",
+    "Apr 2024",
+    "Daily paper A",
+    "24%",
+    "6"
+   ],
+   [
+    "S31",
+    "Apr 2024",
+    "Daily paper A",
+    "41%",
+    "none"
+   ],
+   [
+    "S32",
+    "Apr 2024",
+    "City broadcaster",
+    "30%",
+    "1"
+   ],
+   [
+    "S33",
+    "May 2024",
+    "Weekly business paper",
+    "33%",
+    "1, 3, 6"
+   ],
+   [
+    "S34",
+    "Jun 2024",
+    "Daily paper C",
+    "60%",
+    "2"
+   ],
+   [
+    "S35",
+    "Jun 2024",
+    "City broadcaster",
+    "59%",
+    "1"
+   ],
+   [
+    "S36",
+    "Jun 2024",
+    "City broadcaster",
+    "22%",
+    "none"
+   ],
+   [
+    "S37",
+    "Jun 2024",
+    "Weekly business paper",
+    "6%",
+    "1"
+   ],
+   [
+    "S38",
+    "Jul 2024",
+    "Weekly business paper",
+    "51%",
+    "6"
+   ],
+   [
+    "S39",
+    "Jul 2024",
+    "Weekly business paper",
+    "18%",
+    "1, 2, 3"
+   ],
+   [
+    "S40",
+    "Aug 2024",
+    "Weekly business paper",
+    "33%",
+    "1, 2, 4"
+   ],
+   [
+    "S41",
+    "Aug 2024",
+    "Daily paper A",
+    "14%",
+    "none"
+   ],
+   [
+    "S42",
+    "Aug 2024",
+    "Daily paper C",
+    "30%",
+    "1, 2"
+   ],
+   [
+    "S43",
+    "Aug 2024",
+    "Daily paper B",
+    "14%",
+    "1"
+   ],
+   [
+    "S44",
+    "Aug 2024",
+    "Weekly business paper",
+    "31%",
+    "1, 4, 6"
+   ],
+   [
+    "S45",
+    "Sep 2024",
+    "Daily paper A",
+    "15%",
+    "1"
+   ],
+   [
+    "S46",
+    "Oct 2024",
+    "City broadcaster",
+    "19%",
+    "none"
+   ],
+   [
+    "S47",
+    "Oct 2024",
+    "Daily paper A",
+    "15%",
+    "none"
+   ],
+   [
+    "S48",
+    "Oct 2024",
+    "Daily paper A",
+    "31%",
+    "1"
+   ],
+   [
+    "S49",
+    "Nov 2024",
+    "Evening paper",
+    "28%",
+    "1"
+   ],
+   [
+    "S50",
+    "Nov 2024",
+    "City broadcaster",
+    "28%",
+    "1, 2"
+   ],
+   [
+    "S51",
+    "Nov 2024",
+    "City broadcaster",
+    "14%",
+    "1, 3"
+   ],
+   [
+    "S52",
+    "Nov 2024",
+    "Daily paper A",
+    "22%",
+    "1"
+   ],
+   [
+    "S53",
+    "Nov 2024",
+    "Daily paper C",
+    "12%",
+    "none"
+   ],
+   [
+    "S54",
+    "Nov 2024",
+    "Daily paper C",
+    "19%",
+    "3"
+   ],
+   [
+    "S55",
+    "Nov 2024",
+    "City broadcaster",
+    "27%",
+    "2, 6"
+   ],
+   [
+    "S56",
+    "Dec 2024",
+    "Daily paper A",
+    "26%",
+    "none"
+   ],
+   [
+    "S57",
+    "Dec 2024",
+    "Evening paper",
+    "59%",
+    "2, 6"
+   ]
+  ],
+  "note": "Guesses named: 1 what the tools can do today; 2 how they will improve; 3 how much of a job must be open; 4 how many firms will use them; 5 a test on the past; 6 a range instead of one number.",
+  "small": true,
+  "widths": [
+   8,
+   14,
+   30,
+   14,
+   34
+  ]
+ },
+ "statements": {
+  "caption": "What the 57 statements told their readers.",
+  "header": [
+   "The statement named",
+   "Statements",
+   "Share"
+  ],
+  "rows": [
+   [
+    "what the tools can do today",
+    "28",
+    "49%"
+   ],
+   [
+    "how the tools will improve",
+    "14",
+    "25%"
+   ],
+   [
+    "how much of a job must be open (threshold or similar)",
+    "9",
+    "16%"
+   ],
+   [
+    "how many firms will use the tools",
+    "6",
+    "11%"
+   ],
+   [
+    "a test of the method on the past",
+    "1",
+    "2%"
+   ],
+   [
+    "a range instead of one number",
+    "11",
+    "19%"
+   ]
+  ],
+  "note": "Statements in city papers and broadcasts, January 2023 to December 2024, that gave a share of jobs that AI would take or put at risk.",
+  "widths": [
+   60,
+   20,
+   20
+  ]
+ }
+}

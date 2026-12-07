@@ -1,0 +1,1685 @@
+{
+ "families": {
+  "caption": "Openness scores of the 900 jobs, by job family.",
+  "header": [
+   "Job family",
+   "Jobs",
+   "Tasks",
+   "Tasks per job",
+   "Mean score",
+   "Median",
+   "Range",
+   "Score above 0.7"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "330",
+    "4614",
+    "14.0",
+    "0.62",
+    "0.67",
+    "0.23 to 0.88",
+    "150 (45%)"
+   ],
+   [
+    "Sales and service",
+    "130",
+    "1846",
+    "14.2",
+    "0.41",
+    "0.39",
+    "0.08 to 0.84",
+    "6 (5%)"
+   ],
+   [
+    "Teaching, care and health",
+    "130",
+    "1746",
+    "13.4",
+    "0.24",
+    "0.23",
+    "0.07 to 0.46",
+    "0 (0%)"
+   ],
+   [
+    "Technical, science and media",
+    "110",
+    "1520",
+    "13.8",
+    "0.49",
+    "0.49",
+    "0.12 to 0.91",
+    "15 (14%)"
+   ],
+   [
+    "Hands-on work",
+    "200",
+    "2874",
+    "14.4",
+    "0.11",
+    "0.10",
+    "0.02 to 0.28",
+    "0 (0%)"
+   ],
+   [
+    "All jobs",
+    "900",
+    "12600",
+    "14.0",
+    "0.41",
+    "0.39",
+    "0.02 to 0.91",
+    "171 (19%)"
+   ]
+  ],
+  "note": "Score: share of a job's working hours that a chat assistant could do (yes counts fully, partly counts half)."
+ },
+ "labels": {
+  "caption": "Labels of the 12,600 tasks, by job family.",
+  "header": [
+   "Job family",
+   "Tasks",
+   "Yes",
+   "Partly",
+   "No"
+  ],
+  "rows": [
+   [
+    "Office and administration",
+    "4614",
+    "2136 (44%)",
+    "1589 (36%)",
+    "889 (20%)"
+   ],
+   [
+    "Sales and service",
+    "1846",
+    "437 (20%)",
+    "729 (41%)",
+    "680 (39%)"
+   ],
+   [
+    "Teaching, care and health",
+    "1746",
+    "276 (10%)",
+    "476 (28%)",
+    "994 (62%)"
+   ],
+   [
+    "Technical, science and media",
+    "1520",
+    "488 (29%)",
+    "614 (41%)",
+    "418 (30%)"
+   ],
+   [
+    "Hands-on work",
+    "2874",
+    "325 (6%)",
+    "323 (11%)",
+    "2226 (84%)"
+   ],
+   [
+    "All jobs",
+    "12600",
+    "3662 (25%)",
+    "3731 (30%)",
+    "5207 (44%)"
+   ]
+  ],
+  "note": "Cells: number of tasks with the label, and in brackets the share of all working hours in the family that these tasks take."
+ },
+ "advisers": {
+  "caption": "Labels of the two advisers for the same 12,600 tasks.",
+  "header": [
+   "",
+   "Adviser 2: Yes",
+   "Adviser 2: Partly",
+   "Adviser 2: No",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Adviser 1: Yes",
+    "2937",
+    "496",
+    "96",
+    "3529"
+   ],
+   [
+    "Adviser 1: Partly",
+    "495",
+    "3031",
+    "603",
+    "4129"
+   ],
+   [
+    "Adviser 1: No",
+    "83",
+    "621",
+    "4238",
+    "4942"
+   ],
+   [
+    "Total",
+    "3515",
+    "4148",
+    "4937",
+    "12600"
+   ]
+  ],
+  "note": "Agreement 10206 of 12,600 tasks (81.0%). Cohen's kappa 0.71; weighted kappa 0.77. A third adviser settled the other tasks."
+ },
+ "rules": {
+  "caption": "Mean scores under other counting rules.",
+  "header": [
+   "Rule",
+   "Office",
+   "Sales",
+   "Care",
+   "Technical",
+   "Hands-on",
+   "All",
+   "Jobs above 0.7"
+  ],
+  "rows": [
+   [
+    "Main rule: partly counts half",
+    "0.62",
+    "0.41",
+    "0.24",
+    "0.49",
+    "0.11",
+    "0.41",
+    "171"
+   ],
+   [
+    "Partly counts as no",
+    "0.44",
+    "0.20",
+    "0.10",
+    "0.29",
+    "0.06",
+    "0.25",
+    "37"
+   ],
+   [
+    "Partly counts as yes",
+    "0.80",
+    "0.61",
+    "0.38",
+    "0.70",
+    "0.16",
+    "0.56",
+    "359"
+   ],
+   [
+    "Every task counts the same, hours ignored",
+    "0.64",
+    "0.44",
+    "0.30",
+    "0.53",
+    "0.17",
+    "0.44",
+    "169"
+   ]
+  ],
+  "note": "Office: office and administration; Sales: sales and service; Care: teaching, care and health; Technical: technical, science and media.",
+  "widths": [
+   34,
+   10,
+   10,
+   10,
+   11,
+   11,
+   9,
+   13
+  ]
+ },
+ "examples": {
+  "caption": "Tasks, hours and labels of four jobs.",
+  "header": [
+   "Job",
+   "Task",
+   "Hours",
+   "Label"
+  ],
+  "rows": [
+   [
+    "Payroll clerk",
+    "Enter hours and absences into the pay program",
+    "22%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Work out pay, tax and deductions for each worker",
+    "18%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Check pay slips against the rules of the pay agreement",
+    "14%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Answer workers' written questions about their pay",
+    "10%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Prepare monthly pay reports for the managers",
+    "9%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Fill in forms for the tax office and the pension funds",
+    "7%",
+    "yes"
+   ],
+   [
+    "Payroll clerk",
+    "Keep personnel files up to date",
+    "9%",
+    "partly"
+   ],
+   [
+    "Payroll clerk",
+    "Explain difficult pay cases to workers in person",
+    "7%",
+    "partly"
+   ],
+   [
+    "Payroll clerk",
+    "Decide unclear cases with the manager and answer for mistakes",
+    "4%",
+    "no"
+   ],
+   [
+    "Call centre worker",
+    "Answer customer questions in writing, by chat and e-mail",
+    "40%",
+    "yes"
+   ],
+   [
+    "Call centre worker",
+    "Look up orders and accounts in the system",
+    "14%",
+    "yes"
+   ],
+   [
+    "Call centre worker",
+    "Write a note after each contact",
+    "12%",
+    "yes"
+   ],
+   [
+    "Call centre worker",
+    "Pass complaints to the right department",
+    "8%",
+    "yes"
+   ],
+   [
+    "Call centre worker",
+    "Answer customer questions by phone",
+    "20%",
+    "partly"
+   ],
+   [
+    "Call centre worker",
+    "Calm angry customers and handle hard cases",
+    "4%",
+    "no"
+   ],
+   [
+    "Call centre worker",
+    "Take part in team meetings and training",
+    "2%",
+    "no"
+   ],
+   [
+    "School teacher",
+    "Teach lessons in class",
+    "32%",
+    "no"
+   ],
+   [
+    "School teacher",
+    "Prepare lessons and materials",
+    "18%",
+    "partly"
+   ],
+   [
+    "School teacher",
+    "Mark homework and tests",
+    "12%",
+    "partly"
+   ],
+   [
+    "School teacher",
+    "Make tests and worksheets",
+    "8%",
+    "yes"
+   ],
+   [
+    "School teacher",
+    "Write reports on pupils",
+    "6%",
+    "yes"
+   ],
+   [
+    "School teacher",
+    "Write letters and messages to parents",
+    "5%",
+    "yes"
+   ],
+   [
+    "School teacher",
+    "Keep class records and attendance",
+    "4%",
+    "yes"
+   ],
+   [
+    "School teacher",
+    "Look after pupils in breaks and on trips",
+    "7%",
+    "no"
+   ],
+   [
+    "School teacher",
+    "Talk with parents and colleagues",
+    "8%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Lay and fix roof tiles and sheets",
+    "34%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Repair leaks and storm damage",
+    "18%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Put up and take down safety rails and ladders",
+    "12%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Carry materials up and clear waste",
+    "11%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Inspect roofs and judge the damage on site",
+    "9%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Fit gutters and flashing",
+    "8%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Talk with the customer on site",
+    "4%",
+    "no"
+   ],
+   [
+    "Roofer",
+    "Write the offer and the bill",
+    "4%",
+    "partly"
+   ]
+  ],
+  "note": "Hours: share of the job's working hours, from the register. Scores: payroll clerk 0.88, call centre worker 0.84, school teacher 0.38, roofer 0.02.",
+  "small": true,
+  "widths": [
+   22,
+   62,
+   9,
+   10
+  ]
+ },
+ "examples2": {
+  "caption": "Tasks, hours and labels of three further jobs.",
+  "header": [
+   "Job",
+   "Task",
+   "Hours",
+   "Label"
+  ],
+  "rows": [
+   [
+    "Translator",
+    "Translate written texts",
+    "46%",
+    "yes"
+   ],
+   [
+    "Translator",
+    "Check and correct translations of others",
+    "16%",
+    "yes"
+   ],
+   [
+    "Translator",
+    "Translate subtitles and web pages",
+    "12%",
+    "yes"
+   ],
+   [
+    "Translator",
+    "Keep word lists for regular customers",
+    "6%",
+    "yes"
+   ],
+   [
+    "Translator",
+    "Write summaries of texts in another language",
+    "4%",
+    "yes"
+   ],
+   [
+    "Translator",
+    "Translate legal and official papers that must be signed",
+    "14%",
+    "partly"
+   ],
+   [
+    "Translator",
+    "Talk with customers about the job and the price",
+    "2%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Cook dishes",
+    "42%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Prepare ingredients",
+    "24%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Keep the kitchen clean",
+    "12%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Plate and serve dishes",
+    "10%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Plan menus with the chef",
+    "6%",
+    "no"
+   ],
+   [
+    "Cook",
+    "Check deliveries and order stock",
+    "4%",
+    "partly"
+   ],
+   [
+    "Cook",
+    "Keep food safety records",
+    "2%",
+    "yes"
+   ],
+   [
+    "Carer",
+    "Help people to wash, dress and eat",
+    "40%",
+    "no"
+   ],
+   [
+    "Carer",
+    "Talk with people and keep them company",
+    "18%",
+    "no"
+   ],
+   [
+    "Carer",
+    "Do household tasks",
+    "14%",
+    "no"
+   ],
+   [
+    "Carer",
+    "Give medicine as prescribed",
+    "10%",
+    "no"
+   ],
+   [
+    "Carer",
+    "Write daily care notes",
+    "8%",
+    "partly"
+   ],
+   [
+    "Carer",
+    "Talk with families and nurses",
+    "7%",
+    "no"
+   ],
+   [
+    "Carer",
+    "Plan the visits of the week",
+    "3%",
+    "yes"
+   ]
+  ],
+  "note": "Scores: translator 0.91, cook 0.04, carer 0.07.",
+  "small": true,
+  "widths": [
+   22,
+   62,
+   9,
+   10
+  ]
+ },
+ "appendix": {
+  "caption": "Openness scores of 100 common jobs.",
+  "header": [
+   "Job",
+   "Family",
+   "Tasks",
+   "Yes",
+   "Partly",
+   "No",
+   "Score"
+  ],
+  "rows": [
+   [
+    "Payroll clerk",
+    "Office and administration",
+    "9",
+    "80%",
+    "16%",
+    "4%",
+    "0.88"
+   ],
+   [
+    "Personnel officer",
+    "Office and administration",
+    "15",
+    "77%",
+    "10%",
+    "13%",
+    "0.82"
+   ],
+   [
+    "Purchasing clerk",
+    "Office and administration",
+    "12",
+    "73%",
+    "16%",
+    "10%",
+    "0.82"
+   ],
+   [
+    "Customs clerk",
+    "Office and administration",
+    "16",
+    "62%",
+    "35%",
+    "3%",
+    "0.79"
+   ],
+   [
+    "Receptionist",
+    "Office and administration",
+    "20",
+    "71%",
+    "17%",
+    "13%",
+    "0.79"
+   ],
+   [
+    "Archive clerk",
+    "Office and administration",
+    "8",
+    "72%",
+    "12%",
+    "16%",
+    "0.78"
+   ],
+   [
+    "Data entry clerk",
+    "Office and administration",
+    "12",
+    "55%",
+    "40%",
+    "5%",
+    "0.75"
+   ],
+   [
+    "Invoice clerk",
+    "Office and administration",
+    "12",
+    "52%",
+    "25%",
+    "23%",
+    "0.64"
+   ],
+   [
+    "Legal secretary",
+    "Office and administration",
+    "8",
+    "50%",
+    "27%",
+    "23%",
+    "0.64"
+   ],
+   [
+    "Sales administrator",
+    "Office and administration",
+    "17",
+    "38%",
+    "49%",
+    "13%",
+    "0.63"
+   ],
+   [
+    "Bank clerk",
+    "Office and administration",
+    "8",
+    "36%",
+    "35%",
+    "29%",
+    "0.53"
+   ],
+   [
+    "Insurance claims clerk",
+    "Office and administration",
+    "16",
+    "37%",
+    "30%",
+    "33%",
+    "0.52"
+   ],
+   [
+    "Accounts clerk",
+    "Office and administration",
+    "14",
+    "14%",
+    "69%",
+    "16%",
+    "0.49"
+   ],
+   [
+    "School secretary",
+    "Office and administration",
+    "9",
+    "30%",
+    "38%",
+    "32%",
+    "0.49"
+   ],
+   [
+    "Book-keeper",
+    "Office and administration",
+    "14",
+    "37%",
+    "23%",
+    "41%",
+    "0.48"
+   ],
+   [
+    "Tax adviser's assistant",
+    "Office and administration",
+    "11",
+    "14%",
+    "60%",
+    "26%",
+    "0.44"
+   ],
+   [
+    "Property manager",
+    "Office and administration",
+    "14",
+    "17%",
+    "54%",
+    "29%",
+    "0.44"
+   ],
+   [
+    "Office manager",
+    "Office and administration",
+    "16",
+    "19%",
+    "31%",
+    "50%",
+    "0.34"
+   ],
+   [
+    "Medical records clerk",
+    "Office and administration",
+    "10",
+    "9%",
+    "41%",
+    "50%",
+    "0.29"
+   ],
+   [
+    "Logistics planner",
+    "Office and administration",
+    "17",
+    "19%",
+    "17%",
+    "64%",
+    "0.28"
+   ],
+   [
+    "Call centre worker",
+    "Sales and service",
+    "7",
+    "74%",
+    "20%",
+    "6%",
+    "0.84"
+   ],
+   [
+    "Waiter",
+    "Sales and service",
+    "13",
+    "35%",
+    "50%",
+    "15%",
+    "0.60"
+   ],
+   [
+    "Rental agent",
+    "Sales and service",
+    "14",
+    "24%",
+    "64%",
+    "12%",
+    "0.56"
+   ],
+   [
+    "Ticket seller",
+    "Sales and service",
+    "18",
+    "29%",
+    "45%",
+    "26%",
+    "0.52"
+   ],
+   [
+    "Travel agent",
+    "Sales and service",
+    "22",
+    "38%",
+    "24%",
+    "38%",
+    "0.50"
+   ],
+   [
+    "Bank customer adviser",
+    "Sales and service",
+    "10",
+    "21%",
+    "56%",
+    "23%",
+    "0.49"
+   ],
+   [
+    "Debt collector",
+    "Sales and service",
+    "11",
+    "11%",
+    "70%",
+    "19%",
+    "0.46"
+   ],
+   [
+    "Car salesperson",
+    "Sales and service",
+    "19",
+    "30%",
+    "26%",
+    "44%",
+    "0.43"
+   ],
+   [
+    "Insurance salesperson",
+    "Sales and service",
+    "16",
+    "31%",
+    "23%",
+    "46%",
+    "0.43"
+   ],
+   [
+    "Funeral director",
+    "Sales and service",
+    "16",
+    "15%",
+    "52%",
+    "33%",
+    "0.41"
+   ],
+   [
+    "Telephone sales worker",
+    "Sales and service",
+    "12",
+    "22%",
+    "38%",
+    "40%",
+    "0.41"
+   ],
+   [
+    "Estate agent",
+    "Sales and service",
+    "12",
+    "29%",
+    "21%",
+    "50%",
+    "0.40"
+   ],
+   [
+    "Market trader",
+    "Sales and service",
+    "14",
+    "14%",
+    "48%",
+    "38%",
+    "0.38"
+   ],
+   [
+    "Hairdresser",
+    "Sales and service",
+    "17",
+    "15%",
+    "44%",
+    "41%",
+    "0.37"
+   ],
+   [
+    "Florist",
+    "Sales and service",
+    "17",
+    "7%",
+    "58%",
+    "34%",
+    "0.36"
+   ],
+   [
+    "Tour guide",
+    "Sales and service",
+    "12",
+    "4%",
+    "58%",
+    "38%",
+    "0.33"
+   ],
+   [
+    "Hotel receptionist",
+    "Sales and service",
+    "16",
+    "3%",
+    "56%",
+    "40%",
+    "0.31"
+   ],
+   [
+    "Shop assistant",
+    "Sales and service",
+    "11",
+    "12%",
+    "38%",
+    "50%",
+    "0.31"
+   ],
+   [
+    "Bar staff",
+    "Sales and service",
+    "9",
+    "14%",
+    "30%",
+    "57%",
+    "0.29"
+   ],
+   [
+    "Cashier",
+    "Sales and service",
+    "21",
+    "1%",
+    "14%",
+    "85%",
+    "0.08"
+   ],
+   [
+    "Midwife",
+    "Teaching, care and health",
+    "9",
+    "26%",
+    "28%",
+    "46%",
+    "0.40"
+   ],
+   [
+    "School teacher",
+    "Teaching, care and health",
+    "9",
+    "23%",
+    "30%",
+    "47%",
+    "0.38"
+   ],
+   [
+    "Family doctor",
+    "Teaching, care and health",
+    "14",
+    "11%",
+    "49%",
+    "39%",
+    "0.36"
+   ],
+   [
+    "Pharmacist",
+    "Teaching, care and health",
+    "15",
+    "20%",
+    "26%",
+    "55%",
+    "0.33"
+   ],
+   [
+    "Social worker",
+    "Teaching, care and health",
+    "16",
+    "15%",
+    "34%",
+    "51%",
+    "0.32"
+   ],
+   [
+    "X-ray doctor",
+    "Teaching, care and health",
+    "8",
+    "3%",
+    "58%",
+    "39%",
+    "0.32"
+   ],
+   [
+    "Nurse",
+    "Teaching, care and health",
+    "22",
+    "25%",
+    "14%",
+    "62%",
+    "0.32"
+   ],
+   [
+    "Physiotherapist",
+    "Teaching, care and health",
+    "11",
+    "11%",
+    "39%",
+    "50%",
+    "0.31"
+   ],
+   [
+    "Driving instructor",
+    "Teaching, care and health",
+    "16",
+    "8%",
+    "43%",
+    "50%",
+    "0.29"
+   ],
+   [
+    "Librarian",
+    "Teaching, care and health",
+    "13",
+    "8%",
+    "41%",
+    "51%",
+    "0.29"
+   ],
+   [
+    "Teaching assistant",
+    "Teaching, care and health",
+    "11",
+    "16%",
+    "23%",
+    "61%",
+    "0.28"
+   ],
+   [
+    "Speech therapist",
+    "Teaching, care and health",
+    "15",
+    "11%",
+    "27%",
+    "62%",
+    "0.25"
+   ],
+   [
+    "Kindergarten teacher",
+    "Teaching, care and health",
+    "9",
+    "17%",
+    "15%",
+    "69%",
+    "0.24"
+   ],
+   [
+    "Youth worker",
+    "Teaching, care and health",
+    "11",
+    "7%",
+    "31%",
+    "62%",
+    "0.22"
+   ],
+   [
+    "Police officer",
+    "Teaching, care and health",
+    "9",
+    "8%",
+    "26%",
+    "66%",
+    "0.21"
+   ],
+   [
+    "Sports coach",
+    "Teaching, care and health",
+    "10",
+    "12%",
+    "15%",
+    "72%",
+    "0.20"
+   ],
+   [
+    "Psychologist",
+    "Teaching, care and health",
+    "10",
+    "4%",
+    "31%",
+    "65%",
+    "0.19"
+   ],
+   [
+    "Care home manager",
+    "Teaching, care and health",
+    "11",
+    "8%",
+    "22%",
+    "71%",
+    "0.18"
+   ],
+   [
+    "Dental nurse",
+    "Teaching, care and health",
+    "11",
+    "7%",
+    "8%",
+    "86%",
+    "0.10"
+   ],
+   [
+    "Carer",
+    "Teaching, care and health",
+    "7",
+    "3%",
+    "8%",
+    "89%",
+    "0.07"
+   ],
+   [
+    "Translator",
+    "Technical, science and media",
+    "7",
+    "84%",
+    "14%",
+    "2%",
+    "0.91"
+   ],
+   [
+    "Statistician",
+    "Technical, science and media",
+    "15",
+    "64%",
+    "32%",
+    "5%",
+    "0.79"
+   ],
+   [
+    "Architect",
+    "Technical, science and media",
+    "16",
+    "59%",
+    "17%",
+    "24%",
+    "0.68"
+   ],
+   [
+    "Research assistant",
+    "Technical, science and media",
+    "17",
+    "35%",
+    "58%",
+    "7%",
+    "0.64"
+   ],
+   [
+    "Proofreader",
+    "Technical, science and media",
+    "14",
+    "32%",
+    "49%",
+    "19%",
+    "0.57"
+   ],
+   [
+    "Insurance mathematician",
+    "Technical, science and media",
+    "16",
+    "15%",
+    "79%",
+    "6%",
+    "0.55"
+   ],
+   [
+    "Web designer",
+    "Technical, science and media",
+    "12",
+    "19%",
+    "67%",
+    "14%",
+    "0.53"
+   ],
+   [
+    "Photographer",
+    "Technical, science and media",
+    "12",
+    "30%",
+    "43%",
+    "27%",
+    "0.51"
+   ],
+   [
+    "Map maker",
+    "Technical, science and media",
+    "13",
+    "10%",
+    "82%",
+    "9%",
+    "0.51"
+   ],
+   [
+    "Journalist",
+    "Technical, science and media",
+    "15",
+    "18%",
+    "61%",
+    "21%",
+    "0.49"
+   ],
+   [
+    "Graphic designer",
+    "Technical, science and media",
+    "15",
+    "22%",
+    "44%",
+    "34%",
+    "0.44"
+   ],
+   [
+    "Software developer",
+    "Technical, science and media",
+    "11",
+    "11%",
+    "66%",
+    "22%",
+    "0.44"
+   ],
+   [
+    "Engineer",
+    "Technical, science and media",
+    "15",
+    "34%",
+    "20%",
+    "46%",
+    "0.44"
+   ],
+   [
+    "Video editor",
+    "Technical, science and media",
+    "10",
+    "5%",
+    "55%",
+    "39%",
+    "0.33"
+   ],
+   [
+    "Advertising copywriter",
+    "Technical, science and media",
+    "10",
+    "9%",
+    "47%",
+    "44%",
+    "0.33"
+   ],
+   [
+    "Surveyor",
+    "Technical, science and media",
+    "15",
+    "9%",
+    "48%",
+    "43%",
+    "0.33"
+   ],
+   [
+    "Sound engineer",
+    "Technical, science and media",
+    "12",
+    "12%",
+    "40%",
+    "48%",
+    "0.32"
+   ],
+   [
+    "Technical writer",
+    "Technical, science and media",
+    "19",
+    "6%",
+    "43%",
+    "51%",
+    "0.28"
+   ],
+   [
+    "Chemist",
+    "Technical, science and media",
+    "12",
+    "6%",
+    "37%",
+    "56%",
+    "0.25"
+   ],
+   [
+    "Lab technician",
+    "Technical, science and media",
+    "17",
+    "1%",
+    "30%",
+    "69%",
+    "0.16"
+   ],
+   [
+    "Gardener",
+    "Hands-on work",
+    "12",
+    "18%",
+    "12%",
+    "70%",
+    "0.24"
+   ],
+   [
+    "Cleaner",
+    "Hands-on work",
+    "16",
+    "8%",
+    "20%",
+    "71%",
+    "0.19"
+   ],
+   [
+    "Painter and decorator",
+    "Hands-on work",
+    "16",
+    "10%",
+    "11%",
+    "78%",
+    "0.16"
+   ],
+   [
+    "Electrician",
+    "Hands-on work",
+    "16",
+    "9%",
+    "10%",
+    "81%",
+    "0.14"
+   ],
+   [
+    "Plumber",
+    "Hands-on work",
+    "12",
+    "7%",
+    "11%",
+    "82%",
+    "0.13"
+   ],
+   [
+    "Bricklayer",
+    "Hands-on work",
+    "15",
+    "3%",
+    "17%",
+    "79%",
+    "0.12"
+   ],
+   [
+    "Warehouse worker",
+    "Hands-on work",
+    "15",
+    "8%",
+    "7%",
+    "85%",
+    "0.11"
+   ],
+   [
+    "Bike mechanic",
+    "Hands-on work",
+    "17",
+    "5%",
+    "11%",
+    "84%",
+    "0.11"
+   ],
+   [
+    "Bus driver",
+    "Hands-on work",
+    "12",
+    "9%",
+    "4%",
+    "87%",
+    "0.11"
+   ],
+   [
+    "Tailor",
+    "Hands-on work",
+    "8",
+    "3%",
+    "15%",
+    "82%",
+    "0.11"
+   ],
+   [
+    "Welder",
+    "Hands-on work",
+    "11",
+    "6%",
+    "8%",
+    "86%",
+    "0.10"
+   ],
+   [
+    "Carpenter",
+    "Hands-on work",
+    "15",
+    "4%",
+    "11%",
+    "85%",
+    "0.09"
+   ],
+   [
+    "Delivery driver",
+    "Hands-on work",
+    "13",
+    "7%",
+    "5%",
+    "88%",
+    "0.09"
+   ],
+   [
+    "Butcher",
+    "Hands-on work",
+    "15",
+    "5%",
+    "7%",
+    "87%",
+    "0.09"
+   ],
+   [
+    "Boat builder",
+    "Hands-on work",
+    "19",
+    "6%",
+    "5%",
+    "89%",
+    "0.09"
+   ],
+   [
+    "Baker",
+    "Hands-on work",
+    "19",
+    "7%",
+    "4%",
+    "89%",
+    "0.09"
+   ],
+   [
+    "Car mechanic",
+    "Hands-on work",
+    "16",
+    "6%",
+    "5%",
+    "89%",
+    "0.08"
+   ],
+   [
+    "Farm worker",
+    "Hands-on work",
+    "19",
+    "4%",
+    "8%",
+    "88%",
+    "0.08"
+   ],
+   [
+    "Cook",
+    "Hands-on work",
+    "7",
+    "2%",
+    "4%",
+    "94%",
+    "0.04"
+   ],
+   [
+    "Roofer",
+    "Hands-on work",
+    "8",
+    "0%",
+    "4%",
+    "96%",
+    "0.02"
+   ]
+  ],
+  "note": "Yes, partly, no: share of the job's working hours in tasks with that label.",
+  "small": true,
+  "widths": [
+   30,
+   32,
+   9,
+   9,
+   9,
+   9,
+   9
+  ]
+ },
+ "kinds": {
+  "caption": "Labels by kind of task.",
+  "header": [
+   "Kind of task",
+   "Tasks",
+   "Yes",
+   "Partly",
+   "No"
+  ],
+  "rows": [
+   [
+    "Writing texts and letters",
+    "1711",
+    "68%",
+    "32%",
+    "0%"
+   ],
+   [
+    "Entering, checking and working with numbers and records",
+    "1923",
+    "72%",
+    "28%",
+    "0%"
+   ],
+   [
+    "Searching for information and summing it up",
+    "1167",
+    "59%",
+    "41%",
+    "0%"
+   ],
+   [
+    "Planning and organising",
+    "1576",
+    "22%",
+    "64%",
+    "14%"
+   ],
+   [
+    "Talking with people",
+    "1482",
+    "5%",
+    "42%",
+    "53%"
+   ],
+   [
+    "Deciding and answering for decisions",
+    "856",
+    "0%",
+    "43%",
+    "57%"
+   ],
+   [
+    "Work with the hands or the body",
+    "2915",
+    "0%",
+    "0%",
+    "100%"
+   ],
+   [
+    "Looking after people",
+    "970",
+    "0%",
+    "17%",
+    "83%"
+   ]
+  ],
+  "note": "Each task was sorted into one kind by its main activity. Per cent of the tasks of each kind.",
+  "widths": [
+   52,
+   12,
+   12,
+   12,
+   12
+  ]
+ },
+ "training": {
+  "caption": "Openness scores by the usual training of a job.",
+  "header": [
+   "Usual training",
+   "Jobs",
+   "Mean score",
+   "Median",
+   "Score above 0.7"
+  ],
+  "rows": [
+   [
+    "No formal training",
+    "115",
+    "0.31",
+    "0.23",
+    "13"
+   ],
+   [
+    "Apprenticeship",
+    "401",
+    "0.38",
+    "0.35",
+    "70"
+   ],
+   [
+    "College",
+    "214",
+    "0.49",
+    "0.50",
+    "57"
+   ],
+   [
+    "University",
+    "170",
+    "0.43",
+    "0.40",
+    "31"
+   ]
+  ],
+  "note": "Usual training as given in the register."
+ },
+ "tried": {
+  "caption": "The 240 tasks tried in April 2023: final label and what the advisers saw when they tried them.",
+  "header": [
+   "",
+   "Usable after checking",
+   "Usable in part",
+   "Not usable",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Final label: yes",
+    "53",
+    "15",
+    "1",
+    "69"
+   ],
+   [
+    "Final label: partly",
+    "19",
+    "34",
+    "20",
+    "73"
+   ],
+   [
+    "Final label: no",
+    "5",
+    "21",
+    "72",
+    "98"
+   ],
+   [
+    "Total",
+    "77",
+    "70",
+    "93",
+    "240"
+   ]
+  ],
+  "note": "The tried tasks were labelled later with all other tasks. Final label: after settling by the third adviser."
+ }
+}

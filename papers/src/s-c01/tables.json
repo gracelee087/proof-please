@@ -1,0 +1,6680 @@
+{
+ "baseline": {
+  "caption": "The two groups before the first session.",
+  "header": [
+   "",
+   "Assistant group",
+   "Alone group"
+  ],
+  "rows": [
+   [
+    "Students",
+    "20",
+    "20"
+   ],
+   [
+    "From school 1 / school 2",
+    "11 / 9",
+    "11 / 9"
+   ],
+   [
+    "Age in years, mean (lowest to highest)",
+    "17.3 (16 to 19)",
+    "17.4 (16 to 19)"
+   ],
+   [
+    "Girls",
+    "15 of 20",
+    "11 of 20"
+   ],
+   [
+    "Used a chat assistant for schoolwork every week before the study",
+    "11 of 20",
+    "12 of 20"
+   ],
+   [
+    "Pre-test, problems solved of 20, mean (SD)",
+    "9.25 (2.55)",
+    "9.60 (2.60)"
+   ]
+  ],
+  "note": "SD: standard deviation. The pre-test was taken in week 0, before the lots were drawn."
+ },
+ "solved": {
+  "caption": "Problems solved per session (of 8), by period.",
+  "header": [
+   "Period",
+   "Assistant group",
+   "Alone group",
+   "Difference"
+  ],
+  "rows": [
+   [
+    "Sessions 1 to 4",
+    "6.96 (6.79 to 7.13)",
+    "4.74 (4.49 to 4.98)",
+    "+2.23"
+   ],
+   [
+    "Sessions 5 to 8",
+    "7.12 (6.96 to 7.29)",
+    "5.00 (4.75 to 5.25)",
+    "+2.12"
+   ],
+   [
+    "Sessions 9 to 12",
+    "7.14 (6.97 to 7.31)",
+    "5.42 (5.18 to 5.65)",
+    "+1.72"
+   ],
+   [
+    "Sessions 13 to 16",
+    "7.17 (7.00 to 7.35)",
+    "5.65 (5.40 to 5.90)",
+    "+1.52"
+   ],
+   [
+    "All 16 sessions",
+    "7.10 (7.02 to 7.18)",
+    "5.20 (5.07 to 5.33)",
+    "+1.90"
+   ]
+  ],
+  "note": "Mean per student and session, with 95% interval. 'Solved' means that the written answer was correct, whoever had found it."
+ },
+ "signal": {
+  "caption": "Effort signal while solving problems, by period.",
+  "header": [
+   "Period",
+   "Assistant group",
+   "Alone group",
+   "Assistant group weaker by"
+  ],
+  "rows": [
+   [
+    "Sessions 1 to 4",
+    "32.1 (30.7 to 33.5)",
+    "40.0 (38.7 to 41.3)",
+    "19.7%"
+   ],
+   [
+    "Sessions 5 to 8",
+    "27.9 (26.5 to 29.3)",
+    "40.0 (38.8 to 41.2)",
+    "30.2%"
+   ],
+   [
+    "Sessions 9 to 12",
+    "26.8 (25.5 to 28.0)",
+    "40.3 (39.0 to 41.6)",
+    "33.5%"
+   ],
+   [
+    "Sessions 13 to 16",
+    "25.4 (23.9 to 26.9)",
+    "40.0 (38.7 to 41.2)",
+    "36.5%"
+   ],
+   [
+    "All 16 sessions (mean of session means)",
+    "28.0",
+    "40.1",
+    "30.0%"
+   ]
+  ],
+  "note": "Effort signal: rise of the signal during problem solving above the student's own rest level of the same session, in per cent of that rest level. Mean with 95% interval."
+ },
+ "requests": {
+  "caption": "How the assistant group used the assistant: requests by kind.",
+  "header": [
+   "",
+   "6 students who usually tried first",
+   "14 other students"
+  ],
+  "rows": [
+   [
+    "Asked for the answer to the whole problem",
+    "100 (11%)",
+    "2002 (70%)"
+   ],
+   [
+    "Asked for a hint or a first step",
+    "257 (29%)",
+    "182 (6%)"
+   ],
+   [
+    "Asked to check the student's own answer",
+    "283 (32%)",
+    "186 (6%)"
+   ],
+   [
+    "Asked to explain a step or a word",
+    "207 (23%)",
+    "348 (12%)"
+   ],
+   [
+    "Other requests",
+    "42 (5%)",
+    "160 (6%)"
+   ],
+   [
+    "All requests",
+    "889 (100%)",
+    "2878 (100%)"
+   ],
+   [
+    "Requests per student and session",
+    "9.3",
+    "12.9"
+   ],
+   [
+    "Problems begun by pasting them into the assistant",
+    "11.1%",
+    "69.1%"
+   ]
+  ],
+  "note": "Requests were coded from the saved chats by two coders who did not know the test results."
+ },
+ "final": {
+  "caption": "Problems solved without help (of 20).",
+  "header": [
+   "Measure",
+   "Assistant group",
+   "Alone group",
+   "Difference (assistant minus alone)"
+  ],
+  "rows": [
+   [
+    "Pre-test (week 0)",
+    "9.25 (8.13 to 10.37)",
+    "9.60 (8.46 to 10.74)",
+    "-0.35 (-1.95 to 1.25)"
+   ],
+   [
+    "Final test (one week after session 16)",
+    "9.00 (7.08 to 10.92)",
+    "14.00 (12.90 to 15.10)",
+    "-5.00 (-7.21 to -2.79)"
+   ],
+   [
+    "Change from pre-test to final test",
+    "-0.25 (-1.37 to 0.87)",
+    "4.40 (3.73 to 5.07)",
+    "-4.65 (-5.96 to -3.34)"
+   ],
+   [
+    "Final test, difference adjusted for the pre-test",
+    "",
+    "",
+    "-4.61 (-5.92 to -3.30)"
+   ],
+   [
+    "Final test, adjusted for the pre-test and school",
+    "",
+    "",
+    "-4.61 (-5.89 to -3.33)"
+   ]
+  ],
+  "note": "Mean with 95% interval. Adjusted differences come from a linear model with the final test as outcome."
+ },
+ "tryfirst": {
+  "caption": "Students who usually tried a problem first, compared with the others.",
+  "header": [
+   "Students",
+   "Pre-test (of 20)",
+   "Solved per session (of 8)",
+   "Effort signal",
+   "Final test (of 20)"
+  ],
+  "rows": [
+   [
+    "6 students who usually tried first",
+    "10.17",
+    "6.96",
+    "34.1",
+    "13.00"
+   ],
+   [
+    "14 other students of the assistant group",
+    "8.86",
+    "7.16",
+    "25.5",
+    "7.29"
+   ],
+   [
+    "20 students of the alone group",
+    "9.60",
+    "5.20",
+    "40.1",
+    "14.00"
+   ]
+  ],
+  "note": "Not a comparison by lot: the students chose how to work. Means per student."
+ },
+ "sensitivity": {
+  "caption": "Final test under other choices of analysis.",
+  "header": [
+   "Analysis",
+   "Assistant group",
+   "Alone group",
+   "Difference (95% interval)"
+  ],
+  "rows": [
+   [
+    "All 40 students (main analysis)",
+    "9.00",
+    "14.00",
+    "-5.00 (-7.21 to -2.79)"
+   ],
+   [
+    "Only the 38 students who came to all 16 sessions",
+    "8.79",
+    "14.32",
+    "-5.53 (-7.72 to -3.33)"
+   ],
+   [
+    "School 1 only",
+    "10.00",
+    "14.18",
+    "-4.18 (-6.76 to -1.61)"
+   ],
+   [
+    "School 2 only",
+    "7.78",
+    "13.78",
+    "-6.00 (-9.79 to -2.21)"
+   ],
+   [
+    "Students who used a chat assistant every week before the study",
+    "10.82",
+    "14.17",
+    "-3.35 (-6.12 to -0.58)"
+   ],
+   [
+    "Students who did not",
+    "6.78",
+    "13.75",
+    "-6.97 (-10.20 to -3.74)"
+   ],
+   [
+    "Without the three lowest scores of each group",
+    "10.35",
+    "14.76",
+    "-4.41 (-6.11 to -2.71)"
+   ],
+   [
+    "Without the three highest scores of each group",
+    "8.06",
+    "13.41",
+    "-5.35 (-7.55 to -3.15)"
+   ]
+  ],
+  "note": "Medians of the main analysis: 9.5 in the assistant group and 14 in the alone group."
+ },
+ "quality": {
+  "caption": "Attendance and quality of the head-band recordings.",
+  "header": [
+   "",
+   "Assistant group",
+   "Alone group"
+  ],
+  "rows": [
+   [
+    "Sessions attended",
+    "319 of 320",
+    "319 of 320"
+   ],
+   [
+    "Recordings lost because of a sensor fault",
+    "0",
+    "3"
+   ],
+   [
+    "Recordings used",
+    "319",
+    "316"
+   ],
+   [
+    "Share of two-second segments removed for movement, mean (lowest to highest)",
+    "7.9% (2.5 to 11.8)",
+    "6.6% (2.8 to 10.9)"
+   ],
+   [
+    "Minutes of the 30 spent working on problems, mean",
+    "19.6",
+    "28.6"
+   ]
+  ],
+  "note": "A segment was removed when the movement sensor of the head-band showed a head movement during it (Appendix D)."
+ },
+ "topics": {
+  "caption": "Final test: share of problems solved by topic.",
+  "header": [
+   "Topic",
+   "Problems",
+   "Assistant group",
+   "Alone group",
+   "Difference (points)"
+  ],
+  "rows": [
+   [
+    "Shared work",
+    "2",
+    "48%",
+    "70%",
+    "-22"
+   ],
+   [
+    "Means and mixtures",
+    "3",
+    "55%",
+    "75%",
+    "-20"
+   ],
+   [
+    "Per cent and prices",
+    "2",
+    "50%",
+    "60%",
+    "-10"
+   ],
+   [
+    "Ages and numbers",
+    "3",
+    "48%",
+    "78%",
+    "-30"
+   ],
+   [
+    "Order and logic",
+    "2",
+    "40%",
+    "62%",
+    "-22"
+   ],
+   [
+    "Counting",
+    "3",
+    "40%",
+    "70%",
+    "-30"
+   ],
+   [
+    "Areas and lengths",
+    "2",
+    "38%",
+    "60%",
+    "-22"
+   ],
+   [
+    "Timetables",
+    "3",
+    "40%",
+    "75%",
+    "-35"
+   ]
+  ],
+  "note": "Share of all answers to the problems of that topic that were correct."
+ },
+ "pretest": {
+  "caption": "The 20 problems of the pre-test, with answers.",
+  "header": [
+   "No.",
+   "Topic",
+   "Problem",
+   "Answer",
+   "Pilot",
+   "Assistant group",
+   "Alone group"
+  ],
+  "rows": [
+   [
+    "P01",
+    "Shared work",
+    "Three ovens of a bakery bake one large order of rolls in 2, 3 and 6 hours when each oven works alone. How long does the order take if all three ovens bake at the same time?",
+    "1 hour",
+    "50%",
+    "60%",
+    "45%"
+   ],
+   [
+    "P02",
+    "Shared work",
+    "A rain tank fills through one pipe in 6 hours. A leak at the bottom would empty the full tank in 10 hours. How many hours does the empty tank need to fill if the leak stays open?",
+    "15 hours",
+    "52%",
+    "30%",
+    "45%"
+   ],
+   [
+    "P03",
+    "Shared work",
+    "Viktor can paint the fence of the harbor school alone in 5 hours, and Lena can paint it alone in 20 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "4 hours",
+    "54%",
+    "50%",
+    "35%"
+   ],
+   [
+    "P04",
+    "Means and mixtures",
+    "After 3 tests, Sora's mean mark is 60. Which mark does Sora need in the next test to raise the mean to 64?",
+    "76",
+    "53%",
+    "55%",
+    "50%"
+   ],
+   [
+    "P05",
+    "Means and mixtures",
+    "The mean of five numbers is 17. Four of the numbers are 25, 13, 24 and 17. What is the fifth number?",
+    "6",
+    "53%",
+    "60%",
+    "50%"
+   ],
+   [
+    "P06",
+    "Per cent and prices",
+    "A coat costs 150 crowns. Its price rises by 50%, and later the new price falls by 10%. What does the coat cost now?",
+    "202.5 crowns",
+    "51%",
+    "45%",
+    "35%"
+   ],
+   [
+    "P07",
+    "Per cent and prices",
+    "A tax of 10% is added to the price of a lamp. With the tax, the lamp costs 66 crowns. What is the price without the tax?",
+    "60 crowns",
+    "51%",
+    "50%",
+    "45%"
+   ],
+   [
+    "P08",
+    "Per cent and prices",
+    "After a discount of 40%, a second-hand bike costs 120 crowns. What did it cost before the discount?",
+    "200 crowns",
+    "52%",
+    "35%",
+    "45%"
+   ],
+   [
+    "P09",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 126. What is the largest of them?",
+    "43",
+    "56%",
+    "70%",
+    "45%"
+   ],
+   [
+    "P10",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 48. What is the largest of them?",
+    "17",
+    "58%",
+    "50%",
+    "70%"
+   ],
+   [
+    "P11",
+    "Order and logic",
+    "Five fishing boats came back to the harbor one after another. The Otter came in before the Pike. The Heron came in just before the Gull. The Gull came in just before the Wren. The Gull came in before the Otter. In which order did the boats come in?",
+    "The Heron, the Gull, the Wren, the Otter, the Pike",
+    "54%",
+    "50%",
+    "55%"
+   ],
+   [
+    "P12",
+    "Order and logic",
+    "Five market stalls stand in one row on the square of Arcade Harbor. The flower stall stands somewhere to the left of the book stall. The flower stall stands somewhere to the left of the toy stall. The flower stall does not stand at the left end. The flower stall stands somewhere to the left of the fish stall. The fish stall does not stand at the right end. Exactly one stall stands between the fish stall and the book stall. Name the stalls from left to right.",
+    "The bread stall, the flower stall, the fish stall, the toy stall, the book stall",
+    "54%",
+    "45%",
+    "50%"
+   ],
+   [
+    "P13",
+    "Order and logic",
+    "Five fishing boats came back to the harbor one after another. The Pike came in just before the Heron. The Gull came in just before the Otter. The Wren came in last. The Otter came in just before the Wren. In which order did the boats come in?",
+    "The Pike, the Heron, the Gull, the Otter, the Wren",
+    "56%",
+    "40%",
+    "50%"
+   ],
+   [
+    "P14",
+    "Counting",
+    "The code of a bike lock has 4 digits from 0 to 9, and no digit may appear twice. How many different codes are there?",
+    "5040",
+    "46%",
+    "60%",
+    "40%"
+   ],
+   [
+    "P15",
+    "Counting",
+    "A class of 6 students must choose 2 of its students for the sports day team. In how many ways can the team be chosen?",
+    "15",
+    "47%",
+    "40%",
+    "35%"
+   ],
+   [
+    "P16",
+    "Areas and lengths",
+    "A square has the same perimeter as a rectangle of 11 m by 5 m. What is the area of the square?",
+    "64 square metres",
+    "51%",
+    "35%",
+    "65%"
+   ],
+   [
+    "P17",
+    "Areas and lengths",
+    "How many square tiles of 40 cm by 40 cm are needed to cover a floor of 8 m by 6 m without cutting any tile?",
+    "300",
+    "51%",
+    "40%",
+    "35%"
+   ],
+   [
+    "P18",
+    "Areas and lengths",
+    "A ladder 15 m long leans against a wall. Its foot stands 9 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "12 m",
+    "52%",
+    "35%",
+    "75%"
+   ],
+   [
+    "P19",
+    "Timetables",
+    "A train leaves at 13:15. The trip should take 50 minutes, but the train arrives 12 minutes late. At what time does it arrive?",
+    "14:17",
+    "53%",
+    "30%",
+    "50%"
+   ],
+   [
+    "P20",
+    "Timetables",
+    "A train leaves at 8:40. The trip should take 35 minutes, but the train arrives 7 minutes late. At what time does it arrive?",
+    "9:22",
+    "54%",
+    "45%",
+    "40%"
+   ]
+  ],
+  "note": "Pilot: share of the 60 pilot students who solved the problem. The last two columns: share solved in the pre-test.",
+  "small": true,
+  "widths": [
+   7,
+   14,
+   60,
+   15,
+   8,
+   9,
+   9
+  ]
+ },
+ "posttest": {
+  "caption": "The 20 problems of the final test, with answers.",
+  "header": [
+   "No.",
+   "Topic",
+   "Problem",
+   "Answer",
+   "Pilot",
+   "Assistant group",
+   "Alone group"
+  ],
+  "rows": [
+   [
+    "F01",
+    "Shared work",
+    "Luca can paint the fence of the harbor school alone in 6 hours, and Kwame can paint it alone in 12 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "4 hours",
+    "51%",
+    "50%",
+    "75%"
+   ],
+   [
+    "F02",
+    "Shared work",
+    "Three ovens of a bakery bake one large order of rolls in 6, 9 and 18 hours when each oven works alone. How long does the order take if all three ovens bake at the same time?",
+    "3 hours",
+    "52%",
+    "45%",
+    "65%"
+   ],
+   [
+    "F03",
+    "Means and mixtures",
+    "A class of 30 students has a mean mark of 73 in a test. A second class of 10 students has a mean mark of 65 in the same test. What is the mean mark of all 40 students?",
+    "71",
+    "52%",
+    "50%",
+    "75%"
+   ],
+   [
+    "F04",
+    "Means and mixtures",
+    "A cafe mixes 4 litres of juice that contains 5% sugar with 4 litres of syrup water that contains 25% sugar. What per cent sugar does the mixture contain?",
+    "15%",
+    "53%",
+    "65%",
+    "75%"
+   ],
+   [
+    "F05",
+    "Means and mixtures",
+    "A cafe mixes 3 litres of juice that contains 5% sugar with 2 litres of syrup water that contains 40% sugar. What per cent sugar does the mixture contain?",
+    "19%",
+    "55%",
+    "50%",
+    "75%"
+   ],
+   [
+    "F06",
+    "Per cent and prices",
+    "A market stall sold goods for 250 crowns in May and for 310 crowns in June. By what per cent did its sales rise?",
+    "24%",
+    "51%",
+    "45%",
+    "65%"
+   ],
+   [
+    "F07",
+    "Per cent and prices",
+    "A coat costs 200 crowns. Its price rises by 50%, and later the new price falls by 20%. What does the coat cost now?",
+    "240 crowns",
+    "52%",
+    "55%",
+    "55%"
+   ],
+   [
+    "F08",
+    "Ages and numbers",
+    "Amina is 3 times as old as Finn. In 8 years, Amina will be 2 times as old as Finn. How old is Finn now?",
+    "8 years",
+    "55%",
+    "60%",
+    "70%"
+   ],
+   [
+    "F09",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 144. What is the largest of them?",
+    "49",
+    "57%",
+    "45%",
+    "85%"
+   ],
+   [
+    "F10",
+    "Ages and numbers",
+    "Two numbers add up to 50, and their difference is 12. What is the larger number?",
+    "31",
+    "58%",
+    "40%",
+    "80%"
+   ],
+   [
+    "F11",
+    "Order and logic",
+    "Five fishing boats came back to the harbor one after another. Exactly one boat came in between the Heron and the Pike. Exactly one boat came in between the Gull and the Otter. The Pike came in before the Otter. The Wren came in just before the Heron. In which order did the boats come in?",
+    "The Wren, the Heron, the Gull, the Pike, the Otter",
+    "54%",
+    "40%",
+    "60%"
+   ],
+   [
+    "F12",
+    "Order and logic",
+    "Four market stalls stand in one row on the square of Arcade Harbor. The flower stall stands somewhere to the left of the book stall. The flower stall stands directly to the left of the bread stall. Exactly one stall stands between the bread stall and the book stall. Name the stalls from left to right.",
+    "The flower stall, the bread stall, the fish stall, the book stall",
+    "56%",
+    "40%",
+    "65%"
+   ],
+   [
+    "F13",
+    "Counting",
+    "At a club meeting, each of the 25 members shakes hands once with every other member. How many handshakes are there?",
+    "300",
+    "45%",
+    "40%",
+    "65%"
+   ],
+   [
+    "F14",
+    "Counting",
+    "A class of 8 students must choose 3 of its students for the sports day team. In how many ways can the team be chosen?",
+    "56",
+    "46%",
+    "45%",
+    "75%"
+   ],
+   [
+    "F15",
+    "Counting",
+    "A class of 10 students must choose 2 of its students for the sports day team. In how many ways can the team be chosen?",
+    "45",
+    "47%",
+    "35%",
+    "70%"
+   ],
+   [
+    "F16",
+    "Areas and lengths",
+    "A ladder 5 m long leans against a wall. Its foot stands 3 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "4 m",
+    "51%",
+    "50%",
+    "55%"
+   ],
+   [
+    "F17",
+    "Areas and lengths",
+    "A garden is a rectangle of 6 m by 4 m. A path 0.5 m wide runs around the outside of the garden. What is the area of the path?",
+    "11 square metres",
+    "52%",
+    "25%",
+    "65%"
+   ],
+   [
+    "F18",
+    "Timetables",
+    "Two cyclists start at the same moment 9 km apart and ride towards each other, one at 15 km/h and the other at 12 km/h. After how many minutes do they meet?",
+    "20 minutes",
+    "48%",
+    "35%",
+    "90%"
+   ],
+   [
+    "F19",
+    "Timetables",
+    "Two cyclists start at the same moment 12 km apart and ride towards each other, one at 14 km/h and the other at 10 km/h. After how many minutes do they meet?",
+    "30 minutes",
+    "53%",
+    "40%",
+    "60%"
+   ],
+   [
+    "F20",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 15 minutes and line 2 every 25 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "8:15",
+    "54%",
+    "45%",
+    "75%"
+   ]
+  ],
+  "note": "Pilot: share of the 60 pilot students who solved the problem. The last two columns: share solved in the final test.",
+  "small": true,
+  "widths": [
+   7,
+   14,
+   60,
+   15,
+   8,
+   9,
+   9
+  ]
+ },
+ "bank": {
+  "caption": "The 128 problems of the 16 sessions, with answers.",
+  "header": [
+   "No.",
+   "Topic",
+   "Problem",
+   "Answer",
+   "Pilot"
+  ],
+  "rows": [
+   [
+    "S01-1",
+    "Shared work",
+    "Talia can paint the fence of the harbor school alone in 4 hours, and Ravi can paint it alone in 12 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "3 hours",
+    "68%"
+   ],
+   [
+    "S01-2",
+    "Means and mixtures",
+    "A cafe mixes 2 litres of juice that contains 15% sugar with 3 litres of syrup water that contains 25% sugar. What per cent sugar does the mixture contain?",
+    "21%",
+    "73%"
+   ],
+   [
+    "S01-3",
+    "Per cent and prices",
+    "A market stall sold goods for 250 crowns in May and for 350 crowns in June. By what per cent did its sales rise?",
+    "40%",
+    "68%"
+   ],
+   [
+    "S01-4",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 75. What is the largest of them?",
+    "26",
+    "67%"
+   ],
+   [
+    "S01-5",
+    "Order and logic",
+    "Four friends each live on a different floor of a house on Lantern Hill that has exactly as many floors as there are friends. Joon lives lower than Omar. Omar does not live on the top floor. Ada lives on the floor directly below Edda. Who lives on which floor, from the lowest to the top?",
+    "Joon, Omar, Ada, Edda",
+    "66%"
+   ],
+   [
+    "S01-6",
+    "Counting",
+    "At a club meeting, each of the 8 members shakes hands once with every other member. How many handshakes are there?",
+    "28",
+    "71%"
+   ],
+   [
+    "S01-7",
+    "Areas and lengths",
+    "How many square tiles of 25 cm by 25 cm are needed to cover a floor of 5 m by 4 m without cutting any tile?",
+    "320",
+    "69%"
+   ],
+   [
+    "S01-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 14 minutes and line 2 every 21 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:42",
+    "68%"
+   ],
+   [
+    "S02-1",
+    "Shared work",
+    "Pump A can empty the flooded cellar of a shop on Flood Street in 9 hours. Pump B needs 18 hours. How many hours do they need if both pumps work together?",
+    "6 hours",
+    "68%"
+   ],
+   [
+    "S02-2",
+    "Means and mixtures",
+    "A class of 10 students has a mean mark of 61 in a test. A second class of 15 students has a mean mark of 75 in the same test. What is the mean mark of all 25 students?",
+    "69.4",
+    "72%"
+   ],
+   [
+    "S02-3",
+    "Per cent and prices",
+    "A market stall sold goods for 400 crowns in May and for 430 crowns in June. By what per cent did its sales rise?",
+    "7.5%",
+    "60%"
+   ],
+   [
+    "S02-4",
+    "Ages and numbers",
+    "Two numbers add up to 75, and their difference is 21. What is the larger number?",
+    "48",
+    "67%"
+   ],
+   [
+    "S02-5",
+    "Order and logic",
+    "Four friends ran a race along Flood Street. Nobody finished at the same time as another runner. Mira finished ahead of Tomas. Lena finished just ahead of Ravi. Tomas finished ahead of Ravi. In which order did they finish?",
+    "Mira, Tomas, Lena, Ravi",
+    "65%"
+   ],
+   [
+    "S02-6",
+    "Counting",
+    "At a club meeting, each of the 10 members shakes hands once with every other member. How many handshakes are there?",
+    "45",
+    "68%"
+   ],
+   [
+    "S02-7",
+    "Areas and lengths",
+    "A ladder 13 m long leans against a wall. Its foot stands 5 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "12 m",
+    "64%"
+   ],
+   [
+    "S02-8",
+    "Timetables",
+    "A train leaves at 6:30. The trip should take 95 minutes, but the train arrives 18 minutes late. At what time does it arrive?",
+    "8:23",
+    "63%"
+   ],
+   [
+    "S03-1",
+    "Shared work",
+    "Mira can paint the fence of the harbor school alone in 10 hours, and Talia can paint it alone in 15 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "6 hours",
+    "67%"
+   ],
+   [
+    "S03-2",
+    "Means and mixtures",
+    "After 3 tests, Joon's mean mark is 73. Which mark does Joon need in the next test to raise the mean to 76?",
+    "85",
+    "64%"
+   ],
+   [
+    "S03-3",
+    "Per cent and prices",
+    "A market stall sold goods for 400 crowns in May and for 460 crowns in June. By what per cent did its sales rise?",
+    "15%",
+    "58%"
+   ],
+   [
+    "S03-4",
+    "Ages and numbers",
+    "Two numbers add up to 91, and their difference is 27. What is the larger number?",
+    "59",
+    "67%"
+   ],
+   [
+    "S03-5",
+    "Order and logic",
+    "Four fishing boats came back to the harbor one after another. The Heron came in before the Otter. The Otter came in before the Gull. The Pike came in last. In which order did the boats come in?",
+    "The Heron, the Otter, the Gull, the Pike",
+    "63%"
+   ],
+   [
+    "S03-6",
+    "Counting",
+    "At a club meeting, each of the 20 members shakes hands once with every other member. How many handshakes are there?",
+    "190",
+    "62%"
+   ],
+   [
+    "S03-7",
+    "Areas and lengths",
+    "How many square tiles of 30 cm by 30 cm are needed to cover a floor of 3 m by 3 m without cutting any tile?",
+    "100",
+    "64%"
+   ],
+   [
+    "S03-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 8 minutes and line 2 every 20 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:40",
+    "63%"
+   ],
+   [
+    "S04-1",
+    "Shared work",
+    "Pump A can empty the flooded cellar of a shop on Flood Street in 6 hours. Pump B needs 12 hours. How many hours do they need if both pumps work together?",
+    "4 hours",
+    "66%"
+   ],
+   [
+    "S04-2",
+    "Means and mixtures",
+    "A class of 30 students has a mean mark of 56 in a test. A second class of 20 students has a mean mark of 63 in the same test. What is the mean mark of all 50 students?",
+    "58.8",
+    "64%"
+   ],
+   [
+    "S04-3",
+    "Per cent and prices",
+    "After a discount of 40%, a second-hand bike costs 240 crowns. What did it cost before the discount?",
+    "400 crowns",
+    "55%"
+   ],
+   [
+    "S04-4",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 57. What is the largest of them?",
+    "20",
+    "66%"
+   ],
+   [
+    "S04-5",
+    "Order and logic",
+    "Four market stalls stand in one row on the square of Arcade Harbor. The flower stall stands at the right end. The book stall stands directly to the left of the bread stall. The book stall does not stand at the left end. Name the stalls from left to right.",
+    "The fish stall, the book stall, the bread stall, the flower stall",
+    "61%"
+   ],
+   [
+    "S04-6",
+    "Counting",
+    "5 friends stand in a row for a photo. Edda and Pablo want to stand next to each other. In how many different orders can the 5 friends stand?",
+    "48",
+    "58%"
+   ],
+   [
+    "S04-7",
+    "Areas and lengths",
+    "A ladder 17 m long leans against a wall. Its foot stands 8 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "15 m",
+    "63%"
+   ],
+   [
+    "S04-8",
+    "Timetables",
+    "A train leaves at 16:55. The trip should take 25 minutes, but the train arrives 9 minutes late. At what time does it arrive?",
+    "17:29",
+    "63%"
+   ],
+   [
+    "S05-1",
+    "Shared work",
+    "Rosa can paint the fence of the harbor school alone in 2 hours, and Amina can paint it alone in 6 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "1.5 hours",
+    "63%"
+   ],
+   [
+    "S05-2",
+    "Means and mixtures",
+    "A class of 15 students has a mean mark of 75 in a test. A second class of 20 students has a mean mark of 61 in the same test. What is the mean mark of all 35 students?",
+    "67",
+    "63%"
+   ],
+   [
+    "S05-3",
+    "Per cent and prices",
+    "A tax of 25% is added to the price of a lamp. With the tax, the lamp costs 200 crowns. What is the price without the tax?",
+    "160 crowns",
+    "54%"
+   ],
+   [
+    "S05-4",
+    "Ages and numbers",
+    "Two numbers add up to 120, and their difference is 34. What is the larger number?",
+    "77",
+    "65%"
+   ],
+   [
+    "S05-5",
+    "Order and logic",
+    "Five market stalls stand in one row on the square of Arcade Harbor. The bread stall stands directly to the left of the flower stall. The toy stall stands directly to the left of the bread stall. The book stall stands at the left end. The flower stall does not stand at the right end. Name the stalls from left to right.",
+    "The book stall, the toy stall, the bread stall, the flower stall, the fish stall",
+    "60%"
+   ],
+   [
+    "S05-6",
+    "Counting",
+    "At a club meeting, each of the 15 members shakes hands once with every other member. How many handshakes are there?",
+    "105",
+    "56%"
+   ],
+   [
+    "S05-7",
+    "Areas and lengths",
+    "How many square tiles of 20 cm by 20 cm are needed to cover a floor of 4 m by 3 m without cutting any tile?",
+    "300",
+    "62%"
+   ],
+   [
+    "S05-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 6 minutes and line 2 every 8 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:24",
+    "61%"
+   ],
+   [
+    "S06-1",
+    "Shared work",
+    "Pump A can empty the flooded cellar of a shop on Flood Street in 3 hours. Pump B needs 6 hours. How many hours do they need if both pumps work together?",
+    "2 hours",
+    "60%"
+   ],
+   [
+    "S06-2",
+    "Means and mixtures",
+    "The mean of five numbers is 13. Four of the numbers are 20, 16, 4 and 17. What is the fifth number?",
+    "8",
+    "63%"
+   ],
+   [
+    "S06-3",
+    "Per cent and prices",
+    "A market stall sold goods for 500 crowns in May and for 520 crowns in June. By what per cent did its sales rise?",
+    "4%",
+    "53%"
+   ],
+   [
+    "S06-4",
+    "Ages and numbers",
+    "Two numbers add up to 64, and their difference is 18. What is the larger number?",
+    "41",
+    "61%"
+   ],
+   [
+    "S06-5",
+    "Order and logic",
+    "Five friends ran a race along Flood Street. Nobody finished at the same time as another runner. Noor finished just ahead of Mira. Lena finished ahead of Mira. Tomas finished last. Lena finished just ahead of Ravi. In which order did they finish?",
+    "Lena, Ravi, Noor, Mira, Tomas",
+    "57%"
+   ],
+   [
+    "S06-6",
+    "Counting",
+    "A class of 9 students must choose 4 of its students for the sports day team. In how many ways can the team be chosen?",
+    "126",
+    "56%"
+   ],
+   [
+    "S06-7",
+    "Areas and lengths",
+    "A square has the same perimeter as a rectangle of 13 m by 7 m. What is the area of the square?",
+    "100 square metres",
+    "55%"
+   ],
+   [
+    "S06-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 9 minutes and line 2 every 12 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:36",
+    "60%"
+   ],
+   [
+    "S07-1",
+    "Shared work",
+    "Teo can paint the fence of the harbor school alone in 12 hours, and Luca can paint it alone in 24 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "8 hours",
+    "59%"
+   ],
+   [
+    "S07-2",
+    "Means and mixtures",
+    "A cafe mixes 6 litres of juice that contains 12% sugar with 2 litres of syrup water that contains 30% sugar. What per cent sugar does the mixture contain?",
+    "16.5%",
+    "61%"
+   ],
+   [
+    "S07-3",
+    "Per cent and prices",
+    "After a discount of 25%, a second-hand bike costs 240 crowns. What did it cost before the discount?",
+    "320 crowns",
+    "52%"
+   ],
+   [
+    "S07-4",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 33. What is the largest of them?",
+    "12",
+    "60%"
+   ],
+   [
+    "S07-5",
+    "Order and logic",
+    "Four fishing boats came back to the harbor one after another. The Otter came in before the Pike. Exactly one boat came in between the Heron and the Pike. The Gull came in before the Otter. In which order did the boats come in?",
+    "The Gull, the Heron, the Otter, the Pike",
+    "56%"
+   ],
+   [
+    "S07-6",
+    "Counting",
+    "A class of 7 students must choose 3 of its students for the sports day team. In how many ways can the team be chosen?",
+    "35",
+    "55%"
+   ],
+   [
+    "S07-7",
+    "Areas and lengths",
+    "A square has the same perimeter as a rectangle of 10 m by 6 m. What is the area of the square?",
+    "64 square metres",
+    "55%"
+   ],
+   [
+    "S07-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 10 minutes and line 2 every 15 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:30",
+    "60%"
+   ],
+   [
+    "S08-1",
+    "Shared work",
+    "Pump A can empty the flooded cellar of a shop on Flood Street in 6 hours. Pump B needs 30 hours. How many hours do they need if both pumps work together?",
+    "5 hours",
+    "58%"
+   ],
+   [
+    "S08-2",
+    "Means and mixtures",
+    "A class of 20 students has a mean mark of 75 in a test. A second class of 25 students has a mean mark of 84 in the same test. What is the mean mark of all 45 students?",
+    "80",
+    "61%"
+   ],
+   [
+    "S08-3",
+    "Per cent and prices",
+    "A tax of 25% is added to the price of a lamp. With the tax, the lamp costs 150 crowns. What is the price without the tax?",
+    "120 crowns",
+    "49%"
+   ],
+   [
+    "S08-4",
+    "Ages and numbers",
+    "Rosa is 7 times as old as Lena. In 6 years, Rosa will be 4 times as old as Lena. How old is Lena now?",
+    "6 years",
+    "59%"
+   ],
+   [
+    "S08-5",
+    "Order and logic",
+    "Five friends each live on a different floor of a house on Lantern Hill that has exactly as many floors as there are friends. Ada does not live on the lowest floor. Edda does not live on the lowest floor. Exactly one of the friends lives between Joon and Finn. Joon lives on the top floor. Ada lives lower than Finn. Who lives on which floor, from the lowest to the top?",
+    "Omar, Ada, Finn, Edda, Joon",
+    "52%"
+   ],
+   [
+    "S08-6",
+    "Counting",
+    "At a club meeting, each of the 12 members shakes hands once with every other member. How many handshakes are there?",
+    "66",
+    "54%"
+   ],
+   [
+    "S08-7",
+    "Areas and lengths",
+    "A square has the same perimeter as a rectangle of 9 m by 3 m. What is the area of the square?",
+    "36 square metres",
+    "54%"
+   ],
+   [
+    "S08-8",
+    "Timetables",
+    "Tram line 1 leaves the Old Mill stop every 12 minutes and line 2 every 18 minutes. Both leave together at 7:00. At what time do they next leave together?",
+    "7:36",
+    "58%"
+   ],
+   [
+    "S09-1",
+    "Shared work",
+    "Pablo can paint the fence of the harbor school alone in 3 hours, and Talia can paint it alone in 6 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "2 hours",
+    "57%"
+   ],
+   [
+    "S09-2",
+    "Means and mixtures",
+    "A cafe mixes 2 litres of juice that contains 12% sugar with 3 litres of syrup water that contains 30% sugar. What per cent sugar does the mixture contain?",
+    "22.8%",
+    "59%"
+   ],
+   [
+    "S09-3",
+    "Per cent and prices",
+    "A coat costs 200 crowns. Its price rises by 10%, and later the new price falls by 20%. What does the coat cost now?",
+    "176 crowns",
+    "48%"
+   ],
+   [
+    "S09-4",
+    "Ages and numbers",
+    "Kwame is 4 times as old as Rosa. In 5 years, Kwame will be 3 times as old as Rosa. How old is Rosa now?",
+    "10 years",
+    "54%"
+   ],
+   [
+    "S09-5",
+    "Order and logic",
+    "Five friends each live on a different floor of a house on Lantern Hill that has exactly as many floors as there are friends. Exactly one of the friends lives between Ada and Omar. Edda does not live on the top floor. Ada lives on the floor directly below Joon. Exactly one of the friends lives between Ada and Edda. Who lives on which floor, from the lowest to the top?",
+    "Edda, Finn, Ada, Joon, Omar",
+    "52%"
+   ],
+   [
+    "S09-6",
+    "Counting",
+    "The code of a bike lock has 2 digits from 0 to 9, and no digit may appear twice. How many different codes are there?",
+    "90",
+    "53%"
+   ],
+   [
+    "S09-7",
+    "Areas and lengths",
+    "A garden is a rectangle of 9 m by 9 m. A path 1 m wide runs around the outside of the garden. What is the area of the path?",
+    "40 square metres",
+    "53%"
+   ],
+   [
+    "S09-8",
+    "Timetables",
+    "Two cyclists start at the same moment 30 km apart and ride towards each other, one at 16 km/h and the other at 20 km/h. After how many minutes do they meet?",
+    "50 minutes",
+    "47%"
+   ],
+   [
+    "S10-1",
+    "Shared work",
+    "Pump A can empty the flooded cellar of a shop on Flood Street in 20 hours. Pump B needs 30 hours. How many hours do they need if both pumps work together?",
+    "12 hours",
+    "50%"
+   ],
+   [
+    "S10-2",
+    "Means and mixtures",
+    "A class of 10 students has a mean mark of 79 in a test. A second class of 30 students has a mean mark of 73 in the same test. What is the mean mark of all 40 students?",
+    "74.5",
+    "59%"
+   ],
+   [
+    "S10-3",
+    "Per cent and prices",
+    "A coat costs 80 crowns. Its price rises by 10%, and later the new price falls by 20%. What does the coat cost now?",
+    "70.4 crowns",
+    "46%"
+   ],
+   [
+    "S10-4",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 93. What is the largest of them?",
+    "32",
+    "54%"
+   ],
+   [
+    "S10-5",
+    "Order and logic",
+    "Five friends each live on a different floor of a house on Lantern Hill that has exactly as many floors as there are friends. Omar lives on the floor directly below Finn. Exactly one of the friends lives between Ada and Edda. Edda lives on the top floor. Who lives on which floor, from the lowest to the top?",
+    "Omar, Finn, Ada, Joon, Edda",
+    "51%"
+   ],
+   [
+    "S10-6",
+    "Counting",
+    "The code of a bike lock has 3 digits from 0 to 9, and no digit may appear twice. How many different codes are there?",
+    "720",
+    "51%"
+   ],
+   [
+    "S10-7",
+    "Areas and lengths",
+    "A garden is a rectangle of 15 m by 10 m. A path 2 m wide runs around the outside of the garden. What is the area of the path?",
+    "116 square metres",
+    "50%"
+   ],
+   [
+    "S10-8",
+    "Timetables",
+    "A ferry needs 40 minutes to cross the harbor and waits 5 minutes at each side before it goes back. It first leaves the city side at 7:00. How many times does it leave the city side before 13:00?",
+    "4",
+    "46%"
+   ],
+   [
+    "S11-1",
+    "Shared work",
+    "Three ovens of a bakery bake one large order of rolls in 10, 15 and 30 hours when each oven works alone. How long does the order take if all three ovens bake at the same time?",
+    "5 hours",
+    "49%"
+   ],
+   [
+    "S11-2",
+    "Means and mixtures",
+    "The mean of five numbers is 20. Four of the numbers are 4, 27, 15 and 14. What is the fifth number?",
+    "40",
+    "51%"
+   ],
+   [
+    "S11-3",
+    "Per cent and prices",
+    "A coat costs 240 crowns. Its price rises by 50%, and later the new price falls by 20%. What does the coat cost now?",
+    "288 crowns",
+    "45%"
+   ],
+   [
+    "S11-4",
+    "Ages and numbers",
+    "Ravi is 4 times as old as Talia. In 6 years, Ravi will be 2 times as old as Talia. How old is Talia now?",
+    "3 years",
+    "53%"
+   ],
+   [
+    "S11-5",
+    "Order and logic",
+    "Five market stalls stand in one row on the square of Arcade Harbor. The bread stall does not stand at the left end. Exactly one stall stands between the bread stall and the flower stall. The fish stall stands at the right end. The book stall stands somewhere to the left of the toy stall. The bread stall stands somewhere to the left of the flower stall. Name the stalls from left to right.",
+    "The book stall, the bread stall, the toy stall, the flower stall, the fish stall",
+    "51%"
+   ],
+   [
+    "S11-6",
+    "Counting",
+    "A courier on Tin Roof walks from one corner of a grid of streets to the opposite corner. The trip is 2 blocks east and 4 blocks north, and every block must bring the courier closer. How many different shortest routes are there?",
+    "15",
+    "44%"
+   ],
+   [
+    "S11-7",
+    "Areas and lengths",
+    "A garden is a rectangle of 12 m by 7 m. A path 2 m wide runs around the outside of the garden. What is the area of the path?",
+    "92 square metres",
+    "49%"
+   ],
+   [
+    "S11-8",
+    "Timetables",
+    "Two cyclists start at the same moment 24 km apart and ride towards each other, one at 15 km/h and the other at 17 km/h. After how many minutes do they meet?",
+    "45 minutes",
+    "46%"
+   ],
+   [
+    "S12-1",
+    "Shared work",
+    "A rain tank fills through one pipe in 2 hours. A leak at the bottom would empty the full tank in 6 hours. How many hours does the empty tank need to fill if the leak stays open?",
+    "3 hours",
+    "48%"
+   ],
+   [
+    "S12-2",
+    "Means and mixtures",
+    "The mean of five numbers is 15. Four of the numbers are 16, 24, 13 and 19. What is the fifth number?",
+    "3",
+    "50%"
+   ],
+   [
+    "S12-3",
+    "Per cent and prices",
+    "After a discount of 40%, a second-hand bike costs 72 crowns. What did it cost before the discount?",
+    "120 crowns",
+    "44%"
+   ],
+   [
+    "S12-4",
+    "Ages and numbers",
+    "Mira is 6 years older than Ravi. In 2 years, their ages will add up to 46. How old is Ravi now?",
+    "18 years",
+    "52%"
+   ],
+   [
+    "S12-5",
+    "Order and logic",
+    "Five friends ran a race along Flood Street. Nobody finished at the same time as another runner. Ravi finished just ahead of Noor. Lena finished just ahead of Tomas. Noor finished last. Lena won. In which order did they finish?",
+    "Lena, Tomas, Mira, Ravi, Noor",
+    "47%"
+   ],
+   [
+    "S12-6",
+    "Counting",
+    "4 friends stand in a row for a photo. Viktor and Sora want to stand next to each other. In how many different orders can the 4 friends stand?",
+    "12",
+    "44%"
+   ],
+   [
+    "S12-7",
+    "Areas and lengths",
+    "A garden is a rectangle of 8 m by 5 m. A path 1 m wide runs around the outside of the garden. What is the area of the path?",
+    "30 square metres",
+    "47%"
+   ],
+   [
+    "S12-8",
+    "Timetables",
+    "A ferry needs 25 minutes to cross the harbor and waits 5 minutes at each side before it goes back. It first leaves the city side at 6:00. How many times does it leave the city side before 10:00?",
+    "4",
+    "40%"
+   ],
+   [
+    "S13-1",
+    "Shared work",
+    "Three ovens of a bakery bake one large order of rolls in 6, 10 and 15 hours when each oven works alone. How long does the order take if all three ovens bake at the same time?",
+    "3 hours",
+    "48%"
+   ],
+   [
+    "S13-2",
+    "Means and mixtures",
+    "After 3 tests, Ilse's mean mark is 73. Which mark does Ilse need in the next test to raise the mean to 77?",
+    "89",
+    "49%"
+   ],
+   [
+    "S13-3",
+    "Per cent and prices",
+    "A tax of 5% is added to the price of a lamp. With the tax, the lamp costs 168 crowns. What is the price without the tax?",
+    "160 crowns",
+    "43%"
+   ],
+   [
+    "S13-4",
+    "Ages and numbers",
+    "Talia is 5 times as old as Noor. In 6 years, Talia will be 3 times as old as Noor. How old is Noor now?",
+    "6 years",
+    "50%"
+   ],
+   [
+    "S13-5",
+    "Order and logic",
+    "Five friends each live on a different floor of a house on Lantern Hill that has exactly as many floors as there are friends. Finn lives on the floor directly below Joon. Finn lives lower than Omar. Ada lives lower than Finn. Joon lives on the floor directly below Edda. Who lives on which floor, from the lowest to the top?",
+    "Ada, Finn, Joon, Edda, Omar",
+    "46%"
+   ],
+   [
+    "S13-6",
+    "Counting",
+    "A courier on Tin Roof walks from one corner of a grid of streets to the opposite corner. The trip is 3 blocks east and 3 blocks north, and every block must bring the courier closer. How many different shortest routes are there?",
+    "20",
+    "35%"
+   ],
+   [
+    "S13-7",
+    "Areas and lengths",
+    "How many square tiles of 50 cm by 50 cm are needed to cover a floor of 6 m by 4 m without cutting any tile?",
+    "96",
+    "45%"
+   ],
+   [
+    "S13-8",
+    "Timetables",
+    "A ferry needs 20 minutes to cross the harbor and waits 10 minutes at each side before it goes back. It first leaves the city side at 6:00. How many times does it leave the city side before 9:00?",
+    "3",
+    "36%"
+   ],
+   [
+    "S14-1",
+    "Shared work",
+    "Three ovens of a bakery bake one large order of rolls in 4, 6 and 12 hours when each oven works alone. How long does the order take if all three ovens bake at the same time?",
+    "2 hours",
+    "45%"
+   ],
+   [
+    "S14-2",
+    "Means and mixtures",
+    "After 4 tests, Talia's mean mark is 73. Which mark does Talia need in the next test to raise the mean to 76?",
+    "88",
+    "48%"
+   ],
+   [
+    "S14-3",
+    "Per cent and prices",
+    "A tax of 10% is added to the price of a lamp. With the tax, the lamp costs 88 crowns. What is the price without the tax?",
+    "80 crowns",
+    "41%"
+   ],
+   [
+    "S14-4",
+    "Ages and numbers",
+    "Three whole numbers that follow each other add up to 102. What is the largest of them?",
+    "35",
+    "48%"
+   ],
+   [
+    "S14-5",
+    "Order and logic",
+    "Five fishing boats came back to the harbor one after another. The Pike came in before the Wren. The Gull came in before the Pike. Exactly one boat came in between the Gull and the Otter. Exactly one boat came in between the Heron and the Otter. In which order did the boats come in?",
+    "The Gull, the Pike, the Otter, the Wren, the Heron",
+    "46%"
+   ],
+   [
+    "S14-6",
+    "Counting",
+    "A courier on Tin Roof walks from one corner of a grid of streets to the opposite corner. The trip is 3 blocks east and 5 blocks north, and every block must bring the courier closer. How many different shortest routes are there?",
+    "56",
+    "29%"
+   ],
+   [
+    "S14-7",
+    "Areas and lengths",
+    "A ladder 25 m long leans against a wall. Its foot stands 7 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "24 m",
+    "43%"
+   ],
+   [
+    "S14-8",
+    "Timetables",
+    "A ferry needs 50 minutes to cross the harbor and waits 10 minutes at each side before it goes back. It first leaves the city side at 5:00. How many times does it leave the city side before 13:00?",
+    "4",
+    "36%"
+   ],
+   [
+    "S15-1",
+    "Shared work",
+    "Joon can paint the fence of the harbor school alone in 9 hours, and Omar can paint it alone in 18 hours. They start together and work at the same speed as when alone. How long does the job take?",
+    "6 hours",
+    "45%"
+   ],
+   [
+    "S15-2",
+    "Means and mixtures",
+    "After 4 tests, Luca's mean mark is 74. Which mark does Luca need in the next test to raise the mean to 78?",
+    "94",
+    "46%"
+   ],
+   [
+    "S15-3",
+    "Per cent and prices",
+    "A coat costs 150 crowns. Its price rises by 50%, and later the new price falls by 25%. What does the coat cost now?",
+    "168.75 crowns",
+    "40%"
+   ],
+   [
+    "S15-4",
+    "Ages and numbers",
+    "Tomas is 3 years older than Omar. In 5 years, their ages will add up to 51. How old is Omar now?",
+    "19 years",
+    "46%"
+   ],
+   [
+    "S15-5",
+    "Order and logic",
+    "Five market stalls stand in one row on the square of Arcade Harbor. The fish stall stands somewhere to the left of the flower stall. The book stall stands somewhere to the left of the fish stall. Exactly one stall stands between the fish stall and the book stall. The bread stall stands somewhere to the left of the toy stall. The flower stall does not stand at the right end. Name the stalls from left to right.",
+    "The book stall, the bread stall, the fish stall, the flower stall, the toy stall",
+    "40%"
+   ],
+   [
+    "S15-6",
+    "Counting",
+    "A courier on Tin Roof walks from one corner of a grid of streets to the opposite corner. The trip is 2 blocks east and 3 blocks north, and every block must bring the courier closer. How many different shortest routes are there?",
+    "10",
+    "28%"
+   ],
+   [
+    "S15-7",
+    "Areas and lengths",
+    "A ladder 10 m long leans against a wall. Its foot stands 6 m away from the wall on flat ground. How high up the wall does the ladder reach?",
+    "8 m",
+    "36%"
+   ],
+   [
+    "S15-8",
+    "Timetables",
+    "Two cyclists start at the same moment 20 km apart and ride towards each other, one at 12 km/h and the other at 18 km/h. After how many minutes do they meet?",
+    "40 minutes",
+    "36%"
+   ],
+   [
+    "S16-1",
+    "Shared work",
+    "A rain tank fills through one pipe in 3 hours. A leak at the bottom would empty the full tank in 6 hours. How many hours does the empty tank need to fill if the leak stays open?",
+    "6 hours",
+    "42%"
+   ],
+   [
+    "S16-2",
+    "Means and mixtures",
+    "A cafe mixes 4 litres of juice that contains 10% sugar with 1 litres of syrup water that contains 20% sugar. What per cent sugar does the mixture contain?",
+    "12%",
+    "44%"
+   ],
+   [
+    "S16-3",
+    "Per cent and prices",
+    "After a discount of 10%, a second-hand bike costs 72 crowns. What did it cost before the discount?",
+    "80 crowns",
+    "39%"
+   ],
+   [
+    "S16-4",
+    "Ages and numbers",
+    "Ada is 3 times as old as Finn. In 10 years, Ada will be 2 times as old as Finn. How old is Finn now?",
+    "10 years",
+    "43%"
+   ],
+   [
+    "S16-5",
+    "Order and logic",
+    "Four friends ran a race along Flood Street. Nobody finished at the same time as another runner. Mira finished just ahead of Ravi. Lena finished ahead of Ravi. Exactly one runner finished between Mira and Lena. In which order did they finish?",
+    "Lena, Tomas, Mira, Ravi",
+    "39%"
+   ],
+   [
+    "S16-6",
+    "Counting",
+    "A courier on Tin Roof walks from one corner of a grid of streets to the opposite corner. The trip is 4 blocks east and 3 blocks north, and every block must bring the courier closer. How many different shortest routes are there?",
+    "35",
+    "24%"
+   ],
+   [
+    "S16-7",
+    "Areas and lengths",
+    "A square has the same perimeter as a rectangle of 7 m by 5 m. What is the area of the square?",
+    "36 square metres",
+    "34%"
+   ],
+   [
+    "S16-8",
+    "Timetables",
+    "A ferry needs 35 minutes to cross the harbor and waits 10 minutes at each side before it goes back. It first leaves the city side at 6:00. How many times does it leave the city side before 12:00?",
+    "4",
+    "30%"
+   ]
+  ],
+  "note": "No. S05-3 is the third problem of session 5. Pilot: share of the 60 pilot students who solved the problem.",
+  "small": true,
+  "widths": [
+   9,
+   14,
+   64,
+   16,
+   7
+  ]
+ },
+ "students": {
+  "caption": "All 40 students.",
+  "header": [
+   "Student",
+   "Group",
+   "School",
+   "Age",
+   "Sessions",
+   "Pre-test",
+   "Solved per session",
+   "Effort signal",
+   "Begun by pasting",
+   "Final test"
+  ],
+  "rows": [
+   [
+    "S01",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "9",
+    "4.75",
+    "46.2",
+    "",
+    "14"
+   ],
+   [
+    "S02",
+    "alone",
+    "1",
+    "18",
+    "16",
+    "11",
+    "5.44",
+    "39.5",
+    "",
+    "14"
+   ],
+   [
+    "S03",
+    "assistant (tried first)",
+    "1",
+    "19",
+    "16",
+    "12",
+    "6.94",
+    "31.2",
+    "12%",
+    "13"
+   ],
+   [
+    "S04",
+    "alone",
+    "1",
+    "16",
+    "16",
+    "11",
+    "5.81",
+    "40.3",
+    "",
+    "16"
+   ],
+   [
+    "S05",
+    "assistant",
+    "1",
+    "17",
+    "16",
+    "9",
+    "7.25",
+    "27.1",
+    "69%",
+    "10"
+   ],
+   [
+    "S06",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "4",
+    "3.38",
+    "32.6",
+    "",
+    "10"
+   ],
+   [
+    "S07",
+    "assistant",
+    "1",
+    "16",
+    "15",
+    "13",
+    "7.40",
+    "29.1",
+    "72%",
+    "13"
+   ],
+   [
+    "S08",
+    "assistant",
+    "1",
+    "16",
+    "16",
+    "4",
+    "7.06",
+    "22.5",
+    "68%",
+    "1"
+   ],
+   [
+    "S09",
+    "assistant",
+    "1",
+    "17",
+    "16",
+    "10",
+    "7.25",
+    "20.9",
+    "70%",
+    "8"
+   ],
+   [
+    "S10",
+    "assistant",
+    "1",
+    "16",
+    "16",
+    "11",
+    "6.88",
+    "25.3",
+    "65%",
+    "9"
+   ],
+   [
+    "S11",
+    "assistant",
+    "1",
+    "18",
+    "16",
+    "12",
+    "7.12",
+    "24.9",
+    "73%",
+    "11"
+   ],
+   [
+    "S12",
+    "alone",
+    "1",
+    "18",
+    "16",
+    "6",
+    "4.50",
+    "37.3",
+    "",
+    "12"
+   ],
+   [
+    "S13",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "10",
+    "5.38",
+    "44.1",
+    "",
+    "15"
+   ],
+   [
+    "S14",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "13",
+    "6.38",
+    "39.5",
+    "",
+    "16"
+   ],
+   [
+    "S15",
+    "assistant (tried first)",
+    "1",
+    "19",
+    "16",
+    "10",
+    "7.06",
+    "33.0",
+    "9%",
+    "14"
+   ],
+   [
+    "S16",
+    "assistant (tried first)",
+    "1",
+    "16",
+    "16",
+    "9",
+    "7.06",
+    "37.0",
+    "12%",
+    "13"
+   ],
+   [
+    "S17",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "9",
+    "5.00",
+    "42.8",
+    "",
+    "15"
+   ],
+   [
+    "S18",
+    "alone",
+    "1",
+    "17",
+    "16",
+    "13",
+    "5.81",
+    "46.7",
+    "",
+    "18"
+   ],
+   [
+    "S19",
+    "assistant (tried first)",
+    "1",
+    "18",
+    "16",
+    "9",
+    "6.81",
+    "34.6",
+    "11%",
+    "11"
+   ],
+   [
+    "S20",
+    "alone",
+    "1",
+    "19",
+    "16",
+    "8",
+    "4.94",
+    "36.8",
+    "",
+    "14"
+   ],
+   [
+    "S21",
+    "assistant",
+    "1",
+    "17",
+    "16",
+    "9",
+    "7.31",
+    "29.8",
+    "61%",
+    "7"
+   ],
+   [
+    "S22",
+    "alone",
+    "1",
+    "18",
+    "16",
+    "7",
+    "4.62",
+    "33.2",
+    "",
+    "12"
+   ],
+   [
+    "S23",
+    "assistant",
+    "2",
+    "18",
+    "16",
+    "8",
+    "7.50",
+    "24.2",
+    "69%",
+    "5"
+   ],
+   [
+    "S24",
+    "assistant",
+    "2",
+    "18",
+    "16",
+    "13",
+    "7.38",
+    "21.2",
+    "69%",
+    "14"
+   ],
+   [
+    "S25",
+    "alone",
+    "2",
+    "17",
+    "16",
+    "14",
+    "6.38",
+    "37.7",
+    "",
+    "16"
+   ],
+   [
+    "S26",
+    "alone",
+    "2",
+    "19",
+    "16",
+    "9",
+    "5.12",
+    "42.2",
+    "",
+    "13"
+   ],
+   [
+    "S27",
+    "alone",
+    "2",
+    "17",
+    "16",
+    "12",
+    "5.69",
+    "42.4",
+    "",
+    "17"
+   ],
+   [
+    "S28",
+    "alone",
+    "2",
+    "18",
+    "15",
+    "6",
+    "4.47",
+    "34.4",
+    "",
+    "8"
+   ],
+   [
+    "S29",
+    "assistant",
+    "2",
+    "16",
+    "16",
+    "5",
+    "6.69",
+    "23.0",
+    "69%",
+    "2"
+   ],
+   [
+    "S30",
+    "alone",
+    "2",
+    "16",
+    "16",
+    "10",
+    "5.12",
+    "40.4",
+    "",
+    "15"
+   ],
+   [
+    "S31",
+    "assistant",
+    "2",
+    "16",
+    "16",
+    "7",
+    "6.88",
+    "27.8",
+    "75%",
+    "6"
+   ],
+   [
+    "S32",
+    "assistant",
+    "2",
+    "19",
+    "16",
+    "5",
+    "6.88",
+    "26.0",
+    "71%",
+    "1"
+   ],
+   [
+    "S33",
+    "alone",
+    "2",
+    "17",
+    "16",
+    "10",
+    "5.50",
+    "45.8",
+    "",
+    "17"
+   ],
+   [
+    "S34",
+    "alone",
+    "2",
+    "18",
+    "16",
+    "10",
+    "4.94",
+    "37.9",
+    "",
+    "13"
+   ],
+   [
+    "S35",
+    "assistant",
+    "2",
+    "17",
+    "16",
+    "10",
+    "7.44",
+    "30.0",
+    "67%",
+    "7"
+   ],
+   [
+    "S36",
+    "assistant (tried first)",
+    "2",
+    "17",
+    "16",
+    "11",
+    "6.75",
+    "35.7",
+    "12%",
+    "15"
+   ],
+   [
+    "S37",
+    "assistant (tried first)",
+    "2",
+    "18",
+    "16",
+    "10",
+    "7.12",
+    "33.1",
+    "10%",
+    "12"
+   ],
+   [
+    "S38",
+    "alone",
+    "2",
+    "18",
+    "16",
+    "12",
+    "5.88",
+    "38.9",
+    "",
+    "14"
+   ],
+   [
+    "S39",
+    "assistant",
+    "2",
+    "18",
+    "16",
+    "8",
+    "7.25",
+    "24.6",
+    "70%",
+    "8"
+   ],
+   [
+    "S40",
+    "alone",
+    "2",
+    "16",
+    "16",
+    "8",
+    "4.88",
+    "42.4",
+    "",
+    "11"
+   ]
+  ],
+  "note": "Solved per session: mean of 8. Effort signal: mean over the student's recordings. Begun by pasting: share of session problems that the student began by pasting into the assistant.",
+  "small": true,
+  "widths": [
+   9,
+   20,
+   8,
+   6,
+   9,
+   9,
+   11,
+   10,
+   10,
+   9
+  ]
+ },
+ "bysession": {
+  "caption": "Session by session.",
+  "header": [
+   "Session",
+   "Solved, assistant",
+   "Solved, alone",
+   "Signal, assistant",
+   "Signal, alone",
+   "Signal weaker by",
+   "Problems begun by pasting",
+   "Students who pasted all 8"
+  ],
+  "rows": [
+   [
+    "1",
+    "6.95",
+    "4.70",
+    "35.7",
+    "40.6",
+    "12%",
+    "25%",
+    "0"
+   ],
+   [
+    "2",
+    "6.70",
+    "4.50",
+    "32.6",
+    "39.8",
+    "18%",
+    "31%",
+    "0"
+   ],
+   [
+    "3",
+    "6.95",
+    "4.90",
+    "31.0",
+    "40.3",
+    "23%",
+    "34%",
+    "0"
+   ],
+   [
+    "4",
+    "7.25",
+    "4.85",
+    "29.0",
+    "39.2",
+    "26%",
+    "36%",
+    "0"
+   ],
+   [
+    "5",
+    "6.65",
+    "4.80",
+    "28.9",
+    "40.1",
+    "28%",
+    "36%",
+    "0"
+   ],
+   [
+    "6",
+    "7.10",
+    "4.70",
+    "28.6",
+    "40.9",
+    "30%",
+    "48%",
+    "0"
+   ],
+   [
+    "7",
+    "7.50",
+    "5.00",
+    "27.3",
+    "39.6",
+    "31%",
+    "46%",
+    "0"
+   ],
+   [
+    "8",
+    "7.25",
+    "5.50",
+    "26.8",
+    "39.4",
+    "32%",
+    "48%",
+    "2"
+   ],
+   [
+    "9",
+    "7.00",
+    "5.30",
+    "26.9",
+    "40.2",
+    "33%",
+    "51%",
+    "1"
+   ],
+   [
+    "10",
+    "7.05",
+    "5.55",
+    "26.8",
+    "40.0",
+    "33%",
+    "63%",
+    "2"
+   ],
+   [
+    "11",
+    "7.25",
+    "5.25",
+    "27.1",
+    "41.1",
+    "34%",
+    "64%",
+    "5"
+   ],
+   [
+    "12",
+    "7.25",
+    "5.58",
+    "26.3",
+    "39.9",
+    "34%",
+    "62%",
+    "4"
+   ],
+   [
+    "13",
+    "7.20",
+    "5.60",
+    "25.7",
+    "39.5",
+    "35%",
+    "68%",
+    "9"
+   ],
+   [
+    "14",
+    "6.85",
+    "5.50",
+    "25.9",
+    "40.4",
+    "36%",
+    "72%",
+    "12"
+   ],
+   [
+    "15",
+    "7.40",
+    "5.80",
+    "25.3",
+    "40.2",
+    "37%",
+    "69%",
+    "10"
+   ],
+   [
+    "16",
+    "7.25",
+    "5.70",
+    "24.7",
+    "39.8",
+    "38%",
+    "73%",
+    "14"
+   ]
+  ],
+  "note": "Means per student. The last two columns refer to the assistant group only.",
+  "small": true
+ },
+ "blocks": {
+  "caption": "Effort signal in five-minute blocks of the session, and in the working minutes only.",
+  "header": [
+   "Minutes",
+   "Assistant group: still working",
+   "Assistant group: signal",
+   "Alone group: still working",
+   "Alone group: signal",
+   "Assistant group weaker by"
+  ],
+  "rows": [
+   [
+    "0 to 5",
+    "100%",
+    "31.9",
+    "100%",
+    "41.0",
+    "22%"
+   ],
+   [
+    "5 to 10",
+    "100%",
+    "32.0",
+    "100%",
+    "41.2",
+    "22%"
+   ],
+   [
+    "10 to 15",
+    "100%",
+    "31.7",
+    "100%",
+    "41.2",
+    "23%"
+   ],
+   [
+    "15 to 20",
+    "87%",
+    "28.0",
+    "100%",
+    "41.1",
+    "32%"
+   ],
+   [
+    "20 to 25",
+    "39%",
+    "23.9",
+    "100%",
+    "41.1",
+    "42%"
+   ],
+   [
+    "25 to 30",
+    "14%",
+    "20.8",
+    "100%",
+    "34.9",
+    "40%"
+   ],
+   [
+    "Working minutes only",
+    "",
+    "32.0",
+    "",
+    "41.1",
+    "22%"
+   ]
+  ],
+  "note": "Still working: share of student sessions in which the student was still working on problems at the start of the block. Working minutes only: signal over the minutes before the student finished."
+ },
+ "lab": {
+  "caption": "Laboratory check of the band: rise of the signal above rest in five tasks.",
+  "header": [
+   "Task (5 minutes each)",
+   "Rise above rest, per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Reading a simple text",
+    "9.0 (6.2 to 11.8)"
+   ],
+   [
+    "Watching a video of a problem being solved",
+    "7.0 (5.1 to 8.9)"
+   ],
+   [
+    "Copying a worked solution by hand",
+    "11.0 (8.7 to 13.3)"
+   ],
+   [
+    "Easy mental arithmetic",
+    "21.0 (15.4 to 26.6)"
+   ],
+   [
+    "Hard mental arithmetic",
+    "44.0 (36.0 to 52.0)"
+   ]
+  ],
+  "note": "24 adults, each did all five tasks in an order drawn by lot, with two minutes of rest before each task."
+ },
+ "pilot": {
+  "caption": "Pilot: share of the 60 pilot students who solved each problem, by topic.",
+  "header": [
+   "Topic",
+   "Problems",
+   "Mean",
+   "Lowest",
+   "Highest"
+  ],
+  "rows": [
+   [
+    "Shared work",
+    "21",
+    "55%",
+    "42%",
+    "68%"
+   ],
+   [
+    "Means and mixtures",
+    "21",
+    "57%",
+    "44%",
+    "73%"
+   ],
+   [
+    "Per cent and prices",
+    "21",
+    "50%",
+    "39%",
+    "68%"
+   ],
+   [
+    "Ages and numbers",
+    "21",
+    "57%",
+    "43%",
+    "67%"
+   ],
+   [
+    "Order and logic",
+    "21",
+    "54%",
+    "39%",
+    "66%"
+   ],
+   [
+    "Counting",
+    "21",
+    "49%",
+    "24%",
+    "71%"
+   ],
+   [
+    "Areas and lengths",
+    "21",
+    "52%",
+    "34%",
+    "69%"
+   ],
+   [
+    "Timetables",
+    "21",
+    "51%",
+    "30%",
+    "68%"
+   ],
+   [
+    "All topics",
+    "168",
+    "53%",
+    "24%",
+    "73%"
+   ]
+  ],
+  "note": "Each of the 60 pilot students worked through all 168 problems in 21 sets of eight, on four afternoons in June 2024, without help."
+ },
+ "solutions": {
+  "caption": "Worked solutions of the pre-test and the final test.",
+  "header": [
+   "No.",
+   "Worked solution"
+  ],
+  "rows": [
+   [
+    "P01",
+    "Per hour the ovens bake 1/2 + 1/3 + 1/6 = 1 of the order, so the order takes 1 hour."
+   ],
+   [
+    "P02",
+    "Per hour the pipe fills 1/6 of the tank and the leak empties 1/10, so the tank gains 1/15 per hour and is full after 15 hours."
+   ],
+   [
+    "P03",
+    "Viktor paints 1/5 of the fence per hour and Lena 1/20. Together they paint 1/4 per hour, so the job takes 4 hours."
+   ],
+   [
+    "P04",
+    "The 3 marks add up to 3 x 60 = 180. For a mean of 64 after 4 tests they must add up to 256, so the next mark must be 76."
+   ],
+   [
+    "P05",
+    "The five numbers add up to 5 x 17 = 85. The four known numbers add up to 79, so the fifth is 6."
+   ],
+   [
+    "P06",
+    "After the rise the coat costs 150 x 1.5 = 225 crowns. After the fall it costs 225 x 0.9 = 202.5 crowns."
+   ],
+   [
+    "P07",
+    "The price with tax is 110% of the price without it, so the price without tax is 66 / 1.1 = 60 crowns."
+   ],
+   [
+    "P08",
+    "The new price is 60% of the old price, so the old price is 120 / 0.6 = 200 crowns."
+   ],
+   [
+    "P09",
+    "If the middle number is x, the three numbers add up to 3x = 126, so x = 42 and the largest is 43."
+   ],
+   [
+    "P10",
+    "If the middle number is x, the three numbers add up to 3x = 48, so x = 16 and the largest is 17."
+   ],
+   [
+    "P11",
+    "Of the 120 possible orders, only one fits all the clues: the Heron, the Gull, the Wren, the Otter, the Pike. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "P12",
+    "Of the 120 possible orders, only one fits all the clues: the bread stall, the flower stall, the fish stall, the toy stall, the book stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "P13",
+    "Of the 120 possible orders, only one fits all the clues: the Pike, the Heron, the Gull, the Otter, the Wren. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "P14",
+    "There are 10 choices for the first digit, 9 for the second, and so on: 10 x 9 x 8 x 7 = 5040."
+   ],
+   [
+    "P15",
+    "The number of ways to choose 2 of 6 students, in any order, is 6! / (2! x 4!) = 15."
+   ],
+   [
+    "P16",
+    "The perimeter is 2 x (11 + 5) = 32 m, so each side of the square is 8 m and its area is 64 square metres."
+   ],
+   [
+    "P17",
+    "Along 8 m there are 20 tiles and along 6 m there are 15, so 20 x 15 = 300 tiles."
+   ],
+   [
+    "P18",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 15 x 15 - 9 x 9 = 144, so the height is 12 m."
+   ],
+   [
+    "P19",
+    "The planned trip and the delay together take 62 minutes after the start, so the train arrives at 14:17."
+   ],
+   [
+    "P20",
+    "The planned trip and the delay together take 42 minutes after the start, so the train arrives at 9:22."
+   ],
+   [
+    "F01",
+    "Luca paints 1/6 of the fence per hour and Kwame 1/12. Together they paint 1/4 per hour, so the job takes 4 hours."
+   ],
+   [
+    "F02",
+    "Per hour the ovens bake 1/6 + 1/9 + 1/18 = 1/3 of the order, so the order takes 3 hours."
+   ],
+   [
+    "F03",
+    "All marks add up to 30 x 73 + 10 x 65 = 2840. Divided by 40 students, the mean is 71."
+   ],
+   [
+    "F04",
+    "The mixture holds 0.2 + 1 = 1.2 litres of sugar in 8 litres, which is 15%."
+   ],
+   [
+    "F05",
+    "The mixture holds 0.15 + 0.8 = 0.95 litres of sugar in 5 litres, which is 19%."
+   ],
+   [
+    "F06",
+    "Sales rose by 310 - 250 = 60 crowns, which is 60 / 250 = 24% of the sales in May."
+   ],
+   [
+    "F07",
+    "After the rise the coat costs 200 x 1.5 = 300 crowns. After the fall it costs 300 x 0.8 = 240 crowns."
+   ],
+   [
+    "F08",
+    "Call the age of Finn now x, so that Amina is 3x. In 8 years: 3x + 8 = 2(x + 8), so x = 8. Check: 32 = 2 x 16."
+   ],
+   [
+    "F09",
+    "If the middle number is x, the three numbers add up to 3x = 144, so x = 48 and the largest is 49."
+   ],
+   [
+    "F10",
+    "Adding the sum and the difference gives twice the larger number: 50 + 12 = 62, so the larger number is 31."
+   ],
+   [
+    "F11",
+    "Of the 120 possible orders, only one fits all the clues: the Wren, the Heron, the Gull, the Pike, the Otter. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "F12",
+    "Of the 24 possible orders, only one fits all the clues: the flower stall, the bread stall, the fish stall, the book stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "F13",
+    "Each of the 25 members shakes 24 hands, but this counts every handshake twice: 25 x 24 / 2 = 300."
+   ],
+   [
+    "F14",
+    "The number of ways to choose 3 of 8 students, in any order, is 8! / (3! x 5!) = 56."
+   ],
+   [
+    "F15",
+    "The number of ways to choose 2 of 10 students, in any order, is 10! / (2! x 8!) = 45."
+   ],
+   [
+    "F16",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 5 x 5 - 3 x 3 = 16, so the height is 4 m."
+   ],
+   [
+    "F17",
+    "Garden and path together measure 7 m by 5 m = 35 square metres. Minus the garden, 24 square metres, the path covers 11 square metres."
+   ],
+   [
+    "F18",
+    "The distance between them shrinks by 15 + 12 = 27 km per hour, so they meet after 9 / 27 hours = 20 minutes."
+   ],
+   [
+    "F19",
+    "The distance between them shrinks by 14 + 10 = 24 km per hour, so they meet after 12 / 24 hours = 30 minutes."
+   ],
+   [
+    "F20",
+    "They leave together again after the smallest number of minutes that both 15 and 25 divide, which is 75 minutes, so at 8:15."
+   ]
+  ],
+  "note": "",
+  "small": true,
+  "widths": [
+   8,
+   92
+  ]
+ },
+ "solutions_sessions": {
+  "caption": "Worked solutions of the 128 session problems.",
+  "header": [
+   "No.",
+   "Worked solution"
+  ],
+  "rows": [
+   [
+    "S01-1",
+    "Talia paints 1/4 of the fence per hour and Ravi 1/12. Together they paint 1/3 per hour, so the job takes 3 hours."
+   ],
+   [
+    "S01-2",
+    "The mixture holds 0.3 + 0.75 = 1.05 litres of sugar in 5 litres, which is 21%."
+   ],
+   [
+    "S01-3",
+    "Sales rose by 350 - 250 = 100 crowns, which is 100 / 250 = 40% of the sales in May."
+   ],
+   [
+    "S01-4",
+    "If the middle number is x, the three numbers add up to 3x = 75, so x = 25 and the largest is 26."
+   ],
+   [
+    "S01-5",
+    "Of the 24 possible orders, only one fits all the clues: Joon, Omar, Ada, Edda. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S01-6",
+    "Each of the 8 members shakes 7 hands, but this counts every handshake twice: 8 x 7 / 2 = 28."
+   ],
+   [
+    "S01-7",
+    "Along 5 m there are 20 tiles and along 4 m there are 16, so 20 x 16 = 320 tiles."
+   ],
+   [
+    "S01-8",
+    "They leave together again after the smallest number of minutes that both 14 and 21 divide, which is 42 minutes, so at 7:42."
+   ],
+   [
+    "S02-1",
+    "Pump A empties 1/9 of the cellar per hour and pump B 1/18. Together they empty 1/6 per hour, so they need 6 hours."
+   ],
+   [
+    "S02-2",
+    "All marks add up to 10 x 61 + 15 x 75 = 1735. Divided by 25 students, the mean is 69.4."
+   ],
+   [
+    "S02-3",
+    "Sales rose by 430 - 400 = 30 crowns, which is 30 / 400 = 7.5% of the sales in May."
+   ],
+   [
+    "S02-4",
+    "Adding the sum and the difference gives twice the larger number: 75 + 21 = 96, so the larger number is 48."
+   ],
+   [
+    "S02-5",
+    "Of the 24 possible orders, only one fits all the clues: Mira, Tomas, Lena, Ravi. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S02-6",
+    "Each of the 10 members shakes 9 hands, but this counts every handshake twice: 10 x 9 / 2 = 45."
+   ],
+   [
+    "S02-7",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 13 x 13 - 5 x 5 = 144, so the height is 12 m."
+   ],
+   [
+    "S02-8",
+    "The planned trip and the delay together take 113 minutes after the start, so the train arrives at 8:23."
+   ],
+   [
+    "S03-1",
+    "Mira paints 1/10 of the fence per hour and Talia 1/15. Together they paint 1/6 per hour, so the job takes 6 hours."
+   ],
+   [
+    "S03-2",
+    "The 3 marks add up to 3 x 73 = 219. For a mean of 76 after 4 tests they must add up to 304, so the next mark must be 85."
+   ],
+   [
+    "S03-3",
+    "Sales rose by 460 - 400 = 60 crowns, which is 60 / 400 = 15% of the sales in May."
+   ],
+   [
+    "S03-4",
+    "Adding the sum and the difference gives twice the larger number: 91 + 27 = 118, so the larger number is 59."
+   ],
+   [
+    "S03-5",
+    "Of the 24 possible orders, only one fits all the clues: the Heron, the Otter, the Gull, the Pike. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S03-6",
+    "Each of the 20 members shakes 19 hands, but this counts every handshake twice: 20 x 19 / 2 = 190."
+   ],
+   [
+    "S03-7",
+    "Along 3 m there are 10 tiles and along 3 m there are 10, so 10 x 10 = 100 tiles."
+   ],
+   [
+    "S03-8",
+    "They leave together again after the smallest number of minutes that both 8 and 20 divide, which is 40 minutes, so at 7:40."
+   ],
+   [
+    "S04-1",
+    "Pump A empties 1/6 of the cellar per hour and pump B 1/12. Together they empty 1/4 per hour, so they need 4 hours."
+   ],
+   [
+    "S04-2",
+    "All marks add up to 30 x 56 + 20 x 63 = 2940. Divided by 50 students, the mean is 58.8."
+   ],
+   [
+    "S04-3",
+    "The new price is 60% of the old price, so the old price is 240 / 0.6 = 400 crowns."
+   ],
+   [
+    "S04-4",
+    "If the middle number is x, the three numbers add up to 3x = 57, so x = 19 and the largest is 20."
+   ],
+   [
+    "S04-5",
+    "Of the 24 possible orders, only one fits all the clues: the fish stall, the book stall, the bread stall, the flower stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S04-6",
+    "Treat Edda and Pablo as one block. The 4 blocks can stand in 24 orders, and the two friends can swap places inside the block, so there are 2 x 24 = 48 orders."
+   ],
+   [
+    "S04-7",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 17 x 17 - 8 x 8 = 225, so the height is 15 m."
+   ],
+   [
+    "S04-8",
+    "The planned trip and the delay together take 34 minutes after the start, so the train arrives at 17:29."
+   ],
+   [
+    "S05-1",
+    "Rosa paints 1/2 of the fence per hour and Amina 1/6. Together they paint 2/3 per hour, so the job takes 1.5 hours."
+   ],
+   [
+    "S05-2",
+    "All marks add up to 15 x 75 + 20 x 61 = 2345. Divided by 35 students, the mean is 67."
+   ],
+   [
+    "S05-3",
+    "The price with tax is 125% of the price without it, so the price without tax is 200 / 1.25 = 160 crowns."
+   ],
+   [
+    "S05-4",
+    "Adding the sum and the difference gives twice the larger number: 120 + 34 = 154, so the larger number is 77."
+   ],
+   [
+    "S05-5",
+    "Of the 120 possible orders, only one fits all the clues: the book stall, the toy stall, the bread stall, the flower stall, the fish stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S05-6",
+    "Each of the 15 members shakes 14 hands, but this counts every handshake twice: 15 x 14 / 2 = 105."
+   ],
+   [
+    "S05-7",
+    "Along 4 m there are 20 tiles and along 3 m there are 15, so 20 x 15 = 300 tiles."
+   ],
+   [
+    "S05-8",
+    "They leave together again after the smallest number of minutes that both 6 and 8 divide, which is 24 minutes, so at 7:24."
+   ],
+   [
+    "S06-1",
+    "Pump A empties 1/3 of the cellar per hour and pump B 1/6. Together they empty 1/2 per hour, so they need 2 hours."
+   ],
+   [
+    "S06-2",
+    "The five numbers add up to 5 x 13 = 65. The four known numbers add up to 57, so the fifth is 8."
+   ],
+   [
+    "S06-3",
+    "Sales rose by 520 - 500 = 20 crowns, which is 20 / 500 = 4% of the sales in May."
+   ],
+   [
+    "S06-4",
+    "Adding the sum and the difference gives twice the larger number: 64 + 18 = 82, so the larger number is 41."
+   ],
+   [
+    "S06-5",
+    "Of the 120 possible orders, only one fits all the clues: Lena, Ravi, Noor, Mira, Tomas. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S06-6",
+    "The number of ways to choose 4 of 9 students, in any order, is 9! / (4! x 5!) = 126."
+   ],
+   [
+    "S06-7",
+    "The perimeter is 2 x (13 + 7) = 40 m, so each side of the square is 10 m and its area is 100 square metres."
+   ],
+   [
+    "S06-8",
+    "They leave together again after the smallest number of minutes that both 9 and 12 divide, which is 36 minutes, so at 7:36."
+   ],
+   [
+    "S07-1",
+    "Teo paints 1/12 of the fence per hour and Luca 1/24. Together they paint 1/8 per hour, so the job takes 8 hours."
+   ],
+   [
+    "S07-2",
+    "The mixture holds 0.72 + 0.6 = 1.32 litres of sugar in 8 litres, which is 16.5%."
+   ],
+   [
+    "S07-3",
+    "The new price is 75% of the old price, so the old price is 240 / 0.75 = 320 crowns."
+   ],
+   [
+    "S07-4",
+    "If the middle number is x, the three numbers add up to 3x = 33, so x = 11 and the largest is 12."
+   ],
+   [
+    "S07-5",
+    "Of the 24 possible orders, only one fits all the clues: the Gull, the Heron, the Otter, the Pike. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S07-6",
+    "The number of ways to choose 3 of 7 students, in any order, is 7! / (3! x 4!) = 35."
+   ],
+   [
+    "S07-7",
+    "The perimeter is 2 x (10 + 6) = 32 m, so each side of the square is 8 m and its area is 64 square metres."
+   ],
+   [
+    "S07-8",
+    "They leave together again after the smallest number of minutes that both 10 and 15 divide, which is 30 minutes, so at 7:30."
+   ],
+   [
+    "S08-1",
+    "Pump A empties 1/6 of the cellar per hour and pump B 1/30. Together they empty 1/5 per hour, so they need 5 hours."
+   ],
+   [
+    "S08-2",
+    "All marks add up to 20 x 75 + 25 x 84 = 3600. Divided by 45 students, the mean is 80."
+   ],
+   [
+    "S08-3",
+    "The price with tax is 125% of the price without it, so the price without tax is 150 / 1.25 = 120 crowns."
+   ],
+   [
+    "S08-4",
+    "Call the age of Lena now x, so that Rosa is 7x. In 6 years: 7x + 6 = 4(x + 6), so 3x = 18 and x = 6. Check: 48 = 4 x 12."
+   ],
+   [
+    "S08-5",
+    "Of the 120 possible orders, only one fits all the clues: Omar, Ada, Finn, Edda, Joon. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S08-6",
+    "Each of the 12 members shakes 11 hands, but this counts every handshake twice: 12 x 11 / 2 = 66."
+   ],
+   [
+    "S08-7",
+    "The perimeter is 2 x (9 + 3) = 24 m, so each side of the square is 6 m and its area is 36 square metres."
+   ],
+   [
+    "S08-8",
+    "They leave together again after the smallest number of minutes that both 12 and 18 divide, which is 36 minutes, so at 7:36."
+   ],
+   [
+    "S09-1",
+    "Pablo paints 1/3 of the fence per hour and Talia 1/6. Together they paint 1/2 per hour, so the job takes 2 hours."
+   ],
+   [
+    "S09-2",
+    "The mixture holds 0.24 + 0.9 = 1.14 litres of sugar in 5 litres, which is 22.8%."
+   ],
+   [
+    "S09-3",
+    "After the rise the coat costs 200 x 1.1 = 220 crowns. After the fall it costs 220 x 0.8 = 176 crowns."
+   ],
+   [
+    "S09-4",
+    "Call the age of Rosa now x, so that Kwame is 4x. In 5 years: 4x + 5 = 3(x + 5), so x = 10. Check: 45 = 3 x 15."
+   ],
+   [
+    "S09-5",
+    "Of the 120 possible orders, only one fits all the clues: Edda, Finn, Ada, Joon, Omar. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S09-6",
+    "There are 10 choices for the first digit, 9 for the second, and so on: 10 x 9 = 90."
+   ],
+   [
+    "S09-7",
+    "Garden and path together measure 11 m by 11 m = 121 square metres. Minus the garden, 81 square metres, the path covers 40 square metres."
+   ],
+   [
+    "S09-8",
+    "The distance between them shrinks by 16 + 20 = 36 km per hour, so they meet after 30 / 36 hours = 50 minutes."
+   ],
+   [
+    "S10-1",
+    "Pump A empties 1/20 of the cellar per hour and pump B 1/30. Together they empty 1/12 per hour, so they need 12 hours."
+   ],
+   [
+    "S10-2",
+    "All marks add up to 10 x 79 + 30 x 73 = 2980. Divided by 40 students, the mean is 74.5."
+   ],
+   [
+    "S10-3",
+    "After the rise the coat costs 80 x 1.1 = 88 crowns. After the fall it costs 88 x 0.8 = 70.4 crowns."
+   ],
+   [
+    "S10-4",
+    "If the middle number is x, the three numbers add up to 3x = 93, so x = 31 and the largest is 32."
+   ],
+   [
+    "S10-5",
+    "Of the 120 possible orders, only one fits all the clues: Omar, Finn, Ada, Joon, Edda. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S10-6",
+    "There are 10 choices for the first digit, 9 for the second, and so on: 10 x 9 x 8 = 720."
+   ],
+   [
+    "S10-7",
+    "Garden and path together measure 19 m by 14 m = 266 square metres. Minus the garden, 150 square metres, the path covers 116 square metres."
+   ],
+   [
+    "S10-8",
+    "A round trip with both waits takes 2 x (40 + 5) = 90 minutes. The ferry leaves the city side after 0, 90, 180, ... minutes; 4 of these departures come before 13:00, which is 360 minutes after the first."
+   ],
+   [
+    "S11-1",
+    "Per hour the ovens bake 1/10 + 1/15 + 1/30 = 1/5 of the order, so the order takes 5 hours."
+   ],
+   [
+    "S11-2",
+    "The five numbers add up to 5 x 20 = 100. The four known numbers add up to 60, so the fifth is 40."
+   ],
+   [
+    "S11-3",
+    "After the rise the coat costs 240 x 1.5 = 360 crowns. After the fall it costs 360 x 0.8 = 288 crowns."
+   ],
+   [
+    "S11-4",
+    "Call the age of Talia now x, so that Ravi is 4x. In 6 years: 4x + 6 = 2(x + 6), so 2x = 6 and x = 3. Check: 18 = 2 x 9."
+   ],
+   [
+    "S11-5",
+    "Of the 120 possible orders, only one fits all the clues: the book stall, the bread stall, the toy stall, the flower stall, the fish stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S11-6",
+    "Every shortest route is a list of 2 east blocks and 4 north blocks in some order. Choosing which 2 of the 6 blocks go east gives 15 routes."
+   ],
+   [
+    "S11-7",
+    "Garden and path together measure 16 m by 11 m = 176 square metres. Minus the garden, 84 square metres, the path covers 92 square metres."
+   ],
+   [
+    "S11-8",
+    "The distance between them shrinks by 15 + 17 = 32 km per hour, so they meet after 24 / 32 hours = 45 minutes."
+   ],
+   [
+    "S12-1",
+    "Per hour the pipe fills 1/2 of the tank and the leak empties 1/6, so the tank gains 1/3 per hour and is full after 3 hours."
+   ],
+   [
+    "S12-2",
+    "The five numbers add up to 5 x 15 = 75. The four known numbers add up to 72, so the fifth is 3."
+   ],
+   [
+    "S12-3",
+    "The new price is 60% of the old price, so the old price is 72 / 0.6 = 120 crowns."
+   ],
+   [
+    "S12-4",
+    "Call the age of Ravi now x; Mira is x + 6. In 2 years the ages add up to 2x + 6 + 4 = 46, so 2x = 36 and x = 18."
+   ],
+   [
+    "S12-5",
+    "Of the 120 possible orders, only one fits all the clues: Lena, Tomas, Mira, Ravi, Noor. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S12-6",
+    "Treat Viktor and Sora as one block. The 3 blocks can stand in 6 orders, and the two friends can swap places inside the block, so there are 2 x 6 = 12 orders."
+   ],
+   [
+    "S12-7",
+    "Garden and path together measure 10 m by 7 m = 70 square metres. Minus the garden, 40 square metres, the path covers 30 square metres."
+   ],
+   [
+    "S12-8",
+    "A round trip with both waits takes 2 x (25 + 5) = 60 minutes. The ferry leaves the city side after 0, 60, 120, ... minutes; 4 of these departures come before 10:00, which is 240 minutes after the first."
+   ],
+   [
+    "S13-1",
+    "Per hour the ovens bake 1/6 + 1/10 + 1/15 = 1/3 of the order, so the order takes 3 hours."
+   ],
+   [
+    "S13-2",
+    "The 3 marks add up to 3 x 73 = 219. For a mean of 77 after 4 tests they must add up to 308, so the next mark must be 89."
+   ],
+   [
+    "S13-3",
+    "The price with tax is 105% of the price without it, so the price without tax is 168 / 1.05 = 160 crowns."
+   ],
+   [
+    "S13-4",
+    "Call the age of Noor now x, so that Talia is 5x. In 6 years: 5x + 6 = 3(x + 6), so 2x = 12 and x = 6. Check: 36 = 3 x 12."
+   ],
+   [
+    "S13-5",
+    "Of the 120 possible orders, only one fits all the clues: Ada, Finn, Joon, Edda, Omar. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S13-6",
+    "Every shortest route is a list of 3 east blocks and 3 north blocks in some order. Choosing which 3 of the 6 blocks go east gives 20 routes."
+   ],
+   [
+    "S13-7",
+    "Along 6 m there are 12 tiles and along 4 m there are 8, so 12 x 8 = 96 tiles."
+   ],
+   [
+    "S13-8",
+    "A round trip with both waits takes 2 x (20 + 10) = 60 minutes. The ferry leaves the city side after 0, 60, 120, ... minutes; 3 of these departures come before 9:00, which is 180 minutes after the first."
+   ],
+   [
+    "S14-1",
+    "Per hour the ovens bake 1/4 + 1/6 + 1/12 = 1/2 of the order, so the order takes 2 hours."
+   ],
+   [
+    "S14-2",
+    "The 4 marks add up to 4 x 73 = 292. For a mean of 76 after 5 tests they must add up to 380, so the next mark must be 88."
+   ],
+   [
+    "S14-3",
+    "The price with tax is 110% of the price without it, so the price without tax is 88 / 1.1 = 80 crowns."
+   ],
+   [
+    "S14-4",
+    "If the middle number is x, the three numbers add up to 3x = 102, so x = 34 and the largest is 35."
+   ],
+   [
+    "S14-5",
+    "Of the 120 possible orders, only one fits all the clues: the Gull, the Pike, the Otter, the Wren, the Heron. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S14-6",
+    "Every shortest route is a list of 3 east blocks and 5 north blocks in some order. Choosing which 3 of the 8 blocks go east gives 56 routes."
+   ],
+   [
+    "S14-7",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 25 x 25 - 7 x 7 = 576, so the height is 24 m."
+   ],
+   [
+    "S14-8",
+    "A round trip with both waits takes 2 x (50 + 10) = 120 minutes. The ferry leaves the city side after 0, 120, 240, ... minutes; 4 of these departures come before 13:00, which is 480 minutes after the first."
+   ],
+   [
+    "S15-1",
+    "Joon paints 1/9 of the fence per hour and Omar 1/18. Together they paint 1/6 per hour, so the job takes 6 hours."
+   ],
+   [
+    "S15-2",
+    "The 4 marks add up to 4 x 74 = 296. For a mean of 78 after 5 tests they must add up to 390, so the next mark must be 94."
+   ],
+   [
+    "S15-3",
+    "After the rise the coat costs 150 x 1.5 = 225 crowns. After the fall it costs 225 x 0.75 = 168.75 crowns."
+   ],
+   [
+    "S15-4",
+    "Call the age of Omar now x; Tomas is x + 3. In 5 years the ages add up to 2x + 3 + 10 = 51, so 2x = 38 and x = 19."
+   ],
+   [
+    "S15-5",
+    "Of the 120 possible orders, only one fits all the clues: the book stall, the bread stall, the fish stall, the flower stall, the toy stall. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S15-6",
+    "Every shortest route is a list of 2 east blocks and 3 north blocks in some order. Choosing which 2 of the 5 blocks go east gives 10 routes."
+   ],
+   [
+    "S15-7",
+    "Ladder, wall and ground form a right-angled triangle: height x height = 10 x 10 - 6 x 6 = 64, so the height is 8 m."
+   ],
+   [
+    "S15-8",
+    "The distance between them shrinks by 12 + 18 = 30 km per hour, so they meet after 20 / 30 hours = 40 minutes."
+   ],
+   [
+    "S16-1",
+    "Per hour the pipe fills 1/3 of the tank and the leak empties 1/6, so the tank gains 1/6 per hour and is full after 6 hours."
+   ],
+   [
+    "S16-2",
+    "The mixture holds 0.4 + 0.2 = 0.6 litres of sugar in 5 litres, which is 12%."
+   ],
+   [
+    "S16-3",
+    "The new price is 90% of the old price, so the old price is 72 / 0.9 = 80 crowns."
+   ],
+   [
+    "S16-4",
+    "Call the age of Finn now x, so that Ada is 3x. In 10 years: 3x + 10 = 2(x + 10), so x = 10. Check: 40 = 2 x 20."
+   ],
+   [
+    "S16-5",
+    "Of the 24 possible orders, only one fits all the clues: Lena, Tomas, Mira, Ravi. A good start is the clue that fixes one end of the order."
+   ],
+   [
+    "S16-6",
+    "Every shortest route is a list of 4 east blocks and 3 north blocks in some order. Choosing which 4 of the 7 blocks go east gives 35 routes."
+   ],
+   [
+    "S16-7",
+    "The perimeter is 2 x (7 + 5) = 24 m, so each side of the square is 6 m and its area is 36 square metres."
+   ],
+   [
+    "S16-8",
+    "A round trip with both waits takes 2 x (35 + 10) = 90 minutes. The ferry leaves the city side after 0, 90, 180, ... minutes; 4 of these departures come before 12:00, which is 360 minutes after the first."
+   ]
+  ],
+  "note": "",
+  "small": true,
+  "widths": [
+   9,
+   91
+  ]
+ },
+ "rawsolved": {
+  "caption": "Problems solved (of 8) by every student in every session.",
+  "header": [
+   "Student",
+   "Group",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "rows": [
+   [
+    "S01",
+    "L",
+    "3",
+    "5",
+    "5",
+    "3",
+    "3",
+    "4",
+    "4",
+    "5",
+    "5",
+    "5",
+    "6",
+    "6",
+    "5",
+    "7",
+    "5",
+    "5"
+   ],
+   [
+    "S02",
+    "L",
+    "4",
+    "4",
+    "5",
+    "5",
+    "5",
+    "6",
+    "5",
+    "7",
+    "6",
+    "6",
+    "6",
+    "5",
+    "6",
+    "4",
+    "6",
+    "7"
+   ],
+   [
+    "S03",
+    "A",
+    "8",
+    "6",
+    "7",
+    "7",
+    "6",
+    "7",
+    "7",
+    "8",
+    "7",
+    "6",
+    "8",
+    "8",
+    "7",
+    "6",
+    "7",
+    "6"
+   ],
+   [
+    "S04",
+    "L",
+    "6",
+    "5",
+    "6",
+    "7",
+    "5",
+    "6",
+    "6",
+    "5",
+    "6",
+    "5",
+    "6",
+    "7",
+    "6",
+    "5",
+    "6",
+    "6"
+   ],
+   [
+    "S05",
+    "A",
+    "7",
+    "6",
+    "6",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "8",
+    "7"
+   ],
+   [
+    "S06",
+    "L",
+    "2",
+    "2",
+    "3",
+    "4",
+    "4",
+    "2",
+    "3",
+    "3",
+    "2",
+    "4",
+    "3",
+    "5",
+    "4",
+    "4",
+    "4",
+    "5"
+   ],
+   [
+    "S07",
+    "A",
+    "7",
+    "6",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "8",
+    "-",
+    "7",
+    "7",
+    "8",
+    "8",
+    "8",
+    "7",
+    "8"
+   ],
+   [
+    "S08",
+    "A",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "6",
+    "7",
+    "6",
+    "8",
+    "7",
+    "8",
+    "6",
+    "8",
+    "7"
+   ],
+   [
+    "S09",
+    "A",
+    "6",
+    "7",
+    "8",
+    "7",
+    "7",
+    "8",
+    "7",
+    "6",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "6",
+    "8",
+    "8"
+   ],
+   [
+    "S10",
+    "A",
+    "8",
+    "7",
+    "7",
+    "7",
+    "6",
+    "6",
+    "7",
+    "6",
+    "6",
+    "7",
+    "8",
+    "6",
+    "8",
+    "6",
+    "7",
+    "8"
+   ],
+   [
+    "S11",
+    "A",
+    "6",
+    "6",
+    "7",
+    "8",
+    "7",
+    "7",
+    "7",
+    "8",
+    "8",
+    "6",
+    "8",
+    "7",
+    "6",
+    "8",
+    "8",
+    "7"
+   ],
+   [
+    "S12",
+    "L",
+    "5",
+    "3",
+    "3",
+    "4",
+    "3",
+    "4",
+    "3",
+    "6",
+    "5",
+    "5",
+    "7",
+    "6",
+    "4",
+    "3",
+    "5",
+    "6"
+   ],
+   [
+    "S13",
+    "L",
+    "6",
+    "5",
+    "6",
+    "6",
+    "4",
+    "5",
+    "5",
+    "5",
+    "5",
+    "6",
+    "5",
+    "5",
+    "7",
+    "5",
+    "5",
+    "6"
+   ],
+   [
+    "S14",
+    "L",
+    "6",
+    "6",
+    "7",
+    "6",
+    "6",
+    "7",
+    "6",
+    "7",
+    "5",
+    "7",
+    "7",
+    "6",
+    "5",
+    "8",
+    "6",
+    "7"
+   ],
+   [
+    "S15",
+    "A",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "7",
+    "8",
+    "6",
+    "7",
+    "7",
+    "7",
+    "6",
+    "7",
+    "8",
+    "7"
+   ],
+   [
+    "S16",
+    "A",
+    "7",
+    "8",
+    "7",
+    "6",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "6",
+    "7",
+    "7",
+    "7"
+   ],
+   [
+    "S17",
+    "L",
+    "4",
+    "2",
+    "5",
+    "6",
+    "4",
+    "4",
+    "6",
+    "6",
+    "6",
+    "6",
+    "5",
+    "5",
+    "5",
+    "5",
+    "4",
+    "7"
+   ],
+   [
+    "S18",
+    "L",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "6",
+    "7",
+    "5",
+    "8",
+    "5",
+    "8",
+    "5",
+    "7",
+    "6",
+    "6"
+   ],
+   [
+    "S19",
+    "A",
+    "7",
+    "7",
+    "6",
+    "8",
+    "6",
+    "7",
+    "8",
+    "7",
+    "6",
+    "8",
+    "7",
+    "6",
+    "6",
+    "7",
+    "7",
+    "6"
+   ],
+   [
+    "S20",
+    "L",
+    "4",
+    "5",
+    "4",
+    "5",
+    "6",
+    "4",
+    "5",
+    "6",
+    "5",
+    "5",
+    "5",
+    "4",
+    "4",
+    "6",
+    "6",
+    "5"
+   ],
+   [
+    "S21",
+    "A",
+    "6",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7"
+   ],
+   [
+    "S22",
+    "L",
+    "3",
+    "5",
+    "4",
+    "2",
+    "4",
+    "6",
+    "5",
+    "6",
+    "5",
+    "4",
+    "7",
+    "4",
+    "5",
+    "5",
+    "5",
+    "4"
+   ],
+   [
+    "S23",
+    "A",
+    "7",
+    "8",
+    "8",
+    "8",
+    "7",
+    "7",
+    "8",
+    "6",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7"
+   ],
+   [
+    "S24",
+    "A",
+    "8",
+    "7",
+    "8",
+    "7",
+    "6",
+    "7",
+    "8",
+    "8",
+    "7",
+    "6",
+    "7",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8"
+   ],
+   [
+    "S25",
+    "L",
+    "7",
+    "5",
+    "6",
+    "6",
+    "7",
+    "5",
+    "6",
+    "7",
+    "6",
+    "7",
+    "4",
+    "7",
+    "7",
+    "7",
+    "8",
+    "7"
+   ],
+   [
+    "S26",
+    "L",
+    "5",
+    "4",
+    "5",
+    "5",
+    "6",
+    "5",
+    "5",
+    "4",
+    "5",
+    "6",
+    "6",
+    "5",
+    "4",
+    "5",
+    "6",
+    "6"
+   ],
+   [
+    "S27",
+    "L",
+    "6",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "5",
+    "6",
+    "5",
+    "6",
+    "5",
+    "6",
+    "8",
+    "7",
+    "7",
+    "5"
+   ],
+   [
+    "S28",
+    "L",
+    "4",
+    "5",
+    "5",
+    "5",
+    "4",
+    "3",
+    "4",
+    "5",
+    "5",
+    "4",
+    "5",
+    "-",
+    "5",
+    "5",
+    "4",
+    "4"
+   ],
+   [
+    "S29",
+    "A",
+    "6",
+    "5",
+    "5",
+    "7",
+    "7",
+    "6",
+    "8",
+    "7",
+    "7",
+    "6",
+    "6",
+    "8",
+    "8",
+    "6",
+    "8",
+    "7"
+   ],
+   [
+    "S30",
+    "L",
+    "6",
+    "5",
+    "4",
+    "5",
+    "4",
+    "3",
+    "5",
+    "5",
+    "7",
+    "5",
+    "4",
+    "5",
+    "7",
+    "6",
+    "6",
+    "5"
+   ],
+   [
+    "S31",
+    "A",
+    "7",
+    "6",
+    "7",
+    "6",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "6",
+    "6",
+    "8",
+    "6",
+    "7",
+    "7",
+    "7"
+   ],
+   [
+    "S32",
+    "A",
+    "7",
+    "6",
+    "6",
+    "7",
+    "7",
+    "5",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "6",
+    "7"
+   ],
+   [
+    "S33",
+    "L",
+    "5",
+    "4",
+    "6",
+    "5",
+    "5",
+    "5",
+    "5",
+    "4",
+    "7",
+    "5",
+    "5",
+    "6",
+    "7",
+    "6",
+    "6",
+    "7"
+   ],
+   [
+    "S34",
+    "L",
+    "5",
+    "5",
+    "4",
+    "4",
+    "5",
+    "5",
+    "5",
+    "4",
+    "5",
+    "5",
+    "4",
+    "5",
+    "6",
+    "6",
+    "6",
+    "5"
+   ],
+   [
+    "S35",
+    "A",
+    "7",
+    "7",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "8",
+    "6",
+    "8",
+    "8",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8"
+   ],
+   [
+    "S36",
+    "A",
+    "7",
+    "8",
+    "6",
+    "7",
+    "5",
+    "8",
+    "8",
+    "8",
+    "6",
+    "8",
+    "6",
+    "6",
+    "6",
+    "5",
+    "6",
+    "8"
+   ],
+   [
+    "S37",
+    "A",
+    "8",
+    "6",
+    "6",
+    "7",
+    "6",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7",
+    "7"
+   ],
+   [
+    "S38",
+    "L",
+    "4",
+    "5",
+    "6",
+    "5",
+    "6",
+    "5",
+    "7",
+    "7",
+    "6",
+    "7",
+    "5",
+    "7",
+    "6",
+    "5",
+    "7",
+    "6"
+   ],
+   [
+    "S39",
+    "A",
+    "6",
+    "7",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "7",
+    "7",
+    "7",
+    "6",
+    "8",
+    "7",
+    "8",
+    "8"
+   ],
+   [
+    "S40",
+    "L",
+    "4",
+    "5",
+    "4",
+    "4",
+    "5",
+    "5",
+    "4",
+    "5",
+    "5",
+    "5",
+    "5",
+    "4",
+    "6",
+    "4",
+    "8",
+    "5"
+   ]
+  ],
+  "note": "Group: A assistant group, L alone group. -: session missed.",
+  "small": true,
+  "widths": [
+   8,
+   6,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ]
+ },
+ "rawpasted": {
+  "caption": "Assistant group: problems begun by pasting (of 8) by every student in every session.",
+  "header": [
+   "Student",
+   "Group",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "rows": [
+   [
+    "S03",
+    "A",
+    "1",
+    "0",
+    "2",
+    "2",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "2",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "S05",
+    "A",
+    "3",
+    "3",
+    "4",
+    "2",
+    "3",
+    "4",
+    "6",
+    "4",
+    "6",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "8"
+   ],
+   [
+    "S07",
+    "A",
+    "3",
+    "4",
+    "3",
+    "5",
+    "4",
+    "5",
+    "6",
+    "8",
+    "-",
+    "6",
+    "5",
+    "8",
+    "8",
+    "8",
+    "6",
+    "8"
+   ],
+   [
+    "S08",
+    "A",
+    "4",
+    "2",
+    "2",
+    "5",
+    "7",
+    "3",
+    "5",
+    "5",
+    "5",
+    "6",
+    "6",
+    "7",
+    "6",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S09",
+    "A",
+    "4",
+    "3",
+    "5",
+    "2",
+    "3",
+    "5",
+    "5",
+    "8",
+    "3",
+    "6",
+    "7",
+    "8",
+    "8",
+    "8",
+    "7",
+    "8"
+   ],
+   [
+    "S10",
+    "A",
+    "2",
+    "2",
+    "2",
+    "3",
+    "2",
+    "4",
+    "6",
+    "4",
+    "4",
+    "7",
+    "8",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S11",
+    "A",
+    "3",
+    "4",
+    "3",
+    "2",
+    "5",
+    "5",
+    "5",
+    "4",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8",
+    "7",
+    "8",
+    "8"
+   ],
+   [
+    "S15",
+    "A",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "2",
+    "1",
+    "1",
+    "0",
+    "0",
+    "2",
+    "0",
+    "1",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "S16",
+    "A",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "3",
+    "0",
+    "1",
+    "1",
+    "2",
+    "1",
+    "0",
+    "1"
+   ],
+   [
+    "S19",
+    "A",
+    "1",
+    "2",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "1",
+    "2",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "1",
+    "0"
+   ],
+   [
+    "S21",
+    "A",
+    "1",
+    "2",
+    "2",
+    "4",
+    "3",
+    "4",
+    "5",
+    "3",
+    "6",
+    "7",
+    "6",
+    "7",
+    "7",
+    "7",
+    "6",
+    "8"
+   ],
+   [
+    "S23",
+    "A",
+    "3",
+    "4",
+    "3",
+    "3",
+    "4",
+    "5",
+    "4",
+    "4",
+    "6",
+    "8",
+    "8",
+    "5",
+    "7",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S24",
+    "A",
+    "1",
+    "2",
+    "5",
+    "5",
+    "5",
+    "6",
+    "4",
+    "4",
+    "5",
+    "7",
+    "6",
+    "8",
+    "6",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S29",
+    "A",
+    "1",
+    "3",
+    "4",
+    "3",
+    "5",
+    "7",
+    "6",
+    "5",
+    "5",
+    "7",
+    "8",
+    "5",
+    "5",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S31",
+    "A",
+    "3",
+    "4",
+    "4",
+    "4",
+    "5",
+    "6",
+    "6",
+    "6",
+    "6",
+    "6",
+    "7",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S32",
+    "A",
+    "1",
+    "3",
+    "6",
+    "4",
+    "4",
+    "6",
+    "3",
+    "6",
+    "5",
+    "7",
+    "7",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S35",
+    "A",
+    "2",
+    "4",
+    "2",
+    "5",
+    "2",
+    "5",
+    "4",
+    "5",
+    "6",
+    "7",
+    "5",
+    "7",
+    "8",
+    "8",
+    "8",
+    "8"
+   ],
+   [
+    "S36",
+    "A",
+    "1",
+    "2",
+    "0",
+    "2",
+    "0",
+    "2",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "2"
+   ],
+   [
+    "S37",
+    "A",
+    "1",
+    "0",
+    "2",
+    "0",
+    "0",
+    "1",
+    "1",
+    "1",
+    "0",
+    "1",
+    "2",
+    "1",
+    "0",
+    "1",
+    "1",
+    "1"
+   ],
+   [
+    "S39",
+    "A",
+    "3",
+    "4",
+    "3",
+    "3",
+    "3",
+    "5",
+    "5",
+    "5",
+    "6",
+    "7",
+    "8",
+    "6",
+    "8",
+    "8",
+    "8",
+    "8"
+   ]
+  ],
+  "note": "-: session missed. The six students who usually tried first are S03, S15, S16, S19, S36 and S37.",
+  "small": true,
+  "widths": [
+   8,
+   6,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ]
+ },
+ "rawminutes": {
+  "caption": "Minutes of the 30 spent working on problems, by every student in every session.",
+  "header": [
+   "Student",
+   "Group",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "rows": [
+   [
+    "S01",
+    "L",
+    "28",
+    "26",
+    "30",
+    "29",
+    "26",
+    "29",
+    "27",
+    "29",
+    "26",
+    "30",
+    "30",
+    "28",
+    "28",
+    "28",
+    "28",
+    "30"
+   ],
+   [
+    "S02",
+    "L",
+    "29",
+    "29",
+    "28",
+    "26",
+    "29",
+    "30",
+    "29",
+    "28",
+    "29",
+    "28",
+    "30",
+    "29",
+    "30",
+    "30",
+    "29",
+    "27"
+   ],
+   [
+    "S03",
+    "A",
+    "25",
+    "24",
+    "22",
+    "18",
+    "26",
+    "24",
+    "22",
+    "28",
+    "26",
+    "21",
+    "24",
+    "26",
+    "27",
+    "22",
+    "22",
+    "23"
+   ],
+   [
+    "S04",
+    "L",
+    "27",
+    "28",
+    "28",
+    "29",
+    "29",
+    "28",
+    "28",
+    "28",
+    "30",
+    "29",
+    "30",
+    "29",
+    "29",
+    "30",
+    "28",
+    "29"
+   ],
+   [
+    "S05",
+    "A",
+    "18",
+    "19",
+    "18",
+    "21",
+    "24",
+    "18",
+    "19",
+    "21",
+    "19",
+    "16",
+    "16",
+    "14",
+    "19",
+    "20",
+    "18",
+    "19"
+   ],
+   [
+    "S06",
+    "L",
+    "27",
+    "29",
+    "29",
+    "28",
+    "28",
+    "28",
+    "25",
+    "28",
+    "30",
+    "28",
+    "28",
+    "29",
+    "30",
+    "30",
+    "29",
+    "29"
+   ],
+   [
+    "S07",
+    "A",
+    "20",
+    "19",
+    "15",
+    "21",
+    "22",
+    "19",
+    "18",
+    "18",
+    "-",
+    "18",
+    "20",
+    "16",
+    "22",
+    "19",
+    "14",
+    "19"
+   ],
+   [
+    "S08",
+    "A",
+    "18",
+    "20",
+    "15",
+    "14",
+    "15",
+    "18",
+    "17",
+    "17",
+    "22",
+    "19",
+    "16",
+    "19",
+    "16",
+    "19",
+    "23",
+    "18"
+   ],
+   [
+    "S09",
+    "A",
+    "16",
+    "16",
+    "17",
+    "18",
+    "17",
+    "12",
+    "20",
+    "18",
+    "16",
+    "17",
+    "18",
+    "18",
+    "16",
+    "22",
+    "15",
+    "20"
+   ],
+   [
+    "S10",
+    "A",
+    "14",
+    "17",
+    "16",
+    "22",
+    "15",
+    "16",
+    "17",
+    "16",
+    "16",
+    "21",
+    "15",
+    "20",
+    "18",
+    "12",
+    "20",
+    "17"
+   ],
+   [
+    "S11",
+    "A",
+    "14",
+    "17",
+    "16",
+    "16",
+    "15",
+    "19",
+    "19",
+    "18",
+    "22",
+    "14",
+    "18",
+    "15",
+    "22",
+    "19",
+    "18",
+    "20"
+   ],
+   [
+    "S12",
+    "L",
+    "29",
+    "30",
+    "29",
+    "29",
+    "30",
+    "29",
+    "30",
+    "30",
+    "27",
+    "29",
+    "28",
+    "27",
+    "27",
+    "28",
+    "28",
+    "28"
+   ],
+   [
+    "S13",
+    "L",
+    "30",
+    "26",
+    "27",
+    "29",
+    "27",
+    "27",
+    "30",
+    "27",
+    "28",
+    "29",
+    "28",
+    "29",
+    "30",
+    "28",
+    "29",
+    "30"
+   ],
+   [
+    "S14",
+    "L",
+    "28",
+    "29",
+    "28",
+    "28",
+    "30",
+    "29",
+    "28",
+    "28",
+    "30",
+    "29",
+    "29",
+    "28",
+    "27",
+    "28",
+    "30",
+    "30"
+   ],
+   [
+    "S15",
+    "A",
+    "23",
+    "20",
+    "27",
+    "28",
+    "24",
+    "20",
+    "20",
+    "23",
+    "25",
+    "24",
+    "28",
+    "23",
+    "23",
+    "22",
+    "24",
+    "23"
+   ],
+   [
+    "S16",
+    "A",
+    "27",
+    "28",
+    "28",
+    "22",
+    "25",
+    "23",
+    "19",
+    "21",
+    "30",
+    "27",
+    "23",
+    "23",
+    "28",
+    "26",
+    "26",
+    "26"
+   ],
+   [
+    "S17",
+    "L",
+    "29",
+    "30",
+    "27",
+    "28",
+    "29",
+    "28",
+    "29",
+    "28",
+    "28",
+    "28",
+    "28",
+    "28",
+    "26",
+    "28",
+    "28",
+    "28"
+   ],
+   [
+    "S18",
+    "L",
+    "28",
+    "29",
+    "27",
+    "30",
+    "27",
+    "29",
+    "27",
+    "30",
+    "27",
+    "29",
+    "29",
+    "28",
+    "29",
+    "29",
+    "28",
+    "27"
+   ],
+   [
+    "S19",
+    "A",
+    "30",
+    "23",
+    "24",
+    "24",
+    "22",
+    "28",
+    "24",
+    "27",
+    "27",
+    "26",
+    "24",
+    "27",
+    "26",
+    "20",
+    "23",
+    "26"
+   ],
+   [
+    "S20",
+    "L",
+    "29",
+    "30",
+    "30",
+    "29",
+    "28",
+    "29",
+    "29",
+    "28",
+    "29",
+    "28",
+    "27",
+    "27",
+    "30",
+    "26",
+    "28",
+    "30"
+   ],
+   [
+    "S21",
+    "A",
+    "16",
+    "19",
+    "16",
+    "13",
+    "18",
+    "19",
+    "19",
+    "13",
+    "15",
+    "13",
+    "12",
+    "19",
+    "21",
+    "17",
+    "18",
+    "18"
+   ],
+   [
+    "S22",
+    "L",
+    "30",
+    "29",
+    "27",
+    "30",
+    "29",
+    "28",
+    "28",
+    "28",
+    "30",
+    "26",
+    "27",
+    "30",
+    "28",
+    "30",
+    "30",
+    "27"
+   ],
+   [
+    "S23",
+    "A",
+    "18",
+    "20",
+    "14",
+    "15",
+    "17",
+    "20",
+    "22",
+    "15",
+    "17",
+    "20",
+    "19",
+    "17",
+    "19",
+    "20",
+    "15",
+    "13"
+   ],
+   [
+    "S24",
+    "A",
+    "19",
+    "12",
+    "16",
+    "16",
+    "16",
+    "14",
+    "21",
+    "21",
+    "17",
+    "18",
+    "14",
+    "18",
+    "18",
+    "12",
+    "19",
+    "20"
+   ],
+   [
+    "S25",
+    "L",
+    "30",
+    "29",
+    "27",
+    "30",
+    "29",
+    "29",
+    "29",
+    "29",
+    "28",
+    "29",
+    "28",
+    "29",
+    "29",
+    "29",
+    "30",
+    "29"
+   ],
+   [
+    "S26",
+    "L",
+    "28",
+    "28",
+    "28",
+    "30",
+    "29",
+    "26",
+    "30",
+    "30",
+    "29",
+    "27",
+    "28",
+    "29",
+    "28",
+    "30",
+    "27",
+    "28"
+   ],
+   [
+    "S27",
+    "L",
+    "27",
+    "28",
+    "27",
+    "26",
+    "28",
+    "28",
+    "29",
+    "30",
+    "29",
+    "28",
+    "30",
+    "30",
+    "30",
+    "29",
+    "26",
+    "29"
+   ],
+   [
+    "S28",
+    "L",
+    "28",
+    "30",
+    "30",
+    "27",
+    "30",
+    "30",
+    "28",
+    "30",
+    "29",
+    "30",
+    "30",
+    "-",
+    "28",
+    "30",
+    "30",
+    "28"
+   ],
+   [
+    "S29",
+    "A",
+    "18",
+    "16",
+    "17",
+    "14",
+    "14",
+    "19",
+    "19",
+    "17",
+    "15",
+    "19",
+    "18",
+    "16",
+    "18",
+    "21",
+    "20",
+    "18"
+   ],
+   [
+    "S30",
+    "L",
+    "29",
+    "30",
+    "29",
+    "29",
+    "30",
+    "28",
+    "28",
+    "29",
+    "28",
+    "28",
+    "28",
+    "27",
+    "28",
+    "28",
+    "28",
+    "27"
+   ],
+   [
+    "S31",
+    "A",
+    "18",
+    "21",
+    "20",
+    "20",
+    "17",
+    "13",
+    "16",
+    "14",
+    "19",
+    "18",
+    "16",
+    "16",
+    "18",
+    "24",
+    "20",
+    "16"
+   ],
+   [
+    "S32",
+    "A",
+    "19",
+    "21",
+    "20",
+    "19",
+    "16",
+    "17",
+    "19",
+    "16",
+    "17",
+    "14",
+    "16",
+    "16",
+    "20",
+    "18",
+    "20",
+    "12"
+   ],
+   [
+    "S33",
+    "L",
+    "26",
+    "29",
+    "30",
+    "28",
+    "29",
+    "29",
+    "28",
+    "29",
+    "30",
+    "27",
+    "30",
+    "29",
+    "29",
+    "29",
+    "30",
+    "30"
+   ],
+   [
+    "S34",
+    "L",
+    "29",
+    "29",
+    "29",
+    "29",
+    "30",
+    "29",
+    "26",
+    "28",
+    "28",
+    "28",
+    "28",
+    "29",
+    "30",
+    "30",
+    "30",
+    "30"
+   ],
+   [
+    "S35",
+    "A",
+    "16",
+    "14",
+    "14",
+    "15",
+    "20",
+    "17",
+    "16",
+    "16",
+    "18",
+    "17",
+    "18",
+    "15",
+    "18",
+    "18",
+    "14",
+    "18"
+   ],
+   [
+    "S36",
+    "A",
+    "28",
+    "22",
+    "24",
+    "26",
+    "28",
+    "20",
+    "22",
+    "27",
+    "26",
+    "26",
+    "22",
+    "22",
+    "22",
+    "26",
+    "21",
+    "27"
+   ],
+   [
+    "S37",
+    "A",
+    "26",
+    "24",
+    "25",
+    "26",
+    "24",
+    "30",
+    "20",
+    "19",
+    "27",
+    "27",
+    "25",
+    "25",
+    "25",
+    "30",
+    "26",
+    "24"
+   ],
+   [
+    "S38",
+    "L",
+    "29",
+    "30",
+    "27",
+    "28",
+    "30",
+    "30",
+    "28",
+    "29",
+    "30",
+    "28",
+    "28",
+    "29",
+    "30",
+    "30",
+    "30",
+    "29"
+   ],
+   [
+    "S39",
+    "A",
+    "18",
+    "22",
+    "17",
+    "15",
+    "20",
+    "16",
+    "16",
+    "18",
+    "20",
+    "18",
+    "8",
+    "19",
+    "17",
+    "15",
+    "16",
+    "14"
+   ],
+   [
+    "S40",
+    "L",
+    "28",
+    "29",
+    "28",
+    "28",
+    "28",
+    "28",
+    "29",
+    "29",
+    "28",
+    "30",
+    "27",
+    "29",
+    "30",
+    "28",
+    "30",
+    "28"
+   ]
+  ],
+  "note": "Rounded to whole minutes. Group: A assistant group, L alone group. -: session missed.",
+  "small": true,
+  "widths": [
+   8,
+   6,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ]
+ },
+ "rawsignal": {
+  "caption": "Effort signal of every student in every session.",
+  "header": [
+   "Student",
+   "Group",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "7",
+   "8",
+   "9",
+   "10",
+   "11",
+   "12",
+   "13",
+   "14",
+   "15",
+   "16"
+  ],
+  "rows": [
+   [
+    "S01",
+    "L",
+    "47",
+    "47",
+    "47",
+    "44",
+    "52",
+    "55",
+    "40",
+    "50",
+    "43",
+    "38",
+    "47",
+    "48",
+    "45",
+    "42",
+    "46",
+    "46"
+   ],
+   [
+    "S02",
+    "L",
+    "36",
+    "37",
+    "32",
+    "38",
+    "42",
+    "47",
+    "40",
+    "43",
+    "42",
+    "46",
+    "37",
+    "31",
+    "38",
+    "43",
+    "37",
+    "43"
+   ],
+   [
+    "S03",
+    "A",
+    "42",
+    "27",
+    "39",
+    "35",
+    "25",
+    "37",
+    "27",
+    "29",
+    "30",
+    "24",
+    "31",
+    "31",
+    "36",
+    "30",
+    "22",
+    "35"
+   ],
+   [
+    "S04",
+    "L",
+    "43",
+    "43",
+    "47",
+    "45",
+    "39",
+    "37",
+    "38",
+    "43",
+    "42",
+    "28",
+    "46",
+    "32",
+    "42",
+    "39",
+    "38",
+    "42"
+   ],
+   [
+    "S05",
+    "A",
+    "33",
+    "32",
+    "37",
+    "28",
+    "21",
+    "29",
+    "30",
+    "29",
+    "25",
+    "27",
+    "20",
+    "28",
+    "22",
+    "24",
+    "29",
+    "20"
+   ],
+   [
+    "S06",
+    "L",
+    "40",
+    "34",
+    "35",
+    "32",
+    "35",
+    "33",
+    "38",
+    "34",
+    "33",
+    "30",
+    "25",
+    "37",
+    "28",
+    "31",
+    "27",
+    "30"
+   ],
+   [
+    "S07",
+    "A",
+    "39",
+    "35",
+    "31",
+    "33",
+    "34",
+    "23",
+    "23",
+    "30",
+    "-",
+    "27",
+    "32",
+    "25",
+    "23",
+    "28",
+    "28",
+    "25"
+   ],
+   [
+    "S08",
+    "A",
+    "34",
+    "27",
+    "33",
+    "32",
+    "21",
+    "21",
+    "15",
+    "14",
+    "21",
+    "23",
+    "20",
+    "21",
+    "19",
+    "16",
+    "28",
+    "15"
+   ],
+   [
+    "S09",
+    "A",
+    "32",
+    "23",
+    "25",
+    "22",
+    "25",
+    "14",
+    "21",
+    "23",
+    "18",
+    "20",
+    "18",
+    "17",
+    "20",
+    "24",
+    "13",
+    "16"
+   ],
+   [
+    "S10",
+    "A",
+    "36",
+    "28",
+    "21",
+    "29",
+    "26",
+    "27",
+    "27",
+    "24",
+    "25",
+    "23",
+    "19",
+    "26",
+    "19",
+    "26",
+    "20",
+    "29"
+   ],
+   [
+    "S11",
+    "A",
+    "26",
+    "28",
+    "28",
+    "25",
+    "23",
+    "26",
+    "29",
+    "26",
+    "25",
+    "25",
+    "27",
+    "25",
+    "26",
+    "23",
+    "23",
+    "15"
+   ],
+   [
+    "S12",
+    "L",
+    "41",
+    "32",
+    "36",
+    "-",
+    "41",
+    "38",
+    "36",
+    "30",
+    "43",
+    "42",
+    "37",
+    "36",
+    "40",
+    "39",
+    "38",
+    "32"
+   ],
+   [
+    "S13",
+    "L",
+    "47",
+    "38",
+    "43",
+    "46",
+    "43",
+    "47",
+    "46",
+    "41",
+    "49",
+    "43",
+    "39",
+    "44",
+    "38",
+    "46",
+    "48",
+    "49"
+   ],
+   [
+    "S14",
+    "L",
+    "40",
+    "38",
+    "42",
+    "37",
+    "38",
+    "36",
+    "40",
+    "39",
+    "39",
+    "43",
+    "42",
+    "41",
+    "37",
+    "44",
+    "38",
+    "39"
+   ],
+   [
+    "S15",
+    "A",
+    "39",
+    "40",
+    "37",
+    "32",
+    "37",
+    "36",
+    "32",
+    "32",
+    "27",
+    "33",
+    "31",
+    "37",
+    "28",
+    "30",
+    "26",
+    "30"
+   ],
+   [
+    "S16",
+    "A",
+    "47",
+    "42",
+    "39",
+    "38",
+    "43",
+    "36",
+    "37",
+    "30",
+    "37",
+    "39",
+    "33",
+    "38",
+    "26",
+    "40",
+    "34",
+    "34"
+   ],
+   [
+    "S17",
+    "L",
+    "42",
+    "38",
+    "45",
+    "38",
+    "42",
+    "49",
+    "40",
+    "47",
+    "36",
+    "44",
+    "42",
+    "38",
+    "46",
+    "46",
+    "54",
+    "39"
+   ],
+   [
+    "S18",
+    "L",
+    "52",
+    "47",
+    "45",
+    "48",
+    "40",
+    "47",
+    "45",
+    "48",
+    "46",
+    "47",
+    "49",
+    "42",
+    "44",
+    "45",
+    "51",
+    "49"
+   ],
+   [
+    "S19",
+    "A",
+    "36",
+    "40",
+    "33",
+    "34",
+    "41",
+    "37",
+    "34",
+    "29",
+    "35",
+    "35",
+    "37",
+    "29",
+    "33",
+    "29",
+    "37",
+    "36"
+   ],
+   [
+    "S20",
+    "L",
+    "25",
+    "38",
+    "40",
+    "37",
+    "41",
+    "40",
+    "34",
+    "40",
+    "32",
+    "35",
+    "45",
+    "35",
+    "35",
+    "39",
+    "35",
+    "38"
+   ],
+   [
+    "S21",
+    "A",
+    "37",
+    "38",
+    "33",
+    "28",
+    "26",
+    "32",
+    "25",
+    "39",
+    "31",
+    "24",
+    "22",
+    "23",
+    "32",
+    "32",
+    "22",
+    "34"
+   ],
+   [
+    "S22",
+    "L",
+    "37",
+    "34",
+    "34",
+    "33",
+    "32",
+    "40",
+    "32",
+    "35",
+    "25",
+    "32",
+    "39",
+    "31",
+    "28",
+    "35",
+    "31",
+    "35"
+   ],
+   [
+    "S23",
+    "A",
+    "35",
+    "34",
+    "30",
+    "23",
+    "23",
+    "23",
+    "27",
+    "22",
+    "25",
+    "24",
+    "25",
+    "21",
+    "17",
+    "16",
+    "24",
+    "19"
+   ],
+   [
+    "S24",
+    "A",
+    "24",
+    "22",
+    "24",
+    "21",
+    "21",
+    "23",
+    "16",
+    "20",
+    "33",
+    "25",
+    "26",
+    "14",
+    "17",
+    "21",
+    "14",
+    "19"
+   ],
+   [
+    "S25",
+    "L",
+    "33",
+    "39",
+    "37",
+    "35",
+    "36",
+    "38",
+    "-",
+    "37",
+    "37",
+    "39",
+    "40",
+    "37",
+    "39",
+    "37",
+    "44",
+    "37"
+   ],
+   [
+    "S26",
+    "L",
+    "40",
+    "45",
+    "43",
+    "39",
+    "43",
+    "33",
+    "49",
+    "43",
+    "36",
+    "43",
+    "44",
+    "50",
+    "38",
+    "44",
+    "41",
+    "45"
+   ],
+   [
+    "S27",
+    "L",
+    "42",
+    "43",
+    "42",
+    "38",
+    "40",
+    "47",
+    "51",
+    "38",
+    "42",
+    "51",
+    "41",
+    "46",
+    "40",
+    "36",
+    "46",
+    "34"
+   ],
+   [
+    "S28",
+    "L",
+    "29",
+    "30",
+    "41",
+    "36",
+    "39",
+    "33",
+    "38",
+    "33",
+    "44",
+    "30",
+    "31",
+    "-",
+    "35",
+    "36",
+    "28",
+    "35"
+   ],
+   [
+    "S29",
+    "A",
+    "31",
+    "25",
+    "26",
+    "28",
+    "22",
+    "26",
+    "20",
+    "29",
+    "21",
+    "17",
+    "24",
+    "26",
+    "24",
+    "20",
+    "15",
+    "14"
+   ],
+   [
+    "S30",
+    "L",
+    "29",
+    "46",
+    "43",
+    "43",
+    "39",
+    "39",
+    "40",
+    "41",
+    "37",
+    "37",
+    "44",
+    "42",
+    "45",
+    "39",
+    "44",
+    "38"
+   ],
+   [
+    "S31",
+    "A",
+    "41",
+    "35",
+    "21",
+    "32",
+    "34",
+    "37",
+    "35",
+    "22",
+    "23",
+    "24",
+    "20",
+    "27",
+    "25",
+    "18",
+    "27",
+    "24"
+   ],
+   [
+    "S32",
+    "A",
+    "32",
+    "32",
+    "29",
+    "25",
+    "27",
+    "20",
+    "27",
+    "21",
+    "23",
+    "25",
+    "31",
+    "21",
+    "29",
+    "27",
+    "26",
+    "20"
+   ],
+   [
+    "S33",
+    "L",
+    "48",
+    "41",
+    "46",
+    "50",
+    "48",
+    "46",
+    "42",
+    "45",
+    "41",
+    "47",
+    "47",
+    "52",
+    "48",
+    "-",
+    "42",
+    "45"
+   ],
+   [
+    "S34",
+    "L",
+    "42",
+    "40",
+    "36",
+    "33",
+    "28",
+    "40",
+    "32",
+    "34",
+    "39",
+    "36",
+    "47",
+    "37",
+    "41",
+    "42",
+    "38",
+    "43"
+   ],
+   [
+    "S35",
+    "A",
+    "35",
+    "30",
+    "35",
+    "24",
+    "35",
+    "34",
+    "24",
+    "34",
+    "24",
+    "33",
+    "33",
+    "33",
+    "20",
+    "27",
+    "32",
+    "27"
+   ],
+   [
+    "S36",
+    "A",
+    "42",
+    "42",
+    "39",
+    "40",
+    "32",
+    "34",
+    "42",
+    "31",
+    "28",
+    "37",
+    "29",
+    "34",
+    "36",
+    "34",
+    "37",
+    "35"
+   ],
+   [
+    "S37",
+    "A",
+    "38",
+    "41",
+    "37",
+    "28",
+    "34",
+    "30",
+    "33",
+    "30",
+    "30",
+    "32",
+    "35",
+    "28",
+    "42",
+    "31",
+    "29",
+    "32"
+   ],
+   [
+    "S38",
+    "L",
+    "44",
+    "44",
+    "29",
+    "32",
+    "39",
+    "37",
+    "37",
+    "36",
+    "45",
+    "42",
+    "41",
+    "43",
+    "35",
+    "36",
+    "43",
+    "40"
+   ],
+   [
+    "S39",
+    "A",
+    "36",
+    "31",
+    "24",
+    "22",
+    "28",
+    "29",
+    "23",
+    "23",
+    "30",
+    "21",
+    "30",
+    "21",
+    "20",
+    "21",
+    "21",
+    "15"
+   ],
+   [
+    "S40",
+    "L",
+    "55",
+    "43",
+    "42",
+    "41",
+    "47",
+    "37",
+    "38",
+    "33",
+    "52",
+    "47",
+    "40",
+    "36",
+    "48",
+    "47",
+    "37",
+    "37"
+   ]
+  ],
+  "note": "Rise above rest in per cent, rounded. Group: A assistant group, L alone group. -: session missed or recording lost.",
+  "small": true,
+  "widths": [
+   8,
+   6,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4
+  ]
+ },
+ "examples": {
+  "caption": "Three students session by session: problems solved (of 8), effort signal and problems begun by pasting (of 8).",
+  "header": [
+   "Session",
+   "S06 solved",
+   "S06 signal",
+   "S06 pasted",
+   "S08 solved",
+   "S08 signal",
+   "S08 pasted",
+   "S36 solved",
+   "S36 signal",
+   "S36 pasted"
+  ],
+  "rows": [
+   [
+    "1",
+    "2",
+    "40",
+    "",
+    "7",
+    "34",
+    "4",
+    "7",
+    "42",
+    "1"
+   ],
+   [
+    "2",
+    "2",
+    "34",
+    "",
+    "7",
+    "27",
+    "2",
+    "8",
+    "42",
+    "2"
+   ],
+   [
+    "3",
+    "3",
+    "35",
+    "",
+    "7",
+    "33",
+    "2",
+    "6",
+    "39",
+    "0"
+   ],
+   [
+    "4",
+    "4",
+    "32",
+    "",
+    "7",
+    "32",
+    "5",
+    "7",
+    "40",
+    "2"
+   ],
+   [
+    "5",
+    "4",
+    "35",
+    "",
+    "7",
+    "21",
+    "7",
+    "5",
+    "32",
+    "0"
+   ],
+   [
+    "6",
+    "2",
+    "33",
+    "",
+    "7",
+    "21",
+    "3",
+    "8",
+    "34",
+    "2"
+   ],
+   [
+    "7",
+    "3",
+    "38",
+    "",
+    "8",
+    "15",
+    "5",
+    "8",
+    "42",
+    "1"
+   ],
+   [
+    "8",
+    "3",
+    "34",
+    "",
+    "6",
+    "14",
+    "5",
+    "8",
+    "31",
+    "1"
+   ],
+   [
+    "9",
+    "2",
+    "33",
+    "",
+    "7",
+    "21",
+    "5",
+    "6",
+    "28",
+    "0"
+   ],
+   [
+    "10",
+    "4",
+    "30",
+    "",
+    "6",
+    "23",
+    "6",
+    "8",
+    "37",
+    "1"
+   ],
+   [
+    "11",
+    "3",
+    "25",
+    "",
+    "8",
+    "20",
+    "6",
+    "6",
+    "29",
+    "0"
+   ],
+   [
+    "12",
+    "5",
+    "37",
+    "",
+    "7",
+    "21",
+    "7",
+    "6",
+    "34",
+    "0"
+   ],
+   [
+    "13",
+    "4",
+    "28",
+    "",
+    "8",
+    "19",
+    "6",
+    "6",
+    "36",
+    "1"
+   ],
+   [
+    "14",
+    "4",
+    "31",
+    "",
+    "6",
+    "16",
+    "8",
+    "5",
+    "34",
+    "1"
+   ],
+   [
+    "15",
+    "4",
+    "27",
+    "",
+    "8",
+    "28",
+    "8",
+    "6",
+    "37",
+    "1"
+   ],
+   [
+    "16",
+    "5",
+    "30",
+    "",
+    "7",
+    "15",
+    "8",
+    "8",
+    "35",
+    "2"
+   ]
+  ],
+  "note": "S06: alone group (no assistant, so no pasting). S08: assistant group. S36: assistant group, one of the six who usually tried first.",
+  "small": true
+ },
+ "tf_periods": {
+  "caption": "Assistant group by period: the six students who usually tried first and the fourteen others.",
+  "header": [
+   "Period",
+   "Tried first: solved",
+   "Tried first: signal",
+   "Tried first: begun by pasting",
+   "Others: solved",
+   "Others: signal",
+   "Others: begun by pasting"
+  ],
+  "rows": [
+   [
+    "Sessions 1 to 4",
+    "6.96",
+    "37.8",
+    "14%",
+    "6.96",
+    "29.7",
+    "39%"
+   ],
+   [
+    "Sessions 5 to 8",
+    "7.25",
+    "33.6",
+    "9%",
+    "7.07",
+    "25.5",
+    "59%"
+   ],
+   [
+    "Sessions 9 to 12",
+    "6.96",
+    "32.5",
+    "11%",
+    "7.22",
+    "24.3",
+    "82%"
+   ],
+   [
+    "Sessions 13 to 16",
+    "6.67",
+    "32.5",
+    "10%",
+    "7.39",
+    "22.3",
+    "96%"
+   ]
+  ],
+  "note": "Means over all student sessions of the period. Not a comparison by lot."
+ },
+ "models": {
+  "caption": "Linear models for the final test (problems solved of 20), 40 students.",
+  "header": [
+   "",
+   "Model 1",
+   "Model 2",
+   "Model 3"
+  ],
+  "rows": [
+   [
+    "Constant",
+    "14.00 (12.44 to 15.56)",
+    "3.20 (0.54 to 5.87)",
+    "3.78 (1.11 to 6.46)"
+   ],
+   [
+    "Assistant group (against the alone group)",
+    "-5.00 (-7.21 to -2.79)",
+    "-4.61 (-5.92 to -3.30)",
+    "-4.61 (-5.89 to -3.33)"
+   ],
+   [
+    "Pre-test (per problem solved)",
+    "",
+    "1.12 (0.86 to 1.38)",
+    "1.12 (0.86 to 1.37)"
+   ],
+   [
+    "School 2 (against school 1)",
+    "",
+    "",
+    "-1.13 (-2.41 to 0.15)"
+   ],
+   [
+    "Residual standard deviation",
+    "3.57",
+    "2.11",
+    "2.06"
+   ],
+   [
+    "Share of the spread explained (R squared)",
+    "0.34",
+    "0.78",
+    "0.79"
+   ]
+  ],
+  "note": "Estimates with 95% intervals. Model 1: group only. Model 2: group and pre-test (main adjusted analysis of the plan). Model 3: group, pre-test and school."
+ },
+ "timeline": {
+  "caption": "Timeline of the study.",
+  "header": [
+   "When",
+   "What"
+  ],
+  "rows": [
+   [
+    "2023",
+    "Laboratory check of the band by the Sensor Laboratory (Appendix D)"
+   ],
+   [
+    "May 2024",
+    "Approval by the review board of the Flood Street Institute for Learning"
+   ],
+   [
+    "June 2024",
+    "Letter to 212 students of both schools; information evenings; pilot of the 168 problems at a third school"
+   ],
+   [
+    "9 September 2024",
+    "Analysis plan deposited with the review board (Appendix F)"
+   ],
+   [
+    "16 and 17 September 2024",
+    "Form and pre-test; pre-test marked"
+   ],
+   [
+    "18 September 2024",
+    "Assignment by lot"
+   ],
+   [
+    "23 September to 17 December 2024",
+    "Sessions 1 to 13"
+   ],
+   [
+    "4 November 2024",
+    "Note to the plan: coding of requests by kind"
+   ],
+   [
+    "23 December 2024 to 10 January 2025",
+    "Winter break, no sessions"
+   ],
+   [
+    "13 January to 28 January 2025",
+    "Sessions 14 to 16"
+   ],
+   [
+    "13 January 2025",
+    "Note to the plan: rule for the students who usually tried first"
+   ],
+   [
+    "3 and 4 February 2025",
+    "Final test"
+   ],
+   [
+    "February and March 2025",
+    "Marking, processing of the recordings, coding, analysis"
+   ],
+   [
+    "14 April 2025",
+    "Paper sent to the journal"
+   ]
+  ],
+  "note": "Sessions took place on Mondays in school 1 and on Tuesdays in school 2.",
+  "widths": [
+   32,
+   68
+  ]
+ }
+}

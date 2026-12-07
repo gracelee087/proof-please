@@ -1,0 +1,32 @@
+report,kind,week,words,in_headline,gave_group_size,said_test_after_one_week,mentioned_try_first,quoted_no_damage,linked_to_study
+R01,School or parents' newsletter,2,harm,False,False,False,False,False,True
+R02,News website,1,rot+damage,False,False,True,False,False,False
+R03,School or parents' newsletter,3,damage,True,False,True,False,False,True
+R04,Radio or television,2,rot,True,False,False,False,False,False
+R05,Post on a social network,4,rot+damage,True,False,False,False,False,False
+R06,School or parents' newsletter,4,,False,True,True,False,False,True
+R07,Radio or television,2,harm,True,False,False,True,True,False
+R08,Newspaper article,2,,False,False,False,False,False,True
+R09,Radio or television,3,,False,False,False,True,False,False
+R10,Post on a social network,3,,False,False,False,False,False,False
+R11,Post on a social network,2,damage,False,False,False,False,False,True
+R12,News website,1,harm,True,False,False,False,False,True
+R13,Radio or television,2,rot+harm,False,False,False,False,False,False
+R14,Newspaper article,2,damage+harm,False,False,False,False,False,True
+R15,News website,3,,False,False,True,False,False,False
+R16,Radio or television,1,,False,False,False,True,True,False
+R17,News website,1,damage,True,True,False,False,False,False
+R18,Newspaper article,1,,False,False,False,False,False,False
+R19,Newspaper article,1,harm,False,True,False,False,False,False
+R20,News website,3,damage,True,False,False,False,False,False
+R21,Post on a social network,1,rot+damage,False,False,False,False,False,True
+R22,Post on a social network,1,rot+damage,False,False,False,False,False,True
+R23,Newspaper article,1,,False,False,False,False,False,False
+R24,Newspaper article,1,,False,True,False,False,False,True
+R25,News website,3,,False,False,False,False,False,False
+R26,News website,3,damage,True,False,True,False,False,False
+R27,Newspaper article,1,,False,False,False,False,False,False
+R28,News website,1,,False,False,False,False,False,False
+R29,Newspaper article,1,damage,True,False,False,False,True,False
+R30,Newspaper article,1,harm,False,False,False,False,True,True
+R31,Post on a social network,2,harm,True,False,False,False,False,False

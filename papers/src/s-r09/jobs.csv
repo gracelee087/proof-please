@@ -1,0 +1,901 @@
+job,family,name,tasks,yes,partly,no,score
+J001,O,Payroll clerk,9,0.8,0.16,0.04,0.88
+J002,O,Accounts clerk,14,0.1441,0.6917,0.1642,0.49
+J003,O,Data entry clerk,12,0.5533,0.3974,0.0493,0.752
+J004,O,Office manager,16,0.1902,0.3064,0.5034,0.3434
+J005,O,Receptionist,20,0.7053,0.166,0.1287,0.7883
+J006,O,Legal secretary,8,0.5012,0.2693,0.2295,0.6358
+J007,O,Insurance claims clerk,16,0.3691,0.2971,0.3338,0.5177
+J008,O,Bank clerk,8,0.3554,0.3545,0.2901,0.5327
+J009,O,Tax adviser's assistant,11,0.1427,0.6008,0.2565,0.4431
+J010,O,Personnel officer,15,0.7745,0.0966,0.1289,0.8228
+J011,O,Purchasing clerk,12,0.7343,0.1633,0.1024,0.816
+J012,O,Invoice clerk,12,0.5176,0.2475,0.2349,0.6414
+J013,O,Archive clerk,8,0.7198,0.122,0.1581,0.7808
+J014,O,School secretary,9,0.3004,0.3787,0.3209,0.4897
+J015,O,Medical records clerk,10,0.0887,0.412,0.4992,0.2947
+J016,O,Sales administrator,17,0.3843,0.4854,0.1304,0.6269
+J017,O,Property manager,14,0.165,0.5418,0.2932,0.4359
+J018,O,Customs clerk,16,0.6184,0.3504,0.0313,0.7935
+J019,O,Book-keeper,14,0.3671,0.226,0.4069,0.4801
+J020,O,Logistics planner,17,0.1902,0.1727,0.6372,0.2765
+J021,O,Office and administration job 1,14,0.7806,0.0758,0.1436,0.8185
+J022,O,Office and administration job 2,14,0.6631,0.1734,0.1635,0.7498
+J023,O,Office and administration job 3,14,0.5427,0.3381,0.1192,0.7117
+J024,O,Office and administration job 4,11,0.3984,0.4351,0.1665,0.6159
+J025,O,Office and administration job 5,15,0.5232,0.4314,0.0454,0.7389
+J026,O,Office and administration job 6,20,0.509,0.2099,0.2811,0.6139
+J027,O,Office and administration job 7,16,0.7658,0.1096,0.1246,0.8206
+J028,O,Office and administration job 8,12,0.1061,0.7674,0.1266,0.4897
+J029,O,Office and administration job 9,20,0.1772,0.4671,0.3556,0.4108
+J030,O,Office and administration job 10,15,0.5788,0.3118,0.1095,0.7347
+J031,O,Office and administration job 11,17,0.2821,0.3227,0.3952,0.4434
+J032,O,Office and administration job 12,12,0.7449,0.1541,0.101,0.822
+J033,O,Office and administration job 13,8,0.4745,0.3927,0.1327,0.6709
+J034,O,Office and administration job 14,14,0.3945,0.3807,0.2248,0.5849
+J035,O,Office and administration job 15,18,0.7271,0.1122,0.1606,0.7833
+J036,O,Office and administration job 16,16,0.5627,0.3804,0.0569,0.7529
+J037,O,Office and administration job 17,17,0.5172,0.399,0.0838,0.7167
+J038,O,Office and administration job 18,15,0.6702,0.254,0.0758,0.7972
+J039,O,Office and administration job 19,19,0.7547,0.1251,0.1202,0.8173
+J040,O,Office and administration job 20,14,0.1648,0.458,0.3772,0.3938
+J041,O,Office and administration job 21,18,0.7135,0.2079,0.0786,0.8174
+J042,O,Office and administration job 22,19,0.5422,0.3449,0.1129,0.7146
+J043,O,Office and administration job 23,20,0.5925,0.3008,0.1067,0.7429
+J044,O,Office and administration job 24,17,0.0526,0.5802,0.3672,0.3427
+J045,O,Office and administration job 25,11,0.5954,0.3458,0.0588,0.7683
+J046,O,Office and administration job 26,15,0.6738,0.2445,0.0817,0.796
+J047,O,Office and administration job 27,19,0.5219,0.298,0.1801,0.6709
+J048,O,Office and administration job 28,18,0.6696,0.2999,0.0305,0.8196
+J049,O,Office and administration job 29,17,0.693,0.13,0.177,0.758
+J050,O,Office and administration job 30,15,0.6227,0.2107,0.1666,0.728
+J051,O,Office and administration job 31,13,0.6064,0.2332,0.1604,0.723
+J052,O,Office and administration job 32,12,0.3651,0.3513,0.2836,0.5408
+J053,O,Office and administration job 33,10,0.6154,0.2675,0.1171,0.7492
+J054,O,Office and administration job 34,9,0.1897,0.5644,0.2459,0.4719
+J055,O,Office and administration job 35,15,0.166,0.6974,0.1366,0.5147
+J056,O,Office and administration job 36,13,0.7443,0.095,0.1606,0.7919
+J057,O,Office and administration job 37,14,0.653,0.1407,0.2062,0.7234
+J058,O,Office and administration job 38,11,0.5554,0.2213,0.2233,0.666
+J059,O,Office and administration job 39,14,0.4377,0.4663,0.0959,0.6709
+J060,O,Office and administration job 40,18,0.4971,0.1748,0.3281,0.5845
+J061,O,Office and administration job 41,12,0.5627,0.3084,0.1289,0.7169
+J062,O,Office and administration job 42,15,0.5805,0.3109,0.1085,0.736
+J063,O,Office and administration job 43,19,0.5724,0.1971,0.2306,0.6709
+J064,O,Office and administration job 44,19,0.1917,0.4493,0.3591,0.4163
+J065,O,Office and administration job 45,13,0.122,0.4337,0.4443,0.3389
+J066,O,Office and administration job 46,12,0.37,0.5173,0.1127,0.6286
+J067,O,Office and administration job 47,15,0.5262,0.4103,0.0635,0.7313
+J068,O,Office and administration job 48,12,0.4684,0.498,0.0336,0.7174
+J069,O,Office and administration job 49,10,0.7056,0.1375,0.1569,0.7743
+J070,O,Office and administration job 50,14,0.3028,0.2387,0.4585,0.4222
+J071,O,Office and administration job 51,17,0.2721,0.193,0.5349,0.3686
+J072,O,Office and administration job 52,11,0.7048,0.2412,0.054,0.8254
+J073,O,Office and administration job 53,15,0.6473,0.1872,0.1655,0.7409
+J074,O,Office and administration job 54,13,0.6094,0.3131,0.0775,0.7659
+J075,O,Office and administration job 55,11,0.6858,0.2861,0.0281,0.8288
+J076,O,Office and administration job 56,13,0.4774,0.2485,0.2741,0.6016
+J077,O,Office and administration job 57,12,0.1474,0.774,0.0786,0.5344
+J078,O,Office and administration job 58,21,0.0653,0.6564,0.2783,0.3935
+J079,O,Office and administration job 59,11,0.1211,0.5854,0.2935,0.4138
+J080,O,Office and administration job 60,8,0.3025,0.6055,0.0921,0.6052
+J081,O,Office and administration job 61,19,0.4194,0.4034,0.1773,0.6211
+J082,O,Office and administration job 62,17,0.5676,0.3213,0.111,0.7283
+J083,O,Office and administration job 63,9,0.7188,0.187,0.0942,0.8123
+J084,O,Office and administration job 64,14,0.4187,0.386,0.1953,0.6117
+J085,O,Office and administration job 65,14,0.5981,0.3644,0.0374,0.7803
+J086,O,Office and administration job 66,17,0.248,0.4392,0.3128,0.4676
+J087,O,Office and administration job 67,12,0.6755,0.1253,0.1992,0.7382
+J088,O,Office and administration job 68,16,0.0641,0.6769,0.259,0.4026
+J089,O,Office and administration job 69,13,0.1049,0.686,0.2091,0.4479
+J090,O,Office and administration job 70,15,0.446,0.2636,0.2904,0.5778
+J091,O,Office and administration job 71,12,0.474,0.4738,0.0522,0.7109
+J092,O,Office and administration job 72,18,0.3467,0.4418,0.2115,0.5676
+J093,O,Office and administration job 73,10,0.6744,0.1574,0.1682,0.7531
+J094,O,Office and administration job 74,14,0.7479,0.118,0.1341,0.8069
+J095,O,Office and administration job 75,14,0.66,0.2133,0.1267,0.7667
+J096,O,Office and administration job 76,16,0.6906,0.172,0.1374,0.7766
+J097,O,Office and administration job 77,9,0.5314,0.4556,0.013,0.7592
+J098,O,Office and administration job 78,14,0.6095,0.3073,0.0833,0.7631
+J099,O,Office and administration job 79,11,0.5782,0.4073,0.0145,0.7819
+J100,O,Office and administration job 80,9,0.1369,0.7308,0.1323,0.5023
+J101,O,Office and administration job 81,17,0.6205,0.1851,0.1944,0.7131
+J102,O,Office and administration job 82,20,0.12,0.5746,0.3054,0.4073
+J103,O,Office and administration job 83,16,0.659,0.3336,0.0074,0.8258
+J104,O,Office and administration job 84,16,0.2917,0.5366,0.1717,0.56
+J105,O,Office and administration job 85,14,0.3709,0.5055,0.1236,0.6236
+J106,O,Office and administration job 86,17,0.5771,0.3888,0.0341,0.7715
+J107,O,Office and administration job 87,14,0.6574,0.2145,0.1281,0.7646
+J108,O,Office and administration job 88,14,0.7473,0.16,0.0927,0.8273
+J109,O,Office and administration job 89,14,0.5496,0.3672,0.0832,0.7332
+J110,O,Office and administration job 90,12,0.2901,0.1974,0.5124,0.3889
+J111,O,Office and administration job 91,10,0.5773,0.2742,0.1484,0.7144
+J112,O,Office and administration job 92,13,0.3262,0.2053,0.4685,0.4288
+J113,O,Office and administration job 93,14,0.4201,0.2971,0.2828,0.5686
+J114,O,Office and administration job 94,16,0.6812,0.1423,0.1765,0.7523
+J115,O,Office and administration job 95,14,0.1084,0.5212,0.3703,0.369
+J116,O,Office and administration job 96,14,0.5981,0.3084,0.0935,0.7523
+J117,O,Office and administration job 97,15,0.6514,0.1313,0.2174,0.717
+J118,O,Office and administration job 98,14,0.4385,0.2699,0.2916,0.5735
+J119,O,Office and administration job 99,18,0.55,0.4374,0.0126,0.7687
+J120,O,Office and administration job 100,15,0.3548,0.225,0.4202,0.4673
+J121,O,Office and administration job 101,8,0.7765,0.0546,0.1689,0.8038
+J122,O,Office and administration job 102,10,0.6705,0.1766,0.1529,0.7588
+J123,O,Office and administration job 103,10,0.6567,0.1899,0.1533,0.7517
+J124,O,Office and administration job 104,11,0.083,0.3505,0.5665,0.2583
+J125,O,Office and administration job 105,11,0.635,0.2763,0.0888,0.7731
+J126,O,Office and administration job 106,10,0.269,0.1937,0.5373,0.3659
+J127,O,Office and administration job 107,19,0.278,0.4385,0.2835,0.4973
+J128,O,Office and administration job 108,9,0.2803,0.3241,0.3956,0.4423
+J129,O,Office and administration job 109,14,0.6243,0.3379,0.0378,0.7932
+J130,O,Office and administration job 110,17,0.6347,0.1726,0.1927,0.721
+J131,O,Office and administration job 111,16,0.6114,0.3033,0.0853,0.763
+J132,O,Office and administration job 112,13,0.3069,0.3695,0.3235,0.4917
+J133,O,Office and administration job 113,13,0.4316,0.4253,0.1431,0.6442
+J134,O,Office and administration job 114,15,0.6991,0.1982,0.1027,0.7982
+J135,O,Office and administration job 115,9,0.5461,0.3736,0.0803,0.7329
+J136,O,Office and administration job 116,13,0.4211,0.3082,0.2707,0.5752
+J137,O,Office and administration job 117,16,0.6451,0.3064,0.0485,0.7983
+J138,O,Office and administration job 118,13,0.3116,0.2447,0.4437,0.4339
+J139,O,Office and administration job 119,13,0.607,0.1278,0.2652,0.6709
+J140,O,Office and administration job 120,12,0.5389,0.264,0.1971,0.6709
+J141,O,Office and administration job 121,13,0.6861,0.2061,0.1078,0.7891
+J142,O,Office and administration job 122,17,0.2284,0.5264,0.2452,0.4916
+J143,O,Office and administration job 123,11,0.0558,0.7295,0.2147,0.4206
+J144,O,Office and administration job 124,9,0.439,0.4637,0.0972,0.6709
+J145,O,Office and administration job 125,16,0.5798,0.3484,0.0718,0.754
+J146,O,Office and administration job 126,10,0.6475,0.2561,0.0964,0.7755
+J147,O,Office and administration job 127,22,0.1154,0.5496,0.3349,0.3902
+J148,O,Office and administration job 128,14,0.6659,0.2218,0.1123,0.7768
+J149,O,Office and administration job 129,8,0.7141,0.1294,0.1565,0.7788
+J150,O,Office and administration job 130,13,0.3668,0.2087,0.4245,0.4712
+J151,O,Office and administration job 131,13,0.1342,0.7472,0.1186,0.5078
+J152,O,Office and administration job 132,9,0.0746,0.3652,0.5602,0.2572
+J153,O,Office and administration job 133,14,0.3833,0.4133,0.2034,0.5899
+J154,O,Office and administration job 134,13,0.5463,0.2492,0.2045,0.6709
+J155,O,Office and administration job 135,15,0.1082,0.2347,0.6571,0.2256
+J156,O,Office and administration job 136,11,0.5007,0.4728,0.0265,0.7371
+J157,O,Office and administration job 137,15,0.5543,0.3614,0.0843,0.735
+J158,O,Office and administration job 138,12,0.6788,0.2323,0.0889,0.7949
+J159,O,Office and administration job 139,16,0.6329,0.3208,0.0463,0.7933
+J160,O,Office and administration job 140,18,0.5185,0.4319,0.0496,0.7345
+J161,O,Office and administration job 141,14,0.4396,0.2476,0.3128,0.5634
+J162,O,Office and administration job 142,10,0.6512,0.218,0.1308,0.7602
+J163,O,Office and administration job 143,12,0.6617,0.2539,0.0844,0.7887
+J164,O,Office and administration job 144,16,0.397,0.5152,0.0878,0.6546
+J165,O,Office and administration job 145,12,0.6478,0.2789,0.0733,0.7872
+J166,O,Office and administration job 146,9,0.1639,0.4802,0.3559,0.404
+J167,O,Office and administration job 147,8,0.1471,0.6133,0.2396,0.4537
+J168,O,Office and administration job 148,16,0.6693,0.1156,0.2151,0.7271
+J169,O,Office and administration job 149,15,0.3545,0.5733,0.0722,0.6411
+J170,O,Office and administration job 150,18,0.2693,0.3444,0.3863,0.4415
+J171,O,Office and administration job 151,14,0.6346,0.3183,0.0471,0.7937
+J172,O,Office and administration job 152,20,0.5353,0.4465,0.0183,0.7585
+J173,O,Office and administration job 153,16,0.583,0.1757,0.2412,0.6709
+J174,O,Office and administration job 154,17,0.3569,0.29,0.3531,0.5019
+J175,O,Office and administration job 155,10,0.6182,0.3348,0.0469,0.7857
+J176,O,Office and administration job 156,12,0.1253,0.3423,0.5324,0.2965
+J177,O,Office and administration job 157,15,0.2191,0.3554,0.4255,0.3968
+J178,O,Office and administration job 158,16,0.3856,0.5382,0.0762,0.6547
+J179,O,Office and administration job 159,15,0.6888,0.2077,0.1034,0.7927
+J180,O,Office and administration job 160,16,0.6001,0.2775,0.1224,0.7389
+J181,O,Office and administration job 161,15,0.289,0.3995,0.3115,0.4887
+J182,O,Office and administration job 162,13,0.1634,0.5785,0.258,0.4527
+J183,O,Office and administration job 163,17,0.5734,0.3587,0.0679,0.7528
+J184,O,Office and administration job 164,21,0.7123,0.1817,0.1059,0.8032
+J185,O,Office and administration job 165,12,0.0796,0.6141,0.3063,0.3866
+J186,O,Office and administration job 166,15,0.5013,0.4655,0.0331,0.7341
+J187,O,Office and administration job 167,16,0.0702,0.6766,0.2532,0.4085
+J188,O,Office and administration job 168,14,0.0704,0.684,0.2456,0.4124
+J189,O,Office and administration job 169,14,0.2771,0.6129,0.11,0.5835
+J190,O,Office and administration job 170,14,0.3823,0.266,0.3517,0.5153
+J191,O,Office and administration job 171,14,0.2272,0.4527,0.3201,0.4535
+J192,O,Office and administration job 172,17,0.5877,0.3576,0.0547,0.7665
+J193,O,Office and administration job 173,10,0.1344,0.3291,0.5365,0.2989
+J194,O,Office and administration job 174,16,0.2981,0.1626,0.5393,0.3794
+J195,O,Office and administration job 175,11,0.575,0.2854,0.1396,0.7177
+J196,O,Office and administration job 176,18,0.1392,0.4477,0.4131,0.363
+J197,O,Office and administration job 177,15,0.5978,0.3841,0.018,0.7899
+J198,O,Office and administration job 178,22,0.5968,0.2632,0.1399,0.7284
+J199,O,Office and administration job 179,16,0.6624,0.2198,0.1178,0.7723
+J200,O,Office and administration job 180,18,0.3091,0.5196,0.1713,0.5689
+J201,O,Office and administration job 181,16,0.0529,0.6349,0.3122,0.3704
+J202,O,Office and administration job 182,19,0.0948,0.4171,0.4881,0.3033
+J203,O,Office and administration job 183,13,0.1952,0.6615,0.1433,0.5259
+J204,O,Office and administration job 184,15,0.2735,0.6779,0.0486,0.6124
+J205,O,Office and administration job 185,18,0.6805,0.1578,0.1617,0.7594
+J206,O,Office and administration job 186,14,0.6732,0.2843,0.0426,0.8153
+J207,O,Office and administration job 187,9,0.1707,0.5577,0.2716,0.4495
+J208,O,Office and administration job 188,14,0.0656,0.87,0.0644,0.5006
+J209,O,Office and administration job 189,12,0.7048,0.0914,0.2038,0.7505
+J210,O,Office and administration job 190,10,0.2308,0.555,0.2142,0.5083
+J211,O,Office and administration job 191,20,0.1064,0.4267,0.4669,0.3198
+J212,O,Office and administration job 192,9,0.5561,0.324,0.12,0.7181
+J213,O,Office and administration job 193,12,0.1681,0.5928,0.239,0.4646
+J214,O,Office and administration job 194,14,0.1453,0.4512,0.4036,0.3709
+J215,O,Office and administration job 195,11,0.6554,0.1527,0.1918,0.7318
+J216,O,Office and administration job 196,16,0.776,0.0716,0.1525,0.8117
+J217,O,Office and administration job 197,17,0.2069,0.7375,0.0556,0.5757
+J218,O,Office and administration job 198,18,0.751,0.1041,0.1448,0.8031
+J219,O,Office and administration job 199,8,0.2765,0.4991,0.2244,0.5261
+J220,O,Office and administration job 200,8,0.1035,0.7247,0.1718,0.4659
+J221,O,Office and administration job 201,8,0.6777,0.1157,0.2066,0.7355
+J222,O,Office and administration job 202,16,0.546,0.3366,0.1174,0.7143
+J223,O,Office and administration job 203,16,0.6233,0.2316,0.1452,0.7391
+J224,O,Office and administration job 204,14,0.6445,0.3111,0.0444,0.8001
+J225,O,Office and administration job 205,12,0.1161,0.7826,0.1012,0.5074
+J226,O,Office and administration job 206,16,0.3419,0.3037,0.3544,0.4937
+J227,O,Office and administration job 207,13,0.5883,0.1653,0.2465,0.6709
+J228,O,Office and administration job 208,14,0.2996,0.3163,0.3841,0.4578
+J229,O,Office and administration job 209,11,0.5727,0.3764,0.0509,0.7609
+J230,O,Office and administration job 210,19,0.6468,0.2978,0.0554,0.7957
+J231,O,Office and administration job 211,15,0.301,0.6537,0.0453,0.6278
+J232,O,Office and administration job 212,16,0.6921,0.1916,0.1163,0.7879
+J233,O,Office and administration job 213,12,0.462,0.4149,0.1231,0.6694
+J234,O,Office and administration job 214,11,0.5751,0.3057,0.1192,0.7279
+J235,O,Office and administration job 215,16,0.1189,0.6263,0.2548,0.432
+J236,O,Office and administration job 216,15,0.6577,0.1902,0.1521,0.7528
+J237,O,Office and administration job 217,13,0.7177,0.1288,0.1534,0.7821
+J238,O,Office and administration job 218,11,0.3066,0.2615,0.4319,0.4373
+J239,O,Office and administration job 219,16,0.2644,0.3817,0.3539,0.4552
+J240,O,Office and administration job 220,8,0.5697,0.3872,0.0431,0.7633
+J241,O,Office and administration job 221,18,0.1612,0.5256,0.3132,0.424
+J242,O,Office and administration job 222,8,0.6357,0.1788,0.1855,0.7251
+J243,O,Office and administration job 223,13,0.5804,0.36,0.0596,0.7604
+J244,O,Office and administration job 224,16,0.3433,0.2924,0.3643,0.4895
+J245,O,Office and administration job 225,20,0.6981,0.1628,0.1391,0.7795
+J246,O,Office and administration job 226,15,0.5624,0.341,0.0966,0.7329
+J247,O,Office and administration job 227,19,0.1923,0.4871,0.3206,0.4358
+J248,O,Office and administration job 228,16,0.1444,0.6519,0.2038,0.4703
+J249,O,Office and administration job 229,8,0.751,0.1332,0.1158,0.8176
+J250,O,Office and administration job 230,13,0.2724,0.6313,0.0963,0.5881
+J251,O,Office and administration job 231,17,0.2747,0.1775,0.5478,0.3634
+J252,O,Office and administration job 232,16,0.6236,0.3498,0.0266,0.7985
+J253,O,Office and administration job 233,16,0.3669,0.4215,0.2116,0.5777
+J254,O,Office and administration job 234,8,0.4464,0.2204,0.3332,0.5566
+J255,O,Office and administration job 235,22,0.7676,0.1107,0.1217,0.8229
+J256,O,Office and administration job 236,10,0.2881,0.6276,0.0843,0.6019
+J257,O,Office and administration job 237,14,0.3329,0.333,0.3341,0.4994
+J258,O,Office and administration job 238,16,0.0746,0.7253,0.2,0.4373
+J259,O,Office and administration job 239,17,0.7864,0.0554,0.1583,0.814
+J260,O,Office and administration job 240,13,0.4037,0.2631,0.3332,0.5352
+J261,O,Office and administration job 241,14,0.3226,0.371,0.3064,0.5081
+J262,O,Office and administration job 242,9,0.7185,0.1365,0.145,0.7867
+J263,O,Office and administration job 243,11,0.7364,0.1638,0.0998,0.8183
+J264,O,Office and administration job 244,8,0.1593,0.6388,0.2019,0.4787
+J265,O,Office and administration job 245,11,0.0766,0.7719,0.1515,0.4625
+J266,O,Office and administration job 246,8,0.6924,0.2697,0.0379,0.8273
+J267,O,Office and administration job 247,11,0.493,0.295,0.2121,0.6405
+J268,O,Office and administration job 248,10,0.6641,0.2239,0.112,0.776
+J269,O,Office and administration job 249,18,0.4203,0.5011,0.0785,0.6709
+J270,O,Office and administration job 250,14,0.2743,0.3664,0.3593,0.4575
+J271,O,Office and administration job 251,15,0.3599,0.2565,0.3836,0.4881
+J272,O,Office and administration job 252,14,0.3111,0.3423,0.3466,0.4823
+J273,O,Office and administration job 253,13,0.5596,0.4135,0.0268,0.7664
+J274,O,Office and administration job 254,12,0.4462,0.4026,0.1511,0.6476
+J275,O,Office and administration job 255,19,0.2025,0.7406,0.0569,0.5728
+J276,O,Office and administration job 256,17,0.5127,0.1943,0.293,0.6099
+J277,O,Office and administration job 257,14,0.2,0.3259,0.4741,0.3629
+J278,O,Office and administration job 258,14,0.3847,0.2294,0.3859,0.4994
+J279,O,Office and administration job 259,11,0.6703,0.314,0.0158,0.8272
+J280,O,Office and administration job 260,9,0.5833,0.3655,0.0511,0.7661
+J281,O,Office and administration job 261,8,0.1342,0.3419,0.5239,0.3052
+J282,O,Office and administration job 262,10,0.6084,0.2874,0.1042,0.7521
+J283,O,Office and administration job 263,18,0.1219,0.3588,0.5193,0.3013
+J284,O,Office and administration job 264,9,0.3635,0.3572,0.2793,0.5421
+J285,O,Office and administration job 265,12,0.3501,0.3847,0.2653,0.5424
+J286,O,Office and administration job 266,15,0.6153,0.2728,0.1119,0.7517
+J287,O,Office and administration job 267,14,0.1572,0.2808,0.562,0.2976
+J288,O,Office and administration job 268,11,0.1645,0.4527,0.3828,0.3908
+J289,O,Office and administration job 269,11,0.0396,0.6946,0.2658,0.3869
+J290,O,Office and administration job 270,18,0.6652,0.3015,0.0334,0.8159
+J291,O,Office and administration job 271,15,0.6643,0.2888,0.0469,0.8087
+J292,O,Office and administration job 272,15,0.3741,0.3371,0.2888,0.5426
+J293,O,Office and administration job 273,21,0.6487,0.1359,0.2153,0.7167
+J294,O,Office and administration job 274,17,0.0957,0.5577,0.3466,0.3746
+J295,O,Office and administration job 275,22,0.1309,0.5911,0.2779,0.4265
+J296,O,Office and administration job 276,15,0.1781,0.6723,0.1495,0.5143
+J297,O,Office and administration job 277,13,0.5466,0.2486,0.2048,0.6709
+J298,O,Office and administration job 278,16,0.7505,0.1088,0.1406,0.805
+J299,O,Office and administration job 279,11,0.2856,0.345,0.3694,0.4581
+J300,O,Office and administration job 280,17,0.2767,0.6062,0.1171,0.5798
+J301,O,Office and administration job 281,9,0.0472,0.6964,0.2564,0.3954
+J302,O,Office and administration job 282,16,0.1169,0.6589,0.2243,0.4463
+J303,O,Office and administration job 283,14,0.378,0.5165,0.1056,0.6362
+J304,O,Office and administration job 284,16,0.6023,0.2343,0.1634,0.7194
+J305,O,Office and administration job 285,13,0.6022,0.3078,0.09,0.7561
+J306,O,Office and administration job 286,12,0.6084,0.3254,0.0662,0.7711
+J307,O,Office and administration job 287,19,0.2759,0.3484,0.3757,0.4501
+J308,O,Office and administration job 288,15,0.1985,0.2998,0.5017,0.3484
+J309,O,Office and administration job 289,16,0.1878,0.6886,0.1236,0.5321
+J310,O,Office and administration job 290,16,0.4992,0.4525,0.0483,0.7254
+J311,O,Office and administration job 291,16,0.608,0.3247,0.0673,0.7704
+J312,O,Office and administration job 292,13,0.3033,0.3732,0.3235,0.4899
+J313,O,Office and administration job 293,13,0.5973,0.1468,0.2559,0.6707
+J314,O,Office and administration job 294,15,0.5144,0.4448,0.0408,0.7368
+J315,O,Office and administration job 295,13,0.0966,0.8537,0.0497,0.5234
+J316,O,Office and administration job 296,11,0.6232,0.3237,0.0531,0.785
+J317,O,Office and administration job 297,17,0.67,0.2946,0.0354,0.8173
+J318,O,Office and administration job 298,18,0.0947,0.6749,0.2304,0.4321
+J319,O,Office and administration job 299,15,0.3042,0.5806,0.1152,0.5945
+J320,O,Office and administration job 300,11,0.4317,0.2675,0.3008,0.5655
+J321,O,Office and administration job 301,12,0.3103,0.416,0.2737,0.5183
+J322,O,Office and administration job 302,18,0.4282,0.2955,0.2763,0.5759
+J323,O,Office and administration job 303,12,0.5695,0.3018,0.1287,0.7204
+J324,O,Office and administration job 304,10,0.2005,0.2059,0.5936,0.3035
+J325,O,Office and administration job 305,13,0.1954,0.6339,0.1708,0.5123
+J326,O,Office and administration job 306,16,0.2868,0.2698,0.4434,0.4217
+J327,O,Office and administration job 307,19,0.6927,0.2713,0.036,0.8284
+J328,O,Office and administration job 308,10,0.5579,0.2234,0.2187,0.6696
+J329,O,Office and administration job 309,18,0.4739,0.1837,0.3424,0.5657
+J330,O,Office and administration job 310,8,0.7022,0.2067,0.0911,0.8056
+J331,S,Call centre worker,7,0.74,0.2,0.06,0.84
+J332,S,Shop assistant,11,0.1194,0.3783,0.5023,0.3086
+J333,S,Travel agent,22,0.3758,0.243,0.3811,0.4974
+J334,S,Estate agent,12,0.2934,0.2073,0.4994,0.397
+J335,S,Insurance salesperson,16,0.3111,0.2308,0.4581,0.4265
+J336,S,Waiter,13,0.3545,0.4991,0.1464,0.6041
+J337,S,Hotel receptionist,16,0.0325,0.5626,0.405,0.3138
+J338,S,Cashier,21,0.0101,0.1398,0.8501,0.08
+J339,S,Bank customer adviser,10,0.2098,0.563,0.2272,0.4913
+J340,S,Market trader,14,0.1397,0.4824,0.3779,0.3809
+J341,S,Ticket seller,18,0.2949,0.446,0.2592,0.5178
+J342,S,Car salesperson,19,0.3021,0.2617,0.4362,0.433
+J343,S,Florist,17,0.074,0.5815,0.3445,0.3648
+J344,S,Hairdresser,17,0.1507,0.4412,0.4081,0.3713
+J345,S,Tour guide,12,0.0402,0.5756,0.3842,0.328
+J346,S,Telephone sales worker,12,0.22,0.378,0.402,0.409
+J347,S,Funeral director,16,0.1495,0.5195,0.331,0.4092
+J348,S,Bar staff,9,0.1366,0.2973,0.5661,0.2853
+J349,S,Debt collector,11,0.1108,0.6975,0.1918,0.4595
+J350,S,Rental agent,14,0.2411,0.6374,0.1214,0.5598
+J351,S,Sales and service job 1,15,0.0275,0.4718,0.5006,0.2634
+J352,S,Sales and service job 2,18,0.0473,0.4772,0.4754,0.286
+J353,S,Sales and service job 3,18,0.225,0.3582,0.4168,0.4041
+J354,S,Sales and service job 4,16,0.2466,0.4497,0.3037,0.4715
+J355,S,Sales and service job 5,14,0.3784,0.3031,0.3185,0.53
+J356,S,Sales and service job 6,19,0.1099,0.5955,0.2946,0.4077
+J357,S,Sales and service job 7,16,0.1955,0.2515,0.553,0.3212
+J358,S,Sales and service job 8,13,0.0737,0.6521,0.2742,0.3997
+J359,S,Sales and service job 9,11,0.395,0.432,0.1731,0.6109
+J360,S,Sales and service job 10,14,0.7694,0.1032,0.1275,0.8209
+J361,S,Sales and service job 11,8,0.094,0.212,0.694,0.2
+J362,S,Sales and service job 12,19,0.0716,0.1482,0.7802,0.1457
+J363,S,Sales and service job 13,9,0.1351,0.4912,0.3737,0.3807
+J364,S,Sales and service job 14,8,0.1833,0.569,0.2477,0.4678
+J365,S,Sales and service job 15,15,0.2689,0.1837,0.5474,0.3608
+J366,S,Sales and service job 16,17,0.1236,0.2914,0.585,0.2693
+J367,S,Sales and service job 17,18,0.1526,0.3379,0.5094,0.3216
+J368,S,Sales and service job 18,19,0.1958,0.4609,0.3433,0.4263
+J369,S,Sales and service job 19,14,0.0232,0.7315,0.2453,0.3889
+J370,S,Sales and service job 20,10,0.1453,0.4054,0.4493,0.348
+J371,S,Sales and service job 21,10,0.0824,0.8108,0.1068,0.4878
+J372,S,Sales and service job 22,17,0.1313,0.7085,0.1602,0.4856
+J373,S,Sales and service job 23,14,0.2199,0.5384,0.2417,0.4891
+J374,S,Sales and service job 24,12,0.17,0.1171,0.7129,0.2285
+J375,S,Sales and service job 25,15,0.0086,0.6011,0.3903,0.3091
+J376,S,Sales and service job 26,14,0.0788,0.3447,0.5765,0.2511
+J377,S,Sales and service job 27,15,0.4553,0.1954,0.3492,0.553
+J378,S,Sales and service job 28,14,0.2046,0.4131,0.3824,0.4111
+J379,S,Sales and service job 29,11,0.2362,0.1653,0.5985,0.3189
+J380,S,Sales and service job 30,14,0.0938,0.0819,0.8243,0.1347
+J381,S,Sales and service job 31,17,0.157,0.6646,0.1784,0.4893
+J382,S,Sales and service job 32,14,0.2562,0.2535,0.4903,0.3829
+J383,S,Sales and service job 33,15,0.0771,0.7378,0.1851,0.446
+J384,S,Sales and service job 34,16,0.0257,0.5483,0.426,0.2999
+J385,S,Sales and service job 35,11,0.2497,0.1374,0.6128,0.3185
+J386,S,Sales and service job 36,15,0.6967,0.1476,0.1558,0.7705
+J387,S,Sales and service job 37,8,0.5337,0.2236,0.2428,0.6455
+J388,S,Sales and service job 38,14,0.0783,0.6791,0.2427,0.4178
+J389,S,Sales and service job 39,13,0.3108,0.3993,0.2899,0.5105
+J390,S,Sales and service job 40,14,0.0567,0.6162,0.3271,0.3648
+J391,S,Sales and service job 41,14,0.0893,0.1741,0.7366,0.1764
+J392,S,Sales and service job 42,10,0.1885,0.6248,0.1867,0.5009
+J393,S,Sales and service job 43,21,0.0783,0.5577,0.364,0.3572
+J394,S,Sales and service job 44,17,0.1354,0.6298,0.2348,0.4503
+J395,S,Sales and service job 45,13,0.3107,0.3327,0.3566,0.4771
+J396,S,Sales and service job 46,19,0.2277,0.2295,0.5428,0.3425
+J397,S,Sales and service job 47,13,0.1388,0.3974,0.4638,0.3375
+J398,S,Sales and service job 48,13,0.202,0.7192,0.0788,0.5616
+J399,S,Sales and service job 49,12,0.0484,0.5987,0.3529,0.3477
+J400,S,Sales and service job 50,18,0.0549,0.7032,0.2419,0.4065
+J401,S,Sales and service job 51,14,0.1761,0.3233,0.5006,0.3378
+J402,S,Sales and service job 52,12,0.2229,0.6637,0.1133,0.5548
+J403,S,Sales and service job 53,16,0.3533,0.3667,0.2801,0.5366
+J404,S,Sales and service job 54,15,0.229,0.2593,0.5117,0.3587
+J405,S,Sales and service job 55,12,0.2245,0.4209,0.3545,0.435
+J406,S,Sales and service job 56,15,0.2608,0.2064,0.5328,0.364
+J407,S,Sales and service job 57,16,0.0263,0.3754,0.5982,0.214
+J408,S,Sales and service job 58,13,0.1593,0.1669,0.6738,0.2428
+J409,S,Sales and service job 59,13,0.0744,0.7661,0.1595,0.4575
+J410,S,Sales and service job 60,14,0.1069,0.5185,0.3746,0.3661
+J411,S,Sales and service job 61,16,0.3732,0.2088,0.418,0.4776
+J412,S,Sales and service job 62,19,0.2184,0.6043,0.1773,0.5206
+J413,S,Sales and service job 63,13,0.2192,0.1621,0.6186,0.3003
+J414,S,Sales and service job 64,12,0.2966,0.3976,0.3058,0.4954
+J415,S,Sales and service job 65,19,0.0878,0.7133,0.1989,0.4445
+J416,S,Sales and service job 66,16,0.112,0.5744,0.3136,0.3992
+J417,S,Sales and service job 67,14,0.5101,0.264,0.226,0.642
+J418,S,Sales and service job 68,14,0.0904,0.623,0.2866,0.4019
+J419,S,Sales and service job 69,13,0.1995,0.2766,0.5239,0.3378
+J420,S,Sales and service job 70,13,0.1854,0.3141,0.5005,0.3425
+J421,S,Sales and service job 71,13,0.0265,0.469,0.5045,0.261
+J422,S,Sales and service job 72,12,0.0784,0.5968,0.3248,0.3768
+J423,S,Sales and service job 73,15,0.3591,0.4935,0.1474,0.6058
+J424,S,Sales and service job 74,12,0.2012,0.2833,0.5155,0.3428
+J425,S,Sales and service job 75,13,0.119,0.2733,0.6077,0.2556
+J426,S,Sales and service job 76,14,0.2991,0.4592,0.2417,0.5287
+J427,S,Sales and service job 77,17,0.133,0.5122,0.3548,0.3891
+J428,S,Sales and service job 78,20,0.1729,0.3168,0.5103,0.3313
+J429,S,Sales and service job 79,10,0.0923,0.3809,0.5269,0.2827
+J430,S,Sales and service job 80,19,0.0462,0.6388,0.315,0.3656
+J431,S,Sales and service job 81,8,0.161,0.0972,0.7418,0.2096
+J432,S,Sales and service job 82,15,0.1955,0.4553,0.3492,0.4232
+J433,S,Sales and service job 83,19,0.1615,0.3538,0.4847,0.3384
+J434,S,Sales and service job 84,10,0.183,0.1915,0.6254,0.2788
+J435,S,Sales and service job 85,16,0.187,0.1676,0.6454,0.2708
+J436,S,Sales and service job 86,17,0.3713,0.302,0.3266,0.5224
+J437,S,Sales and service job 87,15,0.1036,0.5871,0.3093,0.3972
+J438,S,Sales and service job 88,15,0.2644,0.1833,0.5523,0.356
+J439,S,Sales and service job 89,14,0.1063,0.804,0.0898,0.5082
+J440,S,Sales and service job 90,9,0.057,0.6353,0.3077,0.3746
+J441,S,Sales and service job 91,13,0.0795,0.4494,0.4711,0.3042
+J442,S,Sales and service job 92,19,0.0526,0.3898,0.5577,0.2475
+J443,S,Sales and service job 93,9,0.0696,0.629,0.3014,0.3841
+J444,S,Sales and service job 94,11,0.0445,0.3718,0.5838,0.2303
+J445,S,Sales and service job 95,15,0.2781,0.2835,0.4383,0.4199
+J446,S,Sales and service job 96,12,0.6952,0.1675,0.1373,0.7789
+J447,S,Sales and service job 97,11,0.2559,0.1537,0.5904,0.3327
+J448,S,Sales and service job 98,13,0.1749,0.1007,0.7244,0.2253
+J449,S,Sales and service job 99,16,0.376,0.4826,0.1414,0.6173
+J450,S,Sales and service job 100,16,0.1841,0.2323,0.5836,0.3003
+J451,S,Sales and service job 101,9,0.1377,0.6135,0.2488,0.4444
+J452,S,Sales and service job 102,15,0.1201,0.3151,0.5648,0.2776
+J453,S,Sales and service job 103,14,0.2091,0.3183,0.4726,0.3683
+J454,S,Sales and service job 104,12,0.3207,0.2214,0.4579,0.4314
+J455,S,Sales and service job 105,17,0.6268,0.1972,0.1761,0.7253
+J456,S,Sales and service job 106,13,0.7607,0.0702,0.169,0.7958
+J457,S,Sales and service job 107,16,0.2554,0.1682,0.5763,0.3396
+J458,S,Sales and service job 108,11,0.2356,0.2185,0.5459,0.3448
+J459,S,Sales and service job 109,13,0.0917,0.7682,0.1401,0.4758
+J460,S,Sales and service job 110,18,0.1039,0.7187,0.1774,0.4632
+J461,P,School teacher,9,0.23,0.3,0.47,0.38
+J462,P,Carer,7,0.03,0.08,0.89,0.07
+J463,P,Nurse,22,0.2474,0.1367,0.6159,0.3158
+J464,P,Family doctor,14,0.1147,0.4922,0.3931,0.3608
+J465,P,Kindergarten teacher,9,0.169,0.1453,0.6857,0.2417
+J466,P,Social worker,16,0.1496,0.3428,0.5077,0.321
+J467,P,Physiotherapist,11,0.113,0.3904,0.4966,0.3082
+J468,P,Pharmacist,15,0.1978,0.2552,0.547,0.3254
+J469,P,Dental nurse,11,0.0656,0.076,0.8584,0.1036
+J470,P,Youth worker,11,0.0678,0.3112,0.621,0.2234
+J471,P,Driving instructor,16,0.0751,0.4272,0.4978,0.2887
+J472,P,Librarian,13,0.0828,0.4117,0.5055,0.2886
+J473,P,Police officer,9,0.0817,0.2582,0.6601,0.2108
+J474,P,Midwife,9,0.2569,0.2785,0.4647,0.3961
+J475,P,Psychologist,10,0.0393,0.3068,0.6539,0.1927
+J476,P,Sports coach,10,0.1249,0.154,0.7211,0.2019
+J477,P,Care home manager,11,0.0766,0.2164,0.707,0.1848
+J478,P,Teaching assistant,11,0.1633,0.2301,0.6066,0.2784
+J479,P,Speech therapist,15,0.1116,0.2702,0.6183,0.2466
+J480,P,X-ray doctor,8,0.0316,0.5775,0.3909,0.3203
+J481,P,"Teaching, care and health job 1",15,0.211,0.2852,0.5038,0.3536
+J482,P,"Teaching, care and health job 2",11,0.0155,0.1289,0.8555,0.08
+J483,P,"Teaching, care and health job 3",20,0.1041,0.1864,0.7094,0.1974
+J484,P,"Teaching, care and health job 4",9,0.0284,0.2582,0.7134,0.1575
+J485,P,"Teaching, care and health job 5",11,0.1379,0.2468,0.6153,0.2613
+J486,P,"Teaching, care and health job 6",8,0.04,0.268,0.692,0.174
+J487,P,"Teaching, care and health job 7",21,0.0512,0.2654,0.6833,0.184
+J488,P,"Teaching, care and health job 8",13,0.0287,0.158,0.8133,0.1077
+J489,P,"Teaching, care and health job 9",10,0.1218,0.4438,0.4344,0.3437
+J490,P,"Teaching, care and health job 10",11,0.2337,0.1239,0.6423,0.2957
+J491,P,"Teaching, care and health job 11",12,0.0453,0.2095,0.7452,0.1501
+J492,P,"Teaching, care and health job 12",8,0.0666,0.1377,0.7956,0.1355
+J493,P,"Teaching, care and health job 13",14,0.1341,0.1268,0.7391,0.1975
+J494,P,"Teaching, care and health job 14",15,0.08,0.4586,0.4614,0.3093
+J495,P,"Teaching, care and health job 15",17,0.1139,0.1484,0.7377,0.1881
+J496,P,"Teaching, care and health job 16",21,0.0807,0.3525,0.5668,0.2569
+J497,P,"Teaching, care and health job 17",16,0.0596,0.5065,0.4339,0.3129
+J498,P,"Teaching, care and health job 18",15,0.1656,0.5489,0.2855,0.4401
+J499,P,"Teaching, care and health job 19",13,0.0738,0.1127,0.8134,0.1302
+J500,P,"Teaching, care and health job 20",16,0.0719,0.4211,0.507,0.2825
+J501,P,"Teaching, care and health job 21",11,0.1489,0.4014,0.4498,0.3495
+J502,P,"Teaching, care and health job 22",10,0.1334,0.4978,0.3688,0.3823
+J503,P,"Teaching, care and health job 23",18,0.0654,0.1093,0.8252,0.1201
+J504,P,"Teaching, care and health job 24",16,0.0512,0.0577,0.8912,0.08
+J505,P,"Teaching, care and health job 25",9,0.0589,0.375,0.5662,0.2463
+J506,P,"Teaching, care and health job 26",11,0.015,0.6133,0.3717,0.3217
+J507,P,"Teaching, care and health job 27",20,0.0692,0.637,0.2938,0.3877
+J508,P,"Teaching, care and health job 28",11,0.0176,0.1249,0.8576,0.08
+J509,P,"Teaching, care and health job 29",17,0.1529,0.2805,0.5666,0.2931
+J510,P,"Teaching, care and health job 30",19,0.1149,0.2039,0.6812,0.2168
+J511,P,"Teaching, care and health job 31",11,0.0879,0.0724,0.8397,0.1241
+J512,P,"Teaching, care and health job 32",20,0.0294,0.2453,0.7253,0.1521
+J513,P,"Teaching, care and health job 33",11,0.0497,0.2365,0.7138,0.168
+J514,P,"Teaching, care and health job 34",11,0.0466,0.0667,0.8866,0.08
+J515,P,"Teaching, care and health job 35",15,0.2119,0.2776,0.5105,0.3507
+J516,P,"Teaching, care and health job 36",12,0.0573,0.492,0.4507,0.3033
+J517,P,"Teaching, care and health job 37",13,0.1386,0.2968,0.5646,0.287
+J518,P,"Teaching, care and health job 38",16,0.1698,0.1842,0.646,0.2619
+J519,P,"Teaching, care and health job 39",15,0.0143,0.1315,0.8543,0.08
+J520,P,"Teaching, care and health job 40",12,0.1302,0.3498,0.52,0.3051
+J521,P,"Teaching, care and health job 41",14,0.0961,0.3242,0.5797,0.2582
+J522,P,"Teaching, care and health job 42",12,0.1628,0.3224,0.5147,0.3241
+J523,P,"Teaching, care and health job 43",10,0.0947,0.2445,0.6609,0.2169
+J524,P,"Teaching, care and health job 44",14,0.0571,0.0635,0.8794,0.0889
+J525,P,"Teaching, care and health job 45",15,0.0611,0.4651,0.4738,0.2937
+J526,P,"Teaching, care and health job 46",9,0.2175,0.2896,0.4929,0.3623
+J527,P,"Teaching, care and health job 47",16,0.0175,0.1249,0.8575,0.08
+J528,P,"Teaching, care and health job 48",13,0.0813,0.413,0.5056,0.2879
+J529,P,"Teaching, care and health job 49",14,0.0488,0.1489,0.8024,0.1232
+J530,P,"Teaching, care and health job 50",8,0.3028,0.1925,0.5047,0.3991
+J531,P,"Teaching, care and health job 51",16,0.25,0.3709,0.3791,0.4354
+J532,P,"Teaching, care and health job 52",13,0.0498,0.1307,0.8196,0.1151
+J533,P,"Teaching, care and health job 53",17,0.0865,0.2828,0.6308,0.2278
+J534,P,"Teaching, care and health job 54",10,0.0346,0.3153,0.6501,0.1922
+J535,P,"Teaching, care and health job 55",13,0.1659,0.112,0.7221,0.2219
+J536,P,"Teaching, care and health job 56",15,0.0207,0.1627,0.8166,0.1021
+J537,P,"Teaching, care and health job 57",20,0.0198,0.3109,0.6693,0.1753
+J538,P,"Teaching, care and health job 58",14,0.1075,0.1746,0.7179,0.1948
+J539,P,"Teaching, care and health job 59",14,0.0354,0.3617,0.6029,0.2163
+J540,P,"Teaching, care and health job 60",15,0.017,0.3526,0.6304,0.1933
+J541,P,"Teaching, care and health job 61",9,0.0451,0.3781,0.5768,0.2341
+J542,P,"Teaching, care and health job 62",11,0.1831,0.0777,0.7392,0.222
+J543,P,"Teaching, care and health job 63",13,0.1186,0.3073,0.5741,0.2722
+J544,P,"Teaching, care and health job 64",11,0.1226,0.2136,0.6638,0.2294
+J545,P,"Teaching, care and health job 65",15,0.044,0.2383,0.7177,0.1631
+J546,P,"Teaching, care and health job 66",8,0.0667,0.0267,0.9067,0.08
+J547,P,"Teaching, care and health job 67",10,0.1546,0.2593,0.5862,0.2842
+J548,P,"Teaching, care and health job 68",14,0.0219,0.4285,0.5497,0.2361
+J549,P,"Teaching, care and health job 69",12,0.169,0.2899,0.5412,0.3139
+J550,P,"Teaching, care and health job 70",15,0.0539,0.3586,0.5875,0.2332
+J551,P,"Teaching, care and health job 71",15,0.2244,0.1949,0.5806,0.3219
+J552,P,"Teaching, care and health job 72",12,0.0278,0.2041,0.7681,0.1299
+J553,P,"Teaching, care and health job 73",20,0.1852,0.2043,0.6105,0.2874
+J554,P,"Teaching, care and health job 74",16,0.0407,0.2619,0.6974,0.1717
+J555,P,"Teaching, care and health job 75",17,0.0265,0.4667,0.5068,0.2599
+J556,P,"Teaching, care and health job 76",13,0.2296,0.1836,0.5868,0.3214
+J557,P,"Teaching, care and health job 77",8,0.0683,0.187,0.7447,0.1618
+J558,P,"Teaching, care and health job 78",11,0.0462,0.3088,0.645,0.2006
+J559,P,"Teaching, care and health job 79",12,0.0337,0.2706,0.6957,0.169
+J560,P,"Teaching, care and health job 80",18,0.099,0.3553,0.5457,0.2767
+J561,P,"Teaching, care and health job 81",12,0.1732,0.118,0.7088,0.2322
+J562,P,"Teaching, care and health job 82",10,0.0851,0.3351,0.5798,0.2527
+J563,P,"Teaching, care and health job 83",16,0.0923,0.2832,0.6245,0.2339
+J564,P,"Teaching, care and health job 84",15,0.2237,0.2532,0.5231,0.3503
+J565,P,"Teaching, care and health job 85",9,0.0365,0.4155,0.548,0.2443
+J566,P,"Teaching, care and health job 86",14,0.0811,0.5093,0.4096,0.3358
+J567,P,"Teaching, care and health job 87",14,0.0855,0.1744,0.7401,0.1727
+J568,P,"Teaching, care and health job 88",16,0.2308,0.1585,0.6107,0.31
+J569,P,"Teaching, care and health job 89",17,0.0393,0.1624,0.7983,0.1205
+J570,P,"Teaching, care and health job 90",16,0.0097,0.3322,0.6582,0.1757
+J571,P,"Teaching, care and health job 91",11,0.0275,0.3465,0.626,0.2008
+J572,P,"Teaching, care and health job 92",11,0.0854,0.0613,0.8534,0.116
+J573,P,"Teaching, care and health job 93",15,0.0304,0.0993,0.8704,0.08
+J574,P,"Teaching, care and health job 94",11,0.0299,0.4055,0.5646,0.2326
+J575,P,"Teaching, care and health job 95",14,0.1126,0.3023,0.5851,0.2637
+J576,P,"Teaching, care and health job 96",12,0.0619,0.336,0.6021,0.2299
+J577,P,"Teaching, care and health job 97",17,0.2405,0.2339,0.5256,0.3575
+J578,P,"Teaching, care and health job 98",13,0.0457,0.5929,0.3613,0.3422
+J579,P,"Teaching, care and health job 99",11,0.1618,0.1049,0.7333,0.2142
+J580,P,"Teaching, care and health job 100",18,0.0517,0.7248,0.2235,0.4141
+J581,P,"Teaching, care and health job 101",19,0.1083,0.3186,0.5731,0.2676
+J582,P,"Teaching, care and health job 102",19,0.1524,0.3806,0.4671,0.3426
+J583,P,"Teaching, care and health job 103",17,0.0534,0.321,0.6256,0.2139
+J584,P,"Teaching, care and health job 104",11,0.2013,0.2034,0.5953,0.303
+J585,P,"Teaching, care and health job 105",21,0.1275,0.1621,0.7104,0.2086
+J586,P,"Teaching, care and health job 106",12,0.2164,0.3698,0.4138,0.4013
+J587,P,"Teaching, care and health job 107",15,0.1474,0.2465,0.6062,0.2706
+J588,P,"Teaching, care and health job 108",10,0.1956,0.5217,0.2827,0.4565
+J589,P,"Teaching, care and health job 109",13,0.0299,0.1976,0.7726,0.1286
+J590,P,"Teaching, care and health job 110",14,0.1169,0.1514,0.7317,0.1926
+J591,T,Translator,7,0.84,0.14,0.02,0.91
+J592,T,Software developer,11,0.1104,0.6649,0.2247,0.4428
+J593,T,Journalist,15,0.1849,0.609,0.2061,0.4894
+J594,T,Graphic designer,15,0.2248,0.4362,0.339,0.4429
+J595,T,Lab technician,17,0.0132,0.2976,0.6892,0.162
+J596,T,Engineer,15,0.3404,0.2023,0.4573,0.4415
+J597,T,Architect,16,0.5917,0.1718,0.2365,0.6776
+J598,T,Statistician,15,0.6353,0.3155,0.0491,0.7931
+J599,T,Technical writer,19,0.0642,0.4301,0.5056,0.2793
+J600,T,Web designer,12,0.1924,0.671,0.1366,0.5279
+J601,T,Proofreader,14,0.3199,0.4915,0.1886,0.5656
+J602,T,Photographer,12,0.2989,0.4319,0.2692,0.5149
+J603,T,Surveyor,15,0.0871,0.4787,0.4342,0.3264
+J604,T,Chemist,12,0.0641,0.3718,0.5641,0.25
+J605,T,Advertising copywriter,10,0.0905,0.4729,0.4367,0.3269
+J606,T,Video editor,10,0.052,0.5532,0.3948,0.3286
+J607,T,Map maker,13,0.0962,0.8181,0.0857,0.5053
+J608,T,Sound engineer,12,0.1216,0.3985,0.4799,0.3209
+J609,T,Insurance mathematician,16,0.1544,0.7906,0.055,0.5497
+J610,T,Research assistant,17,0.3472,0.5798,0.073,0.6371
+J611,T,"Technical, science and media job 1",14,0.3068,0.4612,0.2319,0.5374
+J612,T,"Technical, science and media job 2",9,0.4637,0.4526,0.0837,0.69
+J613,T,"Technical, science and media job 3",11,0.1318,0.4219,0.4464,0.3427
+J614,T,"Technical, science and media job 4",11,0.0882,0.4385,0.4733,0.3074
+J615,T,"Technical, science and media job 5",12,0.0241,0.3585,0.6174,0.2033
+J616,T,"Technical, science and media job 6",16,0.3187,0.5008,0.1805,0.5691
+J617,T,"Technical, science and media job 7",11,0.6907,0.2365,0.0728,0.8089
+J618,T,"Technical, science and media job 8",15,0.1915,0.435,0.3735,0.409
+J619,T,"Technical, science and media job 9",14,0.0719,0.6253,0.3027,0.3846
+J620,T,"Technical, science and media job 10",16,0.4083,0.3918,0.1999,0.6042
+J621,T,"Technical, science and media job 11",11,0.268,0.337,0.395,0.4365
+J622,T,"Technical, science and media job 12",17,0.2152,0.6411,0.1437,0.5358
+J623,T,"Technical, science and media job 13",15,0.1555,0.5088,0.3358,0.4099
+J624,T,"Technical, science and media job 14",21,0.6991,0.2184,0.0825,0.8083
+J625,T,"Technical, science and media job 15",13,0.0269,0.4628,0.5104,0.2583
+J626,T,"Technical, science and media job 16",11,0.3034,0.628,0.0686,0.6174
+J627,T,"Technical, science and media job 17",8,0.7186,0.1271,0.1543,0.7822
+J628,T,"Technical, science and media job 18",12,0.1686,0.4383,0.3931,0.3878
+J629,T,"Technical, science and media job 19",15,0.1946,0.4344,0.3709,0.4119
+J630,T,"Technical, science and media job 20",21,0.0408,0.7103,0.249,0.3959
+J631,T,"Technical, science and media job 21",15,0.2061,0.453,0.3409,0.4326
+J632,T,"Technical, science and media job 22",18,0.4947,0.2724,0.2329,0.6309
+J633,T,"Technical, science and media job 23",10,0.5482,0.3238,0.128,0.7101
+J634,T,"Technical, science and media job 24",16,0.3468,0.3782,0.275,0.5359
+J635,T,"Technical, science and media job 25",8,0.6583,0.178,0.1638,0.7472
+J636,T,"Technical, science and media job 26",14,0.1218,0.476,0.4021,0.3599
+J637,T,"Technical, science and media job 27",15,0.5336,0.3002,0.1662,0.6837
+J638,T,"Technical, science and media job 28",16,0.2219,0.1516,0.6265,0.2977
+J639,T,"Technical, science and media job 29",11,0.1931,0.3812,0.4257,0.3837
+J640,T,"Technical, science and media job 30",14,0.6076,0.1649,0.2276,0.69
+J641,T,"Technical, science and media job 31",8,0.6,0.1799,0.22,0.69
+J642,T,"Technical, science and media job 32",14,0.8281,0,0.1719,0.8281
+J643,T,"Technical, science and media job 33",15,0.1428,0.3552,0.502,0.3204
+J644,T,"Technical, science and media job 34",16,0.3969,0.2624,0.3407,0.5281
+J645,T,"Technical, science and media job 35",15,0.0524,0.3921,0.5555,0.2484
+J646,T,"Technical, science and media job 36",8,0.3593,0.4139,0.2268,0.5662
+J647,T,"Technical, science and media job 37",14,0.1174,0.5028,0.3798,0.3688
+J648,T,"Technical, science and media job 38",12,0.3372,0.2346,0.4281,0.4545
+J649,T,"Technical, science and media job 39",14,0.1403,0.276,0.5836,0.2783
+J650,T,"Technical, science and media job 40",18,0.1445,0.116,0.7395,0.2025
+J651,T,"Technical, science and media job 41",17,0.3951,0.2996,0.3052,0.5449
+J652,T,"Technical, science and media job 42",9,0.6462,0.1613,0.1924,0.7269
+J653,T,"Technical, science and media job 43",15,0.2826,0.6366,0.0808,0.6009
+J654,T,"Technical, science and media job 44",19,0.4685,0.4951,0.0364,0.7161
+J655,T,"Technical, science and media job 45",10,0.1151,0.4125,0.4724,0.3214
+J656,T,"Technical, science and media job 46",18,0.4653,0.4495,0.0853,0.69
+J657,T,"Technical, science and media job 47",15,0.0646,0.6358,0.2996,0.3825
+J658,T,"Technical, science and media job 48",12,0.6529,0.1884,0.1587,0.7471
+J659,T,"Technical, science and media job 49",11,0.0935,0.765,0.1415,0.476
+J660,T,"Technical, science and media job 50",10,0.6782,0.2114,0.1104,0.7839
+J661,T,"Technical, science and media job 51",15,0.4286,0.5228,0.0486,0.69
+J662,T,"Technical, science and media job 52",9,0.4707,0.3285,0.2007,0.635
+J663,T,"Technical, science and media job 53",10,0.5707,0.1315,0.2978,0.6364
+J664,T,"Technical, science and media job 54",18,0.1291,0.2404,0.6305,0.2493
+J665,T,"Technical, science and media job 55",15,0.6468,0.292,0.0611,0.7928
+J666,T,"Technical, science and media job 56",12,0.104,0.7623,0.1338,0.4851
+J667,T,"Technical, science and media job 57",14,0.0175,0.2051,0.7775,0.12
+J668,T,"Technical, science and media job 58",18,0.1102,0.4699,0.4199,0.3452
+J669,T,"Technical, science and media job 59",12,0.1252,0.5133,0.3615,0.3819
+J670,T,"Technical, science and media job 60",16,0.0764,0.0872,0.8364,0.12
+J671,T,"Technical, science and media job 61",9,0.2267,0.4925,0.2808,0.4729
+J672,T,"Technical, science and media job 62",15,0.4151,0.3278,0.2571,0.579
+J673,T,"Technical, science and media job 63",17,0.2347,0.5641,0.2013,0.5167
+J674,T,"Technical, science and media job 64",20,0.624,0.3562,0.0198,0.8021
+J675,T,"Technical, science and media job 65",14,0.4098,0.5516,0.0386,0.6856
+J676,T,"Technical, science and media job 66",14,0.2104,0.6814,0.1082,0.5511
+J677,T,"Technical, science and media job 67",11,0.2102,0.2394,0.5505,0.3298
+J678,T,"Technical, science and media job 68",17,0.2945,0.6358,0.0697,0.6124
+J679,T,"Technical, science and media job 69",15,0.5996,0.1808,0.2196,0.69
+J680,T,"Technical, science and media job 70",14,0.1991,0.4148,0.3861,0.4065
+J681,T,"Technical, science and media job 71",12,0.3449,0.4955,0.1596,0.5926
+J682,T,"Technical, science and media job 72",16,0.3374,0.4594,0.2032,0.5671
+J683,T,"Technical, science and media job 73",8,0.1716,0.3,0.5284,0.3216
+J684,T,"Technical, science and media job 74",8,0.4898,0.1457,0.3645,0.5626
+J685,T,"Technical, science and media job 75",14,0.0177,0.5801,0.4022,0.3078
+J686,T,"Technical, science and media job 76",15,0.1021,0.4105,0.4873,0.3074
+J687,T,"Technical, science and media job 77",18,0.4208,0.359,0.2202,0.6003
+J688,T,"Technical, science and media job 78",20,0.0484,0.5457,0.4059,0.3213
+J689,T,"Technical, science and media job 79",15,0.215,0.5913,0.1937,0.5106
+J690,T,"Technical, science and media job 80",20,0.3344,0.2676,0.398,0.4682
+J691,T,"Technical, science and media job 81",11,0.1107,0.5635,0.3258,0.3924
+J692,T,"Technical, science and media job 82",14,0.0282,0.7478,0.2241,0.4021
+J693,T,"Technical, science and media job 83",18,0.0722,0.3739,0.554,0.2591
+J694,T,"Technical, science and media job 84",12,0.1575,0.6282,0.2143,0.4716
+J695,T,"Technical, science and media job 85",11,0.3234,0.4486,0.228,0.5477
+J696,T,"Technical, science and media job 86",15,0.1482,0.7945,0.0573,0.5455
+J697,T,"Technical, science and media job 87",14,0.3346,0.2383,0.4271,0.4538
+J698,T,"Technical, science and media job 88",13,0.1047,0.383,0.5123,0.2962
+J699,T,"Technical, science and media job 89",17,0.6584,0.2149,0.1266,0.7659
+J700,T,"Technical, science and media job 90",11,0.0562,0.2464,0.6975,0.1793
+J701,H,Roofer,8,0,0.04,0.96,0.02
+J702,H,Cook,7,0.02,0.04,0.94,0.04
+J703,H,Electrician,16,0.0896,0.1027,0.8076,0.141
+J704,H,Plumber,12,0.0701,0.1143,0.8156,0.1272
+J705,H,Bricklayer,15,0.0349,0.1734,0.7917,0.1216
+J706,H,Baker,19,0.0653,0.0444,0.8903,0.0875
+J707,H,Bus driver,12,0.0864,0.0431,0.8705,0.1079
+J708,H,Cleaner,16,0.085,0.203,0.7121,0.1864
+J709,H,Car mechanic,16,0.0574,0.0518,0.8908,0.0833
+J710,H,Gardener,12,0.1821,0.1225,0.6954,0.2433
+J711,H,Warehouse worker,15,0.0801,0.0667,0.8532,0.1135
+J712,H,Painter and decorator,16,0.1041,0.1141,0.7818,0.1611
+J713,H,Welder,11,0.0592,0.0786,0.8622,0.0985
+J714,H,Butcher,15,0.0525,0.0729,0.8746,0.089
+J715,H,Carpenter,15,0.0405,0.1056,0.8539,0.0933
+J716,H,Boat builder,19,0.0622,0.0512,0.8865,0.0879
+J717,H,Farm worker,19,0.0389,0.0821,0.8789,0.08
+J718,H,Bike mechanic,17,0.0531,0.1098,0.8372,0.1079
+J719,H,Tailor,8,0.0321,0.1486,0.8193,0.1064
+J720,H,Delivery driver,13,0.0659,0.0515,0.8825,0.0917
+J721,H,Hands-on work job 1,13,0.0447,0.0922,0.8631,0.0908
+J722,H,Hands-on work job 2,16,0.0674,0.0669,0.8658,0.1008
+J723,H,Hands-on work job 3,19,0.0682,0.0959,0.8359,0.1161
+J724,H,Hands-on work job 4,14,0.0196,0.1256,0.8547,0.0824
+J725,H,Hands-on work job 5,18,0.0733,0.0847,0.8419,0.1157
+J726,H,Hands-on work job 6,17,0.0548,0.0634,0.8818,0.0865
+J727,H,Hands-on work job 7,13,0.056,0.0594,0.8846,0.0857
+J728,H,Hands-on work job 8,15,0.0343,0.1074,0.8584,0.0879
+J729,H,Hands-on work job 9,9,0.0588,0.1945,0.7467,0.156
+J730,H,Hands-on work job 10,19,0.0397,0.0892,0.8711,0.0843
+J731,H,Hands-on work job 11,19,0.0625,0.0737,0.8638,0.0993
+J732,H,Hands-on work job 12,11,0.0663,0.1606,0.773,0.1467
+J733,H,Hands-on work job 13,15,0.0395,0.1255,0.835,0.1023
+J734,H,Hands-on work job 14,18,0.0505,0.1076,0.8419,0.1043
+J735,H,Hands-on work job 15,13,0.0939,0.0958,0.8103,0.1418
+J736,H,Hands-on work job 16,12,0.0144,0.141,0.8446,0.0849
+J737,H,Hands-on work job 17,13,0.0626,0.0929,0.8445,0.109
+J738,H,Hands-on work job 18,9,0.0466,0.0703,0.8831,0.0817
+J739,H,Hands-on work job 19,15,0.0588,0.2155,0.7257,0.1666
+J740,H,Hands-on work job 20,13,0.0456,0.1322,0.8223,0.1116
+J741,H,Hands-on work job 21,15,0.1251,0.0812,0.7937,0.1657
+J742,H,Hands-on work job 22,16,0.0157,0.1351,0.8492,0.0833
+J743,H,Hands-on work job 23,13,0.0493,0.0999,0.8508,0.0992
+J744,H,Hands-on work job 24,13,0.032,0.1267,0.8413,0.0954
+J745,H,Hands-on work job 25,15,0.0449,0.0937,0.8614,0.0917
+J746,H,Hands-on work job 26,14,0.0733,0.1595,0.7672,0.153
+J747,H,Hands-on work job 27,13,0.0365,0.0873,0.8762,0.0801
+J748,H,Hands-on work job 28,22,0.0361,0.1068,0.857,0.0896
+J749,H,Hands-on work job 29,11,0.0883,0.0228,0.8889,0.0997
+J750,H,Hands-on work job 30,12,0.0669,0.0459,0.8873,0.0898
+J751,H,Hands-on work job 31,17,0.0405,0.1575,0.802,0.1193
+J752,H,Hands-on work job 32,11,0.1014,0.0822,0.8164,0.1425
+J753,H,Hands-on work job 33,11,0.0761,0.0709,0.853,0.1116
+J754,H,Hands-on work job 34,12,0.0348,0.1072,0.858,0.0884
+J755,H,Hands-on work job 35,10,0.051,0.0847,0.8644,0.0933
+J756,H,Hands-on work job 36,8,0.0338,0.1453,0.8209,0.1064
+J757,H,Hands-on work job 37,20,0.0464,0.1171,0.8365,0.1049
+J758,H,Hands-on work job 38,19,0.0672,0.0384,0.8945,0.0864
+J759,H,Hands-on work job 39,8,0.0626,0.0564,0.881,0.0908
+J760,H,Hands-on work job 40,15,0.1148,0.2241,0.6612,0.2268
+J761,H,Hands-on work job 41,14,0.044,0.1065,0.8495,0.0973
+J762,H,Hands-on work job 42,20,0.034,0.1174,0.8486,0.0927
+J763,H,Hands-on work job 43,14,0.036,0.1,0.864,0.086
+J764,H,Hands-on work job 44,17,0.0395,0.1118,0.8486,0.0955
+J765,H,Hands-on work job 45,21,0.0626,0.0932,0.8442,0.1092
+J766,H,Hands-on work job 46,12,0.0323,0.1017,0.8661,0.0831
+J767,H,Hands-on work job 47,12,0.0604,0.0416,0.8981,0.0811
+J768,H,Hands-on work job 48,16,0.0291,0.1249,0.846,0.0916
+J769,H,Hands-on work job 49,13,0.0545,0.1437,0.8019,0.1263
+J770,H,Hands-on work job 50,15,0.0783,0.1477,0.7741,0.1521
+J771,H,Hands-on work job 51,11,0.055,0.1477,0.7973,0.1289
+J772,H,Hands-on work job 52,17,0.0561,0.1277,0.8162,0.1199
+J773,H,Hands-on work job 53,10,0.0384,0.0886,0.8729,0.0827
+J774,H,Hands-on work job 54,13,0.0282,0.1361,0.8357,0.0963
+J775,H,Hands-on work job 55,15,0.0824,0.1179,0.7997,0.1413
+J776,H,Hands-on work job 56,15,0.0679,0.1069,0.8252,0.1214
+J777,H,Hands-on work job 57,18,0.0352,0.1732,0.7917,0.1218
+J778,H,Hands-on work job 58,17,0.0673,0.0473,0.8854,0.0909
+J779,H,Hands-on work job 59,18,0.048,0.0883,0.8637,0.0922
+J780,H,Hands-on work job 60,19,0.0455,0.0955,0.859,0.0933
+J781,H,Hands-on work job 61,17,0.0814,0.0481,0.8706,0.1054
+J782,H,Hands-on work job 62,12,0.0792,0.0744,0.8464,0.1164
+J783,H,Hands-on work job 63,18,0.0375,0.108,0.8545,0.0915
+J784,H,Hands-on work job 64,19,0.0507,0.117,0.8323,0.1092
+J785,H,Hands-on work job 65,8,0.0181,0.1778,0.8041,0.107
+J786,H,Hands-on work job 66,10,0.0188,0.1706,0.8106,0.1041
+J787,H,Hands-on work job 67,11,0.0223,0.1881,0.7896,0.1164
+J788,H,Hands-on work job 68,13,0.0512,0.1617,0.787,0.1321
+J789,H,Hands-on work job 69,15,0.0538,0.1157,0.8305,0.1117
+J790,H,Hands-on work job 70,11,0.0499,0.0638,0.8863,0.0818
+J791,H,Hands-on work job 71,19,0.0637,0.0625,0.8738,0.0949
+J792,H,Hands-on work job 72,15,0.1127,0.152,0.7352,0.1887
+J793,H,Hands-on work job 73,16,0.0486,0.1199,0.8316,0.1085
+J794,H,Hands-on work job 74,16,0.0527,0.1075,0.8398,0.1065
+J795,H,Hands-on work job 75,13,0.0374,0.0884,0.8742,0.0816
+J796,H,Hands-on work job 76,20,0.0495,0.1261,0.8244,0.1126
+J797,H,Hands-on work job 77,15,0.0414,0.0893,0.8693,0.0861
+J798,H,Hands-on work job 78,11,0.0155,0.1335,0.851,0.0823
+J799,H,Hands-on work job 79,13,0.0446,0.1181,0.8374,0.1036
+J800,H,Hands-on work job 80,11,0.0056,0.1792,0.8153,0.0951
+J801,H,Hands-on work job 81,18,0.0467,0.075,0.8783,0.0842
+J802,H,Hands-on work job 82,12,0.0391,0.1223,0.8386,0.1002
+J803,H,Hands-on work job 83,16,0.0677,0.0854,0.847,0.1103
+J804,H,Hands-on work job 84,13,0.0496,0.0712,0.8792,0.0852
+J805,H,Hands-on work job 85,15,0.04,0.1459,0.8141,0.113
+J806,H,Hands-on work job 86,13,0.0273,0.1142,0.8585,0.0844
+J807,H,Hands-on work job 87,11,0.0668,0.0546,0.8786,0.0941
+J808,H,Hands-on work job 88,20,0.0512,0.0806,0.8682,0.0915
+J809,H,Hands-on work job 89,14,0.0747,0.0666,0.8587,0.108
+J810,H,Hands-on work job 90,10,0.0401,0.106,0.8539,0.0931
+J811,H,Hands-on work job 91,11,0.0655,0.0449,0.8896,0.0879
+J812,H,Hands-on work job 92,15,0.1671,0.2247,0.6083,0.2794
+J813,H,Hands-on work job 93,11,0.0959,0.0744,0.8297,0.1331
+J814,H,Hands-on work job 94,21,0.0457,0.1002,0.8541,0.0958
+J815,H,Hands-on work job 95,13,0.0435,0.122,0.8345,0.1045
+J816,H,Hands-on work job 96,15,0.0302,0.1186,0.8512,0.0895
+J817,H,Hands-on work job 97,19,0.0379,0.1652,0.797,0.1204
+J818,H,Hands-on work job 98,11,0.0626,0.0397,0.8977,0.0824
+J819,H,Hands-on work job 99,16,0.0504,0.1028,0.8468,0.1018
+J820,H,Hands-on work job 100,13,0.059,0.0742,0.8668,0.0961
+J821,H,Hands-on work job 101,17,0.0616,0.0941,0.8443,0.1087
+J822,H,Hands-on work job 102,15,0.0463,0.1036,0.8501,0.0981
+J823,H,Hands-on work job 103,18,0.075,0.1819,0.7431,0.1659
+J824,H,Hands-on work job 104,11,0.0197,0.126,0.8543,0.0827
+J825,H,Hands-on work job 105,8,0.0957,0.1189,0.7853,0.1552
+J826,H,Hands-on work job 106,13,0.0424,0.0994,0.8581,0.0921
+J827,H,Hands-on work job 107,18,0.0732,0.0823,0.8445,0.1144
+J828,H,Hands-on work job 108,16,0.0735,0.0502,0.8763,0.0986
+J829,H,Hands-on work job 109,15,0.0603,0.0476,0.8921,0.0841
+J830,H,Hands-on work job 110,11,0.1464,0.1873,0.6663,0.24
+J831,H,Hands-on work job 111,15,0.0428,0.0935,0.8638,0.0895
+J832,H,Hands-on work job 112,13,0.0954,0.1773,0.7273,0.1841
+J833,H,Hands-on work job 113,12,0.0375,0.0951,0.8674,0.085
+J834,H,Hands-on work job 114,13,0.0448,0.0738,0.8815,0.0816
+J835,H,Hands-on work job 115,21,0.0469,0.0938,0.8593,0.0938
+J836,H,Hands-on work job 116,12,0.0325,0.0956,0.872,0.0802
+J837,H,Hands-on work job 117,11,0.0334,0.1045,0.8621,0.0857
+J838,H,Hands-on work job 118,15,0.0775,0.056,0.8665,0.1055
+J839,H,Hands-on work job 119,19,0.047,0.1098,0.8432,0.1019
+J840,H,Hands-on work job 120,20,0.0402,0.0891,0.8707,0.0847
+J841,H,Hands-on work job 121,18,0.0665,0.0782,0.8553,0.1056
+J842,H,Hands-on work job 122,13,0.0566,0.1066,0.8369,0.1099
+J843,H,Hands-on work job 123,12,0.0597,0.1955,0.7447,0.1575
+J844,H,Hands-on work job 124,11,0.0444,0.0766,0.879,0.0827
+J845,H,Hands-on work job 125,14,0.0374,0.0986,0.8641,0.0866
+J846,H,Hands-on work job 126,19,0.0817,0.0987,0.8196,0.1311
+J847,H,Hands-on work job 127,8,0.057,0.1693,0.7738,0.1416
+J848,H,Hands-on work job 128,11,0.0581,0.1099,0.832,0.113
+J849,H,Hands-on work job 129,10,0.0311,0.0982,0.8707,0.0802
+J850,H,Hands-on work job 130,18,0.0305,0.1065,0.8629,0.0838
+J851,H,Hands-on work job 131,16,0.1069,0.0843,0.8088,0.1491
+J852,H,Hands-on work job 132,17,0.0836,0.0664,0.8501,0.1167
+J853,H,Hands-on work job 133,19,0.0306,0.1094,0.86,0.0853
+J854,H,Hands-on work job 134,15,0.0661,0.0734,0.8605,0.1028
+J855,H,Hands-on work job 135,14,0.0444,0.0888,0.8668,0.0888
+J856,H,Hands-on work job 136,10,0.0252,0.1134,0.8613,0.082
+J857,H,Hands-on work job 137,17,0.0442,0.135,0.8208,0.1117
+J858,H,Hands-on work job 138,15,0.1423,0.1285,0.7291,0.2066
+J859,H,Hands-on work job 139,10,0.0677,0.1655,0.7668,0.1504
+J860,H,Hands-on work job 140,14,0.0703,0.0788,0.8509,0.1097
+J861,H,Hands-on work job 141,19,0.0637,0.0602,0.8761,0.0938
+J862,H,Hands-on work job 142,21,0.0471,0.084,0.8689,0.0891
+J863,H,Hands-on work job 143,12,0.0721,0.0392,0.8887,0.0917
+J864,H,Hands-on work job 144,14,0.1267,0.1369,0.7363,0.1952
+J865,H,Hands-on work job 145,10,0.0466,0.075,0.8784,0.0841
+J866,H,Hands-on work job 146,11,0.0415,0.1154,0.8431,0.0992
+J867,H,Hands-on work job 147,18,0.0836,0.0872,0.8292,0.1272
+J868,H,Hands-on work job 148,9,0.0272,0.162,0.8108,0.1082
+J869,H,Hands-on work job 149,13,0.0467,0.0868,0.8665,0.0901
+J870,H,Hands-on work job 150,15,0.0413,0.0918,0.8669,0.0872
+J871,H,Hands-on work job 151,14,0.0365,0.1133,0.8503,0.0931
+J872,H,Hands-on work job 152,9,0.069,0.0504,0.8807,0.0941
+J873,H,Hands-on work job 153,14,0.1205,0.1179,0.7617,0.1794
+J874,H,Hands-on work job 154,12,0.0964,0.1401,0.7635,0.1665
+J875,H,Hands-on work job 155,18,0.0433,0.1704,0.7863,0.1285
+J876,H,Hands-on work job 156,19,0.0602,0.0948,0.8449,0.1077
+J877,H,Hands-on work job 157,12,0.0603,0.1331,0.8066,0.1268
+J878,H,Hands-on work job 158,15,0.0667,0.1912,0.7421,0.1623
+J879,H,Hands-on work job 159,9,0.0759,0.0974,0.8267,0.1246
+J880,H,Hands-on work job 160,13,0.1044,0.1101,0.7855,0.1595
+J881,H,Hands-on work job 161,16,0.0723,0.0696,0.8582,0.107
+J882,H,Hands-on work job 162,12,0.0512,0.058,0.8908,0.0802
+J883,H,Hands-on work job 163,16,0.0261,0.1164,0.8575,0.0843
+J884,H,Hands-on work job 164,15,0.0725,0.1246,0.8029,0.1348
+J885,H,Hands-on work job 165,16,0.0397,0.1281,0.8322,0.1037
+J886,H,Hands-on work job 166,19,0.0438,0.1383,0.8179,0.113
+J887,H,Hands-on work job 167,11,0.0291,0.1231,0.8478,0.0907
+J888,H,Hands-on work job 168,14,0.0308,0.0985,0.8708,0.08
+J889,H,Hands-on work job 169,16,0.0592,0.0979,0.8429,0.1081
+J890,H,Hands-on work job 170,20,0.0447,0.1334,0.8219,0.1114
+J891,H,Hands-on work job 171,12,0.078,0.1309,0.7911,0.1434
+J892,H,Hands-on work job 172,13,0.0543,0.0744,0.8713,0.0915
+J893,H,Hands-on work job 173,14,0.0665,0.032,0.9015,0.0825
+J894,H,Hands-on work job 174,15,0.0464,0.0823,0.8713,0.0875
+J895,H,Hands-on work job 175,16,0.0824,0.1336,0.7839,0.1493
+J896,H,Hands-on work job 176,16,0.0433,0.0799,0.8768,0.0833
+J897,H,Hands-on work job 177,20,0.0622,0.0945,0.8434,0.1094
+J898,H,Hands-on work job 178,10,0.1148,0.0551,0.8301,0.1424
+J899,H,Hands-on work job 179,13,0.0495,0.0974,0.8531,0.0982
+J900,H,Hands-on work job 180,15,0.0333,0.1528,0.814,0.1097

@@ -1,0 +1,664 @@
+{
+ "repeat": {
+  "caption": "The main results of the head-band study: as reported, and as we calculated them again from the data tables.",
+  "header": [
+   "Result",
+   "Reported in the study",
+   "Our calculation"
+  ],
+  "rows": [
+   [
+    "Final test, assistant group, mean (of 20)",
+    "9.00",
+    "9.00"
+   ],
+   [
+    "Final test, alone group, mean (of 20)",
+    "14.00",
+    "14.00"
+   ],
+   [
+    "Difference with 95% interval",
+    "-5.00 (-7.21 to -2.79)",
+    "-5.00 (-7.21 to -2.79)"
+   ],
+   [
+    "Difference adjusted for the pre-test",
+    "-4.61 (-5.92 to -3.30)",
+    "-4.61 (-5.92 to -3.30)"
+   ],
+   [
+    "Adjusted for the pre-test and school",
+    "-4.61 (-5.89 to -3.33)",
+    "-4.61 (-5.89 to -3.33)"
+   ],
+   [
+    "Medians",
+    "9.5 and 14",
+    "9.5 and 14"
+   ]
+  ],
+  "note": "Our calculation uses the table of all 40 students that the authors made available."
+ },
+ "drops": {
+  "caption": "How the difference in the final test changes when the weakest or strongest students are left out.",
+  "header": [
+   "Students left out (k)",
+   "Assistant group without its k weakest: mean",
+   "Difference: k weakest of the assistant group left out",
+   "Difference: k strongest of the alone group left out",
+   "Difference: k lowest of each group left out"
+  ],
+  "rows": [
+   [
+    "0",
+    "9.00",
+    "5.0",
+    "5.0",
+    "5.0"
+   ],
+   [
+    "1",
+    "9.42",
+    "4.6",
+    "4.8",
+    "4.9"
+   ],
+   [
+    "2",
+    "9.89",
+    "4.1",
+    "4.6",
+    "4.7"
+   ],
+   [
+    "3",
+    "10.35",
+    "3.6",
+    "4.4",
+    "4.4"
+   ],
+   [
+    "4",
+    "10.69",
+    "3.3",
+    "4.2",
+    "4.2"
+   ],
+   [
+    "5",
+    "11.00",
+    "3.0",
+    "4.1",
+    "4.1"
+   ]
+  ],
+  "note": "Difference: alone group minus assistant group, in problems of 20. k = 0 is the full data. The last column is the check that the authors reported for k = 3."
+ },
+ "checks": {
+  "caption": "Further checks of the main result.",
+  "header": [
+   "Check",
+   "Result"
+  ],
+  "rows": [
+   [
+    "Difference, all 40 students",
+    "5.00 problems"
+   ],
+   [
+    "Smallest and largest difference when any one student is left out",
+    "4.58 and 5.32"
+   ],
+   [
+    "Without the three weakest students of the assistant group",
+    "3.6 (1.8 to 5.5)"
+   ],
+   [
+    "Reshufflings (of 100,000) that gave a difference at least this large",
+    "1"
+   ],
+   [
+    "Largest difference among the 100,000 reshufflings",
+    "5.00"
+   ],
+   [
+    "95% interval of the difference from 20,000 resamplings",
+    "2.85 to 7.20"
+   ],
+   [
+    "Chance that a student of the alone group scored higher than a student of the assistant group (a tie counts as half)",
+    "85%"
+   ]
+  ],
+  "note": "Differences: alone group minus assistant group. Reshuffling: the 40 scores were divided at random into two groups of 20, 100,000 times. Resampling: 20 scores were drawn with replacement from each group, 20,000 times."
+ },
+ "signal": {
+  "caption": "Effort signal, pre-test and final test within each group of the head-band study.",
+  "header": [
+   "Group (20 students each)",
+   "Signal and final test: correlation",
+   "Pre-test and final test: correlation",
+   "Signal and pre-test: correlation",
+   "Final test per 10 points of signal, with the pre-test held equal"
+  ],
+  "rows": [
+   [
+    "Assistant group",
+    "0.56",
+    "0.86",
+    "0.23",
+    "3.37 (1.79 to 4.96)"
+   ],
+   [
+    "Alone group",
+    "0.66",
+    "0.82",
+    "0.50",
+    "2.03 (0.37 to 3.69)"
+   ]
+  ],
+  "note": "Signal: each student's mean effort signal over the sessions. Last column: estimate with 95% interval from a linear model of the final test on the pre-test and the signal, within the group."
+ },
+ "size": {
+  "caption": "How precisely a difference in the final test can be estimated with groups of different size.",
+  "header": [
+   "Students per group",
+   "Students in all",
+   "95% interval: plus or minus (problems)"
+  ],
+  "rows": [
+   [
+    "20",
+    "40",
+    "2.21"
+   ],
+   [
+    "50",
+    "100",
+    "1.40"
+   ],
+   [
+    "100",
+    "200",
+    "0.99"
+   ],
+   [
+    "150",
+    "300",
+    "0.81"
+   ],
+   [
+    "200",
+    "400",
+    "0.70"
+   ]
+  ],
+  "note": "Assuming the spread of the head-band study: a standard deviation of 3.57 problems within each group."
+ },
+ "reports": {
+  "caption": "The 31 reports of the first month, by kind.",
+  "header": [
+   "Kind of report",
+   "Reports",
+   "Used damage, harm or rot",
+   "Said damage was not measured",
+   "Gave group size",
+   "Said one week"
+  ],
+  "rows": [
+   [
+    "Newspaper article",
+    "9",
+    "4",
+    "2",
+    "2",
+    "0"
+   ],
+   [
+    "News website",
+    "8",
+    "5",
+    "0",
+    "1",
+    "3"
+   ],
+   [
+    "Radio or television",
+    "5",
+    "3",
+    "2",
+    "0",
+    "0"
+   ],
+   [
+    "Post on a social network",
+    "6",
+    "5",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "School or parents' newsletter",
+    "3",
+    "2",
+    "0",
+    "1",
+    "2"
+   ],
+   [
+    "All reports",
+    "31",
+    "19 (61%)",
+    "4 (13%)",
+    "4 (13%)",
+    "5 (16%)"
+   ]
+  ],
+  "note": "A report is counted once in each column if it did the thing at least once."
+ },
+ "reportlist": {
+  "caption": "All 31 reports as we coded them.",
+  "header": [
+   "Report",
+   "Kind",
+   "Week",
+   "Words used",
+   "Headline",
+   "Size",
+   "One week",
+   "Tried first",
+   "No damage",
+   "Link"
+  ],
+  "rows": [
+   [
+    "R01",
+    "School or parents' newsletter",
+    "2",
+    "harm",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R02",
+    "News website",
+    "1",
+    "rot, damage",
+    "-",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R03",
+    "School or parents' newsletter",
+    "3",
+    "damage",
+    "yes",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R04",
+    "Radio or television",
+    "2",
+    "rot",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R05",
+    "Post on a social network",
+    "4",
+    "rot, damage",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R06",
+    "School or parents' newsletter",
+    "4",
+    "none",
+    "-",
+    "yes",
+    "yes",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R07",
+    "Radio or television",
+    "2",
+    "harm",
+    "yes",
+    "-",
+    "-",
+    "yes",
+    "yes",
+    "-"
+   ],
+   [
+    "R08",
+    "Newspaper article",
+    "2",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R09",
+    "Radio or television",
+    "3",
+    "none",
+    "-",
+    "-",
+    "-",
+    "yes",
+    "-",
+    "-"
+   ],
+   [
+    "R10",
+    "Post on a social network",
+    "3",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R11",
+    "Post on a social network",
+    "2",
+    "damage",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R12",
+    "News website",
+    "1",
+    "harm",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R13",
+    "Radio or television",
+    "2",
+    "rot, harm",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R14",
+    "Newspaper article",
+    "2",
+    "damage, harm",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R15",
+    "News website",
+    "3",
+    "none",
+    "-",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R16",
+    "Radio or television",
+    "1",
+    "none",
+    "-",
+    "-",
+    "-",
+    "yes",
+    "yes",
+    "-"
+   ],
+   [
+    "R17",
+    "News website",
+    "1",
+    "damage",
+    "yes",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R18",
+    "Newspaper article",
+    "1",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R19",
+    "Newspaper article",
+    "1",
+    "harm",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R20",
+    "News website",
+    "3",
+    "damage",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R21",
+    "Post on a social network",
+    "1",
+    "rot, damage",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R22",
+    "Post on a social network",
+    "1",
+    "rot, damage",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R23",
+    "Newspaper article",
+    "1",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R24",
+    "Newspaper article",
+    "1",
+    "none",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "yes"
+   ],
+   [
+    "R25",
+    "News website",
+    "3",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R26",
+    "News website",
+    "3",
+    "damage",
+    "yes",
+    "-",
+    "yes",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R27",
+    "Newspaper article",
+    "1",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R28",
+    "News website",
+    "1",
+    "none",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ],
+   [
+    "R29",
+    "Newspaper article",
+    "1",
+    "damage",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "yes",
+    "-"
+   ],
+   [
+    "R30",
+    "Newspaper article",
+    "1",
+    "harm",
+    "-",
+    "-",
+    "-",
+    "-",
+    "yes",
+    "yes"
+   ],
+   [
+    "R31",
+    "Post on a social network",
+    "2",
+    "harm",
+    "yes",
+    "-",
+    "-",
+    "-",
+    "-",
+    "-"
+   ]
+  ],
+  "note": "Week: week after the study appeared. Headline: one of the words in the headline or first sentence. Size: gave the size of the groups. One week: said that the test came one week after the sessions. Tried first: mentioned the six students who tried first. No damage: said that the study did not measure damage. Link: linked to or named the study.",
+  "small": true,
+  "widths": [
+   8,
+   22,
+   7,
+   13,
+   9,
+   7,
+   8,
+   8,
+   9,
+   7
+  ]
+ }
+}

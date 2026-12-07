@@ -1,0 +1,122 @@
+{
+ "note": "The ideas that the made-up studies and news of the game speak about, and the kinds of study. Which study says yes, no or not sure about an idea is written once, in the idea lines of papers/src/<id>/paper.md and news/src/<id>.md.",
+ "ideas": [
+  {
+   "id": "robots-all",
+   "case": "robots",
+   "text": "AI can do every job today."
+  },
+  {
+   "id": "robots-lost",
+   "case": "robots",
+   "text": "AI has already taken jobs away from people."
+  },
+  {
+   "id": "robots-help",
+   "case": "robots",
+   "text": "AI helps people work better or faster."
+  },
+  {
+   "id": "robots-future",
+   "case": "robots",
+   "text": "We know how many jobs AI will take in the future."
+  },
+  {
+   "id": "breath-test",
+   "case": "breath",
+   "text": "Holding your breath for 10 seconds shows that you do not have the virus."
+  },
+  {
+   "id": "breath-lab",
+   "case": "breath",
+   "text": "A machine can find the virus in your breath."
+  },
+  {
+   "id": "breath-harm",
+   "case": "breath",
+   "text": "False health messages can change what people think and do."
+  },
+  {
+   "id": "breath-games",
+   "case": "breath",
+   "text": "Games can help people spot false messages."
+  },
+  {
+   "id": "brain-damage",
+   "case": "brain",
+   "text": "Chat assistants damage your brain."
+  },
+  {
+   "id": "brain-lazy",
+   "case": "brain",
+   "text": "You learn less when AI does the work for you."
+  },
+  {
+   "id": "brain-helps",
+   "case": "brain",
+   "text": "AI can help you learn."
+  },
+  {
+   "id": "brain-first",
+   "case": "brain",
+   "text": "Think first, then ask AI. That helps you learn."
+  },
+  {
+   "id": "robots-exposed",
+   "case": "robots",
+   "text": "If a job is \"exposed\" to AI, it is in danger."
+  },
+  {
+   "id": "robots-office",
+   "case": "robots",
+   "text": "Office jobs are in more danger than jobs you do with your hands."
+  },
+  {
+   "id": "robots-young",
+   "case": "robots",
+   "text": "AI hits young people and beginners first."
+  },
+  {
+   "id": "robots-new",
+   "case": "robots",
+   "text": "AI will also make new jobs."
+  },
+  {
+   "id": "robots-gap",
+   "case": "robots",
+   "text": "AI makes the gap between workers bigger."
+  },
+  {
+   "id": "robots-xray",
+   "case": "robots",
+   "text": "AI will replace doctors who read X-rays."
+  }
+ ],
+ "methods": [
+  {
+   "id": "test",
+   "name": "A test",
+   "means": "People or AI did set tasks, and the result was measured."
+  },
+  {
+   "id": "data",
+   "name": "Observational data",
+   "means": "Numbers about what already happened: jobs, pay, job ads or hospital records."
+  },
+  {
+   "id": "estimate",
+   "name": "An estimate",
+   "means": "A score, model or forecast of what could happen. Nobody watched it happen."
+  },
+  {
+   "id": "asked",
+   "name": "People were asked",
+   "means": "A survey, interviews or the opinions of experts."
+  },
+  {
+   "id": "overview",
+   "name": "An overview",
+   "means": "It puts other people's findings together and argues from them."
+  }
+ ]
+}

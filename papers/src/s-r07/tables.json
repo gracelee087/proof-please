@@ -1,0 +1,663 @@
+{
+ "offices": {
+  "caption": "The fourteen permit offices.",
+  "header": [
+   "Office",
+   "District",
+   "Clerks",
+   "In first year",
+   "Group (by lot)",
+   "Files per day before"
+  ],
+  "rows": [
+   [
+    "Neon School North",
+    "Neon School",
+    "52",
+    "12%",
+    "assistant",
+    "11.6"
+   ],
+   [
+    "Neon School South",
+    "Neon School",
+    "41",
+    "10%",
+    "assistant",
+    "11.0"
+   ],
+   [
+    "Arcade Harbor Quay",
+    "Arcade Harbor",
+    "58",
+    "9%",
+    "assistant",
+    "11.7"
+   ],
+   [
+    "Arcade Harbor Market",
+    "Arcade Harbor",
+    "47",
+    "15%",
+    "assistant",
+    "10.6"
+   ],
+   [
+    "Arcade Harbor West",
+    "Arcade Harbor",
+    "39",
+    "10%",
+    "none",
+    "11.5"
+   ],
+   [
+    "Flood Street Upper",
+    "Flood Street",
+    "44",
+    "20%",
+    "none",
+    "11.4"
+   ],
+   [
+    "Flood Street Lower",
+    "Flood Street",
+    "36",
+    "11%",
+    "none",
+    "11.3"
+   ],
+   [
+    "Lantern Hill",
+    "Lantern Hill",
+    "49",
+    "18%",
+    "none",
+    "11.4"
+   ],
+   [
+    "Lantern Hill Gardens",
+    "Lantern Hill",
+    "33",
+    "18%",
+    "assistant",
+    "11.4"
+   ],
+   [
+    "Old Mill",
+    "Old Mill",
+    "45",
+    "11%",
+    "assistant",
+    "11.2"
+   ],
+   [
+    "Old Mill Bridge",
+    "Old Mill",
+    "40",
+    "25%",
+    "none",
+    "10.9"
+   ],
+   [
+    "Tin Roof",
+    "Tin Roof",
+    "42",
+    "14%",
+    "assistant",
+    "10.8"
+   ],
+   [
+    "Tin Roof East",
+    "Tin Roof",
+    "38",
+    "29%",
+    "none",
+    "11.0"
+   ],
+   [
+    "City Hall",
+    "City Hall",
+    "56",
+    "21%",
+    "none",
+    "11.0"
+   ]
+  ],
+  "note": "Clerks: clerks who worked in the office in February 2023. Files per day: mean of April 2022 to January 2023."
+ },
+ "balance": {
+  "caption": "The two groups in the ten months before the assistant came (April 2022 to January 2023).",
+  "header": [
+   "",
+   "Offices with the assistant (7)",
+   "Offices without (7)"
+  ],
+  "rows": [
+   [
+    "Clerks",
+    "318",
+    "302"
+   ],
+   [
+    "Share in first year",
+    "12.3%",
+    "19.5%"
+   ],
+   [
+    "Share in 1 to 5 years",
+    "40.6%",
+    "37.4%"
+   ],
+   [
+    "Share in more than 5 years",
+    "47.2%",
+    "43.0%"
+   ],
+   [
+    "Files per day",
+    "11.2",
+    "11.2"
+   ],
+   [
+    "Files sent back",
+    "4.1%",
+    "4.2%"
+   ],
+   [
+    "Days from request to decision",
+    "9.4",
+    "9.5"
+   ],
+   [
+    "Complaints per 1,000 files",
+    "3.0",
+    "3.1"
+   ]
+  ],
+  "note": "Experience is counted in February 2023."
+ },
+ "main": {
+  "caption": "Files closed per clerk and working day, before and after February 2023.",
+  "header": [
+   "",
+   "Before (10 months)",
+   "After (10 months)",
+   "Change"
+  ],
+  "rows": [
+   [
+    "Offices with the assistant",
+    "11.2",
+    "12.3",
+    "+1.1"
+   ],
+   [
+    "Offices without the assistant",
+    "11.2",
+    "11.3",
+    "+0.1"
+   ],
+   [
+    "Difference of the changes",
+    "",
+    "",
+    "+1.0 (+0.8 to +1.2)"
+   ],
+   [
+    "In per cent of the offices without",
+    "",
+    "",
+    "+8.8% (+7.1 to +10.6)"
+   ]
+  ],
+  "note": "95% intervals from the spread of the changes between the 14 offices (t distribution, 12 degrees of freedom)."
+ },
+ "experience": {
+  "caption": "Files per day by experience in the job.",
+  "header": [
+   "Experience",
+   "Without: before",
+   "Without: after",
+   "With: before",
+   "With: after",
+   "With vs without, after"
+  ],
+  "rows": [
+   [
+    "First year",
+    "7.8",
+    "7.9",
+    "7.8",
+    "9.6",
+    "+22%"
+   ],
+   [
+    "1 to 5 years",
+    "11.1",
+    "11.3",
+    "10.4",
+    "12.4",
+    "+9%"
+   ],
+   [
+    "More than 5 years",
+    "12.8",
+    "12.8",
+    "12.8",
+    "12.9",
+    "+1%"
+   ],
+   [
+    "Gap: more than 5 years minus first year",
+    "5.0",
+    "4.9",
+    "5.0",
+    "3.3",
+    ""
+   ]
+  ],
+  "note": "Without/With: offices without or with the assistant. Last column: files per day after February 2023 with the assistant, in per cent of the same experience group without it."
+ },
+ "quality": {
+  "caption": "Mistakes, waiting time and complaints.",
+  "header": [
+   "Measure",
+   "Without: before",
+   "Without: after",
+   "With: before",
+   "With: after"
+  ],
+  "rows": [
+   [
+    "Files sent back by a senior clerk",
+    "4.2%",
+    "4.1%",
+    "4.1%",
+    "4.0%"
+   ],
+   [
+    "Days from request to decision",
+    "9.5",
+    "9.3",
+    "9.4",
+    "8.1"
+   ],
+   [
+    "Complaints per 1,000 files",
+    "3.1",
+    "3.0",
+    "3.0",
+    "2.9"
+   ]
+  ],
+  "note": "Days to decision and complaints come from the citizens' service records, not from the clerks' files."
+ },
+ "drafts": {
+  "caption": "What the clerks did with 300 drafts of the assistant, by experience.",
+  "header": [
+   "Experience",
+   "Drafts read",
+   "Kept with small changes",
+   "Rewritten in part",
+   "Not used",
+   "Right rule named in draft"
+  ],
+  "rows": [
+   [
+    "First year",
+    "64",
+    "41 (64%)",
+    "19 (30%)",
+    "4 (6%)",
+    "57 (89%)"
+   ],
+   [
+    "1 to 5 years",
+    "118",
+    "58 (49%)",
+    "48 (41%)",
+    "12 (10%)",
+    "104 (88%)"
+   ],
+   [
+    "More than 5 years",
+    "118",
+    "37 (31%)",
+    "57 (48%)",
+    "24 (20%)",
+    "103 (87%)"
+   ],
+   [
+    "All",
+    "300",
+    "136 (45%)",
+    "124 (41%)",
+    "40 (13%)",
+    "264 (88%)"
+   ]
+  ],
+  "note": "A random sample of files from the seven offices with the assistant, read by two senior clerks from offices without it."
+ },
+ "officeresults": {
+  "caption": "Files per day in each office.",
+  "header": [
+   "Office",
+   "Group",
+   "Before",
+   "After",
+   "Change"
+  ],
+  "rows": [
+   [
+    "Neon School North",
+    "assistant",
+    "11.6",
+    "12.9",
+    "+1.3"
+   ],
+   [
+    "Neon School South",
+    "assistant",
+    "11.0",
+    "12.1",
+    "+1.2"
+   ],
+   [
+    "Arcade Harbor Quay",
+    "assistant",
+    "11.7",
+    "13.0",
+    "+1.3"
+   ],
+   [
+    "Arcade Harbor Market",
+    "assistant",
+    "10.6",
+    "11.3",
+    "+0.7"
+   ],
+   [
+    "Arcade Harbor West",
+    "none",
+    "11.5",
+    "11.5",
+    "+0.0"
+   ],
+   [
+    "Flood Street Upper",
+    "none",
+    "11.4",
+    "11.4",
+    "+0.0"
+   ],
+   [
+    "Flood Street Lower",
+    "none",
+    "11.3",
+    "11.5",
+    "+0.2"
+   ],
+   [
+    "Lantern Hill",
+    "none",
+    "11.4",
+    "11.4",
+    "+0.0"
+   ],
+   [
+    "Lantern Hill Gardens",
+    "assistant",
+    "11.4",
+    "12.6",
+    "+1.2"
+   ],
+   [
+    "Old Mill",
+    "assistant",
+    "11.2",
+    "12.1",
+    "+0.9"
+   ],
+   [
+    "Old Mill Bridge",
+    "none",
+    "10.9",
+    "11.0",
+    "+0.1"
+   ],
+   [
+    "Tin Roof",
+    "assistant",
+    "10.8",
+    "11.9",
+    "+1.1"
+   ],
+   [
+    "Tin Roof East",
+    "none",
+    "11.0",
+    "11.0",
+    "+0.0"
+   ],
+   [
+    "City Hall",
+    "none",
+    "11.0",
+    "11.2",
+    "+0.3"
+   ]
+  ],
+  "note": "The 95% interval of the main result in Table 3 is computed from the spread of the changes in the last column."
+ },
+ "months": {
+  "caption": "The gain of the offices with the assistant over time.",
+  "header": [
+   "Months after the start",
+   "Difference of the changes (files per day)",
+   "In per cent"
+  ],
+  "rows": [
+   [
+    "February and March 2023",
+    "+0.95",
+    "+8.4%"
+   ],
+   [
+    "April to June 2023",
+    "+1.03",
+    "+9.1%"
+   ],
+   [
+    "July to September 2023",
+    "+1.04",
+    "+9.2%"
+   ],
+   [
+    "October and November 2023",
+    "+0.95",
+    "+8.4%"
+   ]
+  ],
+  "note": "Each row compares the months named with the same ten months before the start."
+ },
+ "robust": {
+  "caption": "Checks of the main result.",
+  "header": [
+   "Version",
+   "Difference of the changes (files per day)",
+   "In per cent"
+  ],
+  "rows": [
+   [
+    "Main result (Table 3)",
+    "+1.00",
+    "+8.8%"
+   ],
+   [
+    "Each clerk counts once, whatever the number of months",
+    "+1.00",
+    "+8.8%"
+   ],
+   [
+    "Without February 2023, the month of the start",
+    "+1.00",
+    "+8.9%"
+   ],
+   [
+    "Without the two months before and after the start",
+    "+1.02",
+    "+9.0%"
+   ],
+   [
+    "Leaving out one office at a time: smallest and largest result",
+    "",
+    "+8.5% and +9.4%"
+   ],
+   [
+    "Without clerks in their first year",
+    "+0.90",
+    "+7.4%"
+   ]
+  ],
+  "note": "In per cent: of the files per day of the offices without the assistant after the start, in the same version."
+ },
+ "types": {
+  "caption": "Kinds of request in the 300 files that were read.",
+  "header": [
+   "Kind of request",
+   "Files read",
+   "Draft kept with small changes",
+   "Right rule named in draft"
+  ],
+  "rows": [
+   [
+    "Garden shed or small building",
+    "52",
+    "30 (58%)",
+    "48 (92%)"
+   ],
+   [
+    "Shop sign",
+    "48",
+    "25 (52%)",
+    "44 (92%)"
+   ],
+   [
+    "Tables and chairs on the pavement",
+    "61",
+    "26 (43%)",
+    "53 (87%)"
+   ],
+   [
+    "Market stall",
+    "37",
+    "21 (57%)",
+    "34 (92%)"
+   ],
+   [
+    "Street closed for an event",
+    "29",
+    "9 (31%)",
+    "23 (79%)"
+   ],
+   [
+    "Skip or crane on the road",
+    "40",
+    "19 (48%)",
+    "38 (95%)"
+   ],
+   [
+    "Change to the front of a house",
+    "33",
+    "6 (18%)",
+    "24 (73%)"
+   ],
+   [
+    "All",
+    "300",
+    "136 (45%)",
+    "264 (88%)"
+   ]
+  ],
+  "note": "Street closures and changes to house fronts need the most weighing of different rules; there the clerks kept the fewest drafts."
+ },
+ "cost": {
+  "caption": "Cost of the assistant and cost of a clerk, per clerk and month.",
+  "header": [
+   "Item",
+   "Crowns or files"
+  ],
+  "rows": [
+   [
+    "Licence of the assistant per clerk and month",
+    "42 crowns"
+   ],
+   [
+    "Training and extra senior clerk in the first month, spread over ten months, per clerk",
+    "11 crowns"
+   ],
+   [
+    "Extra files per clerk and month (1.0 files a day, 21 working days)",
+    "21 files"
+   ],
+   [
+    "Cost of the assistant per extra file",
+    "2.52 crowns"
+   ],
+   [
+    "Cost of a clerk per month, with social charges",
+    "3150 crowns"
+   ],
+   [
+    "Files per clerk and month without the assistant",
+    "237 files"
+   ],
+   [
+    "Cost of a clerk per file without the assistant",
+    "13.27 crowns"
+   ]
+  ],
+  "note": "Prices of 2023. The licence price is the price in the city's contract."
+ },
+ "use": {
+  "caption": "How often the clerks opened the assistant's draft, from the assistant's own log.",
+  "header": [
+   "Experience",
+   "Clerks",
+   "Files with the draft opened",
+   "Files in which the clerk asked for a changed draft",
+   "Median seconds until the draft was ready"
+  ],
+  "rows": [
+   [
+    "First year",
+    "39",
+    "96%",
+    "34%",
+    "11"
+   ],
+   [
+    "1 to 5 years",
+    "129",
+    "91%",
+    "22%",
+    "11"
+   ],
+   [
+    "More than 5 years",
+    "150",
+    "72%",
+    "9%",
+    "12"
+   ],
+   [
+    "All",
+    "318",
+    "84%",
+    "18%",
+    "11"
+   ]
+  ],
+  "note": "Log of the assistant from February to November 2023, offices with the assistant only. The log does not show how long a clerk read a draft."
+ }
+}

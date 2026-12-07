@@ -1,0 +1,751 @@
+{
+ "main": {
+  "caption": "Tasks finished without help, by robot (40 tasks, five tries each).",
+  "header": [
+   "",
+   "Tasks finished",
+   "Per cent (95% interval)",
+   "Tries passed",
+   "Checklist items met, all tries",
+   "Tries stopped for safety"
+  ],
+  "rows": [
+   [
+    "Robot 1",
+    "2",
+    "5.0 (1.4 to 16.5)",
+    "12 of 200",
+    "42%",
+    "31"
+   ],
+   [
+    "Robot 2",
+    "1",
+    "2.5 (0.4 to 12.9)",
+    "6 of 200",
+    "39%",
+    "24"
+   ],
+   [
+    "Robot 3",
+    "0",
+    "0.0 (0.0 to 8.8)",
+    "2 of 200",
+    "35%",
+    "32"
+   ],
+   [
+    "Apprentices at the end of training (2025 exams)",
+    "36 on average",
+    "",
+    "",
+    "",
+    ""
+   ]
+  ],
+  "note": "A task counts as finished when the robot passed the exam checklist in at least three of five tries. Interval: Wilson score method. Apprentices: the sum over the 40 tasks of the share of apprentices who passed the task in the 2025 final exams. In 30 of the 40 tasks, no robot passed a single try. Robot 1 passed at least one try in 6 tasks."
+ },
+ "trades": {
+  "caption": "Results by trade.",
+  "header": [
+   "Trade",
+   "Tasks",
+   "Mean passed by apprentices",
+   "Apprentices (2025)",
+   "Robot 1: finished",
+   "Robot 2: finished",
+   "Robot 3: finished",
+   "Tries passed, all robots",
+   "Plan would pass"
+  ],
+  "rows": [
+   [
+    "Plumbing",
+    "14",
+    "12.7",
+    "48",
+    "0",
+    "0",
+    "0",
+    "3 of 210",
+    "13"
+   ],
+   [
+    "Electrics",
+    "13",
+    "11.7",
+    "61",
+    "1",
+    "1",
+    "0",
+    "9 of 195",
+    "12"
+   ],
+   [
+    "Bike repair",
+    "13",
+    "11.6",
+    "37",
+    "1",
+    "0",
+    "0",
+    "8 of 195",
+    "11"
+   ],
+   [
+    "All",
+    "40",
+    "36.0",
+    "146",
+    "2",
+    "1",
+    "0",
+    "20 of 600",
+    "36"
+   ]
+  ],
+  "note": ""
+ },
+ "reasons": {
+  "caption": "Main reason why a try failed, as noted by the exam masters.",
+  "header": [
+   "Reason",
+   "Robot 1",
+   "Robot 2",
+   "Robot 3",
+   "All robots"
+  ],
+  "rows": [
+   [
+    "Soft or bendy parts",
+    "91",
+    "86",
+    "78",
+    "255 (44%)"
+   ],
+   [
+    "Lost track after something unexpected",
+    "44",
+    "66",
+    "70",
+    "180 (31%)"
+   ],
+   [
+    "Too much or too little force",
+    "19",
+    "14",
+    "20",
+    "53 (9%)"
+   ],
+   [
+    "Could not see the part well enough",
+    "12",
+    "13",
+    "15",
+    "40 (7%)"
+   ],
+   [
+    "Ran out of time",
+    "12",
+    "11",
+    "8",
+    "31 (5%)"
+   ],
+   [
+    "Followed a wrong step of the plan",
+    "10",
+    "4",
+    "7",
+    "21 (4%)"
+   ],
+   [
+    "All failed tries",
+    "188",
+    "194",
+    "198",
+    "580"
+   ]
+  ],
+  "note": "One main reason per failed try. Tries stopped for safety are counted with the reason that led to the stop."
+ },
+ "safety": {
+  "caption": "Tries stopped by the exam masters for safety.",
+  "header": [
+   "Trade",
+   "Robot 1",
+   "Robot 2",
+   "Robot 3",
+   "All robots",
+   "Tries"
+  ],
+  "rows": [
+   [
+    "Plumbing",
+    "8",
+    "11",
+    "12",
+    "31",
+    "210"
+   ],
+   [
+    "Electrics",
+    "15",
+    "6",
+    "10",
+    "31",
+    "195"
+   ],
+   [
+    "Bike repair",
+    "8",
+    "7",
+    "10",
+    "25",
+    "195"
+   ],
+   [
+    "All",
+    "31",
+    "24",
+    "32",
+    "87",
+    "600"
+   ]
+  ],
+  "note": "Main reason of the stopped tries: soft or bendy parts 44; lost track after something unexpected 29; too much or too little force 7; could not see the part well enough 5; followed a wrong step of the plan 2."
+ },
+ "planfail": {
+  "caption": "The four tasks for which the written plan would not have passed.",
+  "header": [
+   "Task",
+   "Trade"
+  ],
+  "rows": [
+   [
+    "Find and fix a leak at a screwed joint",
+    "Plumbing"
+   ],
+   [
+    "Find the fault in a wired board",
+    "Electrics"
+   ],
+   [
+    "Adjust the rear gears",
+    "Bike repair"
+   ],
+   [
+    "True a wheel with a spoke key",
+    "Bike repair"
+   ]
+  ],
+  "note": "The exam masters judged the robots' written plans with the rules for the written part of the exam."
+ },
+ "parts": {
+  "caption": "Share of checklist items met, by the kind of parts in the task.",
+  "header": [
+   "Parts",
+   "Tasks",
+   "Robot 1",
+   "Robot 2",
+   "Robot 3",
+   "Apprentices: share who passed"
+  ],
+  "rows": [
+   [
+    "Only firm parts",
+    "10",
+    "53%",
+    "49%",
+    "46%",
+    "93%"
+   ],
+   [
+    "Some soft or bendy parts",
+    "13",
+    "39%",
+    "40%",
+    "35%",
+    "89%"
+   ],
+   [
+    "Mainly soft or bendy parts",
+    "17",
+    "38%",
+    "32%",
+    "29%",
+    "89%"
+   ]
+  ],
+  "note": "Robots: checklist items met in all five tries of all tasks in the group. Apprentices: share who passed the whole task."
+ },
+ "time": {
+  "caption": "Time per try, as a multiple of the apprentices' time limit.",
+  "header": [
+   "Robot",
+   "Median, all tries",
+   "Median, passed tries",
+   "Tries that ran out of time"
+  ],
+  "rows": [
+   [
+    "Robot 1",
+    "2.2",
+    "2.1",
+    "12"
+   ],
+   [
+    "Robot 2",
+    "2.2",
+    "2.0",
+    "11"
+   ],
+   [
+    "Robot 3",
+    "2.2",
+    "2.0",
+    "8"
+   ]
+  ],
+  "note": "The robots had three times the apprentices' time limit. The two exam masters agreed on pass or fail for 591 of 600 tries (98%); they settled the rest together."
+ },
+ "tasks": {
+  "caption": "Every task: share of apprentices who passed it in 2025, tries passed by each robot (of five), and whether the written plan would have passed.",
+  "header": [
+   "Task",
+   "Trade",
+   "Apprentices passed",
+   "Robot 1",
+   "Robot 2",
+   "Robot 3",
+   "Plan"
+  ],
+  "rows": [
+   [
+    "Change the washer of a dripping tap",
+    "P",
+    "94%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a new siphon under a basin",
+    "P",
+    "83%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Cut and join two copper pipes with a press fitting",
+    "P",
+    "89%",
+    "1",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Bend a copper pipe to a drawn angle",
+    "P",
+    "88%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Replace the flush valve in a toilet cistern",
+    "P",
+    "88%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a flexible hose to a washing machine tap",
+    "P",
+    "92%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Seal a basin to the wall with silicone",
+    "P",
+    "93%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a shower head and hose",
+    "P",
+    "95%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Find and fix a leak at a screwed joint",
+    "P",
+    "86%",
+    "0",
+    "0",
+    "0",
+    "no"
+   ],
+   [
+    "Fit a radiator valve",
+    "P",
+    "90%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Clear a blocked sink trap",
+    "P",
+    "92%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Mount a basin on two wall brackets",
+    "P",
+    "94%",
+    "2",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Cut a plastic waste pipe and join it with a sleeve",
+    "P",
+    "95%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a mixer tap to a sink",
+    "P",
+    "87%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Sort a box of mixed screws by size",
+    "E",
+    "98%",
+    "4",
+    "3",
+    "0",
+    "yes"
+   ],
+   [
+    "Wire a lamp with a switch",
+    "E",
+    "92%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a plug to a cable",
+    "E",
+    "90%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Wire a two-way switch for a stair light",
+    "E",
+    "89%",
+    "1",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Mount a socket box and connect a socket",
+    "E",
+    "95%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Strip and join cables in a junction box",
+    "E",
+    "79%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Replace a fuse and test the circuit",
+    "E",
+    "91%",
+    "0",
+    "1",
+    "0",
+    "yes"
+   ],
+   [
+    "Lay a cable in a duct and fix the cover",
+    "E",
+    "85%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a ceiling lamp holder",
+    "E",
+    "91%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Connect a doorbell with a transformer",
+    "E",
+    "89%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Measure and record the resistance of three circuits",
+    "E",
+    "90%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit a cable gland and connect a motor terminal box",
+    "E",
+    "90%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Find the fault in a wired board",
+    "E",
+    "92%",
+    "0",
+    "0",
+    "0",
+    "no"
+   ],
+   [
+    "Tighten a loose bolt on a bike rack",
+    "B",
+    "94%",
+    "3",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Change a tyre and inner tube",
+    "B",
+    "86%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Mend a puncture",
+    "B",
+    "87%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Adjust the rear brake",
+    "B",
+    "86%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Replace a brake cable",
+    "B",
+    "82%",
+    "0",
+    "1",
+    "0",
+    "yes"
+   ],
+   [
+    "Adjust the rear gears",
+    "B",
+    "84%",
+    "0",
+    "0",
+    "0",
+    "no"
+   ],
+   [
+    "Replace a chain and set its length",
+    "B",
+    "90%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit new brake pads",
+    "B",
+    "90%",
+    "1",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "True a wheel with a spoke key",
+    "B",
+    "91%",
+    "0",
+    "0",
+    "0",
+    "no"
+   ],
+   [
+    "Adjust the headset",
+    "B",
+    "95%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit pedals",
+    "B",
+    "95%",
+    "0",
+    "0",
+    "1",
+    "yes"
+   ],
+   [
+    "Grease and adjust a wheel hub bearing",
+    "B",
+    "88%",
+    "0",
+    "0",
+    "0",
+    "yes"
+   ],
+   [
+    "Fit mudguards",
+    "B",
+    "93%",
+    "0",
+    "1",
+    "1",
+    "yes"
+   ]
+  ],
+  "note": "Trade: P plumbing, E electrics, B bike repair.",
+  "small": true
+ },
+ "close": {
+  "caption": "How close the failed tries came: checklist items missed.",
+  "header": [
+   "Robot",
+   "Failed tries",
+   "One item missed",
+   "Two or three items missed",
+   "Four or more items missed",
+   "No item met"
+  ],
+  "rows": [
+   [
+    "Robot 1",
+    "188",
+    "8",
+    "48",
+    "132",
+    "8"
+   ],
+   [
+    "Robot 2",
+    "194",
+    "5",
+    "62",
+    "127",
+    "4"
+   ],
+   [
+    "Robot 3",
+    "198",
+    "8",
+    "41",
+    "149",
+    "7"
+   ]
+  ],
+  "note": ""
+ },
+ "desk": {
+  "caption": "The best result in this test and in the desk trial of small shops.",
+  "header": [
+   "Test",
+   "Best machine: finished",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Desk jobs of small shops, summer 2024 (best agent)",
+    "6 of 180",
+    "3.3 (1.5 to 7.1)"
+   ],
+   [
+    "Desk jobs of small shops, March 2026 (best agent)",
+    "61 of 180",
+    "33.9 (27.4 to 41.1)"
+   ],
+   [
+    "Workshop tasks, spring 2026 (best robot)",
+    "2 of 40",
+    "5.0 (1.4 to 16.5)"
+   ]
+  ],
+  "note": "Desk trial: results as reported in the two rounds of the Shop Week Trial. The two tests differ in many ways (Section 4.3)."
+ }
+}

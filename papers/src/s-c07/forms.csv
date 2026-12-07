@@ -1,0 +1,901 @@
+form,school,district,class,age,girl,freq,To explain something I did not understand,To get ideas for a project or a text,To check my answers,To summarise something I had to read,To solve mathematics or science problems,To write texts or parts of texts that I handed in,To translate,To quiz me before a test,"I check answers of the AI with another source, such as the textbook",I have noticed at least once that the AI gave a wrong answer,I have handed in work from the AI without reading it through,I think less about my homework since I use AI,AI explains things better than my textbook,I learn more with AI than without it,AI makes too many mistakes to trust it,I would not want my teacher to know how I use AI,rules
+1,60,Neon School,S60a,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,No
+2,60,Neon School,S60a,14,0,"At least once a month, not every week",0,0,1,0,1,0,1,1,0,0,1,1,1,1,0,0,I do not know
+3,60,Neon School,S60a,15,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,Yes
+4,60,Neon School,S60a,14,1,Every day or almost,1,1,0,0,0,0,0,0,0,1,0,0,1,1,1,1,No
+5,60,Neon School,S60a,14,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,No
+7,60,Neon School,S60a,15,0,"At least once a month, not every week",1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,No
+8,60,Neon School,S60a,14,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,No
+9,60,Neon School,S60a,14,1,"Every week, not every day",1,1,0,0,1,0,0,0,1,0,1,1,0,1,0,1,I do not know
+10,60,Neon School,S60a,14,1,Every day or almost,0,1,0,0,1,1,1,0,0,0,1,0,1,1,0,1,No
+11,60,Neon School,S60a,15,1,Never,,,,,,,,,,,,,,,,,Yes
+12,60,Neon School,S60a,15,0,Every day or almost,1,0,0,0,1,0,0,0,1,1,0,0,0,0,0,0,I do not know
+13,60,Neon School,S60a,13,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+14,60,Neon School,S60a,13,1,Never,,,,,,,,,,,,,,,,,No
+15,60,Neon School,S60a,13,0,"Every week, not every day",1,0,1,0,0,0,0,0,0,0,0,1,0,1,1,0,No
+16,60,Neon School,S60a,13,0,Never,,,,,,,,,,,,,,,,,No
+17,60,Neon School,S60a,15,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,Yes
+18,60,Neon School,S60a,14,0,"At least once a month, not every week",0,1,0,1,1,1,0,0,0,0,0,1,0,0,1,0,Yes
+19,60,Neon School,S60a,15,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,No
+20,60,Neon School,S60b,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+21,60,Neon School,S60b,15,1,Never,,,,,,,,,,,,,,,,,No
+22,60,Neon School,S60b,13,1,"Every week, not every day",1,1,0,0,0,0,0,0,0,0,0,1,1,1,0,0,I do not know
+23,60,Neon School,S60b,14,1,"At least once a month, not every week",0,1,0,1,0,0,0,1,0,0,0,0,0,1,0,0,Yes
+24,60,Neon School,S60b,15,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,No
+25,60,Neon School,S60b,13,0,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,I do not know
+26,60,Neon School,S60b,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,0,1,1,0,I do not know
+27,60,Neon School,S60b,13,0,"At least once a month, not every week",0,0,0,0,0,0,1,1,0,0,0,0,0,0,1,0,Yes
+28,60,Neon School,S60b,15,0,"At least once a month, not every week",0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,No
+29,60,Neon School,S60b,13,0,"Every week, not every day",1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,No
+30,60,Neon School,S60b,14,0,"At least once a month, not every week",0,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,Yes
+31,60,Neon School,S60b,15,0,"Every week, not every day",1,0,1,0,0,0,0,0,1,0,0,1,0,0,1,1,Yes
+32,60,Neon School,S60b,13,1,"At least once a month, not every week",0,1,0,0,0,1,0,0,0,0,1,1,0,0,0,0,No
+33,60,Neon School,S60b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+34,60,Neon School,S60b,13,1,"At least once a month, not every week",1,1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,I do not know
+35,60,Neon School,S60b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+36,60,Neon School,S60b,13,1,Every day or almost,0,1,0,1,1,1,0,0,1,0,1,1,1,0,0,1,I do not know
+37,60,Neon School,S60b,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+38,60,Neon School,S60b,13,0,Never,,,,,,,,,,,,,,,,,Yes
+39,60,Neon School,S60b,14,0,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,No
+41,30,Neon School,S30a,13,1,Less than once a month,,,,,,,,,,,,,,,,,No
+42,30,Neon School,S30a,15,0,"At least once a month, not every week",0,0,1,0,0,0,1,0,0,0,0,0,1,0,1,0,I do not know
+43,30,Neon School,S30a,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+44,30,Neon School,S30a,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+45,30,Neon School,S30a,14,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+46,30,Neon School,S30a,13,0,Every day or almost,1,0,0,1,0,1,0,0,0,0,0,1,1,1,0,1,No
+47,30,Neon School,S30a,15,0,Never,,,,,,,,,,,,,,,,,Yes
+48,30,Neon School,S30a,15,0,Every day or almost,1,1,0,0,0,1,0,0,1,0,0,1,1,1,1,1,I do not know
+49,30,Neon School,S30a,15,0,"At least once a month, not every week",0,1,0,0,0,0,1,0,1,0,0,1,1,0,0,0,I do not know
+50,30,Neon School,S30a,15,0,"At least once a month, not every week",1,1,1,0,0,1,1,0,0,0,1,0,0,0,0,0,I do not know
+51,30,Neon School,S30a,14,1,"Every week, not every day",1,0,1,1,0,1,1,0,1,0,0,1,0,0,0,0,Yes
+52,30,Neon School,S30a,14,0,Never,,,,,,,,,,,,,,,,,Yes
+53,30,Neon School,S30a,14,1,Never,,,,,,,,,,,,,,,,,No
+54,30,Neon School,S30a,13,1,"At least once a month, not every week",1,0,0,0,0,0,1,1,0,0,0,0,0,0,0,0,I do not know
+56,30,Neon School,S30a,15,1,Never,,,,,,,,,,,,,,,,,No
+57,30,Neon School,S30a,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+58,30,Neon School,S30a,15,0,"Every week, not every day",0,1,1,0,1,1,0,0,0,0,1,1,1,0,0,1,No
+59,30,Neon School,S30a,14,1,"Every week, not every day",1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,Yes
+60,30,Neon School,S30a,15,1,"At least once a month, not every week",0,1,1,0,1,1,0,1,0,0,1,0,1,0,0,1,I do not know
+61,30,Neon School,S30b,13,0,Never,,,,,,,,,,,,,,,,,Yes
+62,30,Neon School,S30b,14,1,"Every week, not every day",0,0,0,1,0,0,0,1,1,0,0,1,1,0,0,1,Yes
+63,30,Neon School,S30b,14,1,Every day or almost,1,1,1,1,0,1,1,0,0,1,1,1,0,0,0,1,Yes
+64,30,Neon School,S30b,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+65,30,Neon School,S30b,14,1,"Every week, not every day",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,Yes
+66,30,Neon School,S30b,14,0,Never,,,,,,,,,,,,,,,,,Yes
+67,30,Neon School,S30b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+68,30,Neon School,S30b,14,0,Never,,,,,,,,,,,,,,,,,No
+69,30,Neon School,S30b,15,1,Every day or almost,1,1,1,0,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+70,30,Neon School,S30b,15,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+71,30,Neon School,S30b,14,0,"Every week, not every day",1,0,1,0,0,1,1,0,1,1,1,1,1,0,1,1,No
+72,30,Neon School,S30b,15,1,Less than once a month,,,,,,,,,,,,,,,,,No
+73,30,Neon School,S30b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+74,30,Neon School,S30b,15,1,Every day or almost,1,1,0,1,0,0,0,0,1,1,1,0,0,1,0,0,No
+75,30,Neon School,S30b,14,1,Never,,,,,,,,,,,,,,,,,Yes
+76,30,Neon School,S30b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+78,30,Neon School,S30b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+79,30,Neon School,S30b,14,0,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,I do not know
+80,30,Neon School,S30b,15,0,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,1,0,0,0,0,No
+81,30,Neon School,S30b,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+84,1,Arcade Harbor,S01a,13,1,"At least once a month, not every week",1,0,0,0,0,0,0,1,0,0,0,1,1,1,0,0,Yes
+85,1,Arcade Harbor,S01a,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+86,1,Arcade Harbor,S01a,14,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,1,0,1,0,1,0,0,Yes
+87,1,Arcade Harbor,S01a,14,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+88,1,Arcade Harbor,S01a,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+89,1,Arcade Harbor,S01a,15,1,"Every week, not every day",1,0,1,0,0,0,0,0,1,0,0,1,0,1,0,0,No
+91,1,Arcade Harbor,S01a,13,1,Less than once a month,,,,,,,,,,,,,,,,,No
+92,1,Arcade Harbor,S01a,15,1,Every day or almost,0,0,1,1,0,0,1,1,0,1,0,0,0,1,0,0,I do not know
+93,1,Arcade Harbor,S01b,17,0,"At least once a month, not every week",1,0,1,0,0,0,0,1,0,0,0,1,1,1,1,1,Yes
+94,1,Arcade Harbor,S01b,18,0,"At least once a month, not every week",1,1,1,0,1,0,0,1,1,1,0,0,1,0,1,0,No
+95,1,Arcade Harbor,S01b,16,1,Never,,,,,,,,,,,,,,,,,Yes
+96,1,Arcade Harbor,S01b,16,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+97,1,Arcade Harbor,S01b,17,0,"Every week, not every day",0,0,1,1,1,0,1,0,0,0,0,0,1,1,1,0,No
+99,1,Arcade Harbor,S01b,16,0,"Every week, not every day",1,1,1,1,1,1,0,0,1,1,1,1,0,1,0,0,Yes
+100,1,Arcade Harbor,S01b,18,0,"At least once a month, not every week",1,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,Yes
+101,1,Arcade Harbor,S01b,17,0,Every day or almost,1,1,1,0,1,0,0,1,1,1,0,1,0,1,0,0,Yes
+102,1,Arcade Harbor,S01b,18,0,"At least once a month, not every week",0,0,0,1,0,0,1,0,1,0,0,1,1,0,1,0,I do not know
+104,1,Arcade Harbor,S01b,18,0,"Every week, not every day",1,1,1,1,1,0,0,1,0,1,0,0,1,1,1,1,Yes
+105,1,Arcade Harbor,S01b,17,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+106,1,Arcade Harbor,S01b,18,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+108,1,Arcade Harbor,S01b,17,1,"At least once a month, not every week",0,0,0,0,0,0,1,1,0,0,0,0,1,0,0,0,I do not know
+109,1,Arcade Harbor,S01b,18,0,"Every week, not every day",0,1,1,1,1,1,0,1,0,0,0,1,1,0,0,1,I do not know
+110,1,Arcade Harbor,S01b,16,0,Never,,,,,,,,,,,,,,,,,Yes
+111,1,Arcade Harbor,S01b,17,1,"At least once a month, not every week",1,0,1,1,0,1,0,0,0,1,0,1,1,1,0,0,No
+113,23,Tin Roof,S23a,14,0,"At least once a month, not every week",1,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,No
+114,23,Tin Roof,S23a,15,0,"At least once a month, not every week",0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,No
+115,23,Tin Roof,S23a,13,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+116,23,Tin Roof,S23a,14,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+117,23,Tin Roof,S23a,14,0,"Every week, not every day",1,0,1,1,0,1,1,1,0,0,1,0,1,1,1,1,Yes
+118,23,Tin Roof,S23a,14,0,Never,,,,,,,,,,,,,,,,,No
+119,23,Tin Roof,S23a,14,0,Every day or almost,1,0,1,0,0,0,0,0,1,0,0,0,0,1,1,1,No
+120,23,Tin Roof,S23a,15,1,"Every week, not every day",0,0,0,0,0,0,1,0,1,1,0,1,1,1,0,1,No
+121,23,Tin Roof,S23a,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+122,23,Tin Roof,S23a,15,1,"At least once a month, not every week",1,0,1,1,1,1,0,0,0,0,1,0,0,0,0,0,I do not know
+123,23,Tin Roof,S23a,13,1,Never,,,,,,,,,,,,,,,,,I do not know
+124,23,Tin Roof,S23a,13,1,Never,,,,,,,,,,,,,,,,,Yes
+125,23,Tin Roof,S23a,15,1,Never,,,,,,,,,,,,,,,,,I do not know
+126,23,Tin Roof,S23b,17,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,1,Yes
+127,23,Tin Roof,S23b,17,1,"At least once a month, not every week",1,0,1,0,0,0,0,1,0,0,0,0,1,1,1,0,I do not know
+128,23,Tin Roof,S23b,17,0,"Every week, not every day",1,0,0,0,1,0,0,0,1,1,1,0,0,0,0,0,I do not know
+129,23,Tin Roof,S23b,18,0,"At least once a month, not every week",0,0,0,1,0,1,1,0,0,1,0,1,0,1,0,0,Yes
+130,23,Tin Roof,S23b,17,0,Every day or almost,1,1,1,0,1,0,1,0,1,1,1,1,1,0,1,0,Yes
+131,23,Tin Roof,S23b,16,0,"At least once a month, not every week",0,1,0,0,0,1,0,0,0,0,0,0,0,1,1,1,Yes
+132,23,Tin Roof,S23b,18,1,"At least once a month, not every week",0,1,0,0,0,0,0,1,0,0,0,0,0,1,0,0,I do not know
+133,23,Tin Roof,S23b,18,1,"At least once a month, not every week",1,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,I do not know
+134,23,Tin Roof,S23b,18,0,"At least once a month, not every week",0,0,1,1,0,0,0,0,1,0,0,0,1,0,0,0,I do not know
+135,23,Tin Roof,S23b,17,1,"At least once a month, not every week",1,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,I do not know
+136,23,Tin Roof,S23b,16,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+137,23,Tin Roof,S23b,17,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+138,23,Tin Roof,S23b,16,0,"Every week, not every day",1,0,0,1,0,1,0,0,0,1,0,1,1,0,0,1,Yes
+139,36,Neon School,S36a,17,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+140,36,Neon School,S36a,16,0,"Every week, not every day",1,1,0,0,1,0,0,0,0,1,0,0,1,1,1,0,I do not know
+141,36,Neon School,S36a,16,1,Never,,,,,,,,,,,,,,,,,I do not know
+143,36,Neon School,S36a,17,1,Never,,,,,,,,,,,,,,,,,No
+144,36,Neon School,S36a,16,0,"Every week, not every day",1,1,1,1,0,1,1,0,0,0,1,1,1,1,0,1,Yes
+145,36,Neon School,S36a,17,1,Never,,,,,,,,,,,,,,,,,Yes
+146,36,Neon School,S36a,18,1,"Every week, not every day",0,1,1,0,0,1,0,0,0,0,0,1,0,1,1,0,I do not know
+147,36,Neon School,S36a,18,1,"Every week, not every day",0,1,0,0,1,0,0,0,0,0,0,1,1,0,0,1,No
+148,36,Neon School,S36a,17,1,"At least once a month, not every week",0,0,1,0,1,0,0,0,0,1,0,0,0,0,1,0,Yes
+149,36,Neon School,S36a,17,0,"Every week, not every day",1,1,1,1,1,1,0,0,0,1,1,1,1,1,0,1,Yes
+150,36,Neon School,S36a,17,1,Every day or almost,0,0,1,1,0,1,0,0,1,1,0,1,0,0,1,1,Yes
+151,36,Neon School,S36a,17,0,Every day or almost,1,0,0,0,1,1,0,1,0,0,0,0,1,0,1,1,Yes
+152,36,Neon School,S36a,16,1,Every day or almost,1,1,1,0,1,0,1,0,1,1,0,0,0,0,0,1,Yes
+153,36,Neon School,S36a,16,1,"Every week, not every day",1,0,0,1,1,0,0,0,1,0,0,1,1,0,0,0,Yes
+155,36,Neon School,S36a,16,1,"At least once a month, not every week",0,0,1,0,1,0,0,0,1,0,0,0,0,1,1,0,Yes
+156,36,Neon School,S36b,14,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+157,36,Neon School,S36b,14,0,Every day or almost,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,1,Yes
+160,36,Neon School,S36b,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+161,36,Neon School,S36b,14,0,"Every week, not every day",0,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,I do not know
+162,36,Neon School,S36b,14,1,Less than once a month,,,,,,,,,,,,,,,,,No
+163,36,Neon School,S36b,14,0,"At least once a month, not every week",1,1,0,1,0,0,0,1,0,1,0,0,1,0,0,1,Yes
+164,36,Neon School,S36b,14,0,"Every week, not every day",1,0,0,1,1,0,0,0,1,0,0,0,1,1,0,1,Yes
+165,36,Neon School,S36b,13,1,"At least once a month, not every week",1,0,0,0,0,0,0,1,1,1,0,0,0,1,1,1,I do not know
+166,36,Neon School,S36b,15,0,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+167,36,Neon School,S36b,14,1,"Every week, not every day",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+168,36,Neon School,S36b,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+169,36,Neon School,S36b,13,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,Yes
+170,36,Neon School,S36b,14,1,"Every week, not every day",1,0,1,0,1,0,0,0,0,0,0,1,0,1,0,0,I do not know
+171,36,Neon School,S36b,14,1,Never,,,,,,,,,,,,,,,,,Yes
+172,36,Neon School,S36b,15,1,"Every week, not every day",1,0,1,0,1,0,0,0,1,0,0,1,0,1,1,0,No
+173,36,Neon School,S36b,14,0,Never,,,,,,,,,,,,,,,,,No
+174,36,Neon School,S36b,15,1,"At least once a month, not every week",1,1,0,1,0,1,1,0,1,0,0,1,0,0,0,0,Yes
+175,36,Neon School,S36b,15,1,"Every week, not every day",1,0,1,1,0,1,0,0,0,0,1,1,1,1,0,0,Yes
+177,28,Old Mill,S28a,13,0,"At least once a month, not every week",0,1,1,0,0,1,0,0,1,0,0,1,0,1,0,1,No
+178,28,Old Mill,S28a,13,1,Never,,,,,,,,,,,,,,,,,Yes
+179,28,Old Mill,S28a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+180,28,Old Mill,S28a,14,0,"Every week, not every day",1,1,1,0,1,1,0,1,1,0,0,1,0,1,0,0,I do not know
+181,28,Old Mill,S28a,15,1,"At least once a month, not every week",0,0,0,1,0,0,0,0,0,0,0,1,0,1,0,0,No
+182,28,Old Mill,S28a,13,0,"Every week, not every day",1,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,Yes
+183,28,Old Mill,S28a,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+184,28,Old Mill,S28a,14,1,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,I do not know
+185,28,Old Mill,S28a,13,1,"At least once a month, not every week",0,0,0,1,0,1,1,0,0,0,1,0,1,1,0,1,Yes
+186,28,Old Mill,S28a,15,0,"At least once a month, not every week",0,1,1,0,0,0,1,0,0,0,0,0,0,1,0,0,No
+187,28,Old Mill,S28a,14,1,Never,,,,,,,,,,,,,,,,,Yes
+190,28,Old Mill,S28b,18,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,I do not know
+191,28,Old Mill,S28b,16,0,"At least once a month, not every week",1,1,0,1,0,0,0,1,1,1,0,1,0,1,0,0,No
+192,28,Old Mill,S28b,17,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+193,28,Old Mill,S28b,16,0,"Every week, not every day",1,1,1,0,1,1,0,0,1,0,0,1,0,0,0,1,I do not know
+195,28,Old Mill,S28b,17,0,"Every week, not every day",1,1,1,1,0,0,0,0,1,0,0,0,1,1,0,0,No
+196,28,Old Mill,S28b,16,1,"Every week, not every day",0,0,0,1,0,0,1,0,1,0,0,0,1,0,0,0,No
+198,28,Old Mill,S28b,16,1,Every day or almost,1,1,1,1,1,1,1,0,1,0,0,1,1,0,0,1,Yes
+199,28,Old Mill,S28b,16,1,Never,,,,,,,,,,,,,,,,,I do not know
+200,28,Old Mill,S28b,17,1,"Every week, not every day",1,1,1,0,0,0,0,0,1,0,0,0,0,1,0,0,No
+202,28,Old Mill,S28b,17,0,"Every week, not every day",1,1,1,1,1,1,0,0,1,1,0,1,1,1,0,1,No
+203,28,Old Mill,S28b,18,1,"At least once a month, not every week",1,0,0,1,0,1,0,0,1,0,0,0,1,0,1,1,Yes
+204,28,Old Mill,S28b,18,1,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,0,1,0,1,0,Yes
+205,28,Old Mill,S28b,16,0,"At least once a month, not every week",1,1,1,0,0,0,0,0,1,0,0,0,1,0,0,0,Yes
+206,35,Tin Roof,S35a,15,1,Never,,,,,,,,,,,,,,,,,Yes
+207,35,Tin Roof,S35a,14,1,"Every week, not every day",1,1,0,1,1,1,1,0,0,1,1,1,1,1,0,1,I do not know
+208,35,Tin Roof,S35a,14,0,Every day or almost,1,0,1,1,1,0,0,1,0,0,0,0,0,1,0,0,No
+209,35,Tin Roof,S35a,13,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,1,1,0,1,0,I do not know
+210,35,Tin Roof,S35a,15,1,Every day or almost,1,1,0,0,0,0,0,0,0,1,0,0,0,1,1,0,No
+211,35,Tin Roof,S35a,13,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Yes
+212,35,Tin Roof,S35a,14,1,"Every week, not every day",1,0,1,0,0,0,0,1,1,1,0,1,0,1,1,0,No
+215,35,Tin Roof,S35a,15,0,"Every week, not every day",1,0,0,1,1,1,0,0,1,0,1,1,1,0,0,0,Yes
+216,35,Tin Roof,S35a,14,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,No
+217,35,Tin Roof,S35a,13,1,Never,,,,,,,,,,,,,,,,,Yes
+218,35,Tin Roof,S35a,14,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+219,35,Tin Roof,S35b,13,1,Never,,,,,,,,,,,,,,,,,No
+220,35,Tin Roof,S35b,13,1,Never,,,,,,,,,,,,,,,,,No
+221,35,Tin Roof,S35b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+222,35,Tin Roof,S35b,15,0,"At least once a month, not every week",0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,Yes
+223,35,Tin Roof,S35b,13,1,Every day or almost,1,1,0,1,0,1,0,0,1,0,0,1,1,0,0,0,I do not know
+224,35,Tin Roof,S35b,13,1,Less than once a month,,,,,,,,,,,,,,,,,No
+225,35,Tin Roof,S35b,15,0,"At least once a month, not every week",0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,1,I do not know
+227,35,Tin Roof,S35b,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+228,35,Tin Roof,S35b,15,1,"Every week, not every day",1,1,1,0,0,0,0,0,0,0,0,0,0,1,1,0,No
+229,35,Tin Roof,S35b,15,0,"At least once a month, not every week",0,1,0,1,0,0,0,0,1,0,0,0,0,0,1,0,No
+230,35,Tin Roof,S35b,15,0,Less than once a month,,,,,,,,,,,,,,,,,No
+231,35,Tin Roof,S35b,14,1,"At least once a month, not every week",0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,I do not know
+232,35,Tin Roof,S35b,15,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+233,35,Tin Roof,S35b,15,0,"Every week, not every day",1,1,1,0,0,0,1,0,1,0,0,1,0,0,0,0,Yes
+234,35,Tin Roof,S35b,13,0,Never,,,,,,,,,,,,,,,,,No
+235,6,Neon School,S06a,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+236,6,Neon School,S06a,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+237,6,Neon School,S06a,13,0,Never,,,,,,,,,,,,,,,,,No
+238,6,Neon School,S06a,15,0,"Every week, not every day",1,0,0,1,1,0,0,0,1,0,0,0,0,0,1,0,I do not know
+239,6,Neon School,S06a,14,0,"At least once a month, not every week",1,0,1,0,0,0,1,1,0,0,0,0,0,0,0,0,No
+240,6,Neon School,S06a,15,0,"At least once a month, not every week",0,0,1,1,0,0,1,0,0,0,0,0,1,1,0,1,Yes
+241,6,Neon School,S06a,14,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,I do not know
+242,6,Neon School,S06a,14,0,"Every week, not every day",1,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,No
+243,6,Neon School,S06a,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,Yes
+244,6,Neon School,S06a,13,0,Every day or almost,1,1,1,0,0,1,1,0,1,0,0,1,1,1,0,0,No
+245,6,Neon School,S06a,15,1,"At least once a month, not every week",0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,1,I do not know
+246,6,Neon School,S06a,15,0,"At least once a month, not every week",1,1,1,1,1,0,0,0,1,0,0,0,1,0,0,0,Yes
+247,6,Neon School,S06a,13,1,"At least once a month, not every week",1,0,0,1,0,1,0,0,0,1,0,1,0,0,1,0,Yes
+248,6,Neon School,S06a,13,0,Never,,,,,,,,,,,,,,,,,Yes
+249,6,Neon School,S06a,14,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,I do not know
+250,6,Neon School,S06a,15,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+251,6,Neon School,S06b,15,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+252,6,Neon School,S06b,14,1,"At least once a month, not every week",1,0,0,0,0,0,0,1,1,0,0,0,0,1,1,0,I do not know
+253,6,Neon School,S06b,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+254,6,Neon School,S06b,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+255,6,Neon School,S06b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+257,6,Neon School,S06b,15,1,"At least once a month, not every week",1,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,Yes
+260,6,Neon School,S06b,14,1,Never,,,,,,,,,,,,,,,,,No
+261,6,Neon School,S06b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+262,6,Neon School,S06b,15,0,"Every week, not every day",1,0,1,0,1,0,0,0,1,1,0,0,0,1,0,0,Yes
+263,6,Neon School,S06b,14,0,"At least once a month, not every week",0,1,1,1,0,1,0,0,1,0,1,1,1,0,0,0,Yes
+264,6,Neon School,S06b,14,1,"Every week, not every day",1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,No
+265,6,Neon School,S06b,15,1,"Every week, not every day",1,1,1,0,1,1,1,0,0,0,1,1,0,1,0,1,No
+266,45,Lantern Hill,S45a,18,1,Every day or almost,1,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0,Yes
+267,45,Lantern Hill,S45a,16,1,Never,,,,,,,,,,,,,,,,,No
+268,45,Lantern Hill,S45a,17,0,"Every week, not every day",1,1,0,1,1,1,0,1,0,1,0,0,0,0,0,1,Yes
+269,45,Lantern Hill,S45a,18,0,Never,,,,,,,,,,,,,,,,,I do not know
+270,45,Lantern Hill,S45a,17,0,"Every week, not every day",1,1,0,1,1,1,0,0,1,0,1,1,0,0,0,0,Yes
+271,45,Lantern Hill,S45a,18,0,"Every week, not every day",1,1,1,1,1,1,0,0,0,0,1,1,1,1,1,1,No
+272,45,Lantern Hill,S45a,16,0,"Every week, not every day",1,1,0,1,1,0,0,1,0,0,1,1,0,1,1,0,Yes
+274,45,Lantern Hill,S45a,17,1,Every day or almost,1,1,1,0,1,1,0,1,1,1,1,1,0,0,0,1,Yes
+275,45,Lantern Hill,S45a,17,1,"Every week, not every day",1,1,1,0,0,0,0,0,0,0,0,0,1,0,0,0,Yes
+276,45,Lantern Hill,S45a,16,0,"Every week, not every day",1,1,1,1,1,1,0,1,1,0,1,1,1,1,0,1,Yes
+277,45,Lantern Hill,S45a,17,1,"Every week, not every day",1,0,0,0,0,0,1,0,1,1,1,0,0,0,1,0,Yes
+278,45,Lantern Hill,S45a,18,0,Never,,,,,,,,,,,,,,,,,No
+279,45,Lantern Hill,S45a,18,1,"Every week, not every day",0,1,0,1,0,1,0,0,1,0,0,1,1,0,1,1,Yes
+280,45,Lantern Hill,S45a,16,1,Never,,,,,,,,,,,,,,,,,Yes
+281,45,Lantern Hill,S45b,15,1,"At least once a month, not every week",0,1,0,0,0,0,0,1,0,0,0,0,0,1,1,0,I do not know
+282,45,Lantern Hill,S45b,14,1,Less than once a month,,,,,,,,,,,,,,,,,No
+283,45,Lantern Hill,S45b,14,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,I do not know
+284,45,Lantern Hill,S45b,13,0,"Every week, not every day",0,0,0,1,0,0,0,0,0,1,0,0,0,0,0,0,Yes
+285,45,Lantern Hill,S45b,14,0,"At least once a month, not every week",0,0,1,1,0,0,0,0,1,0,0,1,0,0,0,0,Yes
+287,45,Lantern Hill,S45b,15,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,Yes
+288,45,Lantern Hill,S45b,15,0,"Every week, not every day",0,0,1,0,1,0,0,0,0,1,0,1,1,0,0,0,No
+289,45,Lantern Hill,S45b,15,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,No
+290,45,Lantern Hill,S45b,15,1,"At least once a month, not every week",0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,No
+291,45,Lantern Hill,S45b,15,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,1,0,1,0,I do not know
+292,45,Lantern Hill,S45b,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+293,45,Lantern Hill,S45b,15,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+294,45,Lantern Hill,S45b,14,1,Never,,,,,,,,,,,,,,,,,No
+295,45,Lantern Hill,S45b,13,0,"At least once a month, not every week",0,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,No
+296,45,Lantern Hill,S45b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+297,64,Old Mill,S64a,15,1,"At least once a month, not every week",0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,Yes
+298,64,Old Mill,S64a,14,1,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,0,0,1,1,0,No
+299,64,Old Mill,S64a,13,0,Never,,,,,,,,,,,,,,,,,Yes
+300,64,Old Mill,S64a,15,1,"At least once a month, not every week",1,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,I do not know
+301,64,Old Mill,S64a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+302,64,Old Mill,S64a,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,I do not know
+304,64,Old Mill,S64a,14,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,Yes
+305,64,Old Mill,S64a,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+306,64,Old Mill,S64a,14,0,"At least once a month, not every week",0,0,1,0,0,0,1,0,1,1,0,1,0,0,0,0,Yes
+307,64,Old Mill,S64a,15,1,Never,,,,,,,,,,,,,,,,,I do not know
+308,64,Old Mill,S64a,14,1,Never,,,,,,,,,,,,,,,,,Yes
+309,64,Old Mill,S64a,13,0,"At least once a month, not every week",1,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,I do not know
+310,64,Old Mill,S64a,15,1,"Every week, not every day",1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,1,Yes
+311,64,Old Mill,S64a,15,1,"Every week, not every day",1,1,1,0,0,1,1,0,0,1,0,0,0,1,1,1,Yes
+312,64,Old Mill,S64a,13,1,Never,,,,,,,,,,,,,,,,,Yes
+313,64,Old Mill,S64a,14,0,"At least once a month, not every week",0,0,0,1,0,1,0,0,0,0,1,1,0,0,0,1,I do not know
+314,64,Old Mill,S64b,15,1,Never,,,,,,,,,,,,,,,,,I do not know
+316,64,Old Mill,S64b,13,1,"At least once a month, not every week",1,0,0,0,0,0,1,1,1,0,0,0,0,1,0,0,I do not know
+317,64,Old Mill,S64b,14,0,Never,,,,,,,,,,,,,,,,,Yes
+318,64,Old Mill,S64b,15,0,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,0,1,1,0,1,0,Yes
+319,64,Old Mill,S64b,15,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,Yes
+320,64,Old Mill,S64b,14,1,"Every week, not every day",1,0,1,0,1,0,0,0,1,0,0,0,1,1,0,0,Yes
+321,64,Old Mill,S64b,14,1,"At least once a month, not every week",1,0,1,0,1,0,0,0,1,0,0,0,0,0,0,0,I do not know
+322,64,Old Mill,S64b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+323,64,Old Mill,S64b,14,0,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,No
+324,64,Old Mill,S64b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+325,64,Old Mill,S64b,15,0,"Every week, not every day",1,1,0,1,0,0,0,0,1,0,0,1,0,1,0,1,No
+326,64,Old Mill,S64b,13,0,"At least once a month, not every week",0,1,1,0,0,0,0,0,0,0,0,1,0,0,0,0,No
+327,64,Old Mill,S64b,13,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,1,1,1,0,0,0,Yes
+328,64,Old Mill,S64b,14,1,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+329,64,Old Mill,S64b,13,0,Never,,,,,,,,,,,,,,,,,No
+331,64,Old Mill,S64b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+332,44,Flood Street,S44a,15,1,"Every week, not every day",0,1,1,0,1,0,0,0,1,0,0,0,1,0,0,0,I do not know
+333,44,Flood Street,S44a,13,0,"Every week, not every day",1,0,0,0,0,0,0,0,1,1,0,1,1,0,1,0,Yes
+334,44,Flood Street,S44a,15,0,"At least once a month, not every week",0,0,0,0,1,1,1,1,1,0,0,1,1,0,0,0,Yes
+335,44,Flood Street,S44a,14,0,"At least once a month, not every week",0,1,1,0,0,1,0,0,0,0,0,0,1,1,1,0,I do not know
+337,44,Flood Street,S44a,13,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,1,1,0,0,Yes
+338,44,Flood Street,S44a,14,0,"At least once a month, not every week",0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,I do not know
+339,44,Flood Street,S44a,14,0,"Every week, not every day",1,1,0,1,1,1,0,0,0,0,0,1,1,0,1,1,I do not know
+340,44,Flood Street,S44a,13,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,I do not know
+341,44,Flood Street,S44a,13,0,Never,,,,,,,,,,,,,,,,,No
+342,44,Flood Street,S44a,14,1,"Every week, not every day",1,1,0,0,1,0,0,0,0,0,0,1,1,0,0,0,Yes
+343,44,Flood Street,S44a,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+344,44,Flood Street,S44a,14,0,Never,,,,,,,,,,,,,,,,,No
+345,44,Flood Street,S44b,15,0,"At least once a month, not every week",1,1,0,0,1,1,0,0,1,0,0,1,0,0,1,0,I do not know
+346,44,Flood Street,S44b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+347,44,Flood Street,S44b,13,0,"At least once a month, not every week",0,0,0,0,1,0,0,0,1,0,1,0,0,0,1,0,I do not know
+348,44,Flood Street,S44b,15,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,1,0,0,0,0,1,1,I do not know
+349,44,Flood Street,S44b,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+350,44,Flood Street,S44b,15,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+351,44,Flood Street,S44b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+352,44,Flood Street,S44b,15,1,"Every week, not every day",1,0,1,1,0,1,0,0,0,0,0,1,1,0,1,1,No
+353,44,Flood Street,S44b,13,1,Never,,,,,,,,,,,,,,,,,No
+354,44,Flood Street,S44b,15,0,"Every week, not every day",1,0,0,0,1,0,0,0,1,0,1,1,0,0,1,0,Yes
+355,44,Flood Street,S44b,14,1,Never,,,,,,,,,,,,,,,,,Yes
+356,44,Flood Street,S44b,13,1,Never,,,,,,,,,,,,,,,,,No
+357,44,Flood Street,S44b,15,1,Never,,,,,,,,,,,,,,,,,No
+358,18,Neon School,S18a,16,1,"At least once a month, not every week",1,1,1,1,0,1,0,1,0,0,0,1,1,1,1,0,No
+359,18,Neon School,S18a,16,0,Every day or almost,1,0,0,1,1,0,0,0,1,1,0,1,0,0,0,0,Yes
+360,18,Neon School,S18a,18,1,"Every week, not every day",0,1,1,0,1,0,1,0,1,0,0,0,1,0,0,0,No
+363,18,Neon School,S18a,17,1,"Every week, not every day",1,1,0,1,0,0,0,1,0,1,0,0,0,0,0,0,Yes
+365,18,Neon School,S18a,18,1,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,Yes
+367,18,Neon School,S18a,16,1,"Every week, not every day",0,0,0,1,0,0,0,0,1,0,0,0,1,0,1,0,Yes
+368,18,Neon School,S18a,16,1,"At least once a month, not every week",1,0,1,1,0,0,0,0,1,1,0,0,1,0,0,0,No
+369,18,Neon School,S18a,17,1,Never,,,,,,,,,,,,,,,,,No
+370,18,Neon School,S18a,18,1,"Every week, not every day",0,1,0,0,0,0,0,0,1,0,0,1,0,1,1,0,Yes
+371,18,Neon School,S18a,17,0,"At least once a month, not every week",1,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,I do not know
+372,18,Neon School,S18a,17,1,Every day or almost,1,0,1,1,1,1,1,0,1,1,0,1,1,0,0,1,Yes
+373,18,Neon School,S18a,16,0,Less than once a month,,,,,,,,,,,,,,,,,No
+374,18,Neon School,S18a,18,0,"Every week, not every day",1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,1,No
+375,18,Neon School,S18a,16,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+376,18,Neon School,S18b,17,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,I do not know
+377,18,Neon School,S18b,16,0,Every day or almost,1,1,1,1,1,1,0,0,0,1,1,1,1,1,0,1,Yes
+378,18,Neon School,S18b,18,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,0,1,0,1,1,0,0,0,Yes
+381,18,Neon School,S18b,18,1,"At least once a month, not every week",1,0,0,0,0,0,0,1,1,0,0,0,1,0,0,0,No
+382,18,Neon School,S18b,16,0,"At least once a month, not every week",1,0,1,0,1,0,0,0,0,1,0,0,0,1,0,1,No
+383,18,Neon School,S18b,17,0,"At least once a month, not every week",1,0,0,1,0,0,1,0,0,0,0,0,1,0,1,0,Yes
+384,18,Neon School,S18b,16,0,Every day or almost,1,1,1,0,1,1,1,1,1,0,1,1,0,1,1,1,Yes
+385,18,Neon School,S18b,17,0,Every day or almost,0,0,0,1,1,1,0,1,1,1,1,0,0,1,0,1,I do not know
+386,18,Neon School,S18b,16,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+387,18,Neon School,S18b,17,0,"Every week, not every day",0,1,1,0,1,0,0,0,1,1,0,1,1,1,1,0,No
+388,18,Neon School,S18b,16,1,"At least once a month, not every week",0,1,0,0,0,0,1,0,0,0,0,1,0,1,1,0,I do not know
+389,18,Neon School,S18b,16,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,Yes
+390,18,Neon School,S18b,16,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+391,18,Neon School,S18b,16,0,Every day or almost,1,0,1,1,1,1,0,0,0,1,1,1,1,1,0,1,Yes
+392,18,Neon School,S18b,18,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,I do not know
+394,18,Neon School,S18b,16,0,Every day or almost,1,0,1,1,1,0,0,1,1,0,0,1,1,0,0,0,Yes
+395,2,Flood Street,S02a,18,1,"At least once a month, not every week",0,0,1,0,1,0,0,0,1,0,0,1,0,0,0,0,Yes
+396,2,Flood Street,S02a,17,1,"At least once a month, not every week",0,1,0,0,1,1,0,1,1,0,0,0,1,0,0,0,Yes
+398,2,Flood Street,S02a,17,1,"Every week, not every day",0,1,0,1,1,0,0,0,1,0,0,0,1,0,0,0,Yes
+399,2,Flood Street,S02a,16,0,"Every week, not every day",0,1,1,0,1,1,1,0,0,0,0,0,1,0,1,1,No
+400,2,Flood Street,S02a,18,0,"Every week, not every day",1,0,1,1,0,0,0,0,0,1,1,1,0,0,0,0,I do not know
+401,2,Flood Street,S02a,18,0,"Every week, not every day",0,1,1,1,0,1,1,1,1,0,0,1,1,1,0,0,Yes
+402,2,Flood Street,S02a,16,1,"Every week, not every day",1,0,1,0,1,1,0,0,1,1,0,0,0,0,1,1,No
+403,2,Flood Street,S02a,16,1,"Every week, not every day",0,1,1,1,1,1,0,0,0,0,0,0,1,1,0,1,No
+405,2,Flood Street,S02a,16,0,Every day or almost,0,1,0,1,1,1,1,0,0,0,1,1,0,1,1,1,I do not know
+406,2,Flood Street,S02a,16,1,"Every week, not every day",1,1,0,1,0,0,1,0,1,0,0,0,1,1,0,1,Yes
+407,2,Flood Street,S02a,17,1,Every day or almost,1,0,0,1,1,0,1,0,1,0,0,0,1,0,0,0,Yes
+408,2,Flood Street,S02a,18,0,Every day or almost,1,1,0,0,0,0,1,0,0,0,0,1,1,1,0,1,I do not know
+409,2,Flood Street,S02a,17,0,Never,,,,,,,,,,,,,,,,,Yes
+410,2,Flood Street,S02a,17,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Yes
+412,2,Flood Street,S02a,17,0,"Every week, not every day",1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,I do not know
+413,2,Flood Street,S02b,16,0,Every day or almost,1,1,0,1,0,1,1,0,0,0,1,1,0,1,0,1,Yes
+414,2,Flood Street,S02b,17,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,I do not know
+416,2,Flood Street,S02b,18,1,"Every week, not every day",0,1,1,0,1,0,0,0,0,0,1,0,0,0,0,0,Yes
+417,2,Flood Street,S02b,16,1,"At least once a month, not every week",1,0,1,0,0,1,0,0,1,1,0,0,0,0,0,1,Yes
+418,2,Flood Street,S02b,17,1,"At least once a month, not every week",1,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,I do not know
+419,2,Flood Street,S02b,18,0,"At least once a month, not every week",1,1,0,0,1,0,0,0,1,0,0,0,0,1,0,0,No
+420,2,Flood Street,S02b,16,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+422,2,Flood Street,S02b,17,1,Never,,,,,,,,,,,,,,,,,No
+423,2,Flood Street,S02b,18,1,"Every week, not every day",1,0,0,1,1,0,1,0,1,0,0,0,1,0,0,1,No
+424,2,Flood Street,S02b,17,0,"Every week, not every day",1,1,1,1,0,1,1,0,1,0,0,1,1,0,0,1,Yes
+425,2,Flood Street,S02b,16,0,"Every week, not every day",1,1,0,0,1,0,1,1,0,1,0,1,1,1,1,1,I do not know
+426,2,Flood Street,S02b,16,1,"Every week, not every day",1,1,0,1,1,1,1,0,1,0,1,1,1,1,0,0,No
+427,2,Flood Street,S02b,18,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+428,2,Flood Street,S02b,17,1,"At least once a month, not every week",0,0,1,0,0,1,0,0,0,0,0,0,1,0,0,1,Yes
+429,47,Tin Roof,S47a,15,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+430,47,Tin Roof,S47a,15,0,Never,,,,,,,,,,,,,,,,,No
+431,47,Tin Roof,S47a,13,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+432,47,Tin Roof,S47a,15,0,Never,,,,,,,,,,,,,,,,,No
+433,47,Tin Roof,S47a,15,1,"At least once a month, not every week",1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+435,47,Tin Roof,S47a,14,1,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,0,No
+436,47,Tin Roof,S47a,15,1,Never,,,,,,,,,,,,,,,,,Yes
+437,47,Tin Roof,S47a,15,1,Every day or almost,1,0,1,0,1,0,0,0,0,0,0,0,1,1,0,0,I do not know
+438,47,Tin Roof,S47a,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+439,47,Tin Roof,S47a,14,0,"At least once a month, not every week",0,0,1,1,0,0,0,1,0,0,0,0,0,0,1,0,Yes
+440,47,Tin Roof,S47a,13,1,Every day or almost,0,1,1,1,0,1,0,0,0,0,1,1,0,1,0,1,Yes
+441,47,Tin Roof,S47a,13,0,"Every week, not every day",1,1,0,1,1,0,0,0,1,0,0,0,0,1,0,0,I do not know
+442,47,Tin Roof,S47b,15,0,"At least once a month, not every week",1,0,1,0,0,0,1,0,1,0,0,0,0,0,0,0,No
+443,47,Tin Roof,S47b,14,1,"At least once a month, not every week",1,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,Yes
+444,47,Tin Roof,S47b,15,1,"Every week, not every day",1,0,1,0,0,1,0,0,0,1,0,1,0,0,0,0,No
+445,47,Tin Roof,S47b,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+446,47,Tin Roof,S47b,15,0,"Every week, not every day",1,1,1,1,0,1,0,0,0,0,1,1,1,0,1,1,I do not know
+447,47,Tin Roof,S47b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+448,47,Tin Roof,S47b,14,1,"At least once a month, not every week",0,0,1,0,1,0,0,0,1,1,0,0,0,0,0,0,Yes
+449,47,Tin Roof,S47b,15,0,Every day or almost,0,1,0,1,0,1,0,0,1,0,1,1,0,1,0,1,Yes
+450,47,Tin Roof,S47b,13,0,"Every week, not every day",1,0,0,0,0,0,1,1,0,0,0,0,1,1,1,0,No
+451,47,Tin Roof,S47b,14,0,Every day or almost,1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,1,No
+452,47,Tin Roof,S47b,14,0,Never,,,,,,,,,,,,,,,,,I do not know
+453,47,Tin Roof,S47b,15,0,"At least once a month, not every week",0,0,1,0,0,0,1,0,0,1,0,1,0,0,1,0,Yes
+454,47,Tin Roof,S47b,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+455,47,Tin Roof,S47b,15,0,"Every week, not every day",1,0,1,0,1,0,0,0,0,0,1,0,1,1,1,0,No
+456,47,Tin Roof,S47b,14,0,Every day or almost,1,1,1,0,1,0,0,0,1,1,0,1,0,0,0,0,Yes
+457,12,Neon School,S12a,17,1,"At least once a month, not every week",0,0,0,1,1,0,0,0,0,0,0,0,1,1,1,0,I do not know
+458,12,Neon School,S12a,16,1,"At least once a month, not every week",1,0,1,1,1,0,0,0,0,1,0,0,0,0,0,0,No
+459,12,Neon School,S12a,17,1,"Every week, not every day",1,1,0,0,0,0,0,0,1,0,0,1,1,0,0,0,Yes
+460,12,Neon School,S12a,16,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+461,12,Neon School,S12a,18,0,"Every week, not every day",1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,I do not know
+462,12,Neon School,S12a,17,1,Never,,,,,,,,,,,,,,,,,No
+463,12,Neon School,S12a,17,0,"Every week, not every day",1,0,1,1,1,1,1,0,1,0,0,1,0,0,1,1,I do not know
+464,12,Neon School,S12a,18,0,Every day or almost,0,0,1,1,1,1,1,0,0,0,1,1,1,1,0,1,No
+465,12,Neon School,S12a,16,0,Every day or almost,1,1,0,1,1,1,0,0,0,0,0,1,0,0,1,0,No
+466,12,Neon School,S12a,16,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,1,1,0,0,0,1,0,Yes
+467,12,Neon School,S12a,16,0,"Every week, not every day",1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,No
+468,12,Neon School,S12b,13,1,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,I do not know
+469,12,Neon School,S12b,14,1,"At least once a month, not every week",1,1,0,0,1,0,0,0,1,0,1,0,0,0,1,0,Yes
+470,12,Neon School,S12b,13,0,"Every week, not every day",0,1,1,1,0,0,0,0,1,0,1,0,1,0,0,0,Yes
+471,12,Neon School,S12b,15,1,Less than once a month,,,,,,,,,,,,,,,,,No
+473,12,Neon School,S12b,15,1,Never,,,,,,,,,,,,,,,,,No
+474,12,Neon School,S12b,14,1,"At least once a month, not every week",0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,Yes
+475,12,Neon School,S12b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+476,12,Neon School,S12b,14,1,"Every week, not every day",1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+478,12,Neon School,S12b,15,0,"Every week, not every day",1,0,0,1,1,0,0,0,1,0,0,0,0,1,1,0,Yes
+479,12,Neon School,S12b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+480,12,Neon School,S12b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+481,12,Neon School,S12b,14,0,"At least once a month, not every week",1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,No
+482,49,Arcade Harbor,S49a,18,1,"Every week, not every day",1,1,1,0,0,0,1,1,0,0,1,0,0,0,0,0,I do not know
+484,49,Arcade Harbor,S49a,16,1,"At least once a month, not every week",1,0,0,1,0,0,1,0,1,1,0,0,1,0,0,0,No
+485,49,Arcade Harbor,S49a,17,0,"At least once a month, not every week",1,0,1,0,0,1,0,0,1,0,0,0,1,0,0,0,No
+487,49,Arcade Harbor,S49a,17,1,Never,,,,,,,,,,,,,,,,,I do not know
+488,49,Arcade Harbor,S49a,16,0,"Every week, not every day",1,0,0,1,1,1,0,1,0,0,1,0,0,1,0,1,Yes
+490,49,Arcade Harbor,S49a,18,1,"Every week, not every day",0,1,1,1,0,0,1,1,0,1,1,1,0,1,0,0,Yes
+491,49,Arcade Harbor,S49a,18,0,Every day or almost,1,1,1,0,0,1,0,0,1,0,0,1,1,0,1,1,I do not know
+492,49,Arcade Harbor,S49a,16,0,"At least once a month, not every week",1,1,0,0,0,1,0,0,0,0,1,0,0,1,0,1,I do not know
+495,49,Arcade Harbor,S49a,18,0,"Every week, not every day",1,1,0,1,0,1,0,0,1,0,0,1,0,0,0,1,I do not know
+496,49,Arcade Harbor,S49a,18,0,"Every week, not every day",0,1,1,0,1,0,1,0,1,0,1,0,1,0,1,0,I do not know
+499,49,Arcade Harbor,S49a,16,1,Never,,,,,,,,,,,,,,,,,No
+500,49,Arcade Harbor,S49b,17,0,"At least once a month, not every week",0,0,0,1,0,0,0,0,1,0,0,1,1,0,1,1,Yes
+504,49,Arcade Harbor,S49b,17,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,1,1,0,1,0,Yes
+505,49,Arcade Harbor,S49b,17,0,Never,,,,,,,,,,,,,,,,,Yes
+506,49,Arcade Harbor,S49b,17,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,I do not know
+507,49,Arcade Harbor,S49b,16,0,"Every week, not every day",1,1,1,1,0,0,0,0,0,0,0,0,1,1,0,0,I do not know
+508,49,Arcade Harbor,S49b,17,1,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,0,0,0,1,0,Yes
+509,49,Arcade Harbor,S49b,17,0,Every day or almost,1,1,1,0,0,0,1,0,1,0,0,1,1,0,0,0,I do not know
+510,49,Arcade Harbor,S49b,17,1,Every day or almost,1,1,0,1,0,0,0,0,0,0,0,0,1,1,0,0,No
+511,49,Arcade Harbor,S49b,18,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,No
+512,49,Arcade Harbor,S49b,18,0,"Every week, not every day",1,1,1,1,0,0,0,0,1,0,0,0,0,1,1,0,No
+513,49,Arcade Harbor,S49b,18,1,"Every week, not every day",0,0,1,1,0,0,0,0,1,1,0,1,0,1,0,1,Yes
+514,49,Arcade Harbor,S49b,17,0,"At least once a month, not every week",1,1,1,0,0,0,0,0,0,0,0,0,0,1,0,1,Yes
+515,49,Arcade Harbor,S49b,17,1,"Every week, not every day",1,0,1,0,0,0,1,1,0,0,0,1,1,0,0,0,No
+516,49,Arcade Harbor,S49b,16,1,"Every week, not every day",1,1,1,1,1,0,1,0,0,1,0,0,1,0,1,1,No
+518,49,Arcade Harbor,S49b,17,0,"Every week, not every day",1,0,1,1,1,1,0,0,1,1,0,1,1,0,1,0,I do not know
+520,42,Neon School,S42a,18,0,Every day or almost,0,1,1,1,1,1,0,1,1,0,1,1,0,0,0,0,Yes
+521,42,Neon School,S42a,16,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+522,42,Neon School,S42a,17,0,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,1,1,1,1,1,1,Yes
+523,42,Neon School,S42a,17,0,"Every week, not every day",0,1,1,0,1,0,0,0,0,0,0,0,1,1,1,1,Yes
+524,42,Neon School,S42a,16,0,"Every week, not every day",1,1,1,0,1,1,0,0,1,1,0,1,0,0,0,1,No
+525,42,Neon School,S42a,16,1,"Every week, not every day",1,1,1,1,1,0,0,0,1,1,0,1,1,0,1,0,I do not know
+526,42,Neon School,S42a,16,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,No
+527,42,Neon School,S42a,16,1,"At least once a month, not every week",1,1,0,1,0,0,0,0,0,1,0,0,1,0,1,0,No
+528,42,Neon School,S42a,16,0,Never,,,,,,,,,,,,,,,,,I do not know
+529,42,Neon School,S42a,17,0,"Every week, not every day",1,1,1,0,0,0,1,0,1,0,0,0,1,1,1,0,No
+531,42,Neon School,S42a,17,0,"Every week, not every day",0,1,1,0,1,0,0,0,1,1,0,0,1,0,0,0,Yes
+532,42,Neon School,S42b,17,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+533,42,Neon School,S42b,17,1,"Every week, not every day",0,1,0,0,0,0,0,0,0,1,0,1,0,0,1,1,I do not know
+534,42,Neon School,S42b,16,1,"Every week, not every day",1,0,1,1,1,1,1,0,1,0,1,1,1,0,0,1,No
+535,42,Neon School,S42b,17,0,"Every week, not every day",0,1,0,1,1,0,1,1,0,1,0,0,0,1,0,0,No
+536,42,Neon School,S42b,16,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,Yes
+537,42,Neon School,S42b,16,1,"Every week, not every day",1,1,1,1,0,0,0,0,0,0,0,1,1,1,0,0,I do not know
+538,42,Neon School,S42b,17,0,Every day or almost,1,0,0,1,1,0,1,0,1,0,0,1,1,0,0,0,Yes
+539,42,Neon School,S42b,16,0,Every day or almost,1,1,1,1,0,0,0,0,1,1,0,0,1,0,1,0,I do not know
+540,42,Neon School,S42b,16,0,"Every week, not every day",0,1,0,1,0,0,1,0,0,1,0,0,0,0,1,0,I do not know
+542,42,Neon School,S42b,16,1,"At least once a month, not every week",0,1,1,0,0,0,1,0,1,0,0,0,1,0,1,0,I do not know
+543,42,Neon School,S42b,18,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,I do not know
+544,42,Neon School,S42b,16,0,Every day or almost,0,0,1,1,0,0,0,0,0,1,0,0,0,1,0,1,Yes
+545,42,Neon School,S42b,17,1,"Every week, not every day",1,0,1,0,1,0,0,1,1,1,1,0,0,1,1,1,I do not know
+546,42,Neon School,S42b,18,1,"At least once a month, not every week",0,0,1,0,0,0,1,0,0,0,0,1,0,0,1,1,Yes
+548,42,Neon School,S42b,17,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,1,1,0,0,0,0,0,1,Yes
+549,42,Neon School,S42b,18,0,"At least once a month, not every week",0,1,1,0,1,1,0,0,0,1,0,1,0,1,0,0,No
+550,31,Arcade Harbor,S31a,16,1,Never,,,,,,,,,,,,,,,,,No
+551,31,Arcade Harbor,S31a,17,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+552,31,Arcade Harbor,S31a,17,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,I do not know
+553,31,Arcade Harbor,S31a,17,1,"Every week, not every day",1,1,0,0,0,0,1,0,1,1,0,0,1,1,0,0,I do not know
+554,31,Arcade Harbor,S31a,17,0,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0,No
+556,31,Arcade Harbor,S31a,17,1,"Every week, not every day",1,0,1,1,1,1,0,0,0,1,1,1,1,1,0,1,Yes
+557,31,Arcade Harbor,S31a,16,1,"Every week, not every day",0,1,0,0,0,1,1,0,1,1,0,1,1,1,1,0,I do not know
+558,31,Arcade Harbor,S31a,17,0,Every day or almost,0,1,1,0,0,0,0,0,1,0,0,0,1,1,0,1,No
+560,31,Arcade Harbor,S31a,16,0,Less than once a month,,,,,,,,,,,,,,,,,No
+561,31,Arcade Harbor,S31a,16,0,Every day or almost,0,1,0,0,0,0,0,0,1,0,0,1,0,1,1,1,I do not know
+562,31,Arcade Harbor,S31a,17,0,"At least once a month, not every week",1,1,1,0,0,0,1,0,1,1,0,1,1,0,1,0,I do not know
+564,31,Arcade Harbor,S31b,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+565,31,Arcade Harbor,S31b,13,0,Every day or almost,1,0,1,0,0,0,1,1,1,0,0,0,1,1,0,0,Yes
+566,31,Arcade Harbor,S31b,14,1,Never,,,,,,,,,,,,,,,,,Yes
+567,31,Arcade Harbor,S31b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+568,31,Arcade Harbor,S31b,14,0,"At least once a month, not every week",0,1,0,0,0,0,1,0,1,0,1,0,0,0,1,1,I do not know
+569,31,Arcade Harbor,S31b,13,0,Every day or almost,1,1,0,1,1,0,0,0,1,1,0,0,0,1,0,0,No
+570,31,Arcade Harbor,S31b,13,0,"At least once a month, not every week",0,1,0,1,0,1,0,0,1,1,0,0,0,0,0,0,I do not know
+571,31,Arcade Harbor,S31b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+573,31,Arcade Harbor,S31b,14,0,"Every week, not every day",0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+574,31,Arcade Harbor,S31b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+575,31,Arcade Harbor,S31b,13,0,Never,,,,,,,,,,,,,,,,,Yes
+576,31,Arcade Harbor,S31b,13,0,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,1,0,0,1,0,0,No
+577,31,Arcade Harbor,S31b,14,0,"At least once a month, not every week",1,0,1,1,1,0,1,1,0,1,0,0,1,1,1,0,No
+578,31,Arcade Harbor,S31b,15,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,Yes
+579,31,Arcade Harbor,S31b,14,0,Every day or almost,1,1,1,1,1,0,0,1,0,1,0,0,1,0,0,0,No
+580,31,Arcade Harbor,S31b,15,1,"At least once a month, not every week",0,1,1,1,0,1,1,0,0,0,0,0,1,0,0,0,I do not know
+582,31,Arcade Harbor,S31b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+583,15,Lantern Hill,S15a,14,1,Never,,,,,,,,,,,,,,,,,Yes
+584,15,Lantern Hill,S15a,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+585,15,Lantern Hill,S15a,14,0,"Every week, not every day",1,0,1,0,0,0,0,0,1,1,1,0,0,0,0,1,No
+586,15,Lantern Hill,S15a,14,1,"At least once a month, not every week",1,0,0,0,0,0,1,0,0,0,0,1,1,1,0,0,I do not know
+587,15,Lantern Hill,S15a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+588,15,Lantern Hill,S15a,14,0,Every day or almost,1,1,1,1,0,0,0,0,0,0,0,0,0,1,0,1,No
+589,15,Lantern Hill,S15a,14,1,Never,,,,,,,,,,,,,,,,,No
+590,15,Lantern Hill,S15a,14,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,0,Yes
+591,15,Lantern Hill,S15a,13,0,"At least once a month, not every week",0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,0,I do not know
+592,15,Lantern Hill,S15a,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+593,15,Lantern Hill,S15a,14,1,Never,,,,,,,,,,,,,,,,,Yes
+594,15,Lantern Hill,S15a,14,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+595,15,Lantern Hill,S15a,13,1,Never,,,,,,,,,,,,,,,,,No
+596,15,Lantern Hill,S15a,14,1,Never,,,,,,,,,,,,,,,,,No
+597,15,Lantern Hill,S15a,15,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+598,15,Lantern Hill,S15a,13,1,Every day or almost,1,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,No
+599,15,Lantern Hill,S15a,15,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+600,15,Lantern Hill,S15b,14,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,I do not know
+602,15,Lantern Hill,S15b,14,0,Never,,,,,,,,,,,,,,,,,No
+604,15,Lantern Hill,S15b,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+605,15,Lantern Hill,S15b,14,1,"Every week, not every day",1,1,1,1,1,1,0,0,0,1,1,1,1,0,0,0,Yes
+606,15,Lantern Hill,S15b,14,1,"At least once a month, not every week",0,0,0,0,0,0,1,0,1,0,0,0,0,0,1,0,I do not know
+607,15,Lantern Hill,S15b,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+608,15,Lantern Hill,S15b,14,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,Yes
+609,15,Lantern Hill,S15b,13,0,Never,,,,,,,,,,,,,,,,,Yes
+610,15,Lantern Hill,S15b,15,0,"At least once a month, not every week",0,0,1,0,1,0,0,1,1,0,0,0,0,0,0,0,No
+611,15,Lantern Hill,S15b,13,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+612,15,Lantern Hill,S15b,15,1,Never,,,,,,,,,,,,,,,,,Yes
+613,15,Lantern Hill,S15b,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+614,15,Lantern Hill,S15b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+616,15,Lantern Hill,S15b,13,1,"At least once a month, not every week",0,1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,Yes
+617,39,Lantern Hill,S39a,18,0,Every day or almost,0,0,0,1,0,1,0,0,1,1,0,1,0,0,0,0,No
+618,39,Lantern Hill,S39a,17,0,Every day or almost,1,1,1,1,0,0,0,0,1,0,0,0,1,1,0,0,No
+619,39,Lantern Hill,S39a,17,1,Every day or almost,0,1,1,1,0,1,1,0,0,0,1,1,0,0,0,1,I do not know
+620,39,Lantern Hill,S39a,17,1,"At least once a month, not every week",0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+622,39,Lantern Hill,S39a,16,0,Never,,,,,,,,,,,,,,,,,Yes
+623,39,Lantern Hill,S39a,16,1,Every day or almost,0,0,0,1,1,0,0,0,1,0,0,0,0,1,1,0,No
+624,39,Lantern Hill,S39a,18,0,"Every week, not every day",1,1,1,0,1,0,0,0,1,1,0,0,0,0,0,1,I do not know
+625,39,Lantern Hill,S39a,16,0,"Every week, not every day",1,1,1,0,0,1,0,1,0,0,0,0,1,1,0,1,No
+626,39,Lantern Hill,S39a,17,1,Never,,,,,,,,,,,,,,,,,I do not know
+629,39,Lantern Hill,S39a,16,0,Never,,,,,,,,,,,,,,,,,Yes
+630,39,Lantern Hill,S39a,17,1,Every day or almost,0,0,0,0,0,0,0,0,1,1,1,0,1,1,1,0,I do not know
+631,39,Lantern Hill,S39a,18,0,"Every week, not every day",1,0,1,1,0,1,0,0,1,0,0,1,1,1,0,1,Yes
+632,39,Lantern Hill,S39a,16,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,0,0,1,0,Yes
+633,39,Lantern Hill,S39a,17,0,"Every week, not every day",0,1,1,0,1,1,1,0,0,0,0,1,1,0,0,0,I do not know
+634,39,Lantern Hill,S39a,17,1,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,No
+635,39,Lantern Hill,S39a,18,1,"Every week, not every day",0,1,1,1,0,0,1,0,1,1,0,0,1,0,0,0,I do not know
+636,39,Lantern Hill,S39a,18,1,"Every week, not every day",0,1,0,0,1,0,0,0,1,0,0,0,0,1,0,0,I do not know
+637,39,Lantern Hill,S39b,13,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+638,39,Lantern Hill,S39b,15,0,"Every week, not every day",1,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,I do not know
+639,39,Lantern Hill,S39b,15,1,"At least once a month, not every week",0,1,1,0,0,0,0,0,0,0,0,0,0,0,0,0,No
+640,39,Lantern Hill,S39b,15,1,"Every week, not every day",1,0,1,1,1,0,0,1,0,0,0,0,0,0,0,0,I do not know
+641,39,Lantern Hill,S39b,14,0,"At least once a month, not every week",0,0,1,0,0,0,1,1,1,0,0,0,0,0,0,0,Yes
+642,39,Lantern Hill,S39b,14,0,Never,,,,,,,,,,,,,,,,,No
+643,39,Lantern Hill,S39b,15,0,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,0,1,1,1,0,I do not know
+644,39,Lantern Hill,S39b,13,1,"At least once a month, not every week",0,1,0,1,1,1,0,0,0,0,0,0,0,0,0,1,I do not know
+645,39,Lantern Hill,S39b,14,0,"At least once a month, not every week",1,0,1,1,1,0,0,0,0,0,0,0,0,0,0,0,Yes
+646,39,Lantern Hill,S39b,14,0,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+647,39,Lantern Hill,S39b,14,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,No
+648,39,Lantern Hill,S39b,13,1,"Every week, not every day",1,1,1,0,0,0,1,0,0,1,0,0,1,1,0,1,I do not know
+649,39,Lantern Hill,S39b,14,0,"Every week, not every day",1,0,1,0,0,0,0,1,1,1,0,0,1,1,0,1,Yes
+650,39,Lantern Hill,S39b,14,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+651,39,Lantern Hill,S39b,15,1,"Every week, not every day",0,0,1,0,0,0,0,0,1,0,0,0,0,1,0,1,No
+652,39,Lantern Hill,S39b,14,1,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+653,39,Lantern Hill,S39b,14,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+654,39,Lantern Hill,S39b,15,1,"Every week, not every day",1,0,1,0,1,0,0,0,1,0,0,0,0,0,1,1,I do not know
+655,39,Lantern Hill,S39b,15,0,"At least once a month, not every week",0,0,0,0,0,0,1,0,0,0,0,0,0,1,1,0,No
+656,39,Lantern Hill,S39b,15,0,Every day or almost,0,0,1,1,0,0,0,1,0,1,1,1,1,1,0,1,Yes
+657,8,Flood Street,S08a,14,0,"Every week, not every day",1,1,1,1,0,0,0,0,1,0,0,0,1,1,0,0,No
+658,8,Flood Street,S08a,15,1,"At least once a month, not every week",0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,No
+660,8,Flood Street,S08a,14,1,"Every week, not every day",1,0,1,1,0,1,0,0,0,1,0,0,1,0,0,1,No
+661,8,Flood Street,S08a,15,0,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,Yes
+663,8,Flood Street,S08a,15,1,"At least once a month, not every week",1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,0,Yes
+664,8,Flood Street,S08a,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+666,8,Flood Street,S08a,14,0,Less than once a month,,,,,,,,,,,,,,,,,No
+667,8,Flood Street,S08a,14,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+670,8,Flood Street,S08b,15,0,"Every week, not every day",1,0,1,0,1,0,1,0,0,0,0,0,0,0,0,1,I do not know
+671,8,Flood Street,S08b,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,1,Yes
+672,8,Flood Street,S08b,14,1,"At least once a month, not every week",1,1,0,0,0,0,0,1,0,0,0,0,1,0,1,0,I do not know
+673,8,Flood Street,S08b,14,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+674,8,Flood Street,S08b,14,1,Less than once a month,,,,,,,,,,,,,,,,,No
+675,8,Flood Street,S08b,15,0,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,1,1,0,1,0,0,Yes
+676,8,Flood Street,S08b,14,0,"At least once a month, not every week",1,0,0,1,1,0,0,0,0,0,1,0,1,1,1,0,I do not know
+677,8,Flood Street,S08b,15,0,"Every week, not every day",1,1,0,1,1,0,1,0,0,1,0,1,0,1,0,0,Yes
+678,8,Flood Street,S08b,14,0,"At least once a month, not every week",0,1,1,0,0,0,0,0,0,0,0,0,0,1,0,0,I do not know
+679,8,Flood Street,S08b,13,1,Every day or almost,0,0,1,1,0,0,0,0,0,1,0,0,0,0,1,0,I do not know
+680,8,Flood Street,S08b,14,1,"At least once a month, not every week",0,1,1,0,0,0,0,1,0,0,0,0,1,1,0,1,No
+681,8,Flood Street,S08b,15,0,Never,,,,,,,,,,,,,,,,,No
+682,8,Flood Street,S08b,14,0,"At least once a month, not every week",0,1,0,0,1,0,0,0,1,1,0,0,0,0,1,0,Yes
+683,8,Flood Street,S08b,13,1,Never,,,,,,,,,,,,,,,,,I do not know
+684,8,Flood Street,S08b,15,0,"Every week, not every day",1,0,0,0,1,0,0,0,0,0,0,1,0,1,1,0,No
+685,16,Old Mill,S16a,16,1,"Every week, not every day",0,1,1,0,1,1,0,0,0,1,0,1,1,0,1,1,Yes
+686,16,Old Mill,S16a,16,0,"At least once a month, not every week",1,0,1,0,1,1,0,0,1,1,0,0,1,0,1,0,No
+687,16,Old Mill,S16a,18,0,"Every week, not every day",0,1,1,0,1,1,0,0,0,1,1,1,1,0,0,0,No
+688,16,Old Mill,S16a,17,0,"Every week, not every day",1,0,1,0,0,0,0,0,1,0,0,1,0,0,0,0,I do not know
+691,16,Old Mill,S16a,16,1,"Every week, not every day",0,1,1,1,1,1,0,0,0,0,0,0,1,1,1,0,No
+692,16,Old Mill,S16a,16,0,"At least once a month, not every week",0,0,0,1,0,0,0,0,1,1,0,0,1,0,1,0,No
+693,16,Old Mill,S16a,17,1,"At least once a month, not every week",1,0,0,1,0,0,0,0,0,1,0,0,0,1,1,0,Yes
+694,16,Old Mill,S16a,16,1,"At least once a month, not every week",0,0,0,1,0,0,0,0,0,0,0,0,1,0,1,0,Yes
+695,16,Old Mill,S16a,18,1,"At least once a month, not every week",1,0,1,0,0,0,1,0,1,0,1,0,1,1,1,0,I do not know
+696,16,Old Mill,S16a,17,1,"Every week, not every day",1,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,Yes
+697,16,Old Mill,S16a,16,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+698,16,Old Mill,S16a,18,1,Never,,,,,,,,,,,,,,,,,No
+699,16,Old Mill,S16a,17,0,"Every week, not every day",1,0,0,0,0,0,1,1,1,0,0,0,1,0,0,0,No
+700,16,Old Mill,S16a,17,1,"Every week, not every day",1,1,0,1,1,1,0,0,0,0,0,1,1,0,0,0,I do not know
+701,16,Old Mill,S16a,16,1,"At least once a month, not every week",0,0,0,1,1,1,0,0,0,1,0,0,0,1,0,0,No
+702,16,Old Mill,S16a,17,0,"Every week, not every day",0,1,1,1,1,0,1,0,1,0,1,0,0,1,0,1,I do not know
+703,16,Old Mill,S16a,16,1,"Every week, not every day",1,0,1,0,0,1,0,0,0,0,1,1,0,1,1,1,I do not know
+704,16,Old Mill,S16a,17,0,"Every week, not every day",1,0,1,1,0,1,0,0,1,1,0,1,0,0,0,1,No
+705,16,Old Mill,S16a,16,1,"Every week, not every day",1,1,1,0,0,1,0,0,0,1,0,1,1,1,0,1,Yes
+706,16,Old Mill,S16b,18,0,"At least once a month, not every week",0,0,1,1,1,1,0,1,0,1,0,0,0,1,1,1,No
+707,16,Old Mill,S16b,16,0,"Every week, not every day",0,1,0,1,0,1,1,0,1,1,1,1,1,1,1,0,Yes
+708,16,Old Mill,S16b,17,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,0,1,0,1,0,I do not know
+709,16,Old Mill,S16b,16,1,Never,,,,,,,,,,,,,,,,,Yes
+710,16,Old Mill,S16b,16,0,"Every week, not every day",1,0,1,0,1,0,0,1,1,1,0,0,0,0,1,1,I do not know
+711,16,Old Mill,S16b,16,0,"At least once a month, not every week",1,0,1,0,0,0,0,0,1,0,1,0,0,1,0,0,Yes
+712,16,Old Mill,S16b,17,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,1,0,0,0,0,0,1,0,I do not know
+715,16,Old Mill,S16b,16,0,Never,,,,,,,,,,,,,,,,,Yes
+716,16,Old Mill,S16b,17,1,"Every week, not every day",0,1,1,1,1,1,0,0,0,0,0,1,1,1,0,0,Yes
+717,16,Old Mill,S16b,17,1,"At least once a month, not every week",1,1,1,1,0,1,0,0,0,0,0,1,1,0,0,1,I do not know
+718,16,Old Mill,S16b,16,1,"Every week, not every day",0,1,1,0,0,0,0,0,1,1,0,0,0,1,0,0,Yes
+719,16,Old Mill,S16b,18,1,Less than once a month,,,,,,,,,,,,,,,,,No
+720,16,Old Mill,S16b,16,1,"Every week, not every day",1,0,0,0,0,0,1,0,1,0,0,0,1,0,0,1,I do not know
+721,16,Old Mill,S16b,18,0,"Every week, not every day",1,1,1,1,1,1,1,0,0,0,0,1,1,1,1,0,I do not know
+722,16,Old Mill,S16b,17,1,"Every week, not every day",1,1,0,0,1,0,0,0,1,0,0,0,0,1,0,0,No
+724,16,Old Mill,S16b,17,0,"Every week, not every day",1,1,1,0,0,1,1,0,0,1,0,1,1,0,0,1,Yes
+726,25,Arcade Harbor,S25a,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+728,25,Arcade Harbor,S25a,14,0,"At least once a month, not every week",1,1,0,0,0,0,0,0,1,0,0,0,0,1,0,0,No
+729,25,Arcade Harbor,S25a,14,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,1,0,0,0,1,0,Yes
+730,25,Arcade Harbor,S25a,14,1,Never,,,,,,,,,,,,,,,,,No
+731,25,Arcade Harbor,S25a,15,1,"At least once a month, not every week",1,0,0,1,0,1,0,0,0,0,0,0,0,1,1,0,No
+732,25,Arcade Harbor,S25a,15,1,"At least once a month, not every week",1,0,0,0,1,0,1,0,0,0,0,0,0,0,1,0,Yes
+733,25,Arcade Harbor,S25a,15,0,Every day or almost,0,0,1,1,0,0,0,0,1,1,0,0,1,1,0,0,I do not know
+734,25,Arcade Harbor,S25a,13,0,Never,,,,,,,,,,,,,,,,,No
+735,25,Arcade Harbor,S25a,15,1,Every day or almost,1,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+736,25,Arcade Harbor,S25a,14,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,1,1,1,1,0,Yes
+737,25,Arcade Harbor,S25a,15,1,"At least once a month, not every week",1,0,0,0,0,1,0,0,1,1,0,1,0,0,1,0,Yes
+738,25,Arcade Harbor,S25a,13,1,"At least once a month, not every week",1,1,0,0,0,0,1,0,0,0,0,0,0,1,1,0,No
+739,25,Arcade Harbor,S25a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+740,25,Arcade Harbor,S25a,14,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,Yes
+741,25,Arcade Harbor,S25a,15,0,"At least once a month, not every week",0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+742,25,Arcade Harbor,S25b,13,0,Never,,,,,,,,,,,,,,,,,Yes
+743,25,Arcade Harbor,S25b,15,0,"At least once a month, not every week",1,0,0,0,1,0,1,0,0,0,0,0,0,1,0,0,I do not know
+744,25,Arcade Harbor,S25b,14,1,Less than once a month,,,,,,,,,,,,,,,,,No
+745,25,Arcade Harbor,S25b,15,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+749,25,Arcade Harbor,S25b,14,1,"At least once a month, not every week",1,1,0,1,0,0,0,0,0,1,0,0,0,0,1,0,I do not know
+750,25,Arcade Harbor,S25b,13,0,Never,,,,,,,,,,,,,,,,,No
+751,25,Arcade Harbor,S25b,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+752,25,Arcade Harbor,S25b,14,1,"At least once a month, not every week",0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,0,I do not know
+753,25,Arcade Harbor,S25b,15,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,I do not know
+754,25,Arcade Harbor,S25b,15,0,Every day or almost,0,1,0,0,1,0,0,0,0,1,1,0,1,0,1,1,Yes
+755,25,Arcade Harbor,S25b,15,0,"At least once a month, not every week",0,0,1,0,0,0,0,1,1,1,0,0,0,0,1,0,Yes
+756,4,Old Mill,S04a,13,0,"At least once a month, not every week",1,0,0,1,0,0,0,0,1,0,0,0,0,1,0,0,Yes
+757,4,Old Mill,S04a,15,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,I do not know
+758,4,Old Mill,S04a,15,0,Every day or almost,1,1,0,1,0,0,1,1,1,0,0,1,0,0,0,1,Yes
+759,4,Old Mill,S04a,13,0,Less than once a month,,,,,,,,,,,,,,,,,No
+760,4,Old Mill,S04a,15,1,"Every week, not every day",0,1,0,0,1,1,1,0,1,0,0,1,0,1,0,1,Yes
+761,4,Old Mill,S04a,14,1,Every day or almost,1,1,1,0,1,0,0,0,1,0,0,1,0,0,0,0,No
+762,4,Old Mill,S04a,15,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,0,1,1,0,No
+763,4,Old Mill,S04a,14,1,"At least once a month, not every week",0,1,1,0,0,0,0,0,1,0,0,0,1,1,0,0,I do not know
+764,4,Old Mill,S04a,13,1,"Every week, not every day",1,1,0,1,1,1,1,0,0,1,0,1,0,1,0,0,I do not know
+765,4,Old Mill,S04a,13,0,Never,,,,,,,,,,,,,,,,,No
+766,4,Old Mill,S04a,15,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+767,4,Old Mill,S04a,14,0,"Every week, not every day",1,0,0,0,1,0,0,0,0,0,1,0,1,0,0,1,No
+768,4,Old Mill,S04a,14,0,"Every week, not every day",1,1,1,0,0,0,1,0,0,0,0,1,1,1,0,0,Yes
+769,4,Old Mill,S04a,14,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,I do not know
+770,4,Old Mill,S04a,13,1,Every day or almost,1,1,1,0,1,0,0,1,0,1,0,0,0,0,0,0,I do not know
+771,4,Old Mill,S04a,15,0,"Every week, not every day",1,1,1,0,1,1,0,0,0,0,0,1,0,1,1,1,I do not know
+772,4,Old Mill,S04b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+773,4,Old Mill,S04b,13,0,Every day or almost,0,1,1,1,0,0,1,0,1,1,0,0,0,0,0,0,I do not know
+774,4,Old Mill,S04b,14,1,Never,,,,,,,,,,,,,,,,,Yes
+775,4,Old Mill,S04b,15,0,Every day or almost,1,0,0,1,1,1,0,0,0,0,0,1,0,0,0,1,I do not know
+776,4,Old Mill,S04b,15,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+777,4,Old Mill,S04b,13,0,"Every week, not every day",1,1,0,0,1,0,0,0,1,0,0,0,1,1,1,1,I do not know
+778,4,Old Mill,S04b,15,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,Yes
+779,4,Old Mill,S04b,15,0,Never,,,,,,,,,,,,,,,,,Yes
+780,4,Old Mill,S04b,15,1,Never,,,,,,,,,,,,,,,,,I do not know
+781,4,Old Mill,S04b,14,1,"At least once a month, not every week",1,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0,I do not know
+783,4,Old Mill,S04b,14,0,"At least once a month, not every week",0,0,1,1,1,1,1,0,0,1,0,1,0,1,0,1,Yes
+784,4,Old Mill,S04b,15,0,"At least once a month, not every week",1,0,1,0,0,0,0,0,1,0,0,0,1,0,0,0,No
+785,4,Old Mill,S04b,15,0,Every day or almost,0,1,0,0,0,0,0,1,1,0,0,1,0,0,0,1,No
+786,4,Old Mill,S04b,14,0,"At least once a month, not every week",1,0,1,0,0,0,0,0,1,0,0,1,1,0,0,0,I do not know
+787,4,Old Mill,S04b,14,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+788,50,Flood Street,S50a,17,1,"Every week, not every day",1,1,1,1,1,1,0,0,0,1,1,1,1,0,0,1,Yes
+789,50,Flood Street,S50a,17,0,"Every week, not every day",0,1,1,1,1,1,0,0,1,0,0,1,1,1,0,0,I do not know
+790,50,Flood Street,S50a,16,1,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+791,50,Flood Street,S50a,16,1,"Every week, not every day",1,1,0,1,1,1,0,1,0,1,0,1,0,0,0,0,Yes
+792,50,Flood Street,S50a,16,1,"At least once a month, not every week",1,0,1,0,0,1,0,0,1,0,1,0,0,0,1,0,I do not know
+794,50,Flood Street,S50a,16,0,Every day or almost,0,0,1,0,0,0,1,0,1,0,0,0,1,0,0,0,I do not know
+795,50,Flood Street,S50a,17,0,"Every week, not every day",1,1,0,1,1,1,0,0,0,0,0,1,0,1,0,1,I do not know
+797,50,Flood Street,S50a,17,1,Every day or almost,0,1,1,1,1,1,0,1,0,0,1,1,1,1,0,1,No
+798,50,Flood Street,S50a,18,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+799,50,Flood Street,S50a,17,0,Every day or almost,1,0,1,1,0,0,0,0,0,1,0,1,1,0,1,0,Yes
+800,50,Flood Street,S50a,16,1,"At least once a month, not every week",0,1,1,1,1,1,0,0,0,0,0,1,0,1,1,0,Yes
+801,50,Flood Street,S50a,18,0,"Every week, not every day",1,1,1,1,0,1,0,0,0,0,0,1,1,1,0,0,Yes
+802,50,Flood Street,S50a,16,0,"Every week, not every day",1,0,1,0,0,1,1,0,1,0,0,1,1,1,1,1,I do not know
+803,50,Flood Street,S50a,17,0,"At least once a month, not every week",1,1,1,0,0,0,0,0,1,1,0,0,1,1,0,0,No
+804,50,Flood Street,S50a,17,1,"At least once a month, not every week",1,1,1,0,0,0,0,0,1,0,0,0,1,1,1,0,No
+805,50,Flood Street,S50a,18,1,"At least once a month, not every week",0,1,1,1,0,0,0,0,0,0,0,1,0,0,0,0,Yes
+807,50,Flood Street,S50b,18,1,"Every week, not every day",1,1,1,0,1,1,0,0,1,1,1,1,1,0,0,0,Yes
+808,50,Flood Street,S50b,17,1,Every day or almost,0,0,0,0,0,0,0,1,0,0,0,1,0,1,1,0,I do not know
+809,50,Flood Street,S50b,16,1,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,No
+810,50,Flood Street,S50b,18,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+811,50,Flood Street,S50b,18,1,Every day or almost,0,1,1,1,0,0,0,1,1,0,0,0,0,0,0,0,Yes
+813,50,Flood Street,S50b,17,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,1,0,0,0,0,1,0,No
+815,50,Flood Street,S50b,16,0,Every day or almost,1,1,1,1,1,1,1,0,0,1,0,1,1,0,0,1,Yes
+816,50,Flood Street,S50b,16,0,Less than once a month,,,,,,,,,,,,,,,,,No
+817,50,Flood Street,S50b,17,1,"Every week, not every day",1,1,1,1,0,1,0,0,0,1,0,1,1,0,1,1,Yes
+818,50,Flood Street,S50b,16,0,"At least once a month, not every week",0,0,1,1,0,0,1,0,0,0,0,0,1,1,0,1,Yes
+819,50,Flood Street,S50b,18,0,Every day or almost,1,1,1,0,0,0,0,1,1,0,0,0,0,1,1,0,No
+820,50,Flood Street,S50b,18,1,"Every week, not every day",1,1,0,0,0,0,1,0,1,0,0,1,0,0,0,0,Yes
+821,50,Flood Street,S50b,16,1,"Every week, not every day",1,1,1,1,0,0,0,0,1,0,0,0,1,1,0,1,Yes
+823,50,Flood Street,S50b,18,1,Every day or almost,0,0,0,1,0,0,0,1,1,1,0,0,1,0,1,0,I do not know
+824,50,Flood Street,S50b,16,1,"Every week, not every day",0,1,0,1,1,0,0,0,1,0,1,0,1,1,0,1,Yes
+825,50,Flood Street,S50b,18,1,"Every week, not every day",1,1,1,0,0,1,0,0,0,0,0,1,0,0,1,1,No
+826,46,Old Mill,S46a,15,1,"At least once a month, not every week",1,0,0,1,0,0,0,1,1,1,0,1,0,0,0,0,Yes
+827,46,Old Mill,S46a,13,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+828,46,Old Mill,S46a,13,0,"At least once a month, not every week",0,1,1,0,0,0,0,0,0,1,0,0,0,1,0,0,Yes
+829,46,Old Mill,S46a,14,0,"At least once a month, not every week",0,0,0,1,0,0,0,0,1,0,0,0,1,1,0,0,No
+830,46,Old Mill,S46a,14,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+831,46,Old Mill,S46a,15,0,"At least once a month, not every week",1,1,0,0,1,0,0,0,1,0,0,0,0,0,0,0,Yes
+832,46,Old Mill,S46a,14,0,"At least once a month, not every week",0,1,0,0,0,1,1,0,1,0,0,1,0,0,1,1,No
+833,46,Old Mill,S46a,15,1,"Every week, not every day",1,1,1,1,0,0,0,0,1,1,0,1,1,1,0,1,Yes
+834,46,Old Mill,S46a,13,1,Never,,,,,,,,,,,,,,,,,I do not know
+835,46,Old Mill,S46a,14,0,Never,,,,,,,,,,,,,,,,,Yes
+836,46,Old Mill,S46a,15,0,Every day or almost,0,1,1,1,0,0,0,1,0,0,0,0,0,0,0,0,Yes
+837,46,Old Mill,S46a,15,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+838,46,Old Mill,S46a,15,0,"At least once a month, not every week",0,0,1,0,0,0,0,1,0,0,0,1,1,0,0,0,Yes
+839,46,Old Mill,S46b,14,1,Never,,,,,,,,,,,,,,,,,No
+840,46,Old Mill,S46b,15,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,Yes
+841,46,Old Mill,S46b,13,0,"At least once a month, not every week",1,0,0,0,1,1,0,0,0,0,0,0,1,1,0,1,No
+842,46,Old Mill,S46b,14,0,"At least once a month, not every week",0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0,I do not know
+843,46,Old Mill,S46b,15,0,"Every week, not every day",1,1,1,0,0,0,1,0,0,0,0,0,1,0,0,0,I do not know
+844,46,Old Mill,S46b,15,0,"At least once a month, not every week",1,1,0,1,0,1,0,0,0,0,0,1,0,0,1,0,Yes
+845,46,Old Mill,S46b,15,0,Never,,,,,,,,,,,,,,,,,I do not know
+846,46,Old Mill,S46b,15,1,Never,,,,,,,,,,,,,,,,,Yes
+847,46,Old Mill,S46b,13,0,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,1,0,1,0,0,0,0,I do not know
+848,46,Old Mill,S46b,13,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,No
+849,46,Old Mill,S46b,14,0,"Every week, not every day",0,0,1,1,0,0,0,0,1,0,0,1,1,1,0,1,I do not know
+850,46,Old Mill,S46b,15,0,Less than once a month,,,,,,,,,,,,,,,,,No
+851,46,Old Mill,S46b,14,1,Never,,,,,,,,,,,,,,,,,I do not know
+852,46,Old Mill,S46b,15,0,"At least once a month, not every week",1,1,1,0,1,0,0,0,1,0,0,0,0,0,0,0,No
+853,14,Flood Street,S14a,18,0,Every day or almost,0,0,0,1,0,0,1,0,1,0,0,0,1,0,1,1,Yes
+854,14,Flood Street,S14a,18,1,Never,,,,,,,,,,,,,,,,,Yes
+855,14,Flood Street,S14a,18,1,"At least once a month, not every week",1,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,I do not know
+856,14,Flood Street,S14a,17,0,"At least once a month, not every week",1,1,0,1,1,1,0,0,1,0,1,0,1,0,0,0,Yes
+858,14,Flood Street,S14a,18,0,"Every week, not every day",0,0,0,0,1,0,1,0,1,1,0,0,0,1,0,1,Yes
+859,14,Flood Street,S14a,18,0,"At least once a month, not every week",0,0,1,0,0,0,1,0,1,1,1,1,0,1,1,0,Yes
+860,14,Flood Street,S14a,17,1,"At least once a month, not every week",1,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,Yes
+861,14,Flood Street,S14a,18,0,"At least once a month, not every week",0,1,0,1,0,0,0,0,1,0,0,0,1,1,1,0,Yes
+862,14,Flood Street,S14a,17,1,"At least once a month, not every week",1,0,1,0,0,0,0,1,1,0,0,0,0,0,0,0,I do not know
+863,14,Flood Street,S14a,18,1,Every day or almost,0,1,0,1,1,0,0,0,0,0,1,0,0,0,0,0,Yes
+864,14,Flood Street,S14a,17,1,"Every week, not every day",1,0,1,1,0,1,1,0,1,0,0,1,0,1,0,1,No
+865,14,Flood Street,S14a,16,1,"At least once a month, not every week",0,1,0,1,0,0,0,0,0,0,0,0,0,0,1,0,No
+866,14,Flood Street,S14a,16,0,"Every week, not every day",1,1,1,1,0,1,1,1,1,0,0,0,0,0,0,0,I do not know
+867,14,Flood Street,S14a,18,0,"At least once a month, not every week",1,0,1,1,0,0,0,1,1,0,0,0,1,1,0,0,No
+868,14,Flood Street,S14a,18,1,Every day or almost,1,1,1,1,1,1,0,0,1,1,0,1,0,0,0,1,Yes
+869,14,Flood Street,S14a,17,1,"Every week, not every day",1,1,0,1,0,0,0,1,1,0,0,0,0,1,0,0,No
+870,14,Flood Street,S14a,17,0,"Every week, not every day",0,1,0,0,1,1,0,0,1,0,0,1,0,0,0,1,No
+871,14,Flood Street,S14a,18,0,"Every week, not every day",1,0,1,1,0,1,0,0,0,0,0,1,1,0,0,1,I do not know
+872,14,Flood Street,S14a,17,1,"At least once a month, not every week",0,1,1,0,1,1,0,0,0,1,0,0,0,0,0,1,No
+873,14,Flood Street,S14b,17,1,"Every week, not every day",0,1,1,0,0,1,1,1,0,0,0,1,0,1,1,1,I do not know
+875,14,Flood Street,S14b,18,1,"At least once a month, not every week",0,1,0,0,0,0,0,0,0,0,0,0,1,0,0,0,No
+877,14,Flood Street,S14b,18,0,"Every week, not every day",1,1,1,1,0,1,0,0,0,1,1,0,1,1,0,0,No
+878,14,Flood Street,S14b,17,0,"Every week, not every day",1,1,0,1,1,1,0,0,1,0,0,1,1,1,0,0,No
+879,14,Flood Street,S14b,16,1,"Every week, not every day",1,1,1,1,1,1,0,0,1,1,1,0,1,0,0,1,No
+880,14,Flood Street,S14b,17,1,"Every week, not every day",1,1,1,1,1,1,1,0,0,1,0,1,1,0,1,1,Yes
+881,14,Flood Street,S14b,17,1,"Every week, not every day",1,0,1,0,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+882,14,Flood Street,S14b,16,1,Every day or almost,1,0,1,1,1,0,0,0,0,0,0,0,1,1,0,1,I do not know
+884,14,Flood Street,S14b,17,0,"At least once a month, not every week",0,1,0,0,0,0,1,0,1,0,0,0,0,0,0,1,No
+885,14,Flood Street,S14b,16,0,"Every week, not every day",0,0,1,1,0,0,0,0,1,0,0,0,0,0,0,1,Yes
+886,53,Tin Roof,S53a,15,0,"At least once a month, not every week",0,0,0,0,1,0,0,0,0,0,0,1,0,1,0,1,No
+887,53,Tin Roof,S53a,13,0,Never,,,,,,,,,,,,,,,,,No
+888,53,Tin Roof,S53a,15,1,"At least once a month, not every week",0,1,0,0,0,0,0,0,1,0,0,0,1,0,0,0,I do not know
+889,53,Tin Roof,S53a,14,0,"At least once a month, not every week",1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,Yes
+890,53,Tin Roof,S53a,14,0,"Every week, not every day",1,1,1,0,1,0,1,0,0,1,0,0,1,0,0,0,No
+891,53,Tin Roof,S53a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+892,53,Tin Roof,S53a,13,1,"At least once a month, not every week",1,1,0,0,0,1,0,0,0,0,1,0,0,0,0,0,Yes
+893,53,Tin Roof,S53a,15,0,"At least once a month, not every week",1,1,1,0,0,0,1,1,1,0,0,0,0,1,0,0,No
+894,53,Tin Roof,S53a,13,1,"At least once a month, not every week",0,0,1,1,0,0,0,0,0,0,0,0,0,1,1,0,Yes
+895,53,Tin Roof,S53a,15,0,"At least once a month, not every week",1,1,0,1,0,1,1,0,0,0,0,0,1,0,0,0,No
+896,53,Tin Roof,S53a,15,1,Never,,,,,,,,,,,,,,,,,Yes
+898,53,Tin Roof,S53a,14,0,Never,,,,,,,,,,,,,,,,,No
+899,53,Tin Roof,S53a,14,1,"At least once a month, not every week",1,0,1,0,0,0,0,1,1,1,0,0,1,0,0,0,No
+900,53,Tin Roof,S53a,13,0,"At least once a month, not every week",0,0,1,0,1,0,1,0,0,0,1,0,1,0,0,0,Yes
+901,53,Tin Roof,S53a,13,0,Never,,,,,,,,,,,,,,,,,I do not know
+902,53,Tin Roof,S53b,17,0,Never,,,,,,,,,,,,,,,,,I do not know
+903,53,Tin Roof,S53b,16,1,"At least once a month, not every week",0,0,0,0,1,0,0,0,1,0,0,0,1,1,0,0,I do not know
+904,53,Tin Roof,S53b,16,1,"At least once a month, not every week",1,0,0,1,0,0,0,0,1,1,0,0,0,0,1,0,Yes
+905,53,Tin Roof,S53b,17,0,"At least once a month, not every week",1,0,0,1,0,0,0,1,1,0,0,0,0,1,0,0,I do not know
+906,53,Tin Roof,S53b,17,0,"At least once a month, not every week",0,1,0,0,1,1,0,0,0,0,1,0,0,0,1,0,Yes
+907,53,Tin Roof,S53b,16,0,"Every week, not every day",1,0,0,1,0,0,0,1,1,0,0,0,1,1,0,0,Yes
+909,53,Tin Roof,S53b,16,0,"At least once a month, not every week",1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,I do not know
+910,53,Tin Roof,S53b,18,0,"At least once a month, not every week",1,0,1,1,0,1,0,0,0,1,1,1,0,0,0,0,Yes
+911,53,Tin Roof,S53b,17,0,Every day or almost,1,1,1,0,0,0,0,0,1,1,0,0,0,0,0,0,Yes
+913,53,Tin Roof,S53b,16,0,Never,,,,,,,,,,,,,,,,,No
+914,53,Tin Roof,S53b,16,0,"Every week, not every day",0,0,1,1,0,1,1,0,0,0,0,1,0,0,0,0,No
+915,53,Tin Roof,S53b,18,1,"Every week, not every day",0,1,1,1,1,1,0,0,0,0,0,1,1,1,0,1,No
+916,53,Tin Roof,S53b,17,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+917,53,Tin Roof,S53b,17,0,Every day or almost,1,1,1,0,0,1,0,0,1,1,1,1,1,0,0,1,No
+918,53,Tin Roof,S53b,17,0,"Every week, not every day",1,1,1,1,1,1,0,0,1,0,1,0,1,1,0,1,Yes
+919,32,Flood Street,S32a,16,1,Every day or almost,0,0,0,1,0,0,0,1,1,0,0,1,0,0,0,0,Yes
+921,32,Flood Street,S32a,17,0,"Every week, not every day",0,1,0,1,1,0,0,0,1,0,0,0,0,1,0,1,I do not know
+922,32,Flood Street,S32a,18,1,"At least once a month, not every week",0,0,1,0,0,0,0,0,1,0,0,1,0,0,1,0,I do not know
+923,32,Flood Street,S32a,16,1,"At least once a month, not every week",1,0,1,0,1,0,0,0,1,0,0,0,1,0,1,0,Yes
+924,32,Flood Street,S32a,18,0,Never,,,,,,,,,,,,,,,,,No
+925,32,Flood Street,S32a,17,0,Every day or almost,1,1,0,1,1,1,0,1,1,1,1,0,1,1,0,1,I do not know
+926,32,Flood Street,S32a,17,1,"At least once a month, not every week",1,1,0,0,0,0,0,0,0,0,0,0,1,0,1,0,Yes
+928,32,Flood Street,S32a,16,0,Never,,,,,,,,,,,,,,,,,No
+929,32,Flood Street,S32a,17,0,Never,,,,,,,,,,,,,,,,,I do not know
+930,32,Flood Street,S32b,18,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,0,1,0,0,1,0,1,0,I do not know
+933,32,Flood Street,S32b,16,0,"Every week, not every day",1,1,1,0,0,1,0,1,1,0,0,1,1,0,1,0,Yes
+934,32,Flood Street,S32b,17,0,"Every week, not every day",1,0,0,1,1,1,1,0,1,0,0,1,1,1,0,1,I do not know
+935,32,Flood Street,S32b,18,1,"Every week, not every day",1,1,1,1,1,1,0,1,1,0,1,1,1,0,0,1,No
+936,32,Flood Street,S32b,17,1,"Every week, not every day",1,1,0,1,1,0,1,0,0,1,0,0,1,0,0,1,I do not know
+937,32,Flood Street,S32b,17,1,"Every week, not every day",0,0,0,0,1,0,0,0,1,0,0,0,1,0,0,0,No
+938,32,Flood Street,S32b,16,1,"Every week, not every day",0,1,0,1,1,1,0,0,0,1,0,1,0,0,0,1,No
+939,32,Flood Street,S32b,18,0,"Every week, not every day",0,1,1,1,0,1,0,0,1,0,0,1,1,1,1,1,I do not know
+940,32,Flood Street,S32b,16,0,Every day or almost,1,1,0,0,0,0,0,0,0,1,0,0,1,0,1,1,Yes
+941,32,Flood Street,S32b,17,1,"Every week, not every day",1,1,1,1,1,1,1,0,1,0,1,0,1,1,1,0,I do not know
+942,32,Flood Street,S32b,17,0,Every day or almost,1,0,1,1,1,1,0,0,0,0,1,0,0,1,1,1,Yes
+943,32,Flood Street,S32b,18,0,Never,,,,,,,,,,,,,,,,,Yes
+944,32,Flood Street,S32b,16,0,Never,,,,,,,,,,,,,,,,,I do not know
+945,32,Flood Street,S32b,16,1,Never,,,,,,,,,,,,,,,,,No
+947,10,Old Mill,S10a,14,0,"At least once a month, not every week",0,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,No
+948,10,Old Mill,S10a,13,0,Every day or almost,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,Yes
+949,10,Old Mill,S10a,13,0,"At least once a month, not every week",0,1,0,0,1,1,0,0,0,0,0,0,1,1,0,0,Yes
+950,10,Old Mill,S10a,14,1,"Every week, not every day",1,1,0,1,0,0,1,0,0,1,0,0,0,1,0,0,Yes
+951,10,Old Mill,S10a,13,1,Never,,,,,,,,,,,,,,,,,I do not know
+952,10,Old Mill,S10a,15,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,Yes
+953,10,Old Mill,S10a,14,1,"Every week, not every day",0,0,1,1,0,0,0,1,1,0,1,1,1,0,0,0,Yes
+954,10,Old Mill,S10a,15,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+955,10,Old Mill,S10a,13,1,Never,,,,,,,,,,,,,,,,,I do not know
+956,10,Old Mill,S10a,13,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+957,10,Old Mill,S10a,13,0,Less than once a month,,,,,,,,,,,,,,,,,Yes
+958,10,Old Mill,S10a,13,1,Never,,,,,,,,,,,,,,,,,Yes
+959,10,Old Mill,S10a,13,1,"Every week, not every day",1,0,1,0,1,0,0,0,1,0,0,1,0,0,0,0,I do not know
+960,10,Old Mill,S10a,14,1,"At least once a month, not every week",0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,Yes
+961,10,Old Mill,S10a,14,1,Every day or almost,0,1,0,0,0,1,0,0,0,0,0,0,0,1,0,1,No
+962,10,Old Mill,S10b,13,1,Never,,,,,,,,,,,,,,,,,No
+963,10,Old Mill,S10b,14,1,Every day or almost,1,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,No
+965,10,Old Mill,S10b,15,1,"Every week, not every day",1,0,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Yes
+966,10,Old Mill,S10b,14,1,"At least once a month, not every week",1,1,0,0,1,1,1,0,1,0,0,1,0,1,0,0,I do not know
+967,10,Old Mill,S10b,13,1,"At least once a month, not every week",0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,Yes
+968,10,Old Mill,S10b,15,1,"At least once a month, not every week",0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,No
+969,10,Old Mill,S10b,14,0,"Every week, not every day",1,1,0,1,1,1,1,0,0,0,0,1,0,0,0,1,Yes
+971,10,Old Mill,S10b,15,0,"At least once a month, not every week",0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,Yes
+972,10,Old Mill,S10b,14,1,"Every week, not every day",0,0,1,0,1,0,0,0,1,0,0,0,1,0,1,1,I do not know
+973,10,Old Mill,S10b,13,0,"Every week, not every day",1,1,0,0,1,1,0,0,1,1,1,0,1,1,0,1,Yes
+974,10,Old Mill,S10b,15,1,"At least once a month, not every week",1,0,0,0,0,1,0,0,0,0,0,0,1,1,1,0,Yes
+975,10,Old Mill,S10b,14,1,"At least once a month, not every week",1,0,0,0,0,0,0,0,1,0,0,0,0,0,1,1,I do not know
+976,10,Old Mill,S10b,13,0,"Every week, not every day",1,1,1,0,1,0,0,0,0,0,0,0,1,0,0,0,Yes
+977,10,Old Mill,S10b,13,1,Never,,,,,,,,,,,,,,,,,Yes
+978,10,Old Mill,S10b,15,1,Every day or almost,1,1,1,0,0,0,0,1,0,0,1,0,0,1,0,0,I do not know
+979,10,Old Mill,S10b,14,1,"At least once a month, not every week",1,0,0,0,0,1,0,0,1,0,0,0,1,1,0,0,I do not know
+980,10,Old Mill,S10b,14,1,Less than once a month,,,,,,,,,,,,,,,,,No
+981,33,Lantern Hill,S33a,18,1,"Every week, not every day",1,1,1,1,0,1,1,0,1,0,0,0,1,0,1,0,Yes
+982,33,Lantern Hill,S33a,17,0,"Every week, not every day",1,0,1,1,0,0,0,0,1,0,1,1,1,0,0,0,I do not know
+983,33,Lantern Hill,S33a,16,1,"Every week, not every day",1,1,1,1,0,0,1,0,1,0,0,0,1,1,0,0,Yes
+984,33,Lantern Hill,S33a,17,1,"Every week, not every day",1,0,1,1,0,0,0,0,0,0,0,1,1,0,0,0,Yes
+985,33,Lantern Hill,S33a,17,1,Every day or almost,1,1,1,0,1,1,1,0,1,0,0,0,0,1,0,1,I do not know
+986,33,Lantern Hill,S33a,17,1,Every day or almost,1,1,1,1,0,1,0,1,1,0,1,1,1,0,0,0,I do not know
+987,33,Lantern Hill,S33a,16,0,"Every week, not every day",0,1,1,1,0,0,1,0,1,0,1,1,1,1,1,1,Yes
+988,33,Lantern Hill,S33a,16,1,"At least once a month, not every week",1,0,1,0,0,1,0,0,0,1,0,1,0,0,1,0,I do not know
+989,33,Lantern Hill,S33a,16,1,Never,,,,,,,,,,,,,,,,,I do not know
+990,33,Lantern Hill,S33a,16,0,"Every week, not every day",1,0,1,1,0,0,0,0,1,0,0,0,1,0,1,0,I do not know
+991,33,Lantern Hill,S33a,16,1,"At least once a month, not every week",0,1,0,1,0,0,0,0,1,0,0,0,0,0,1,0,Yes
+992,33,Lantern Hill,S33a,16,1,"Every week, not every day",1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,I do not know
+993,33,Lantern Hill,S33a,17,1,"Every week, not every day",1,1,1,0,0,0,0,0,1,1,1,0,1,1,0,0,No
+994,33,Lantern Hill,S33a,16,1,"At least once a month, not every week",1,0,1,0,0,1,0,0,0,0,0,0,0,0,0,1,Yes
+995,33,Lantern Hill,S33a,17,0,"Every week, not every day",1,1,1,1,1,1,0,0,0,1,0,1,1,0,1,1,Yes
+996,33,Lantern Hill,S33a,18,1,"Every week, not every day",1,0,1,0,0,1,0,0,1,1,0,1,1,1,1,0,I do not know
+997,33,Lantern Hill,S33a,17,0,Less than once a month,,,,,,,,,,,,,,,,,I do not know
+998,33,Lantern Hill,S33a,18,1,"Every week, not every day",1,0,0,1,0,1,0,0,0,0,1,1,1,1,0,1,No
+999,33,Lantern Hill,S33b,18,0,"At least once a month, not every week",0,0,0,0,1,1,0,0,1,1,0,0,1,0,0,0,No
+1000,33,Lantern Hill,S33b,16,1,Every day or almost,1,0,1,1,1,1,0,1,0,0,1,1,1,0,0,1,Yes
+1001,33,Lantern Hill,S33b,18,1,Every day or almost,1,1,1,0,0,0,1,0,0,1,1,0,0,0,0,1,Yes
+1002,33,Lantern Hill,S33b,18,1,"At least once a month, not every week",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,I do not know
+1003,33,Lantern Hill,S33b,16,1,Never,,,,,,,,,,,,,,,,,I do not know
+1004,33,Lantern Hill,S33b,18,1,"Every week, not every day",1,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,Yes
+1005,33,Lantern Hill,S33b,16,1,Less than once a month,,,,,,,,,,,,,,,,,Yes
+1006,33,Lantern Hill,S33b,17,1,"At least once a month, not every week",1,1,0,1,0,1,0,0,1,0,1,1,1,0,0,1,Yes
+1007,33,Lantern Hill,S33b,16,1,Never,,,,,,,,,,,,,,,,,No
+1008,33,Lantern Hill,S33b,17,0,"Every week, not every day",1,1,0,1,1,1,0,0,1,0,1,1,0,0,0,0,Yes
+1009,33,Lantern Hill,S33b,17,1,"At least once a month, not every week",1,0,0,1,0,0,0,1,0,0,0,1,1,0,1,0,I do not know
+1010,33,Lantern Hill,S33b,16,0,Never,,,,,,,,,,,,,,,,,Yes

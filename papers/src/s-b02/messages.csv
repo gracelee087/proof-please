@@ -1,0 +1,2301 @@
+id,tip,month,named,kind,source,link,forward_all,urgent
+M0001,ears,8 2021,False,,,False,False,True
+M0002,breath,10 2021,True,hospital or its doctors,other source 14,False,True,True
+M0003,nail,5 2021,True,university or school,Arcade Harbor University,False,False,True
+M0004,breath,1 2021,True,hospital or its doctors,other source 21,True,True,True
+M0005,hum,1 2021,True,hospital or its doctors,other source 11,True,True,True
+M0006,ears,2 2021,False,,,False,True,False
+M0007,breath,12 2021,True,single named doctor or nurse,other source 29,False,False,True
+M0008,breath,12 2020,False,,,False,False,True
+M0009,breath,3 2021,True,university or school,Arcade Harbor University,False,True,False
+M0010,garlic,12 2020,True,hospital or its doctors,other source 71,False,True,True
+M0011,hum,2 2021,True,single named doctor or nurse,other source 23,False,False,False
+M0012,garlic,10 2020,False,,,False,True,True
+M0013,sugar,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0014,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0015,breath,3 2021,True,university or school,Neon School of Science,False,True,True
+M0016,eyes,8 2021,False,,,False,False,False
+M0017,nail,11 2021,True,other named source,other source 31,False,False,True
+M0018,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0019,lemon,12 2020,False,,,False,False,False
+M0020,breath,3 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0021,eyes,11 2021,False,,,False,False,False
+M0022,breath,12 2021,True,health office,The city's health office,False,True,True
+M0023,mirror,12 2020,False,,,False,True,False
+M0024,stairs,2 2021,True,single named doctor or nurse,other source 57,False,True,True
+M0025,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0026,breath,2 2021,True,other named source,other source 43,False,True,False
+M0027,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0028,breath,11 2021,True,university or school,Arcade Harbor University,False,True,True
+M0029,breath,10 2020,True,university or school,Neon School of Science,False,False,True
+M0030,mirror,11 2020,False,,,False,False,True
+M0031,breath,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0032,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0033,garlic,12 2021,True,university or school,Neon School of Science,False,True,False
+M0034,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0035,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0036,breath,4 2021,True,hospital or its doctors,other source 25,False,True,False
+M0037,mirror,12 2020,True,university or school,Arcade Harbor University,False,False,True
+M0038,breath,8 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0039,breath,2 2021,True,single named doctor or nurse,other source 35,False,True,False
+M0040,breath,1 2021,False,,,False,False,True
+M0041,garlic,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0042,hum,2 2021,False,,,False,True,True
+M0043,garlic,1 2021,False,,,False,False,True
+M0044,breath,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",True,True,False
+M0045,nail,7 2021,False,,,False,False,False
+M0046,garlic,9 2021,True,hospital or its doctors,other source 9,True,False,True
+M0047,mirror,4 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M0048,hum,11 2020,True,hospital or its doctors,other source 25,False,False,False
+M0049,ears,2 2021,False,,,False,False,False
+M0050,nail,10 2021,False,,,False,False,False
+M0051,breath,11 2020,False,,,False,True,False
+M0052,balloon,5 2021,True,hospital or its doctors,other source 13,False,False,False
+M0053,breath,12 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M0054,mirror,3 2021,True,hospital or its doctors,other source 48,True,False,False
+M0055,stairs,12 2020,True,single named doctor or nurse,other source 15,False,True,True
+M0056,spoon,11 2021,False,,,False,False,False
+M0057,mirror,2 2021,True,health office,other source 36,False,False,False
+M0058,breath,10 2021,False,,,False,True,False
+M0059,breath,3 2021,True,university or school,Neon School of Science,False,False,False
+M0060,stairs,12 2020,True,single named doctor or nurse,other source 10,False,False,False
+M0061,ears,1 2021,False,,,False,False,False
+M0062,breath,10 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M0063,lemon,8 2021,False,,,False,True,True
+M0064,hum,10 2021,True,other named source,The nurses' union of the city,False,False,True
+M0065,breath,2 2021,False,,,False,True,False
+M0066,whistle,9 2021,False,,,False,False,True
+M0067,breath,1 2021,True,university or school,Arcade Harbor University,False,True,True
+M0068,lemon,11 2021,True,university or school,Neon School of Science,False,True,False
+M0069,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0070,sugar,2 2021,False,,,False,False,True
+M0071,breath,2 2021,False,,,False,True,True
+M0072,breath,10 2020,False,,,False,True,False
+M0073,stairs,12 2020,False,,,False,False,False
+M0074,hum,2 2021,True,hospital or its doctors,other source 19,False,True,False
+M0075,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0076,ears,10 2021,False,,,False,True,False
+M0077,hum,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0078,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0079,breath,4 2020,True,hospital or its doctors,other source 16,False,False,True
+M0080,pulse,12 2021,True,single named doctor or nurse,other source 34,False,False,False
+M0081,pulse,9 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0082,mirror,12 2020,True,hospital or its doctors,other source 28,False,True,True
+M0083,garlic,9 2021,False,,,False,False,True
+M0084,garlic,12 2020,True,hospital or its doctors,other source 59,False,False,False
+M0085,pulse,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0086,breath,3 2021,False,,,False,True,False
+M0087,breath,1 2021,False,,,False,True,False
+M0088,breath,12 2021,True,hospital or its doctors,other source 21,False,False,False
+M0089,sugar,12 2021,False,,,False,False,True
+M0090,garlic,12 2020,True,health office,The city's health office,False,False,True
+M0091,garlic,12 2020,False,,,False,False,False
+M0092,hum,7 2021,False,,,False,True,True
+M0093,stairs,12 2020,False,,,False,True,True
+M0094,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0095,breath,4 2021,True,other named source,The nurses' union of the city,True,True,False
+M0096,mirror,8 2021,False,,,False,True,False
+M0097,breath,7 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0098,eyes,11 2021,False,,,False,True,False
+M0099,breath,1 2021,True,hospital or its doctors,other source 23,False,True,False
+M0100,breath,4 2020,True,other named source,The nurses' union of the city,True,False,False
+M0101,breath,11 2021,True,hospital or its doctors,other source 72,False,True,True
+M0102,lemon,12 2020,True,hospital or its doctors,other source 46,False,True,False
+M0103,breath,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0104,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0105,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0106,nail,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0107,nail,1 2021,False,,,False,True,True
+M0108,mirror,6 2021,False,,,False,False,False
+M0109,hum,12 2020,False,,,False,False,False
+M0110,breath,1 2021,True,university or school,Neon School of Science,False,True,True
+M0111,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0112,garlic,8 2020,False,,,False,False,True
+M0113,breath,1 2021,True,hospital or its doctors,other source 39,False,True,False
+M0114,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0115,breath,2 2021,True,university or school,other source 61,False,False,False
+M0116,hum,3 2021,False,,,False,True,True
+M0117,nail,5 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0118,ears,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0119,eyes,3 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M0120,sugar,2 2021,True,single named doctor or nurse,other source 2,False,False,True
+M0121,garlic,3 2021,False,,,False,False,True
+M0122,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0123,breath,12 2021,False,,,False,False,True
+M0124,balloon,11 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0125,nail,10 2020,True,health office,The city's health office,False,True,True
+M0126,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0127,garlic,10 2021,True,hospital or its doctors,other source 51,False,False,False
+M0128,breath,10 2020,True,single named doctor or nurse,other source 41,False,True,False
+M0129,lemon,1 2021,False,,,False,True,True
+M0130,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0131,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0132,eyes,10 2021,True,health office,The city's health office,False,False,False
+M0133,ears,3 2021,False,,,False,False,True
+M0134,mirror,2 2021,False,,,False,False,True
+M0135,garlic,10 2020,False,,,False,False,False
+M0136,pulse,12 2021,False,,,False,True,False
+M0137,breath,6 2020,True,hospital or its doctors,other source 22,False,False,False
+M0138,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0139,breath,2 2021,True,hospital or its doctors,other source 46,False,True,True
+M0140,garlic,8 2021,True,hospital or its doctors,other source 62,False,False,False
+M0141,breath,12 2021,True,health office,The city's health office,False,False,False
+M0142,spoon,11 2021,False,,,False,False,False
+M0143,breath,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0144,spoon,11 2021,False,,,False,True,False
+M0145,garlic,3 2021,False,,,False,True,True
+M0146,whistle,10 2021,False,,,False,False,True
+M0147,pulse,4 2021,True,single named doctor or nurse,other source 50,False,True,False
+M0148,mirror,4 2021,True,health office,The city's health office,False,True,False
+M0149,breath,2 2021,True,health office,other source 58,False,True,True
+M0150,breath,1 2021,True,hospital or its doctors,other source 50,False,True,False
+M0151,balloon,3 2021,True,single named doctor or nurse,other source 57,False,False,False
+M0152,breath,1 2021,True,other named source,other source 52,False,True,False
+M0153,breath,12 2020,True,single named doctor or nurse,other source 41,False,True,True
+M0154,stairs,9 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0155,breath,9 2021,True,university or school,Neon School of Science,True,False,True
+M0156,breath,6 2020,False,,,False,True,False
+M0157,breath,12 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M0158,nail,10 2021,False,,,False,False,False
+M0159,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0160,breath,7 2021,False,,,False,True,False
+M0161,nail,10 2020,False,,,False,False,False
+M0162,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0163,whistle,12 2021,False,,,False,False,True
+M0164,breath,11 2021,True,university or school,Arcade Harbor University,False,True,False
+M0165,lemon,12 2020,False,,,False,False,True
+M0166,breath,5 2020,True,hospital or its doctors,other source 4,False,False,False
+M0167,spoon,6 2021,False,,,False,False,True
+M0168,breath,1 2021,False,,,False,False,False
+M0169,garlic,5 2020,False,,,False,True,True
+M0170,breath,6 2020,False,,,False,False,False
+M0171,breath,5 2020,False,,,False,False,False
+M0172,mirror,10 2021,False,,,False,False,True
+M0173,breath,12 2021,True,single named doctor or nurse,other source 54,False,False,True
+M0174,eyes,3 2021,False,,,False,True,True
+M0175,lemon,12 2020,True,other named source,other source 49,False,False,True
+M0176,breath,12 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0177,garlic,10 2021,False,,,False,True,True
+M0178,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0179,breath,11 2020,True,hospital or its doctors,other source 23,False,True,True
+M0180,eyes,3 2021,False,,,False,False,True
+M0181,hum,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0182,stairs,2 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",True,False,False
+M0183,breath,7 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0184,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0185,garlic,11 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0186,garlic,11 2021,True,health office,The city's health office,False,False,False
+M0187,breath,9 2021,False,,,False,False,False
+M0188,breath,10 2020,True,hospital or its doctors,other source 61,False,True,False
+M0189,nail,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0190,sugar,11 2021,True,hospital or its doctors,other source 10,False,False,False
+M0191,breath,1 2021,True,university or school,Arcade Harbor University,False,False,False
+M0192,mirror,5 2021,True,single named doctor or nurse,other source 1,False,True,False
+M0193,breath,1 2021,True,single named doctor or nurse,other source 51,False,False,False
+M0194,sugar,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M0195,eyes,3 2021,False,,,False,False,False
+M0196,stairs,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0197,ears,2 2021,False,,,False,False,True
+M0198,garlic,1 2021,True,hospital or its doctors,other source 2,False,False,False
+M0199,garlic,11 2020,False,,,False,False,True
+M0200,pulse,11 2020,False,,,False,False,True
+M0201,nail,9 2021,True,hospital or its doctors,other source 11,False,False,False
+M0202,breath,11 2021,True,hospital or its doctors,other source 13,False,False,True
+M0203,hum,11 2020,False,,,False,False,True
+M0204,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0205,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0206,pulse,11 2020,False,,,False,False,False
+M0207,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0208,spoon,12 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0209,pulse,11 2021,False,,,False,False,True
+M0210,breath,11 2020,True,single named doctor or nurse,other source 65,False,False,True
+M0211,balloon,3 2021,False,,,False,False,False
+M0212,garlic,9 2021,False,,,False,False,True
+M0213,breath,6 2021,True,health office,The city's health office,False,False,False
+M0214,garlic,6 2020,True,other named source,The nurses' union of the city,False,True,False
+M0215,breath,3 2021,True,hospital or its doctors,other source 32,False,True,False
+M0216,garlic,12 2021,False,,,False,False,False
+M0217,breath,3 2021,False,,,False,True,False
+M0218,pulse,7 2021,True,single named doctor or nurse,other source 45,False,False,False
+M0219,mirror,10 2021,False,,,False,True,True
+M0220,hum,11 2021,False,,,False,False,False
+M0221,whistle,12 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0222,breath,5 2020,False,,,False,True,False
+M0223,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0224,breath,2 2021,True,health office,The city's health office,False,False,True
+M0225,whistle,9 2021,True,other named source,The nurses' union of the city,False,True,True
+M0226,sugar,9 2021,False,,,False,False,False
+M0227,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0228,eyes,12 2021,False,,,False,True,False
+M0229,pulse,12 2020,True,hospital or its doctors,other source 53,False,True,False
+M0230,mirror,2 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M0231,hum,9 2021,True,single named doctor or nurse,other source 46,False,True,False
+M0232,pulse,1 2021,False,,,False,False,False
+M0233,garlic,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0234,whistle,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0235,garlic,3 2021,True,single named doctor or nurse,other source 43,False,False,True
+M0236,sugar,3 2021,False,,,False,False,False
+M0237,hum,12 2020,False,,,False,False,True
+M0238,whistle,10 2021,False,,,False,True,False
+M0239,breath,1 2021,True,university or school,Neon School of Science,False,False,False
+M0240,garlic,12 2020,False,,,False,True,False
+M0241,stairs,10 2021,False,,,False,True,False
+M0242,hum,1 2021,True,other named source,other source 45,False,False,False
+M0243,balloon,2 2021,True,other named source,The nurses' union of the city,False,True,False
+M0244,nail,9 2021,True,other named source,other source 36,False,False,False
+M0245,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0246,garlic,6 2021,False,,,False,True,False
+M0247,lemon,6 2021,False,,,False,False,False
+M0248,hum,10 2021,True,other named source,other source 7,False,False,True
+M0249,breath,7 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0250,garlic,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0251,sugar,1 2021,True,single named doctor or nurse,other source 43,False,True,False
+M0252,stairs,4 2021,False,,,False,False,False
+M0253,pulse,1 2021,False,,,False,False,True
+M0254,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0255,lemon,1 2021,False,,,False,True,True
+M0256,mirror,3 2021,False,,,False,True,True
+M0257,lemon,11 2021,False,,,False,True,False
+M0258,stairs,10 2021,False,,,False,False,True
+M0259,eyes,12 2021,True,single named doctor or nurse,other source 53,False,True,False
+M0260,nail,11 2021,False,,,False,False,True
+M0261,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0262,breath,8 2020,False,,,False,False,False
+M0263,spoon,9 2021,False,,,False,False,True
+M0264,breath,11 2021,True,single named doctor or nurse,other source 29,False,True,True
+M0265,ears,4 2021,True,health office,other source 61,False,False,True
+M0266,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0267,sugar,2 2021,True,hospital or its doctors,other source 38,False,False,False
+M0268,stairs,10 2021,True,other named source,other source 54,False,True,True
+M0269,lemon,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0270,breath,8 2020,True,hospital or its doctors,other source 51,False,True,True
+M0271,stairs,11 2020,False,,,False,False,False
+M0272,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0273,breath,10 2021,True,hospital or its doctors,other source 20,False,False,True
+M0274,garlic,10 2020,False,,,False,False,True
+M0275,pulse,5 2021,True,health office,The city's health office,False,False,True
+M0276,stairs,12 2021,False,,,False,False,False
+M0277,nail,9 2021,True,other named source,The nurses' union of the city,False,False,True
+M0278,stairs,11 2021,False,,,False,False,True
+M0279,spoon,11 2021,False,,,False,True,False
+M0280,garlic,8 2020,True,health office,The city's health office,False,True,False
+M0281,breath,9 2021,False,,,False,True,False
+M0282,garlic,7 2021,False,,,False,False,True
+M0283,breath,3 2021,False,,,False,False,True
+M0284,breath,10 2021,True,university or school,Neon School of Science,False,True,False
+M0285,garlic,3 2021,False,,,False,False,False
+M0286,breath,11 2020,True,single named doctor or nurse,other source 32,False,True,False
+M0287,breath,2 2021,False,,,False,True,False
+M0288,whistle,10 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0289,breath,2 2021,True,hospital or its doctors,other source 51,False,True,False
+M0290,pulse,2 2021,False,,,False,False,False
+M0291,mirror,2 2021,False,,,False,True,False
+M0292,breath,8 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0293,breath,3 2021,True,single named doctor or nurse,other source 65,False,False,False
+M0294,garlic,12 2020,True,hospital or its doctors,other source 43,False,False,False
+M0295,lemon,1 2021,False,,,False,True,True
+M0296,hum,11 2021,True,other named source,The nurses' union of the city,False,True,False
+M0297,breath,2 2021,False,,,False,False,True
+M0298,nail,6 2020,True,hospital or its doctors,other source 27,False,False,False
+M0299,nail,9 2021,True,single named doctor or nurse,other source 68,False,False,False
+M0300,spoon,10 2021,True,hospital or its doctors,other source 70,False,False,True
+M0301,breath,10 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0302,sugar,10 2021,True,other named source,The nurses' union of the city,False,False,False
+M0303,ears,1 2021,False,,,False,True,True
+M0304,nail,3 2021,False,,,False,True,True
+M0305,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M0306,nail,11 2021,True,university or school,Arcade Harbor University,False,False,False
+M0307,breath,12 2020,True,single named doctor or nurse,other source 44,True,False,True
+M0308,mirror,2 2021,True,single named doctor or nurse,other source 59,False,False,True
+M0309,nail,8 2020,False,,,False,False,False
+M0310,breath,12 2020,True,university or school,Neon School of Science,False,False,True
+M0311,breath,11 2021,False,,,False,True,True
+M0312,spoon,9 2021,False,,,False,True,True
+M0313,breath,11 2020,False,,,False,True,True
+M0314,garlic,5 2021,True,university or school,Neon School of Science,False,False,False
+M0315,hum,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0316,pulse,4 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0317,breath,5 2021,True,university or school,Arcade Harbor University,False,True,True
+M0318,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0319,pulse,11 2020,True,other named source,other source 3,False,False,False
+M0320,breath,1 2021,True,single named doctor or nurse,other source 8,False,False,False
+M0321,breath,5 2021,False,,,False,False,False
+M0322,eyes,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0323,ears,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0324,pulse,10 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0325,breath,5 2021,True,health office,The city's health office,False,True,True
+M0326,hum,1 2021,False,,,False,False,False
+M0327,breath,9 2020,False,,,False,True,True
+M0328,garlic,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0329,breath,4 2021,True,other named source,other source 45,False,False,False
+M0330,garlic,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0331,breath,9 2021,True,university or school,Neon School of Science,False,True,False
+M0332,pulse,10 2021,True,other named source,other source 38,True,False,False
+M0333,sugar,12 2020,False,,,False,False,False
+M0334,ears,1 2021,False,,,False,False,True
+M0335,breath,1 2021,True,hospital or its doctors,other source 6,False,False,False
+M0336,garlic,5 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0337,sugar,4 2021,False,,,False,False,True
+M0338,garlic,4 2021,False,,,False,False,False
+M0339,nail,1 2021,False,,,False,True,False
+M0340,nail,2 2021,True,other named source,other source 35,False,False,True
+M0341,breath,9 2021,True,university or school,Neon School of Science,False,True,True
+M0342,nail,11 2020,True,university or school,other source 27,False,True,False
+M0343,balloon,7 2021,False,,,False,True,True
+M0344,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M0345,breath,9 2021,True,single named doctor or nurse,other source 17,False,False,False
+M0346,spoon,8 2021,False,,,False,False,False
+M0347,breath,11 2020,True,university or school,other source 6,False,False,True
+M0348,breath,3 2021,True,single named doctor or nurse,other source 34,False,False,False
+M0349,breath,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0350,breath,7 2020,True,other named source,other source 36,False,True,False
+M0351,nail,3 2021,False,,,False,False,False
+M0352,nail,12 2021,True,university or school,Neon School of Science,False,False,False
+M0353,pulse,11 2020,True,hospital or its doctors,other source 43,False,True,False
+M0354,hum,2 2021,True,other named source,The nurses' union of the city,False,False,False
+M0355,stairs,12 2020,False,,,False,True,False
+M0356,hum,8 2021,True,university or school,other source 50,False,True,True
+M0357,stairs,11 2021,True,hospital or its doctors,other source 11,False,False,False
+M0358,hum,3 2021,False,,,False,False,True
+M0359,breath,12 2021,False,,,False,False,False
+M0360,garlic,10 2021,True,university or school,Arcade Harbor University,False,True,True
+M0361,hum,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0362,breath,7 2020,False,,,False,True,True
+M0363,lemon,1 2021,True,single named doctor or nurse,other source 18,False,True,False
+M0364,breath,10 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0365,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0366,spoon,11 2021,True,single named doctor or nurse,other source 30,False,True,False
+M0367,breath,12 2020,True,hospital or its doctors,other source 30,True,True,True
+M0368,whistle,8 2021,False,,,False,True,False
+M0369,garlic,2 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0370,eyes,9 2021,False,,,False,False,False
+M0371,breath,11 2020,False,,,False,False,False
+M0372,breath,12 2020,False,,,False,False,True
+M0373,breath,5 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",True,True,True
+M0374,nail,2 2021,True,hospital or its doctors,other source 36,False,True,False
+M0375,sugar,12 2021,False,,,False,False,True
+M0376,mirror,12 2020,True,hospital or its doctors,other source 42,False,False,False
+M0377,stairs,2 2021,False,,,False,False,True
+M0378,garlic,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0379,nail,12 2020,True,university or school,Neon School of Science,False,True,False
+M0380,mirror,10 2021,True,university or school,Arcade Harbor University,False,True,False
+M0381,nail,11 2020,False,,,False,True,True
+M0382,garlic,10 2021,True,single named doctor or nurse,other source 71,False,False,False
+M0383,balloon,8 2021,False,,,False,False,False
+M0384,sugar,9 2021,False,,,False,False,False
+M0385,nail,12 2020,False,,,False,False,True
+M0386,nail,8 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M0387,ears,4 2021,False,,,False,True,False
+M0388,breath,1 2021,False,,,False,False,False
+M0389,ears,10 2021,False,,,False,True,True
+M0390,stairs,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0391,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0392,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0393,breath,7 2021,True,university or school,"Old Mill Polytechnic, nursing course",True,True,True
+M0394,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0395,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M0396,balloon,5 2021,False,,,False,False,True
+M0397,ears,9 2021,False,,,False,False,True
+M0398,breath,9 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M0399,sugar,2 2021,False,,,False,True,False
+M0400,balloon,12 2021,False,,,False,False,False
+M0401,nail,1 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,True
+M0402,eyes,8 2021,False,,,False,False,False
+M0403,pulse,1 2021,True,hospital or its doctors,other source 41,False,False,True
+M0404,balloon,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0405,garlic,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0406,breath,10 2021,False,,,False,False,True
+M0407,balloon,7 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",True,True,False
+M0408,breath,2 2021,False,,,False,False,True
+M0409,lemon,2 2021,False,,,False,False,False
+M0410,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0411,garlic,12 2020,False,,,False,True,True
+M0412,nail,10 2020,True,health office,The city's health office,False,False,True
+M0413,pulse,12 2021,True,single named doctor or nurse,other source 69,False,False,False
+M0414,pulse,10 2021,False,,,False,True,False
+M0415,breath,11 2020,True,university or school,Neon School of Science,False,True,False
+M0416,whistle,9 2021,True,single named doctor or nurse,other source 64,False,True,False
+M0417,breath,1 2021,True,university or school,Neon School of Science,False,False,True
+M0418,sugar,10 2020,False,,,False,False,False
+M0419,breath,9 2020,False,,,False,True,False
+M0420,pulse,11 2020,True,hospital or its doctors,other source 29,False,False,False
+M0421,breath,2 2021,True,hospital or its doctors,other source 43,False,True,False
+M0422,breath,6 2020,True,hospital or its doctors,other source 17,False,False,True
+M0423,sugar,10 2020,False,,,False,True,False
+M0424,nail,10 2021,False,,,False,True,False
+M0425,breath,4 2020,False,,,False,True,False
+M0426,breath,3 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0427,breath,11 2021,True,hospital or its doctors,other source 41,False,False,True
+M0428,stairs,9 2021,True,health office,The city's health office,False,True,True
+M0429,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0430,sugar,11 2021,False,,,False,False,False
+M0431,eyes,11 2021,False,,,False,True,True
+M0432,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0433,nail,12 2020,False,,,False,False,True
+M0434,breath,5 2021,False,,,False,False,True
+M0435,breath,9 2021,False,,,False,True,False
+M0436,sugar,11 2020,False,,,False,True,False
+M0437,breath,10 2021,True,single named doctor or nurse,other source 65,False,True,True
+M0438,mirror,11 2020,False,,,False,True,False
+M0439,sugar,12 2020,False,,,False,False,False
+M0440,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0441,spoon,9 2021,True,health office,The city's health office,False,False,False
+M0442,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0443,breath,1 2021,True,hospital or its doctors,other source 36,False,False,True
+M0444,garlic,10 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M0445,mirror,10 2021,False,,,False,False,False
+M0446,breath,2 2021,True,university or school,Neon School of Science,False,False,True
+M0447,whistle,7 2021,True,health office,other source 14,True,True,False
+M0448,nail,3 2021,False,,,False,False,True
+M0449,nail,1 2021,False,,,False,False,False
+M0450,garlic,9 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0451,mirror,4 2021,False,,,False,False,False
+M0452,ears,5 2021,False,,,False,True,False
+M0453,eyes,9 2021,False,,,False,False,True
+M0454,ears,5 2021,False,,,False,True,False
+M0455,stairs,1 2021,True,hospital or its doctors,other source 30,False,False,False
+M0456,nail,12 2021,False,,,False,False,False
+M0457,pulse,5 2021,True,university or school,Neon School of Science,False,True,True
+M0458,eyes,9 2021,True,university or school,other source 13,False,True,True
+M0459,mirror,1 2021,False,,,False,False,False
+M0460,garlic,10 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0461,garlic,9 2020,False,,,False,False,False
+M0462,balloon,5 2021,True,hospital or its doctors,other source 14,False,False,True
+M0463,breath,11 2021,True,hospital or its doctors,other source 29,False,True,True
+M0464,stairs,4 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",True,False,True
+M0465,nail,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0466,balloon,11 2021,False,,,False,False,False
+M0467,breath,10 2020,True,other named source,other source 27,False,False,False
+M0468,eyes,10 2021,False,,,False,True,True
+M0469,mirror,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0470,breath,4 2021,True,university or school,Arcade Harbor University,False,False,False
+M0471,eyes,11 2021,True,university or school,Arcade Harbor University,False,True,False
+M0472,breath,12 2020,True,hospital or its doctors,other source 70,False,False,False
+M0473,garlic,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0474,garlic,9 2021,False,,,False,False,True
+M0475,ears,1 2021,False,,,False,False,False
+M0476,mirror,9 2020,False,,,False,True,True
+M0477,lemon,7 2021,False,,,False,False,False
+M0478,sugar,10 2020,False,,,False,True,False
+M0479,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0480,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0481,breath,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0482,breath,4 2020,False,,,False,True,False
+M0483,mirror,9 2020,True,other named source,The nurses' union of the city,False,False,False
+M0484,spoon,9 2021,False,,,False,False,False
+M0485,ears,6 2021,False,,,False,False,False
+M0486,lemon,2 2021,False,,,False,True,True
+M0487,garlic,2 2021,True,health office,other source 38,False,False,False
+M0488,garlic,8 2021,False,,,False,False,False
+M0489,sugar,2 2021,False,,,False,False,False
+M0490,breath,2 2021,True,hospital or its doctors,other source 45,True,False,True
+M0491,breath,11 2020,True,hospital or its doctors,other source 50,False,True,True
+M0492,garlic,5 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M0493,mirror,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0494,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0495,nail,11 2020,False,,,False,True,False
+M0496,breath,11 2020,True,university or school,Neon School of Science,False,False,True
+M0497,garlic,4 2021,True,single named doctor or nurse,other source 4,False,False,False
+M0498,breath,6 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M0499,hum,3 2021,True,hospital or its doctors,other source 5,False,True,False
+M0500,stairs,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0501,garlic,3 2021,True,health office,The city's health office,False,False,False
+M0502,breath,8 2020,True,hospital or its doctors,other source 36,False,False,True
+M0503,mirror,7 2021,True,university or school,Neon School of Science,False,False,True
+M0504,garlic,1 2021,True,university or school,Neon School of Science,False,False,False
+M0505,breath,11 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0506,breath,10 2020,True,university or school,Arcade Harbor University,False,True,True
+M0507,nail,2 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0508,stairs,2 2021,False,,,False,False,False
+M0509,garlic,2 2021,False,,,False,True,True
+M0510,stairs,11 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0511,pulse,10 2020,True,hospital or its doctors,other source 44,False,True,False
+M0512,garlic,12 2020,True,other named source,The nurses' union of the city,False,True,False
+M0513,breath,11 2020,True,university or school,Neon School of Science,False,True,True
+M0514,mirror,12 2020,False,,,False,False,True
+M0515,breath,4 2020,True,university or school,Neon School of Science,False,True,False
+M0516,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0517,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M0518,breath,4 2020,True,hospital or its doctors,other source 8,False,False,False
+M0519,breath,11 2020,True,single named doctor or nurse,other source 35,False,True,False
+M0520,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0521,breath,10 2021,False,,,False,True,False
+M0522,eyes,9 2021,False,,,False,False,True
+M0523,mirror,12 2020,False,,,False,True,True
+M0524,breath,1 2021,True,hospital or its doctors,other source 52,False,True,True
+M0525,nail,1 2021,False,,,False,True,False
+M0526,breath,12 2020,False,,,False,False,True
+M0527,mirror,12 2020,True,other named source,The nurses' union of the city,False,False,False
+M0528,garlic,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0529,nail,3 2021,True,health office,The city's health office,True,False,False
+M0530,stairs,4 2021,True,university or school,Neon School of Science,True,False,True
+M0531,pulse,10 2021,False,,,False,False,False
+M0532,stairs,11 2020,True,hospital or its doctors,other source 8,False,True,False
+M0533,lemon,12 2020,False,,,False,False,True
+M0534,pulse,1 2021,True,single named doctor or nurse,other source 43,False,False,True
+M0535,eyes,12 2021,False,,,False,False,True
+M0536,breath,4 2021,False,,,False,False,True
+M0537,mirror,9 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0538,nail,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0539,breath,5 2020,True,hospital or its doctors,other source 64,False,True,False
+M0540,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0541,breath,10 2020,False,,,False,False,True
+M0542,garlic,10 2021,False,,,False,False,False
+M0543,garlic,12 2020,False,,,False,False,False
+M0544,sugar,2 2021,False,,,False,True,True
+M0545,nail,1 2021,True,single named doctor or nurse,other source 59,False,True,True
+M0546,breath,11 2020,False,,,False,True,True
+M0547,mirror,1 2021,False,,,False,False,False
+M0548,breath,2 2021,True,single named doctor or nurse,other source 47,False,True,True
+M0549,mirror,5 2021,True,university or school,Neon School of Science,False,True,True
+M0550,breath,10 2020,True,health office,The city's health office,False,True,False
+M0551,spoon,10 2021,True,health office,The city's health office,False,False,True
+M0552,balloon,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0553,whistle,11 2021,False,,,False,True,True
+M0554,nail,3 2021,False,,,False,False,True
+M0555,breath,11 2020,True,university or school,Neon School of Science,False,False,True
+M0556,mirror,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0557,breath,12 2021,False,,,False,True,True
+M0558,garlic,12 2021,False,,,False,True,False
+M0559,mirror,12 2020,True,other named source,other source 52,False,False,False
+M0560,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0561,nail,12 2020,False,,,False,True,False
+M0562,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0563,breath,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0564,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M0565,garlic,12 2020,True,single named doctor or nurse,other source 48,False,True,True
+M0566,breath,11 2020,True,university or school,Arcade Harbor University,False,True,False
+M0567,nail,11 2020,True,single named doctor or nurse,other source 60,False,False,True
+M0568,breath,2 2021,True,hospital or its doctors,other source 70,False,False,False
+M0569,spoon,6 2021,False,,,False,False,True
+M0570,stairs,11 2020,False,,,False,False,False
+M0571,hum,12 2020,True,single named doctor or nurse,other source 58,False,False,True
+M0572,stairs,9 2021,False,,,False,False,False
+M0573,breath,4 2021,True,hospital or its doctors,other source 69,False,True,False
+M0574,breath,11 2020,True,single named doctor or nurse,other source 40,False,False,True
+M0575,hum,12 2020,False,,,False,False,False
+M0576,garlic,1 2021,True,university or school,Arcade Harbor University,True,False,True
+M0577,garlic,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0578,breath,2 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0579,garlic,10 2021,False,,,False,False,False
+M0580,nail,10 2020,False,,,False,False,False
+M0581,whistle,11 2021,True,single named doctor or nurse,other source 58,False,True,False
+M0582,breath,4 2021,True,university or school,Neon School of Science,True,True,False
+M0583,nail,2 2021,False,,,False,False,True
+M0584,breath,1 2021,False,,,False,True,False
+M0585,breath,12 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0586,garlic,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0587,stairs,1 2021,False,,,False,False,False
+M0588,hum,12 2020,False,,,False,True,True
+M0589,breath,7 2020,True,hospital or its doctors,other source 53,False,True,True
+M0590,nail,11 2020,True,hospital or its doctors,other source 11,False,True,False
+M0591,balloon,12 2021,True,health office,The city's health office,False,False,True
+M0592,whistle,10 2021,False,,,False,True,True
+M0593,nail,10 2021,False,,,False,False,False
+M0594,breath,5 2020,True,university or school,other source 48,False,False,True
+M0595,stairs,11 2020,False,,,False,False,False
+M0596,garlic,4 2021,True,other named source,other source 55,False,False,True
+M0597,breath,2 2021,True,hospital or its doctors,other source 33,False,True,True
+M0598,spoon,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0599,pulse,12 2020,False,,,False,True,False
+M0600,pulse,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0601,ears,1 2021,False,,,False,False,True
+M0602,nail,9 2021,False,,,False,False,False
+M0603,breath,1 2021,True,hospital or its doctors,other source 69,False,True,False
+M0604,breath,2 2021,True,university or school,Neon School of Science,False,True,False
+M0605,ears,3 2021,False,,,False,False,False
+M0606,mirror,11 2020,False,,,False,False,True
+M0607,breath,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0608,breath,3 2021,True,hospital or its doctors,other source 24,False,True,True
+M0609,ears,5 2021,False,,,False,False,False
+M0610,stairs,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0611,nail,8 2020,True,other named source,other source 64,False,True,True
+M0612,breath,2 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0613,lemon,2 2021,False,,,False,False,False
+M0614,spoon,12 2021,False,,,False,True,False
+M0615,lemon,5 2021,True,other named source,other source 15,False,True,True
+M0616,mirror,12 2020,False,,,False,False,True
+M0617,breath,3 2021,False,,,False,True,True
+M0618,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0619,breath,3 2021,True,single named doctor or nurse,other source 57,False,True,False
+M0620,mirror,1 2021,False,,,False,False,True
+M0621,stairs,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0622,hum,1 2021,True,other named source,The nurses' union of the city,False,False,True
+M0623,garlic,1 2021,False,,,False,False,False
+M0624,nail,2 2021,True,health office,The city's health office,False,True,True
+M0625,sugar,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0626,garlic,12 2020,True,single named doctor or nurse,other source 7,False,False,True
+M0627,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0628,breath,11 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0629,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0630,breath,11 2021,False,,,False,True,False
+M0631,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0632,ears,2 2021,False,,,False,True,False
+M0633,sugar,1 2021,False,,,False,True,False
+M0634,sugar,1 2021,False,,,False,False,False
+M0635,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0636,eyes,5 2021,True,other named source,other source 32,False,True,False
+M0637,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M0638,breath,5 2020,True,hospital or its doctors,other source 64,False,False,False
+M0639,balloon,3 2021,False,,,False,True,False
+M0640,breath,1 2021,False,,,False,True,True
+M0641,breath,11 2020,True,hospital or its doctors,other source 15,False,False,False
+M0642,garlic,3 2021,False,,,False,False,False
+M0643,stairs,7 2020,False,,,False,False,False
+M0644,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0645,sugar,12 2020,False,,,False,True,False
+M0646,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0647,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0648,mirror,2 2021,False,,,False,True,False
+M0649,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0650,breath,12 2020,False,,,False,True,False
+M0651,stairs,10 2020,False,,,False,False,False
+M0652,garlic,10 2021,False,,,False,False,True
+M0653,mirror,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0654,spoon,8 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,True
+M0655,whistle,12 2021,False,,,False,True,False
+M0656,breath,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0657,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0658,ears,8 2021,False,,,False,False,True
+M0659,breath,7 2020,False,,,False,False,True
+M0660,breath,9 2021,False,,,False,True,False
+M0661,lemon,10 2021,False,,,False,True,False
+M0662,garlic,2 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M0663,mirror,11 2021,True,health office,other source 54,False,False,False
+M0664,ears,1 2021,True,hospital or its doctors,other source 49,False,False,False
+M0665,sugar,5 2021,False,,,False,True,False
+M0666,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0667,lemon,9 2021,False,,,False,False,False
+M0668,nail,2 2021,True,other named source,other source 68,False,True,True
+M0669,mirror,12 2020,False,,,False,True,False
+M0670,pulse,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0671,sugar,6 2021,False,,,False,True,False
+M0672,mirror,12 2020,True,hospital or its doctors,other source 31,False,False,True
+M0673,lemon,8 2021,False,,,False,False,True
+M0674,breath,12 2020,True,other named source,The nurses' union of the city,False,True,True
+M0675,breath,9 2021,True,single named doctor or nurse,other source 25,False,True,False
+M0676,breath,1 2021,False,,,False,False,False
+M0677,breath,12 2020,True,university or school,Neon School of Science,False,False,True
+M0678,breath,5 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M0679,lemon,2 2021,False,,,False,False,True
+M0680,mirror,5 2021,False,,,False,False,False
+M0681,sugar,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0682,breath,3 2021,False,,,False,False,False
+M0683,breath,3 2021,False,,,False,True,False
+M0684,garlic,10 2021,False,,,False,True,False
+M0685,hum,12 2020,False,,,False,True,True
+M0686,sugar,2 2021,False,,,False,False,False
+M0687,stairs,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0688,breath,2 2021,True,single named doctor or nurse,other source 61,False,True,True
+M0689,breath,10 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0690,garlic,12 2021,True,health office,other source 46,False,True,True
+M0691,stairs,8 2021,True,hospital or its doctors,other source 71,True,True,True
+M0692,mirror,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0693,sugar,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0694,breath,5 2020,True,university or school,Arcade Harbor University,False,True,False
+M0695,breath,7 2021,True,hospital or its doctors,other source 51,False,False,False
+M0696,whistle,10 2021,True,hospital or its doctors,other source 15,False,True,False
+M0697,eyes,3 2021,False,,,False,True,False
+M0698,garlic,12 2020,False,,,False,False,False
+M0699,breath,1 2021,True,hospital or its doctors,other source 57,False,True,True
+M0700,ears,11 2021,True,other named source,The nurses' union of the city,False,False,True
+M0701,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M0702,breath,1 2021,False,,,False,True,True
+M0703,breath,11 2020,True,hospital or its doctors,other source 23,False,False,False
+M0704,breath,12 2020,False,,,False,True,False
+M0705,sugar,3 2021,True,university or school,Neon School of Science,False,False,False
+M0706,breath,6 2021,True,single named doctor or nurse,other source 29,False,True,False
+M0707,nail,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0708,hum,12 2020,False,,,False,False,False
+M0709,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0710,nail,9 2021,False,,,False,False,False
+M0711,breath,4 2020,False,,,False,True,False
+M0712,garlic,2 2021,False,,,False,False,False
+M0713,breath,7 2020,False,,,False,True,True
+M0714,garlic,1 2021,True,other named source,other source 67,False,False,False
+M0715,stairs,10 2020,False,,,False,False,False
+M0716,mirror,9 2021,False,,,False,True,False
+M0717,hum,1 2021,False,,,False,False,False
+M0718,lemon,5 2021,False,,,False,True,False
+M0719,breath,11 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0720,breath,6 2020,False,,,False,False,False
+M0721,nail,2 2021,True,hospital or its doctors,other source 23,False,False,False
+M0722,balloon,5 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0723,breath,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0724,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0725,breath,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0726,nail,5 2021,True,university or school,Neon School of Science,False,True,False
+M0727,stairs,11 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0728,breath,12 2020,True,other named source,The nurses' union of the city,False,False,False
+M0729,lemon,9 2021,False,,,False,True,True
+M0730,hum,12 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0731,breath,12 2020,True,university or school,Arcade Harbor University,False,True,False
+M0732,eyes,11 2021,False,,,False,True,False
+M0733,garlic,1 2021,False,,,False,True,False
+M0734,breath,1 2021,False,,,False,False,False
+M0735,breath,4 2021,True,single named doctor or nurse,other source 20,False,False,False
+M0736,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0737,hum,2 2021,True,other named source,The nurses' union of the city,False,False,False
+M0738,hum,4 2021,False,,,False,False,True
+M0739,breath,9 2020,True,single named doctor or nurse,other source 5,False,True,True
+M0740,nail,12 2020,False,,,False,False,False
+M0741,mirror,9 2020,True,health office,The city's health office,False,False,False
+M0742,nail,1 2021,True,single named doctor or nurse,other source 37,False,True,False
+M0743,breath,1 2021,False,,,False,False,True
+M0744,sugar,1 2021,True,hospital or its doctors,other source 5,False,False,True
+M0745,garlic,6 2020,False,,,False,False,True
+M0746,whistle,9 2021,False,,,False,False,True
+M0747,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0748,stairs,11 2021,False,,,False,False,False
+M0749,garlic,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0750,breath,2 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0751,garlic,8 2021,False,,,False,True,True
+M0752,breath,7 2020,False,,,False,True,False
+M0753,sugar,1 2021,True,university or school,Neon School of Science,False,False,False
+M0754,garlic,1 2021,False,,,False,False,False
+M0755,mirror,11 2021,False,,,False,True,False
+M0756,garlic,3 2021,True,other named source,other source 18,False,True,False
+M0757,hum,10 2021,False,,,False,False,False
+M0758,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0759,mirror,11 2020,False,,,False,True,True
+M0760,breath,9 2021,False,,,False,False,True
+M0761,breath,2 2021,True,university or school,Arcade Harbor University,False,True,True
+M0762,breath,12 2020,False,,,False,True,False
+M0763,sugar,11 2020,False,,,False,False,False
+M0764,breath,4 2020,True,university or school,Arcade Harbor University,False,True,True
+M0765,sugar,4 2021,False,,,False,True,False
+M0766,breath,2 2021,True,university or school,Neon School of Science,False,False,False
+M0767,sugar,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0768,hum,12 2021,False,,,False,False,False
+M0769,ears,9 2021,True,university or school,Neon School of Science,False,False,False
+M0770,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0771,nail,9 2020,True,single named doctor or nurse,other source 62,False,False,False
+M0772,ears,2 2021,False,,,False,True,False
+M0773,hum,2 2021,False,,,False,True,True
+M0774,nail,11 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M0775,breath,10 2021,True,hospital or its doctors,other source 17,False,True,True
+M0776,breath,9 2021,True,hospital or its doctors,other source 18,False,False,True
+M0777,lemon,7 2021,False,,,False,True,False
+M0778,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0779,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0780,nail,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0781,ears,2 2021,False,,,False,True,True
+M0782,nail,8 2020,False,,,False,False,True
+M0783,mirror,11 2021,False,,,False,False,False
+M0784,mirror,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0785,mirror,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0786,hum,11 2020,False,,,False,True,False
+M0787,garlic,12 2021,False,,,False,False,False
+M0788,breath,11 2021,True,university or school,Arcade Harbor University,False,False,False
+M0789,garlic,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0790,stairs,8 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M0791,breath,4 2020,True,single named doctor or nurse,other source 47,False,True,False
+M0792,stairs,7 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0793,nail,2 2021,False,,,False,True,True
+M0794,breath,11 2020,True,university or school,Arcade Harbor University,False,True,True
+M0795,garlic,12 2020,False,,,False,False,False
+M0796,nail,10 2020,True,hospital or its doctors,other source 70,False,False,False
+M0797,garlic,5 2020,True,single named doctor or nurse,other source 35,True,True,False
+M0798,breath,1 2021,True,other named source,The nurses' union of the city,False,True,False
+M0799,sugar,12 2021,False,,,False,False,False
+M0800,breath,1 2021,True,single named doctor or nurse,other source 28,True,True,False
+M0801,garlic,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0802,whistle,12 2021,False,,,False,True,False
+M0803,balloon,11 2021,False,,,False,True,False
+M0804,breath,8 2021,True,other named source,other source 1,False,False,False
+M0805,breath,5 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0806,breath,4 2020,True,university or school,Arcade Harbor University,False,False,False
+M0807,eyes,10 2021,False,,,False,False,False
+M0808,stairs,1 2021,False,,,False,True,False
+M0809,breath,4 2020,False,,,False,False,False
+M0810,mirror,6 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0811,mirror,11 2021,False,,,False,False,False
+M0812,spoon,11 2021,False,,,False,True,True
+M0813,breath,6 2020,True,hospital or its doctors,other source 4,False,True,False
+M0814,breath,12 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",True,True,False
+M0815,stairs,11 2020,True,health office,other source 45,False,False,True
+M0816,breath,11 2020,False,,,False,True,True
+M0817,breath,1 2021,True,other named source,The nurses' union of the city,False,True,False
+M0818,breath,12 2020,True,hospital or its doctors,other source 14,False,True,False
+M0819,ears,1 2021,False,,,False,False,True
+M0820,garlic,11 2020,False,,,False,True,True
+M0821,stairs,10 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0822,hum,2 2021,False,,,False,False,False
+M0823,hum,4 2021,True,other named source,other source 30,False,False,False
+M0824,nail,8 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0825,garlic,10 2021,False,,,False,True,True
+M0826,breath,12 2020,False,,,False,True,False
+M0827,breath,5 2021,True,university or school,Neon School of Science,False,True,False
+M0828,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M0829,hum,10 2021,False,,,False,True,False
+M0830,spoon,10 2021,False,,,False,False,True
+M0831,breath,10 2020,True,other named source,other source 53,False,True,True
+M0832,nail,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0833,lemon,12 2021,False,,,False,True,False
+M0834,stairs,11 2020,False,,,False,True,True
+M0835,stairs,2 2021,False,,,False,True,False
+M0836,sugar,11 2020,False,,,False,True,False
+M0837,eyes,11 2021,False,,,False,False,False
+M0838,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0839,whistle,10 2021,False,,,False,True,True
+M0840,sugar,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0841,breath,2 2021,True,hospital or its doctors,other source 41,False,False,False
+M0842,garlic,3 2021,True,university or school,Arcade Harbor University,True,False,False
+M0843,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0844,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0845,breath,10 2021,True,other named source,The nurses' union of the city,False,True,True
+M0846,ears,1 2021,False,,,False,True,False
+M0847,breath,11 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M0848,breath,10 2020,True,hospital or its doctors,other source 29,False,False,True
+M0849,mirror,1 2021,True,single named doctor or nurse,other source 66,False,True,False
+M0850,breath,4 2020,False,,,False,False,False
+M0851,breath,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0852,stairs,1 2021,True,other named source,The nurses' union of the city,False,True,False
+M0853,sugar,8 2021,False,,,False,False,True
+M0854,mirror,11 2021,True,single named doctor or nurse,other source 13,False,True,False
+M0855,lemon,2 2021,False,,,False,False,False
+M0856,mirror,12 2020,False,,,False,True,True
+M0857,mirror,12 2021,False,,,False,False,False
+M0858,sugar,11 2020,False,,,False,False,False
+M0859,breath,4 2021,True,single named doctor or nurse,other source 39,True,True,False
+M0860,mirror,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0861,garlic,1 2021,True,hospital or its doctors,other source 51,False,False,True
+M0862,stairs,9 2020,True,health office,The city's health office,False,True,True
+M0863,mirror,7 2021,False,,,False,True,False
+M0864,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0865,sugar,12 2021,True,single named doctor or nurse,other source 42,False,False,False
+M0866,breath,11 2021,False,,,False,True,True
+M0867,spoon,11 2021,False,,,False,False,False
+M0868,stairs,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0869,breath,9 2020,False,,,False,True,True
+M0870,hum,2 2021,False,,,False,False,True
+M0871,breath,11 2020,True,single named doctor or nurse,other source 20,False,True,False
+M0872,eyes,11 2021,True,single named doctor or nurse,other source 13,False,True,False
+M0873,garlic,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0874,breath,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M0875,spoon,12 2021,False,,,False,True,False
+M0876,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0877,breath,10 2021,True,health office,The city's health office,False,False,True
+M0878,hum,1 2021,False,,,False,False,False
+M0879,breath,12 2020,True,other named source,other source 31,False,True,False
+M0880,nail,9 2020,False,,,False,False,True
+M0881,breath,9 2021,True,university or school,Arcade Harbor University,False,True,True
+M0882,lemon,3 2021,True,university or school,Neon School of Science,False,False,True
+M0883,pulse,12 2020,False,,,False,False,False
+M0884,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0885,sugar,12 2020,False,,,False,False,False
+M0886,mirror,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M0887,nail,4 2021,True,university or school,Arcade Harbor University,False,False,False
+M0888,mirror,2 2021,True,health office,other source 53,False,True,True
+M0889,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0890,garlic,4 2021,False,,,False,True,True
+M0891,garlic,10 2021,True,other named source,other source 48,False,True,True
+M0892,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0893,lemon,2 2021,False,,,False,False,True
+M0894,nail,5 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0895,breath,11 2020,False,,,False,True,True
+M0896,stairs,2 2021,False,,,False,True,False
+M0897,pulse,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0898,lemon,8 2021,False,,,False,False,True
+M0899,breath,5 2021,True,hospital or its doctors,other source 18,False,True,False
+M0900,sugar,11 2020,True,health office,The city's health office,False,False,False
+M0901,eyes,9 2021,False,,,False,False,False
+M0902,pulse,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M0903,sugar,12 2020,True,other named source,The nurses' union of the city,False,False,False
+M0904,garlic,6 2020,True,other named source,other source 13,True,False,False
+M0905,balloon,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0906,sugar,12 2020,False,,,False,True,False
+M0907,ears,3 2021,True,single named doctor or nurse,other source 67,False,False,True
+M0908,hum,9 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",True,False,False
+M0909,nail,9 2021,False,,,False,False,True
+M0910,breath,10 2020,True,health office,other source 9,False,False,True
+M0911,stairs,1 2021,False,,,False,False,False
+M0912,breath,1 2021,True,university or school,Arcade Harbor University,False,True,True
+M0913,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0914,breath,3 2021,True,hospital or its doctors,other source 29,False,True,False
+M0915,hum,10 2021,False,,,False,True,False
+M0916,mirror,9 2020,False,,,False,False,True
+M0917,stairs,8 2020,True,university or school,Neon School of Science,False,False,True
+M0918,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0919,breath,1 2021,False,,,False,True,False
+M0920,breath,6 2021,False,,,False,True,False
+M0921,garlic,12 2020,True,hospital or its doctors,other source 35,False,False,False
+M0922,breath,10 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M0923,nail,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0924,garlic,11 2020,True,single named doctor or nurse,other source 31,False,True,False
+M0925,breath,4 2020,True,hospital or its doctors,other source 67,False,True,False
+M0926,garlic,12 2020,True,university or school,other source 51,False,False,False
+M0927,breath,12 2021,False,,,False,True,False
+M0928,mirror,1 2021,False,,,False,False,False
+M0929,mirror,9 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M0930,breath,1 2021,True,other named source,other source 19,False,True,False
+M0931,pulse,11 2021,False,,,False,False,False
+M0932,garlic,12 2020,True,hospital or its doctors,other source 31,False,True,True
+M0933,lemon,12 2020,False,,,False,True,False
+M0934,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0935,sugar,11 2020,True,hospital or its doctors,other source 1,False,False,False
+M0936,breath,12 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M0937,eyes,11 2021,False,,,False,False,True
+M0938,spoon,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0939,breath,5 2021,True,university or school,Arcade Harbor University,False,True,False
+M0940,stairs,5 2021,False,,,False,False,False
+M0941,garlic,4 2021,False,,,False,False,False
+M0942,spoon,9 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M0943,breath,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M0944,breath,11 2021,True,health office,The city's health office,False,False,False
+M0945,mirror,10 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M0946,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0947,nail,6 2021,True,health office,The city's health office,False,False,False
+M0948,breath,1 2021,False,,,False,False,False
+M0949,nail,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M0950,hum,2 2021,True,other named source,other source 44,True,False,False
+M0951,mirror,11 2020,True,single named doctor or nurse,other source 4,False,True,False
+M0952,garlic,12 2020,True,university or school,Neon School of Science,False,True,True
+M0953,breath,4 2020,False,,,False,False,False
+M0954,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0955,garlic,8 2021,True,other named source,other source 15,False,True,False
+M0956,mirror,9 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M0957,breath,1 2021,True,hospital or its doctors,other source 69,False,True,False
+M0958,mirror,7 2021,False,,,False,False,False
+M0959,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0960,eyes,4 2021,False,,,False,False,True
+M0961,ears,3 2021,False,,,False,False,False
+M0962,ears,11 2021,False,,,False,False,False
+M0963,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0964,nail,9 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,True
+M0965,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M0966,garlic,1 2021,True,single named doctor or nurse,other source 27,False,True,False
+M0967,balloon,10 2021,True,university or school,Arcade Harbor University,False,True,True
+M0968,pulse,2 2021,True,single named doctor or nurse,other source 21,False,True,False
+M0969,breath,1 2021,True,hospital or its doctors,other source 32,False,False,False
+M0970,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M0971,garlic,2 2021,True,other named source,other source 51,False,False,True
+M0972,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M0973,eyes,4 2021,False,,,False,True,False
+M0974,sugar,10 2021,False,,,False,True,False
+M0975,breath,6 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0976,stairs,1 2021,False,,,False,False,False
+M0977,breath,1 2021,True,other named source,The nurses' union of the city,False,False,False
+M0978,lemon,2 2021,False,,,False,True,False
+M0979,eyes,10 2021,True,hospital or its doctors,other source 52,False,False,False
+M0980,lemon,11 2021,False,,,False,False,False
+M0981,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0982,stairs,1 2021,False,,,False,True,True
+M0983,stairs,12 2021,False,,,False,True,False
+M0984,ears,2 2021,False,,,False,True,True
+M0985,hum,3 2021,True,university or school,Neon School of Science,False,True,False
+M0986,breath,10 2021,True,hospital or its doctors,other source 40,False,False,False
+M0987,balloon,10 2021,False,,,False,True,False
+M0988,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M0989,breath,4 2021,False,,,False,False,False
+M0990,breath,8 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M0991,breath,12 2021,True,university or school,Arcade Harbor University,False,False,True
+M0992,stairs,3 2021,True,university or school,other source 65,False,False,True
+M0993,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M0994,sugar,8 2021,False,,,False,True,True
+M0995,pulse,11 2021,False,,,False,True,False
+M0996,nail,6 2020,False,,,False,False,True
+M0997,ears,1 2021,True,single named doctor or nurse,other source 30,True,True,False
+M0998,breath,12 2021,True,hospital or its doctors,other source 41,False,True,False
+M0999,pulse,12 2020,False,,,False,True,False
+M1000,breath,6 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1001,breath,2 2021,False,,,False,False,False
+M1002,breath,1 2021,True,hospital or its doctors,other source 59,False,True,True
+M1003,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1004,sugar,3 2021,False,,,False,False,True
+M1005,breath,5 2021,True,university or school,Arcade Harbor University,False,True,False
+M1006,hum,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1007,lemon,1 2021,True,hospital or its doctors,other source 50,False,False,False
+M1008,nail,6 2020,False,,,False,True,False
+M1009,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1010,nail,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1011,breath,6 2020,True,university or school,Arcade Harbor University,False,True,True
+M1012,breath,2 2021,True,hospital or its doctors,other source 28,False,True,True
+M1013,breath,10 2021,False,,,False,True,True
+M1014,hum,12 2021,False,,,False,True,False
+M1015,breath,9 2021,True,single named doctor or nurse,other source 48,False,True,False
+M1016,spoon,5 2021,True,university or school,Neon School of Science,False,False,False
+M1017,stairs,10 2021,True,single named doctor or nurse,other source 49,False,True,False
+M1018,garlic,12 2020,False,,,False,True,True
+M1019,whistle,11 2021,True,other named source,other source 23,False,False,False
+M1020,whistle,9 2021,True,hospital or its doctors,other source 26,False,False,True
+M1021,nail,12 2020,False,,,False,False,False
+M1022,breath,7 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M1023,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1024,stairs,10 2021,False,,,False,True,False
+M1025,lemon,9 2021,False,,,False,True,True
+M1026,mirror,11 2021,True,hospital or its doctors,other source 71,False,False,True
+M1027,sugar,11 2020,False,,,False,False,False
+M1028,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1029,eyes,11 2021,False,,,False,False,False
+M1030,breath,10 2021,False,,,False,True,True
+M1031,nail,10 2021,False,,,False,True,False
+M1032,stairs,11 2020,True,university or school,Neon School of Science,False,False,False
+M1033,nail,11 2021,False,,,False,False,False
+M1034,stairs,2 2021,False,,,False,True,True
+M1035,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1036,breath,2 2021,True,hospital or its doctors,other source 50,False,False,False
+M1037,garlic,11 2020,False,,,False,False,True
+M1038,breath,2 2021,True,university or school,Arcade Harbor University,False,False,False
+M1039,nail,8 2021,False,,,False,False,True
+M1040,breath,9 2021,False,,,False,True,True
+M1041,stairs,12 2020,True,other named source,other source 48,False,True,False
+M1042,eyes,3 2021,False,,,False,True,True
+M1043,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1044,balloon,8 2021,False,,,False,False,False
+M1045,whistle,9 2021,False,,,False,True,False
+M1046,spoon,7 2021,False,,,False,True,False
+M1047,breath,10 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1048,breath,4 2021,True,hospital or its doctors,other source 30,False,False,False
+M1049,ears,10 2021,True,hospital or its doctors,other source 26,False,False,False
+M1050,breath,11 2021,True,hospital or its doctors,other source 25,False,False,False
+M1051,breath,10 2020,True,hospital or its doctors,other source 25,False,True,False
+M1052,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1053,stairs,10 2020,False,,,False,True,False
+M1054,stairs,10 2020,True,university or school,Neon School of Science,False,True,True
+M1055,stairs,11 2021,True,single named doctor or nurse,other source 5,False,False,False
+M1056,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1057,breath,7 2020,False,,,False,True,False
+M1058,pulse,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1059,garlic,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1060,breath,9 2021,True,single named doctor or nurse,other source 70,False,False,False
+M1061,sugar,12 2020,False,,,False,True,False
+M1062,breath,2 2021,True,single named doctor or nurse,other source 6,False,False,True
+M1063,pulse,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1064,breath,1 2021,False,,,False,False,False
+M1065,mirror,1 2021,True,university or school,Neon School of Science,False,False,True
+M1066,mirror,2 2021,True,university or school,Arcade Harbor University,False,True,False
+M1067,balloon,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1068,nail,2 2021,True,other named source,other source 37,False,False,True
+M1069,mirror,10 2020,False,,,False,True,False
+M1070,breath,12 2021,True,hospital or its doctors,other source 1,True,False,True
+M1071,lemon,7 2021,False,,,False,True,True
+M1072,pulse,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1073,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1074,lemon,12 2020,True,other named source,other source 55,False,False,False
+M1075,nail,3 2021,False,,,False,False,True
+M1076,breath,12 2020,True,single named doctor or nurse,other source 31,True,True,True
+M1077,eyes,10 2021,True,single named doctor or nurse,other source 4,True,True,True
+M1078,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1079,eyes,3 2021,True,single named doctor or nurse,other source 7,False,True,False
+M1080,garlic,1 2021,False,,,False,True,True
+M1081,nail,8 2020,True,university or school,Neon School of Science,False,True,True
+M1082,breath,2 2021,False,,,False,True,True
+M1083,mirror,8 2021,False,,,False,False,False
+M1084,garlic,12 2020,True,single named doctor or nurse,other source 16,False,False,False
+M1085,mirror,12 2020,True,single named doctor or nurse,other source 68,False,True,False
+M1086,nail,12 2021,False,,,False,True,True
+M1087,hum,2 2021,True,single named doctor or nurse,other source 67,False,True,False
+M1088,hum,1 2021,False,,,False,False,True
+M1089,garlic,3 2021,False,,,False,False,False
+M1090,stairs,8 2020,True,other named source,The nurses' union of the city,False,False,False
+M1091,lemon,2 2021,False,,,False,True,False
+M1092,lemon,12 2021,False,,,False,False,True
+M1093,lemon,1 2021,True,single named doctor or nurse,other source 17,False,False,True
+M1094,breath,3 2021,False,,,False,True,True
+M1095,pulse,10 2020,True,single named doctor or nurse,other source 54,False,False,False
+M1096,eyes,11 2021,True,hospital or its doctors,other source 63,False,False,False
+M1097,sugar,1 2021,False,,,False,True,False
+M1098,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M1099,spoon,5 2021,True,hospital or its doctors,other source 5,False,False,True
+M1100,garlic,10 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M1101,balloon,11 2021,False,,,False,True,False
+M1102,breath,11 2021,True,hospital or its doctors,other source 40,False,True,True
+M1103,garlic,1 2021,True,single named doctor or nurse,other source 69,False,False,True
+M1104,mirror,10 2021,False,,,False,False,True
+M1105,breath,4 2020,True,university or school,other source 63,False,True,False
+M1106,sugar,1 2021,False,,,False,True,True
+M1107,breath,8 2021,False,,,False,True,True
+M1108,breath,9 2021,False,,,False,True,False
+M1109,breath,3 2021,False,,,False,True,False
+M1110,breath,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1111,garlic,5 2021,False,,,False,True,False
+M1112,sugar,12 2020,True,university or school,Neon School of Science,False,True,False
+M1113,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1114,lemon,2 2021,False,,,False,False,True
+M1115,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1116,ears,3 2021,False,,,False,True,False
+M1117,breath,10 2020,True,university or school,other source 14,False,False,True
+M1118,hum,11 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1119,hum,1 2021,False,,,False,True,True
+M1120,nail,12 2021,True,health office,other source 29,False,True,True
+M1121,sugar,11 2020,False,,,False,True,True
+M1122,sugar,10 2020,True,single named doctor or nurse,other source 22,True,False,False
+M1123,stairs,10 2021,False,,,False,False,False
+M1124,breath,7 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1125,mirror,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1126,sugar,10 2021,False,,,False,False,True
+M1127,breath,12 2021,False,,,False,False,False
+M1128,stairs,9 2021,True,hospital or its doctors,other source 58,False,True,False
+M1129,garlic,1 2021,True,university or school,Arcade Harbor University,False,False,False
+M1130,breath,11 2021,True,health office,The city's health office,True,True,True
+M1131,garlic,2 2021,False,,,False,False,False
+M1132,nail,3 2021,False,,,False,True,False
+M1133,balloon,3 2021,False,,,False,False,False
+M1134,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1135,garlic,11 2020,False,,,False,True,False
+M1136,breath,4 2021,True,single named doctor or nurse,other source 6,False,False,False
+M1137,spoon,12 2021,False,,,False,True,False
+M1138,lemon,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1139,sugar,3 2021,True,single named doctor or nurse,other source 58,False,False,True
+M1140,garlic,8 2020,False,,,False,False,True
+M1141,mirror,6 2021,True,single named doctor or nurse,other source 41,False,False,False
+M1142,stairs,10 2021,False,,,False,False,False
+M1143,nail,6 2021,True,other named source,The nurses' union of the city,False,False,True
+M1144,mirror,2 2021,False,,,False,False,True
+M1145,garlic,10 2021,False,,,False,False,True
+M1146,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1147,breath,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1148,ears,5 2021,False,,,False,False,True
+M1149,spoon,9 2021,False,,,False,False,False
+M1150,spoon,9 2021,False,,,False,False,True
+M1151,hum,1 2021,False,,,False,False,True
+M1152,balloon,11 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,True
+M1153,breath,12 2020,True,university or school,Neon School of Science,False,True,False
+M1154,breath,11 2021,True,hospital or its doctors,other source 43,False,True,False
+M1155,stairs,9 2021,False,,,False,True,True
+M1156,nail,10 2021,False,,,False,True,False
+M1157,hum,10 2021,True,hospital or its doctors,other source 26,False,True,False
+M1158,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1159,garlic,9 2020,False,,,False,True,False
+M1160,garlic,12 2021,False,,,False,False,False
+M1161,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1162,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M1163,breath,12 2020,False,,,False,False,True
+M1164,whistle,11 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M1165,garlic,1 2021,False,,,False,True,False
+M1166,sugar,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M1167,sugar,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1168,lemon,12 2020,True,single named doctor or nurse,other source 71,False,False,True
+M1169,breath,1 2021,True,single named doctor or nurse,other source 5,False,False,True
+M1170,breath,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1171,breath,12 2020,False,,,False,True,True
+M1172,ears,12 2021,False,,,False,False,True
+M1173,balloon,2 2021,True,hospital or its doctors,other source 7,False,False,False
+M1174,breath,3 2021,True,university or school,Arcade Harbor University,False,True,False
+M1175,eyes,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1176,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1177,nail,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1178,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1179,nail,12 2020,True,other named source,other source 50,False,False,False
+M1180,breath,5 2020,True,single named doctor or nurse,other source 17,False,True,False
+M1181,stairs,12 2021,False,,,False,False,False
+M1182,ears,1 2021,False,,,False,False,True
+M1183,breath,10 2021,False,,,False,True,False
+M1184,eyes,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1185,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1186,eyes,4 2021,False,,,False,False,True
+M1187,stairs,10 2021,False,,,False,False,True
+M1188,breath,11 2021,False,,,False,True,True
+M1189,sugar,11 2021,False,,,False,False,False
+M1190,breath,10 2020,False,,,False,True,True
+M1191,breath,11 2020,False,,,False,False,False
+M1192,lemon,5 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M1193,breath,9 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,True
+M1194,garlic,12 2020,False,,,False,False,True
+M1195,nail,1 2021,True,other named source,other source 49,False,False,False
+M1196,garlic,10 2020,False,,,False,True,True
+M1197,nail,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1198,breath,3 2021,True,single named doctor or nurse,other source 7,False,True,True
+M1199,mirror,11 2020,False,,,False,False,False
+M1200,breath,12 2020,True,health office,The city's health office,False,True,False
+M1201,garlic,3 2021,False,,,False,True,True
+M1202,stairs,11 2020,False,,,False,True,False
+M1203,breath,3 2021,False,,,False,False,True
+M1204,sugar,11 2020,False,,,False,True,True
+M1205,stairs,2 2021,True,hospital or its doctors,other source 40,True,True,False
+M1206,breath,5 2020,False,,,False,True,False
+M1207,garlic,3 2021,True,hospital or its doctors,other source 19,False,False,False
+M1208,breath,12 2020,False,,,False,True,False
+M1209,ears,10 2021,False,,,False,True,True
+M1210,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1211,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1212,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1213,ears,1 2021,False,,,False,False,False
+M1214,breath,2 2021,False,,,False,False,True
+M1215,breath,1 2021,True,single named doctor or nurse,other source 2,False,True,False
+M1216,nail,12 2021,False,,,False,True,True
+M1217,breath,6 2020,True,hospital or its doctors,other source 33,False,True,False
+M1218,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1219,breath,8 2021,True,single named doctor or nurse,other source 30,True,True,False
+M1220,pulse,9 2020,True,hospital or its doctors,other source 55,False,True,False
+M1221,garlic,11 2020,True,hospital or its doctors,other source 19,False,True,True
+M1222,hum,3 2021,False,,,False,True,True
+M1223,stairs,12 2021,True,single named doctor or nurse,other source 61,False,False,True
+M1224,garlic,7 2021,False,,,False,True,False
+M1225,breath,12 2020,False,,,False,False,False
+M1226,breath,10 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1227,hum,2 2021,False,,,False,True,False
+M1228,breath,5 2020,True,hospital or its doctors,other source 1,False,True,True
+M1229,mirror,5 2021,True,single named doctor or nurse,other source 30,False,False,False
+M1230,breath,10 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1231,hum,3 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M1232,whistle,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1233,breath,10 2021,True,university or school,Neon School of Science,False,True,False
+M1234,nail,10 2020,False,,,False,False,False
+M1235,breath,10 2020,True,university or school,Neon School of Science,False,True,False
+M1236,nail,9 2021,False,,,False,False,False
+M1237,spoon,12 2021,False,,,False,False,False
+M1238,breath,12 2020,False,,,False,False,True
+M1239,hum,9 2021,True,other named source,The nurses' union of the city,False,False,True
+M1240,breath,12 2021,False,,,False,False,False
+M1241,eyes,10 2021,False,,,False,False,False
+M1242,sugar,1 2021,False,,,False,True,False
+M1243,breath,12 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1244,garlic,1 2021,False,,,False,True,False
+M1245,stairs,2 2021,False,,,False,True,True
+M1246,breath,4 2020,False,,,False,True,False
+M1247,nail,1 2021,False,,,False,False,False
+M1248,spoon,10 2021,False,,,False,True,False
+M1249,spoon,9 2021,False,,,False,True,False
+M1250,pulse,12 2020,False,,,False,True,False
+M1251,nail,11 2021,True,hospital or its doctors,other source 71,False,False,False
+M1252,pulse,8 2021,True,university or school,Arcade Harbor University,False,False,False
+M1253,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1254,mirror,9 2021,True,other named source,other source 25,False,False,True
+M1255,breath,4 2021,False,,,False,False,True
+M1256,hum,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1257,whistle,12 2021,False,,,False,False,True
+M1258,mirror,1 2021,False,,,False,True,True
+M1259,hum,1 2021,True,hospital or its doctors,other source 40,False,False,False
+M1260,breath,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1261,spoon,7 2021,True,health office,The city's health office,False,True,False
+M1262,spoon,9 2021,False,,,False,False,False
+M1263,nail,11 2021,True,other named source,other source 8,True,False,False
+M1264,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1265,whistle,12 2021,False,,,False,False,False
+M1266,nail,7 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1267,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1268,nail,12 2020,False,,,False,False,False
+M1269,breath,5 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M1270,ears,12 2021,False,,,False,False,False
+M1271,garlic,9 2021,False,,,False,False,False
+M1272,eyes,7 2021,True,other named source,other source 49,False,True,False
+M1273,balloon,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1274,hum,1 2021,False,,,False,False,False
+M1275,breath,9 2020,True,hospital or its doctors,other source 70,False,False,False
+M1276,breath,4 2021,True,hospital or its doctors,other source 24,False,True,False
+M1277,garlic,8 2021,True,hospital or its doctors,other source 49,False,False,True
+M1278,breath,10 2021,True,hospital or its doctors,other source 35,False,True,False
+M1279,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1280,hum,12 2020,True,health office,other source 25,False,False,False
+M1281,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1282,mirror,5 2021,False,,,False,True,False
+M1283,stairs,5 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1284,breath,10 2020,True,hospital or its doctors,other source 52,False,False,False
+M1285,sugar,2 2021,False,,,False,False,True
+M1286,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1287,lemon,1 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M1288,breath,8 2021,True,hospital or its doctors,other source 30,False,False,False
+M1289,breath,7 2020,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M1290,breath,12 2020,False,,,False,True,True
+M1291,hum,10 2021,True,single named doctor or nurse,other source 59,False,False,True
+M1292,garlic,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1293,eyes,4 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,True
+M1294,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1295,sugar,4 2021,False,,,False,True,False
+M1296,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1297,nail,4 2021,False,,,False,True,True
+M1298,nail,12 2020,False,,,False,True,False
+M1299,sugar,10 2020,False,,,False,True,True
+M1300,pulse,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1301,garlic,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1302,hum,4 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1303,breath,8 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M1304,lemon,9 2021,False,,,False,False,True
+M1305,breath,10 2021,True,university or school,Neon School of Science,False,True,False
+M1306,nail,8 2021,True,single named doctor or nurse,other source 2,False,True,True
+M1307,ears,1 2021,False,,,False,False,True
+M1308,ears,11 2021,False,,,False,True,True
+M1309,mirror,10 2021,False,,,False,False,False
+M1310,breath,4 2021,True,university or school,Neon School of Science,False,True,False
+M1311,balloon,5 2021,False,,,False,False,True
+M1312,breath,10 2020,True,university or school,Neon School of Science,False,True,True
+M1313,breath,11 2020,True,hospital or its doctors,other source 30,False,False,False
+M1314,lemon,10 2021,False,,,False,True,False
+M1315,nail,2 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1316,sugar,12 2020,True,hospital or its doctors,other source 44,False,False,True
+M1317,nail,12 2021,True,single named doctor or nurse,other source 8,False,False,True
+M1318,nail,7 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1319,breath,12 2020,False,,,False,False,False
+M1320,breath,10 2021,False,,,False,False,False
+M1321,eyes,11 2021,False,,,False,True,False
+M1322,pulse,10 2021,True,single named doctor or nurse,other source 20,False,False,True
+M1323,breath,11 2020,True,health office,other source 42,False,False,True
+M1324,balloon,3 2021,False,,,False,False,True
+M1325,lemon,1 2021,False,,,False,True,False
+M1326,nail,6 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1327,stairs,12 2020,False,,,False,True,False
+M1328,breath,1 2021,True,university or school,Arcade Harbor University,False,False,False
+M1329,nail,12 2021,False,,,False,False,True
+M1330,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1331,pulse,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1332,breath,6 2021,True,other named source,The nurses' union of the city,False,True,False
+M1333,breath,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M1334,breath,12 2021,False,,,False,True,False
+M1335,garlic,3 2021,False,,,False,False,True
+M1336,breath,11 2021,True,university or school,Arcade Harbor University,False,False,False
+M1337,nail,10 2021,True,university or school,Arcade Harbor University,False,False,True
+M1338,stairs,10 2020,True,university or school,Neon School of Science,False,True,False
+M1339,hum,12 2020,False,,,False,False,False
+M1340,breath,3 2021,False,,,False,True,False
+M1341,breath,6 2020,False,,,False,True,True
+M1342,pulse,12 2020,True,other named source,The nurses' union of the city,False,False,True
+M1343,breath,3 2021,False,,,False,True,False
+M1344,nail,5 2021,False,,,False,False,True
+M1345,nail,2 2021,False,,,False,False,True
+M1346,breath,4 2020,True,health office,The city's health office,False,False,True
+M1347,mirror,9 2020,True,single named doctor or nurse,other source 8,False,False,False
+M1348,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1349,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1350,breath,12 2020,True,university or school,Neon School of Science,False,True,False
+M1351,nail,11 2020,True,other named source,The nurses' union of the city,False,True,False
+M1352,breath,1 2021,True,single named doctor or nurse,other source 40,False,False,False
+M1353,breath,3 2021,True,university or school,Arcade Harbor University,False,False,True
+M1354,stairs,5 2021,False,,,False,True,False
+M1355,breath,9 2020,True,university or school,Neon School of Science,False,True,True
+M1356,pulse,2 2021,False,,,False,False,False
+M1357,garlic,10 2020,True,health office,The city's health office,False,False,True
+M1358,breath,11 2020,True,other named source,other source 17,False,False,False
+M1359,breath,10 2021,True,health office,The city's health office,False,True,True
+M1360,eyes,4 2021,False,,,False,False,False
+M1361,lemon,11 2021,True,single named doctor or nurse,other source 64,False,False,False
+M1362,breath,5 2020,True,university or school,Arcade Harbor University,True,True,True
+M1363,stairs,2 2021,False,,,False,False,True
+M1364,ears,4 2021,False,,,False,False,False
+M1365,breath,11 2020,True,university or school,Arcade Harbor University,False,True,True
+M1366,pulse,1 2021,True,hospital or its doctors,other source 46,False,True,False
+M1367,garlic,12 2020,False,,,False,False,True
+M1368,whistle,12 2021,True,hospital or its doctors,other source 33,False,True,False
+M1369,lemon,3 2021,False,,,False,True,False
+M1370,lemon,10 2021,False,,,False,False,False
+M1371,balloon,3 2021,False,,,False,False,True
+M1372,sugar,4 2021,False,,,False,False,True
+M1373,breath,5 2021,False,,,False,True,True
+M1374,breath,4 2021,True,single named doctor or nurse,other source 72,False,True,False
+M1375,breath,4 2020,True,single named doctor or nurse,other source 3,False,True,True
+M1376,breath,4 2020,True,hospital or its doctors,other source 12,False,True,False
+M1377,mirror,6 2021,True,hospital or its doctors,other source 35,False,True,True
+M1378,hum,2 2021,False,,,False,False,False
+M1379,stairs,4 2021,False,,,False,False,False
+M1380,breath,11 2020,True,hospital or its doctors,other source 21,False,True,False
+M1381,ears,2 2021,False,,,False,False,True
+M1382,breath,2 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1383,garlic,10 2021,False,,,False,False,False
+M1384,pulse,1 2021,True,hospital or its doctors,other source 8,False,True,True
+M1385,lemon,1 2021,False,,,False,True,True
+M1386,stairs,7 2021,True,single named doctor or nurse,other source 63,False,False,True
+M1387,mirror,3 2021,True,single named doctor or nurse,other source 45,False,True,False
+M1388,breath,10 2020,False,,,False,False,True
+M1389,hum,4 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M1390,garlic,3 2021,False,,,False,False,False
+M1391,ears,1 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M1392,pulse,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1393,garlic,5 2021,True,hospital or its doctors,other source 27,False,True,False
+M1394,breath,8 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1395,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1396,breath,1 2021,False,,,False,False,True
+M1397,mirror,10 2020,True,hospital or its doctors,other source 36,False,True,False
+M1398,breath,11 2021,True,university or school,Neon School of Science,False,True,True
+M1399,nail,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1400,pulse,10 2021,False,,,False,False,True
+M1401,breath,3 2021,True,hospital or its doctors,other source 8,False,True,True
+M1402,sugar,1 2021,False,,,False,False,False
+M1403,hum,4 2021,False,,,False,False,True
+M1404,hum,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1405,breath,2 2021,True,single named doctor or nurse,other source 3,True,True,False
+M1406,breath,12 2020,True,hospital or its doctors,other source 60,False,False,True
+M1407,nail,12 2020,True,single named doctor or nurse,other source 10,False,False,False
+M1408,hum,5 2021,False,,,False,True,True
+M1409,stairs,2 2021,True,single named doctor or nurse,other source 39,False,False,False
+M1410,nail,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",True,False,True
+M1411,pulse,12 2020,False,,,False,False,False
+M1412,stairs,12 2021,True,health office,other source 63,False,False,True
+M1413,mirror,2 2021,False,,,False,False,False
+M1414,stairs,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1415,breath,11 2020,True,university or school,Arcade Harbor University,False,True,True
+M1416,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1417,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1418,sugar,12 2020,False,,,False,True,False
+M1419,balloon,9 2021,False,,,False,False,True
+M1420,hum,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1421,pulse,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1422,stairs,9 2021,False,,,False,True,False
+M1423,breath,7 2020,False,,,False,True,False
+M1424,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1425,breath,9 2021,False,,,False,True,True
+M1426,nail,6 2021,True,single named doctor or nurse,other source 58,False,True,True
+M1427,mirror,11 2020,False,,,False,False,True
+M1428,breath,3 2021,True,single named doctor or nurse,other source 57,False,True,True
+M1429,garlic,8 2021,True,hospital or its doctors,other source 44,False,False,True
+M1430,breath,9 2021,True,university or school,Neon School of Science,False,True,False
+M1431,breath,10 2020,True,hospital or its doctors,other source 52,False,False,False
+M1432,breath,9 2021,True,university or school,Neon School of Science,False,True,False
+M1433,stairs,2 2021,False,,,False,True,False
+M1434,spoon,11 2021,False,,,False,False,False
+M1435,lemon,12 2020,True,hospital or its doctors,other source 63,True,False,False
+M1436,ears,1 2021,False,,,False,False,False
+M1437,mirror,4 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1438,balloon,7 2021,True,university or school,Arcade Harbor University,False,True,False
+M1439,nail,11 2020,False,,,False,False,False
+M1440,stairs,10 2020,False,,,False,True,False
+M1441,garlic,7 2020,True,single named doctor or nurse,other source 33,False,True,False
+M1442,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1443,lemon,11 2021,False,,,False,True,False
+M1444,lemon,1 2021,False,,,False,True,False
+M1445,hum,5 2021,True,other named source,other source 10,False,False,False
+M1446,breath,10 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M1447,breath,3 2021,False,,,False,True,False
+M1448,breath,11 2020,True,university or school,Arcade Harbor University,False,True,False
+M1449,nail,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1450,sugar,12 2021,True,university or school,Arcade Harbor University,False,False,True
+M1451,pulse,11 2020,False,,,False,True,False
+M1452,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1453,breath,1 2021,False,,,False,True,False
+M1454,sugar,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1455,eyes,7 2021,False,,,False,False,True
+M1456,hum,1 2021,True,hospital or its doctors,other source 27,False,False,False
+M1457,garlic,2 2021,False,,,False,True,False
+M1458,breath,12 2020,True,single named doctor or nurse,other source 70,False,True,False
+M1459,garlic,7 2020,False,,,False,True,True
+M1460,breath,9 2021,True,single named doctor or nurse,other source 38,True,True,False
+M1461,balloon,4 2021,False,,,False,True,False
+M1462,garlic,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1463,stairs,9 2020,True,other named source,The nurses' union of the city,False,True,False
+M1464,garlic,10 2020,True,health office,The city's health office,False,True,False
+M1465,balloon,10 2021,False,,,False,True,False
+M1466,stairs,2 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",True,True,True
+M1467,balloon,9 2021,False,,,False,False,False
+M1468,lemon,6 2021,False,,,False,False,False
+M1469,breath,6 2020,False,,,False,True,False
+M1470,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1471,breath,10 2021,False,,,False,False,True
+M1472,breath,8 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1473,nail,11 2020,False,,,False,False,True
+M1474,sugar,2 2021,True,hospital or its doctors,other source 38,False,True,False
+M1475,mirror,2 2021,False,,,False,False,False
+M1476,sugar,2 2021,False,,,False,False,False
+M1477,breath,1 2021,True,single named doctor or nurse,other source 2,False,False,True
+M1478,stairs,9 2021,False,,,False,True,True
+M1479,sugar,10 2020,False,,,False,True,False
+M1480,hum,11 2020,False,,,False,False,True
+M1481,garlic,4 2021,True,health office,The city's health office,False,False,False
+M1482,nail,10 2021,False,,,False,True,True
+M1483,garlic,12 2020,True,university or school,Arcade Harbor University,False,False,True
+M1484,breath,1 2021,False,,,False,False,True
+M1485,hum,6 2021,False,,,False,False,True
+M1486,breath,10 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1487,breath,1 2021,True,hospital or its doctors,other source 66,False,True,True
+M1488,breath,8 2020,False,,,False,True,False
+M1489,breath,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M1490,eyes,12 2021,False,,,False,False,True
+M1491,breath,1 2021,True,hospital or its doctors,other source 63,False,True,True
+M1492,breath,10 2021,True,university or school,Neon School of Science,False,False,False
+M1493,garlic,9 2021,True,health office,The city's health office,False,True,False
+M1494,garlic,8 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1495,mirror,3 2021,False,,,False,True,True
+M1496,pulse,11 2020,False,,,False,True,False
+M1497,pulse,8 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1498,garlic,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1499,garlic,5 2021,False,,,False,False,False
+M1500,sugar,12 2021,False,,,False,True,False
+M1501,breath,6 2021,True,hospital or its doctors,other source 30,False,True,False
+M1502,garlic,6 2020,True,other named source,The nurses' union of the city,False,False,False
+M1503,breath,12 2020,False,,,False,True,False
+M1504,breath,4 2021,True,single named doctor or nurse,other source 46,False,True,True
+M1505,nail,12 2021,True,single named doctor or nurse,other source 8,False,True,False
+M1506,breath,4 2020,True,hospital or its doctors,other source 28,False,False,False
+M1507,pulse,11 2020,True,single named doctor or nurse,other source 40,False,False,False
+M1508,eyes,4 2021,False,,,False,False,True
+M1509,garlic,4 2021,True,health office,The city's health office,False,False,False
+M1510,garlic,4 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M1511,spoon,10 2021,False,,,False,True,False
+M1512,ears,2 2021,False,,,False,True,True
+M1513,sugar,1 2021,False,,,False,False,False
+M1514,breath,6 2021,True,single named doctor or nurse,other source 15,False,False,True
+M1515,eyes,9 2021,False,,,False,True,False
+M1516,hum,2 2021,False,,,False,True,True
+M1517,breath,1 2021,False,,,False,False,True
+M1518,breath,4 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1519,nail,5 2021,True,single named doctor or nurse,other source 72,False,False,False
+M1520,mirror,9 2020,False,,,False,False,False
+M1521,garlic,8 2021,False,,,False,False,True
+M1522,breath,11 2020,True,university or school,Neon School of Science,False,True,False
+M1523,breath,2 2021,False,,,False,True,True
+M1524,sugar,12 2020,False,,,False,True,False
+M1525,sugar,2 2021,False,,,False,False,True
+M1526,ears,3 2021,False,,,False,False,False
+M1527,pulse,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1528,breath,2 2021,False,,,False,False,False
+M1529,breath,10 2021,False,,,False,True,True
+M1530,lemon,12 2020,False,,,False,True,True
+M1531,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1532,stairs,6 2021,True,health office,The city's health office,False,True,False
+M1533,spoon,5 2021,False,,,False,False,False
+M1534,breath,1 2021,True,hospital or its doctors,other source 21,True,True,True
+M1535,breath,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M1536,breath,4 2020,True,single named doctor or nurse,other source 23,False,False,False
+M1537,nail,5 2021,False,,,False,True,False
+M1538,garlic,11 2020,True,other named source,other source 41,False,False,False
+M1539,nail,10 2021,False,,,False,False,False
+M1540,balloon,3 2021,True,hospital or its doctors,other source 13,False,True,False
+M1541,breath,1 2021,False,,,False,True,False
+M1542,breath,4 2020,True,other named source,other source 28,False,True,False
+M1543,stairs,10 2021,True,university or school,Neon School of Science,False,True,True
+M1544,hum,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1545,breath,7 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1546,breath,10 2020,True,single named doctor or nurse,other source 20,False,True,True
+M1547,mirror,12 2020,True,hospital or its doctors,other source 2,True,False,False
+M1548,balloon,2 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M1549,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1550,hum,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1551,lemon,2 2021,False,,,False,False,True
+M1552,breath,11 2020,True,hospital or its doctors,other source 58,False,False,False
+M1553,breath,1 2021,False,,,False,True,False
+M1554,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1555,sugar,8 2021,True,health office,The city's health office,False,True,False
+M1556,mirror,12 2020,False,,,False,True,True
+M1557,garlic,10 2021,True,other named source,other source 21,False,True,True
+M1558,breath,11 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1559,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1560,garlic,8 2020,False,,,False,False,True
+M1561,breath,6 2021,True,university or school,Arcade Harbor University,False,True,True
+M1562,stairs,1 2021,True,other named source,The nurses' union of the city,False,False,False
+M1563,nail,3 2021,True,hospital or its doctors,other source 32,False,True,False
+M1564,breath,8 2021,False,,,False,False,True
+M1565,garlic,5 2020,True,health office,The city's health office,False,True,False
+M1566,breath,3 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1567,breath,2 2021,False,,,False,False,False
+M1568,nail,9 2021,False,,,False,False,False
+M1569,breath,11 2021,True,single named doctor or nurse,other source 13,False,True,False
+M1570,ears,9 2021,False,,,False,False,False
+M1571,stairs,9 2021,False,,,False,False,True
+M1572,garlic,11 2020,True,single named doctor or nurse,other source 66,False,False,False
+M1573,stairs,9 2021,True,hospital or its doctors,other source 18,False,True,False
+M1574,lemon,12 2020,False,,,False,False,False
+M1575,lemon,11 2021,False,,,False,True,True
+M1576,nail,2 2021,False,,,False,True,False
+M1577,breath,12 2020,True,single named doctor or nurse,other source 68,False,False,True
+M1578,pulse,11 2020,False,,,False,False,True
+M1579,pulse,12 2021,False,,,False,True,False
+M1580,breath,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1581,lemon,1 2021,False,,,False,False,False
+M1582,mirror,10 2020,True,single named doctor or nurse,other source 60,False,False,False
+M1583,lemon,12 2021,False,,,False,True,True
+M1584,sugar,11 2021,False,,,False,True,True
+M1585,breath,12 2020,True,university or school,Arcade Harbor University,False,True,True
+M1586,mirror,6 2021,False,,,False,False,False
+M1587,lemon,10 2021,False,,,False,False,True
+M1588,ears,11 2021,False,,,False,False,False
+M1589,pulse,12 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M1590,spoon,10 2021,False,,,False,True,False
+M1591,breath,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1592,breath,11 2021,False,,,False,False,False
+M1593,pulse,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1594,spoon,7 2021,True,university or school,other source 16,False,False,True
+M1595,breath,11 2021,False,,,False,True,False
+M1596,sugar,10 2020,False,,,False,True,False
+M1597,eyes,5 2021,False,,,False,True,False
+M1598,breath,12 2020,True,health office,The city's health office,True,True,True
+M1599,garlic,11 2021,True,health office,The city's health office,False,False,False
+M1600,breath,11 2020,True,other named source,other source 21,False,True,False
+M1601,garlic,12 2021,True,hospital or its doctors,other source 58,False,False,False
+M1602,mirror,11 2020,True,university or school,Arcade Harbor University,False,True,False
+M1603,breath,4 2020,True,health office,The city's health office,False,False,True
+M1604,ears,11 2021,True,single named doctor or nurse,other source 56,False,False,True
+M1605,breath,12 2020,False,,,False,False,True
+M1606,garlic,12 2020,False,,,False,True,False
+M1607,mirror,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1608,breath,10 2020,True,hospital or its doctors,other source 14,False,False,False
+M1609,breath,1 2021,True,university or school,Arcade Harbor University,False,True,True
+M1610,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1611,mirror,11 2020,False,,,False,True,False
+M1612,breath,3 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M1613,garlic,1 2021,True,health office,The city's health office,False,True,True
+M1614,breath,9 2020,True,health office,The city's health office,False,False,False
+M1615,breath,10 2021,False,,,False,True,False
+M1616,breath,5 2021,True,university or school,other source 22,False,False,True
+M1617,eyes,3 2021,False,,,False,False,True
+M1618,breath,9 2020,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M1619,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1620,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1621,mirror,10 2021,True,other named source,The nurses' union of the city,True,True,False
+M1622,nail,11 2021,False,,,False,True,True
+M1623,garlic,8 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M1624,garlic,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M1625,garlic,10 2021,True,hospital or its doctors,other source 60,False,False,False
+M1626,spoon,11 2021,False,,,False,False,True
+M1627,breath,4 2021,True,health office,The city's health office,False,True,True
+M1628,eyes,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1629,breath,4 2020,True,university or school,Arcade Harbor University,False,True,False
+M1630,breath,11 2020,False,,,False,True,False
+M1631,garlic,5 2021,True,hospital or its doctors,other source 41,False,True,False
+M1632,breath,5 2020,True,hospital or its doctors,other source 9,False,False,False
+M1633,balloon,3 2021,False,,,False,True,True
+M1634,balloon,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1635,nail,10 2021,True,other named source,other source 49,False,False,True
+M1636,nail,1 2021,True,health office,other source 21,False,False,False
+M1637,lemon,2 2021,False,,,False,False,False
+M1638,mirror,1 2021,False,,,False,False,False
+M1639,breath,2 2021,False,,,False,True,True
+M1640,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1641,balloon,6 2021,True,single named doctor or nurse,other source 21,False,False,False
+M1642,garlic,8 2020,True,single named doctor or nurse,other source 9,False,True,False
+M1643,spoon,8 2021,False,,,False,False,True
+M1644,hum,9 2021,False,,,False,False,False
+M1645,balloon,2 2021,False,,,False,False,False
+M1646,ears,1 2021,False,,,False,False,True
+M1647,ears,2 2021,False,,,False,False,True
+M1648,breath,9 2021,True,hospital or its doctors,other source 30,False,False,False
+M1649,ears,2 2021,True,health office,The city's health office,False,True,False
+M1650,balloon,2 2021,True,other named source,other source 20,False,False,False
+M1651,mirror,11 2020,False,,,False,False,True
+M1652,breath,1 2021,True,hospital or its doctors,other source 2,False,True,False
+M1653,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1654,stairs,9 2021,False,,,False,True,True
+M1655,garlic,9 2021,True,other named source,other source 38,False,False,False
+M1656,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1657,breath,11 2021,True,hospital or its doctors,other source 12,False,False,True
+M1658,spoon,9 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,True
+M1659,garlic,9 2021,True,hospital or its doctors,other source 48,False,False,False
+M1660,breath,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1661,breath,12 2020,False,,,False,True,False
+M1662,breath,2 2021,True,hospital or its doctors,other source 59,False,True,False
+M1663,sugar,8 2021,True,other named source,The nurses' union of the city,True,True,False
+M1664,mirror,9 2021,False,,,False,False,False
+M1665,nail,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1666,breath,11 2020,True,university or school,Neon School of Science,False,True,True
+M1667,breath,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1668,breath,12 2020,True,university or school,Neon School of Science,False,False,False
+M1669,garlic,11 2020,False,,,False,False,False
+M1670,breath,8 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1671,breath,4 2020,True,hospital or its doctors,other source 54,False,True,True
+M1672,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1673,breath,10 2020,True,other named source,other source 33,False,True,False
+M1674,sugar,12 2020,False,,,False,False,False
+M1675,lemon,2 2021,False,,,False,False,False
+M1676,nail,8 2021,True,hospital or its doctors,other source 23,False,False,False
+M1677,breath,1 2021,False,,,False,True,True
+M1678,breath,8 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1679,whistle,10 2021,False,,,False,False,False
+M1680,hum,11 2020,False,,,False,False,False
+M1681,whistle,9 2021,True,university or school,Arcade Harbor University,False,True,False
+M1682,stairs,7 2020,False,,,False,False,False
+M1683,garlic,1 2021,False,,,False,True,False
+M1684,eyes,6 2021,True,single named doctor or nurse,other source 44,False,False,False
+M1685,ears,3 2021,False,,,False,True,False
+M1686,breath,10 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M1687,breath,7 2020,True,hospital or its doctors,other source 41,False,True,False
+M1688,pulse,11 2020,False,,,False,False,False
+M1689,sugar,10 2020,False,,,False,False,False
+M1690,breath,9 2021,True,single named doctor or nurse,other source 37,True,True,False
+M1691,sugar,2 2021,False,,,False,False,True
+M1692,garlic,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1693,breath,10 2020,False,,,False,True,True
+M1694,eyes,8 2021,True,hospital or its doctors,other source 46,True,True,False
+M1695,eyes,9 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1696,nail,4 2021,True,other named source,other source 12,False,False,False
+M1697,garlic,8 2021,False,,,False,True,False
+M1698,mirror,12 2021,True,hospital or its doctors,other source 28,False,False,False
+M1699,breath,3 2021,True,single named doctor or nurse,other source 53,False,True,True
+M1700,breath,10 2020,True,other named source,other source 61,False,True,False
+M1701,lemon,3 2021,False,,,False,True,True
+M1702,nail,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1703,breath,12 2020,True,health office,The city's health office,False,True,False
+M1704,sugar,2 2021,False,,,False,True,True
+M1705,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1706,garlic,10 2021,True,university or school,Arcade Harbor University,False,False,True
+M1707,pulse,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1708,garlic,2 2021,True,university or school,Neon School of Science,False,True,False
+M1709,breath,10 2021,False,,,False,True,False
+M1710,nail,9 2021,True,health office,The city's health office,False,False,False
+M1711,breath,4 2020,True,hospital or its doctors,other source 71,False,True,False
+M1712,garlic,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1713,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1714,pulse,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1715,lemon,8 2021,False,,,False,False,True
+M1716,stairs,9 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M1717,garlic,7 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M1718,whistle,11 2021,False,,,False,False,False
+M1719,garlic,8 2021,False,,,False,True,True
+M1720,garlic,11 2020,True,hospital or its doctors,other source 29,False,False,False
+M1721,spoon,11 2021,False,,,False,False,False
+M1722,hum,1 2021,False,,,False,True,True
+M1723,pulse,1 2021,True,single named doctor or nurse,other source 9,False,True,False
+M1724,breath,8 2020,False,,,False,False,True
+M1725,spoon,8 2021,False,,,False,True,False
+M1726,breath,9 2020,True,hospital or its doctors,other source 52,False,False,False
+M1727,breath,1 2021,False,,,False,True,False
+M1728,stairs,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1729,nail,11 2021,False,,,False,False,False
+M1730,pulse,8 2020,True,health office,The city's health office,False,True,False
+M1731,hum,11 2021,True,hospital or its doctors,other source 57,False,False,True
+M1732,nail,11 2020,True,hospital or its doctors,other source 4,False,True,False
+M1733,eyes,3 2021,True,hospital or its doctors,other source 15,False,True,False
+M1734,breath,7 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1735,lemon,12 2020,False,,,False,False,True
+M1736,breath,1 2021,True,university or school,Neon School of Science,False,True,True
+M1737,breath,5 2020,True,hospital or its doctors,other source 26,False,False,True
+M1738,breath,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1739,mirror,11 2020,True,health office,The city's health office,False,True,False
+M1740,whistle,9 2021,True,university or school,"Old Mill Polytechnic, nursing course",True,True,False
+M1741,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1742,mirror,1 2021,False,,,False,True,False
+M1743,garlic,6 2020,False,,,False,False,False
+M1744,garlic,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1745,mirror,3 2021,True,hospital or its doctors,other source 46,False,False,False
+M1746,breath,11 2020,True,other named source,other source 40,False,False,False
+M1747,sugar,3 2021,True,hospital or its doctors,other source 21,False,True,False
+M1748,stairs,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1749,pulse,12 2020,True,single named doctor or nurse,other source 12,False,False,True
+M1750,spoon,10 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1751,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1752,breath,3 2021,True,university or school,Arcade Harbor University,False,False,True
+M1753,breath,2 2021,True,hospital or its doctors,other source 36,False,False,False
+M1754,spoon,12 2021,True,health office,The city's health office,False,True,True
+M1755,breath,12 2020,False,,,False,True,False
+M1756,eyes,10 2021,False,,,False,True,True
+M1757,nail,2 2021,False,,,False,True,True
+M1758,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1759,ears,1 2021,True,health office,The city's health office,False,False,False
+M1760,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1761,lemon,9 2021,True,single named doctor or nurse,other source 48,False,True,True
+M1762,hum,2 2021,False,,,False,True,False
+M1763,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1764,breath,9 2021,True,hospital or its doctors,other source 2,False,False,False
+M1765,nail,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1766,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1767,breath,10 2021,True,other named source,The nurses' union of the city,False,False,False
+M1768,hum,10 2021,True,single named doctor or nurse,other source 12,False,False,False
+M1769,garlic,11 2020,False,,,False,True,False
+M1770,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1771,whistle,8 2021,False,,,False,True,False
+M1772,balloon,2 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1773,breath,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1774,garlic,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1775,nail,3 2021,False,,,False,False,False
+M1776,breath,11 2020,True,health office,The city's health office,False,True,True
+M1777,breath,11 2021,True,university or school,Neon School of Science,False,False,False
+M1778,breath,1 2021,True,hospital or its doctors,other source 31,False,True,False
+M1779,balloon,8 2021,False,,,False,False,False
+M1780,breath,12 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1781,mirror,11 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M1782,sugar,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1783,lemon,10 2021,False,,,False,False,True
+M1784,mirror,3 2021,False,,,False,False,False
+M1785,pulse,12 2020,False,,,False,True,False
+M1786,breath,4 2021,True,university or school,Neon School of Science,False,False,False
+M1787,lemon,1 2021,False,,,False,True,False
+M1788,pulse,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1789,garlic,10 2020,False,,,False,False,True
+M1790,breath,10 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M1791,breath,5 2020,True,single named doctor or nurse,other source 58,False,False,False
+M1792,eyes,10 2021,True,university or school,other source 23,False,True,True
+M1793,mirror,1 2021,True,university or school,Neon School of Science,False,True,False
+M1794,hum,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1795,breath,6 2020,False,,,False,False,False
+M1796,breath,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1797,breath,1 2021,False,,,False,True,True
+M1798,breath,1 2021,True,hospital or its doctors,other source 26,False,False,False
+M1799,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1800,lemon,12 2020,False,,,False,True,False
+M1801,garlic,1 2021,False,,,False,False,False
+M1802,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1803,nail,6 2020,False,,,False,True,False
+M1804,nail,12 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,True
+M1805,ears,1 2021,False,,,False,False,False
+M1806,stairs,10 2021,True,other named source,other source 16,False,True,False
+M1807,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1808,breath,10 2020,True,single named doctor or nurse,other source 40,False,True,False
+M1809,pulse,10 2021,False,,,False,False,False
+M1810,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1811,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1812,breath,12 2021,False,,,False,True,False
+M1813,nail,12 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1814,spoon,9 2021,False,,,False,True,False
+M1815,breath,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M1816,breath,7 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1817,hum,12 2020,False,,,False,True,True
+M1818,breath,11 2020,False,,,False,True,False
+M1819,breath,11 2020,True,university or school,Neon School of Science,False,True,False
+M1820,breath,11 2021,True,health office,The city's health office,False,True,False
+M1821,mirror,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1822,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1823,stairs,2 2021,False,,,False,True,False
+M1824,breath,11 2020,True,hospital or its doctors,other source 54,False,True,False
+M1825,eyes,9 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1826,nail,1 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M1827,nail,5 2021,True,single named doctor or nurse,other source 42,False,False,False
+M1828,ears,12 2021,True,university or school,Neon School of Science,False,True,False
+M1829,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1830,garlic,10 2021,False,,,False,False,False
+M1831,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1832,breath,3 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M1833,breath,11 2021,False,,,False,True,False
+M1834,garlic,11 2021,False,,,False,False,True
+M1835,nail,8 2020,False,,,False,True,True
+M1836,garlic,11 2021,True,single named doctor or nurse,other source 43,False,True,True
+M1837,hum,12 2020,False,,,False,True,False
+M1838,garlic,2 2021,True,single named doctor or nurse,other source 12,False,False,False
+M1839,whistle,12 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1840,stairs,8 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1841,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1842,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1843,mirror,2 2021,False,,,False,False,False
+M1844,nail,11 2020,False,,,False,True,True
+M1845,breath,5 2020,False,,,False,False,False
+M1846,nail,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1847,breath,5 2020,False,,,False,True,True
+M1848,stairs,3 2021,False,,,False,True,True
+M1849,ears,9 2021,False,,,False,False,False
+M1850,breath,3 2021,False,,,False,True,False
+M1851,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1852,sugar,3 2021,False,,,False,True,True
+M1853,breath,3 2021,True,single named doctor or nurse,other source 47,False,False,False
+M1854,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1855,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1856,garlic,3 2021,True,university or school,Neon School of Science,False,False,False
+M1857,mirror,4 2021,True,single named doctor or nurse,other source 27,False,True,True
+M1858,garlic,1 2021,False,,,False,True,True
+M1859,breath,5 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1860,lemon,12 2020,False,,,False,True,False
+M1861,breath,10 2021,False,,,False,True,True
+M1862,breath,10 2020,False,,,False,True,True
+M1863,breath,1 2021,True,university or school,Neon School of Science,False,False,True
+M1864,mirror,9 2020,False,,,False,True,True
+M1865,sugar,11 2021,False,,,False,True,False
+M1866,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1867,breath,10 2020,True,other named source,The nurses' union of the city,True,False,False
+M1868,spoon,10 2021,True,other named source,The nurses' union of the city,False,True,False
+M1869,pulse,11 2021,False,,,False,True,True
+M1870,sugar,10 2021,False,,,False,False,False
+M1871,garlic,5 2020,False,,,False,False,False
+M1872,breath,12 2020,True,single named doctor or nurse,other source 56,False,True,True
+M1873,garlic,11 2020,True,other named source,other source 1,False,True,False
+M1874,breath,1 2021,False,,,False,True,False
+M1875,garlic,1 2021,True,university or school,other source 39,False,True,False
+M1876,breath,10 2020,False,,,False,True,False
+M1877,pulse,12 2020,False,,,False,True,False
+M1878,ears,2 2021,False,,,False,False,False
+M1879,stairs,3 2021,False,,,False,True,False
+M1880,breath,8 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1881,breath,11 2021,False,,,False,False,True
+M1882,breath,6 2021,False,,,False,False,False
+M1883,stairs,9 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1884,breath,4 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1885,mirror,1 2021,False,,,False,False,False
+M1886,pulse,10 2021,True,university or school,Neon School of Science,False,True,False
+M1887,nail,2 2021,True,health office,The city's health office,False,True,True
+M1888,hum,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1889,breath,9 2021,True,hospital or its doctors,other source 72,False,False,True
+M1890,whistle,8 2021,False,,,False,False,True
+M1891,breath,9 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M1892,mirror,11 2020,False,,,False,True,True
+M1893,sugar,11 2020,False,,,False,True,False
+M1894,spoon,9 2021,True,hospital or its doctors,other source 39,False,False,False
+M1895,nail,10 2021,False,,,False,False,False
+M1896,mirror,12 2020,False,,,False,False,True
+M1897,stairs,11 2020,False,,,False,False,True
+M1898,nail,6 2021,False,,,False,True,True
+M1899,garlic,6 2020,False,,,False,False,True
+M1900,nail,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M1901,breath,12 2020,False,,,False,True,False
+M1902,breath,10 2021,True,university or school,Neon School of Science,False,True,True
+M1903,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1904,stairs,12 2021,False,,,False,True,False
+M1905,stairs,10 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,True
+M1906,hum,3 2021,False,,,False,False,True
+M1907,nail,2 2021,True,health office,The city's health office,False,True,True
+M1908,breath,3 2021,True,single named doctor or nurse,other source 72,False,True,True
+M1909,mirror,11 2021,True,single named doctor or nurse,other source 10,False,False,False
+M1910,breath,3 2021,True,single named doctor or nurse,other source 26,False,True,False
+M1911,garlic,12 2020,True,other named source,other source 52,False,False,False
+M1912,breath,3 2021,True,other named source,other source 31,False,False,True
+M1913,sugar,5 2021,True,university or school,other source 29,False,False,False
+M1914,breath,4 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,True
+M1915,stairs,11 2021,False,,,False,True,False
+M1916,stairs,9 2021,False,,,False,False,True
+M1917,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1918,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1919,hum,1 2021,True,university or school,Neon School of Science,False,True,True
+M1920,breath,12 2020,False,,,False,True,False
+M1921,mirror,9 2020,False,,,False,False,False
+M1922,sugar,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1923,whistle,9 2021,False,,,False,False,True
+M1924,breath,2 2021,True,hospital or its doctors,other source 2,False,True,True
+M1925,breath,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1926,stairs,4 2021,False,,,False,True,True
+M1927,lemon,2 2021,False,,,False,False,True
+M1928,breath,3 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M1929,eyes,8 2021,False,,,False,False,False
+M1930,stairs,11 2021,False,,,False,True,False
+M1931,breath,2 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1932,balloon,11 2021,False,,,False,False,True
+M1933,sugar,10 2021,False,,,False,False,False
+M1934,lemon,1 2021,False,,,False,False,False
+M1935,ears,12 2021,False,,,False,False,False
+M1936,breath,2 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1937,breath,2 2021,True,other named source,other source 24,False,True,False
+M1938,breath,4 2021,False,,,False,True,False
+M1939,stairs,9 2021,True,university or school,Neon School of Science,False,False,False
+M1940,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M1941,nail,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M1942,stairs,12 2021,False,,,False,False,False
+M1943,sugar,2 2021,True,single named doctor or nurse,other source 60,False,True,False
+M1944,pulse,1 2021,False,,,False,False,False
+M1945,breath,10 2020,False,,,False,False,True
+M1946,breath,12 2020,True,other named source,other source 40,False,True,False
+M1947,pulse,11 2021,True,university or school,other source 62,False,True,False
+M1948,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M1949,mirror,5 2021,True,university or school,other source 58,False,True,False
+M1950,pulse,10 2020,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M1951,eyes,12 2021,False,,,False,False,True
+M1952,balloon,11 2021,False,,,False,True,False
+M1953,garlic,8 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M1954,breath,5 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M1955,breath,11 2021,True,single named doctor or nurse,other source 28,True,True,True
+M1956,breath,4 2020,True,university or school,Arcade Harbor University,False,True,False
+M1957,mirror,12 2020,False,,,False,True,False
+M1958,garlic,5 2021,True,hospital or its doctors,other source 22,False,True,False
+M1959,garlic,11 2020,False,,,False,False,False
+M1960,pulse,1 2021,True,hospital or its doctors,other source 69,False,True,False
+M1961,breath,3 2021,True,hospital or its doctors,other source 38,False,True,False
+M1962,spoon,10 2021,False,,,False,True,False
+M1963,garlic,10 2020,False,,,False,False,False
+M1964,sugar,1 2021,True,other named source,other source 68,False,True,False
+M1965,breath,8 2021,True,single named doctor or nurse,other source 22,False,True,False
+M1966,breath,12 2020,False,,,False,True,False
+M1967,garlic,5 2020,True,health office,The city's health office,False,True,False
+M1968,sugar,9 2021,False,,,False,False,True
+M1969,breath,5 2021,False,,,False,True,False
+M1970,spoon,8 2021,False,,,False,False,False
+M1971,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M1972,mirror,9 2021,False,,,False,True,False
+M1973,pulse,11 2020,True,other named source,other source 3,False,True,False
+M1974,breath,10 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M1975,lemon,10 2021,False,,,False,False,True
+M1976,breath,7 2020,False,,,False,True,True
+M1977,garlic,10 2021,True,other named source,The nurses' union of the city,False,True,True
+M1978,whistle,9 2021,True,other named source,The nurses' union of the city,False,True,False
+M1979,breath,12 2020,True,hospital or its doctors,other source 68,False,False,False
+M1980,breath,4 2021,True,university or school,Neon School of Science,True,False,False
+M1981,hum,8 2021,False,,,False,True,False
+M1982,garlic,3 2021,True,single named doctor or nurse,other source 18,False,False,False
+M1983,breath,6 2020,True,hospital or its doctors,other source 23,False,True,False
+M1984,nail,12 2020,True,other named source,other source 49,False,False,False
+M1985,garlic,6 2020,False,,,False,True,True
+M1986,garlic,10 2021,False,,,False,False,False
+M1987,pulse,11 2020,True,university or school,Arcade Harbor University,False,True,False
+M1988,breath,11 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,True
+M1989,ears,3 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M1990,breath,10 2021,False,,,False,False,True
+M1991,sugar,2 2021,False,,,False,False,False
+M1992,balloon,9 2021,False,,,False,True,False
+M1993,breath,8 2020,True,single named doctor or nurse,other source 49,False,False,False
+M1994,garlic,6 2020,False,,,False,True,True
+M1995,pulse,1 2021,False,,,False,False,False
+M1996,hum,2 2021,False,,,False,False,False
+M1997,garlic,11 2020,True,single named doctor or nurse,other source 27,False,False,False
+M1998,pulse,8 2020,False,,,False,False,False
+M1999,garlic,10 2020,False,,,False,False,False
+M2000,sugar,5 2021,False,,,False,False,False
+M2001,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2002,stairs,8 2021,False,,,False,True,False
+M2003,garlic,10 2020,True,health office,The city's health office,False,False,True
+M2004,eyes,3 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M2005,lemon,11 2021,True,hospital or its doctors,other source 14,False,True,False
+M2006,lemon,2 2021,False,,,False,True,False
+M2007,stairs,12 2020,False,,,False,False,False
+M2008,garlic,1 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,False,False
+M2009,breath,4 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2010,nail,11 2020,True,other named source,other source 71,False,False,True
+M2011,breath,2 2021,True,university or school,Neon School of Science,False,True,True
+M2012,breath,8 2020,False,,,False,True,False
+M2013,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,False
+M2014,nail,11 2020,True,hospital or its doctors,other source 55,False,False,False
+M2015,garlic,6 2021,False,,,False,False,False
+M2016,nail,6 2020,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M2017,garlic,6 2020,True,health office,The city's health office,False,False,True
+M2018,breath,7 2020,False,,,False,False,False
+M2019,garlic,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2020,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2021,sugar,1 2021,True,other named source,other source 63,False,True,False
+M2022,stairs,10 2021,False,,,False,False,False
+M2023,breath,4 2020,True,hospital or its doctors,other source 61,False,False,True
+M2024,nail,12 2020,False,,,False,False,False
+M2025,sugar,10 2021,True,other named source,other source 30,False,False,False
+M2026,hum,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2027,breath,8 2021,True,other named source,other source 16,False,False,False
+M2028,garlic,8 2021,False,,,False,False,False
+M2029,spoon,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2030,breath,12 2020,True,hospital or its doctors,other source 48,False,False,True
+M2031,whistle,11 2021,True,hospital or its doctors,other source 24,False,True,False
+M2032,pulse,11 2021,True,university or school,"Old Mill Polytechnic, nursing course",False,False,False
+M2033,hum,12 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M2034,hum,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2035,breath,8 2021,True,hospital or its doctors,other source 36,True,False,False
+M2036,breath,6 2020,True,hospital or its doctors,other source 33,True,True,True
+M2037,hum,2 2021,False,,,False,False,False
+M2038,stairs,9 2020,True,hospital or its doctors,other source 67,False,True,True
+M2039,breath,7 2021,False,,,False,True,True
+M2040,breath,11 2020,True,university or school,Neon School of Science,False,False,True
+M2041,breath,12 2020,False,,,False,False,False
+M2042,garlic,3 2021,False,,,False,False,True
+M2043,mirror,10 2020,True,single named doctor or nurse,other source 45,True,False,False
+M2044,breath,12 2020,False,,,False,False,False
+M2045,breath,4 2021,True,hospital or its doctors,other source 48,False,False,False
+M2046,garlic,12 2020,True,health office,other source 52,False,False,False
+M2047,stairs,10 2020,True,other named source,The nurses' union of the city,False,False,True
+M2048,breath,2 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2049,breath,1 2021,True,university or school,Neon School of Science,False,True,False
+M2050,whistle,10 2021,False,,,False,False,True
+M2051,breath,5 2020,False,,,False,True,False
+M2052,breath,9 2020,True,single named doctor or nurse,other source 55,False,True,False
+M2053,lemon,2 2021,True,single named doctor or nurse,other source 60,False,False,False
+M2054,nail,2 2021,True,other named source,other source 27,True,True,True
+M2055,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2056,mirror,11 2021,False,,,False,True,False
+M2057,breath,8 2020,False,,,False,False,True
+M2058,breath,9 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2059,stairs,11 2020,True,other named source,other source 59,False,True,False
+M2060,garlic,10 2021,False,,,False,False,True
+M2061,stairs,10 2020,False,,,False,False,False
+M2062,breath,10 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,True
+M2063,breath,12 2021,True,hospital or its doctors,other source 17,False,False,True
+M2064,garlic,11 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,False,True
+M2065,garlic,11 2020,False,,,False,False,False
+M2066,stairs,12 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M2067,garlic,11 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2068,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2069,breath,3 2021,True,university or school,Neon School of Science,False,False,True
+M2070,garlic,4 2021,True,health office,The city's health office,False,True,True
+M2071,hum,9 2021,False,,,False,True,False
+M2072,lemon,3 2021,False,,,False,True,True
+M2073,garlic,4 2021,False,,,False,True,False
+M2074,breath,8 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M2075,eyes,5 2021,False,,,False,False,False
+M2076,breath,4 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M2077,breath,3 2021,False,,,False,False,True
+M2078,stairs,2 2021,False,,,False,True,False
+M2079,ears,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2080,garlic,1 2021,False,,,False,False,False
+M2081,breath,12 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2082,mirror,9 2020,False,,,False,False,False
+M2083,breath,11 2020,True,other named source,other source 59,False,True,False
+M2084,garlic,9 2020,False,,,False,False,False
+M2085,nail,5 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M2086,spoon,10 2021,False,,,False,False,False
+M2087,mirror,12 2020,True,university or school,Neon School of Science,False,False,False
+M2088,garlic,10 2020,False,,,False,True,True
+M2089,ears,9 2021,False,,,False,False,False
+M2090,breath,11 2021,False,,,False,True,False
+M2091,sugar,11 2021,False,,,False,True,False
+M2092,eyes,11 2021,True,single named doctor or nurse,other source 22,False,True,False
+M2093,breath,11 2021,True,hospital or its doctors,other source 27,False,False,False
+M2094,breath,1 2021,True,hospital or its doctors,other source 25,True,True,True
+M2095,ears,11 2021,False,,,False,False,True
+M2096,nail,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M2097,garlic,12 2020,False,,,False,True,False
+M2098,breath,10 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2099,breath,1 2021,True,hospital or its doctors,other source 41,False,True,False
+M2100,hum,3 2021,False,,,False,False,True
+M2101,garlic,11 2020,True,hospital or its doctors,other source 22,False,False,True
+M2102,ears,11 2021,False,,,False,False,False
+M2103,spoon,7 2021,True,university or school,Arcade Harbor University,False,False,True
+M2104,mirror,9 2021,False,,,False,True,False
+M2105,breath,12 2020,False,,,False,True,True
+M2106,sugar,11 2021,False,,,False,True,False
+M2107,whistle,11 2021,False,,,False,False,True
+M2108,breath,1 2021,True,single named doctor or nurse,other source 59,False,True,False
+M2109,balloon,12 2021,False,,,False,False,False
+M2110,nail,12 2020,True,other named source,other source 56,False,False,True
+M2111,sugar,1 2021,True,hospital or its doctors,other source 68,False,True,True
+M2112,nail,1 2021,True,hospital or its doctors,other source 36,False,False,False
+M2113,eyes,3 2021,True,other named source,other source 17,False,False,True
+M2114,garlic,2 2021,False,,,False,False,True
+M2115,breath,9 2020,True,health office,The city's health office,False,True,True
+M2116,sugar,9 2021,False,,,False,False,True
+M2117,whistle,9 2021,False,,,False,True,True
+M2118,sugar,3 2021,False,,,False,True,True
+M2119,breath,12 2021,False,,,False,True,True
+M2120,balloon,10 2021,True,university or school,Neon School of Science,False,False,False
+M2121,nail,10 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",True,True,True
+M2122,breath,7 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2123,breath,4 2021,False,,,False,False,False
+M2124,breath,12 2020,True,hospital or its doctors,other source 43,False,False,False
+M2125,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2126,pulse,10 2020,True,hospital or its doctors,other source 23,False,False,False
+M2127,mirror,2 2021,True,hospital or its doctors,other source 22,False,True,False
+M2128,breath,12 2020,True,hospital or its doctors,other source 45,False,False,True
+M2129,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2130,breath,12 2021,True,single named doctor or nurse,other source 66,False,True,True
+M2131,mirror,1 2021,True,hospital or its doctors,Lantern Hill Hospital,True,True,True
+M2132,pulse,10 2020,True,single named doctor or nurse,other source 62,False,False,False
+M2133,breath,4 2020,True,hospital or its doctors,other source 38,False,True,True
+M2134,pulse,11 2021,True,other named source,The nurses' union of the city,False,True,False
+M2135,breath,10 2021,False,,,False,True,True
+M2136,breath,11 2021,False,,,False,False,True
+M2137,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2138,sugar,6 2021,True,single named doctor or nurse,other source 72,False,False,False
+M2139,breath,11 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,True
+M2140,garlic,4 2021,True,hospital or its doctors,other source 44,False,False,True
+M2141,breath,3 2021,True,university or school,Arcade Harbor University,False,False,True
+M2142,lemon,12 2021,True,health office,The city's health office,False,False,False
+M2143,breath,10 2021,False,,,False,True,True
+M2144,mirror,10 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M2145,breath,11 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M2146,garlic,12 2020,True,other named source,other source 49,False,False,True
+M2147,mirror,11 2020,True,single named doctor or nurse,other source 31,False,True,True
+M2148,sugar,2 2021,False,,,False,True,False
+M2149,mirror,3 2021,True,single named doctor or nurse,other source 64,False,False,False
+M2150,garlic,11 2020,False,,,False,True,True
+M2151,ears,10 2021,False,,,False,False,True
+M2152,breath,2 2021,True,hospital or its doctors,other source 62,False,True,True
+M2153,garlic,1 2021,False,,,False,True,False
+M2154,breath,2 2021,True,university or school,other source 40,False,True,False
+M2155,nail,1 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,False
+M2156,nail,6 2020,True,single named doctor or nurse,other source 61,False,False,False
+M2157,breath,10 2020,True,university or school,Arcade Harbor University,False,False,False
+M2158,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2159,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,True
+M2160,breath,11 2021,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,False,True
+M2161,breath,12 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M2162,mirror,1 2021,False,,,False,False,True
+M2163,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",True,True,True
+M2164,breath,12 2020,True,university or school,other source 68,False,False,False
+M2165,mirror,9 2021,False,,,False,True,False
+M2166,ears,2 2021,False,,,False,True,False
+M2167,breath,7 2020,True,single named doctor or nurse,"Nurse C, a ward nurse in Tin Roof",False,True,False
+M2168,garlic,6 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,True,False
+M2169,ears,4 2021,False,,,False,True,True
+M2170,nail,2 2021,False,,,False,False,True
+M2171,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2172,garlic,1 2021,True,single named doctor or nurse,other source 38,False,False,False
+M2173,garlic,7 2020,False,,,False,False,False
+M2174,eyes,6 2021,True,university or school,other source 7,False,False,False
+M2175,sugar,10 2020,False,,,False,False,False
+M2176,breath,1 2021,False,,,False,True,False
+M2177,sugar,11 2021,False,,,False,True,False
+M2178,mirror,12 2020,False,,,False,True,True
+M2179,mirror,3 2021,False,,,False,False,True
+M2180,garlic,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2181,whistle,11 2021,False,,,False,False,False
+M2182,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2183,garlic,10 2021,True,hospital or its doctors,other source 2,False,False,False
+M2184,breath,9 2020,False,,,False,False,False
+M2185,eyes,12 2021,False,,,False,True,False
+M2186,breath,6 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2187,garlic,3 2021,False,,,False,False,True
+M2188,breath,12 2020,True,hospital or its doctors,other source 54,False,True,False
+M2189,breath,1 2021,True,single named doctor or nurse,"Doctor B, a lung doctor in Old Mill",False,False,False
+M2190,garlic,8 2021,True,health office,The city's health office,False,False,False
+M2191,garlic,12 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,False
+M2192,mirror,1 2021,True,hospital or its doctors,other source 35,False,True,False
+M2193,spoon,10 2021,False,,,False,False,True
+M2194,nail,2 2021,False,,,False,True,False
+M2195,garlic,1 2021,False,,,False,False,False
+M2196,pulse,1 2021,False,,,False,False,False
+M2197,nail,1 2021,True,single named doctor or nurse,"Doctor A, a children's doctor in Flood Street",False,True,False
+M2198,pulse,4 2021,False,,,False,False,False
+M2199,spoon,5 2021,False,,,False,True,True
+M2200,spoon,11 2021,True,hospital or its doctors,other source 2,False,False,True
+M2201,breath,12 2020,False,,,False,True,True
+M2202,garlic,12 2020,True,hospital or its doctors,other source 4,False,False,True
+M2203,garlic,5 2021,False,,,False,False,False
+M2204,balloon,2 2021,False,,,False,False,False
+M2205,breath,12 2020,True,single named doctor or nurse,other source 45,False,False,True
+M2206,breath,5 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2207,pulse,11 2020,True,other named source,other source 31,True,True,True
+M2208,breath,12 2020,True,health office,other source 49,False,True,True
+M2209,lemon,11 2021,True,health office,other source 22,False,True,True
+M2210,balloon,2 2021,False,,,False,False,True
+M2211,breath,8 2021,True,hospital or its doctors,other source 69,False,True,True
+M2212,breath,12 2021,True,hospital or its doctors,other source 65,False,True,False
+M2213,sugar,2 2021,False,,,False,False,True
+M2214,pulse,1 2021,False,,,False,False,False
+M2215,mirror,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2216,breath,11 2020,False,,,False,False,True
+M2217,mirror,10 2020,False,,,False,False,True
+M2218,breath,1 2021,False,,,False,True,False
+M2219,garlic,10 2020,False,,,False,True,True
+M2220,breath,11 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2221,breath,1 2021,True,single named doctor or nurse,other source 10,False,False,True
+M2222,breath,10 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M2223,breath,4 2021,True,hospital or its doctors,other source 70,True,False,True
+M2224,lemon,7 2021,False,,,False,False,True
+M2225,nail,2 2021,True,single named doctor or nurse,other source 71,False,False,True
+M2226,nail,3 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2227,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2228,lemon,12 2020,False,,,False,True,True
+M2229,stairs,4 2021,False,,,False,False,False
+M2230,breath,5 2020,True,university or school,Neon School of Science,False,False,False
+M2231,ears,9 2021,False,,,False,False,False
+M2232,eyes,6 2021,True,hospital or its doctors,other source 20,False,False,True
+M2233,nail,11 2020,False,,,False,True,False
+M2234,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2235,stairs,7 2021,True,hospital or its doctors,Lantern Hill Hospital,True,False,False
+M2236,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2237,breath,4 2021,True,health office,The city's health office,False,True,False
+M2238,mirror,10 2020,True,university or school,other source 11,False,True,True
+M2239,stairs,4 2021,False,,,False,False,False
+M2240,breath,11 2021,True,university or school,Neon School of Science,True,False,False
+M2241,nail,12 2020,True,health office,The city's health office,False,False,True
+M2242,lemon,12 2020,False,,,False,False,False
+M2243,pulse,11 2021,True,university or school,Arcade Harbor University,False,True,True
+M2244,ears,4 2021,False,,,False,False,True
+M2245,sugar,9 2021,False,,,False,False,True
+M2246,breath,1 2021,True,single named doctor or nurse,other source 2,False,True,False
+M2247,hum,11 2021,False,,,False,True,True
+M2248,garlic,10 2021,False,,,False,False,False
+M2249,breath,2 2021,False,,,False,True,False
+M2250,nail,10 2021,False,,,False,False,False
+M2251,breath,6 2020,True,hospital or its doctors,other source 57,False,False,True
+M2252,mirror,2 2021,False,,,False,False,False
+M2253,ears,1 2021,False,,,False,False,True
+M2254,breath,8 2021,False,,,False,True,False
+M2255,nail,6 2020,True,health office,The city's health office,False,False,False
+M2256,breath,7 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2257,breath,4 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2258,garlic,1 2021,False,,,False,False,False
+M2259,pulse,12 2020,False,,,False,False,True
+M2260,breath,3 2021,True,hospital or its doctors,other source 17,False,False,False
+M2261,garlic,2 2021,True,hospital or its doctors,other source 59,False,False,False
+M2262,nail,11 2020,True,health office,The city's health office,False,False,False
+M2263,breath,10 2020,False,,,False,True,False
+M2264,nail,12 2020,True,single named doctor or nurse,other source 9,False,False,True
+M2265,breath,12 2020,True,hospital or its doctors,other source 48,False,False,False
+M2266,breath,12 2020,False,,,False,False,False
+M2267,breath,6 2020,True,hospital or its doctors,Lantern Hill Hospital,False,True,False
+M2268,hum,11 2020,True,single named doctor or nurse,other source 71,False,False,True
+M2269,lemon,3 2021,False,,,False,False,False
+M2270,nail,10 2021,False,,,False,True,False
+M2271,lemon,12 2020,False,,,False,False,True
+M2272,nail,3 2021,True,health office,The city's health office,False,True,True
+M2273,breath,1 2021,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2274,pulse,2 2021,False,,,False,True,False
+M2275,breath,3 2021,True,hospital or its doctors,other source 9,False,False,False
+M2276,stairs,11 2021,False,,,False,True,False
+M2277,hum,2 2021,True,single named doctor or nurse,other source 68,False,True,False
+M2278,breath,1 2021,True,health office,The city's health office,False,False,False
+M2279,mirror,9 2020,False,,,False,True,True
+M2280,garlic,3 2021,False,,,False,True,False
+M2281,mirror,11 2021,True,health office,The city's health office,False,False,True
+M2282,nail,9 2021,False,,,False,False,True
+M2283,breath,8 2021,True,hospital or its doctors,other source 67,False,False,False
+M2284,nail,10 2020,True,health office,The city's health office,False,False,True
+M2285,breath,12 2020,True,hospital or its doctors,Lantern Hill Hospital,False,False,False
+M2286,pulse,12 2020,True,health office,The city's health office,False,False,False
+M2287,whistle,10 2021,True,single named doctor or nurse,other source 40,False,False,False
+M2288,breath,12 2020,True,university or school,"Old Mill Polytechnic, nursing course",False,True,True
+M2289,eyes,3 2021,False,,,False,True,False
+M2290,hum,9 2021,True,other named source,The nurses' union of the city,False,False,False
+M2291,mirror,2 2021,False,,,False,True,True
+M2292,stairs,8 2021,False,,,False,False,False
+M2293,breath,11 2021,True,university or school,other source 46,False,False,False
+M2294,mirror,10 2021,True,other named source,other source 39,False,True,False
+M2295,eyes,11 2021,False,,,False,True,True
+M2296,breath,3 2021,True,hospital or its doctors,other source 22,False,True,True
+M2297,ears,2 2021,False,,,False,False,True
+M2298,breath,10 2021,True,hospital or its doctors,Lantern Hill Hospital,False,True,True
+M2299,nail,1 2021,False,,,False,False,False
+M2300,breath,9 2021,True,university or school,Neon School of Science,False,True,False

@@ -1,0 +1,241 @@
+student,school,class,group,age,girl,history_grade,first_request,requests,taken_share,outline_ideas,text_mark,quiz_right,hard,learned,own
+H001,1,1a,think,16,False,6.5,Check or improve my text or plan,7,0.222,10,7.5,8,5,3,4
+H002,1,1a,ask,17,True,5.5,Other,10,0.454,,7.5,6,3,3,3
+H003,1,1a,think,16,True,7.0,Check or improve my text or plan,2,0.248,8,6.5,8,4,4,3
+H004,1,1a,think,16,False,7.0,Check or improve my text or plan,3,0.43,7,6.5,10,3,4,3
+H005,1,1a,ask,17,False,8.0,Write the whole text,4,0.863,,8.0,5,3,3,2
+H006,1,1a,think,18,True,6.5,Other,4,0.25,8,7.5,9,3,4,5
+H007,1,1a,think,18,False,9.0,Write a part of the text,7,0.425,6,7.0,12,4,3,5
+H008,1,1a,ask,18,True,6.0,Write a part of the text,9,0.551,,6.5,5,3,4,3
+H009,1,1a,ask,16,False,7.0,Explain or summarise the sources,3,0.533,,6.0,7,4,3,3
+H010,1,1a,think,16,False,6.5,Write a part of the text,3,0.325,7,6.5,,3,4,4
+H011,1,1a,ask,18,True,5.5,Write the whole text,9,0.457,,6.0,3,3,4,4
+H012,1,1a,ask,17,True,7.5,Write a part of the text,6,0.586,,7.0,6,3,4,3
+H013,1,1a,ask,17,True,9.0,Write a part of the text,11,0.579,,7.5,7,1,4,1
+H014,1,1a,think,16,True,6.0,Write a part of the text,5,0.416,7,8.0,8,4,4,4
+H015,1,1a,think,18,True,7.5,Write a part of the text,5,0.435,7,7.5,10,4,4,4
+H016,1,1a,ask,16,False,5.5,Write the whole text,10,0.782,,7.0,,1,5,1
+H017,1,1a,ask,17,False,5.5,Write the whole text,11,0.946,,7.5,7,3,3,3
+H018,1,1a,ask,16,True,8.5,Write the whole text,10,0.766,,7.0,5,2,4,3
+H019,1,1a,think,17,True,6.0,Check or improve my text or plan,3,0.438,5,6.5,8,4,1,5
+H020,1,1a,ask,16,True,4.0,Write the whole text,10,0.814,,5.5,5,1,3,2
+H021,1,1a,think,18,True,8.5,Write a part of the text,7,0.43,9,5.5,12,2,5,4
+H022,1,1a,ask,17,True,6.0,Write the whole text,12,0.683,,5.5,7,3,4,2
+H023,1,1a,think,17,False,6.0,Check or improve my text or plan,5,0.151,3,6.5,6,4,4,4
+H024,1,1a,think,18,True,7.0,Write a part of the text,3,0.536,8,7.0,6,5,3,4
+H025,1,1a,ask,17,False,7.0,Write the whole text,7,0.928,,8.5,7,1,4,2
+H026,1,1a,think,17,False,5.5,Write a part of the text,4,0.501,5,6.0,8,4,4,3
+H027,1,1a,ask,16,False,7.5,Write a part of the text,7,0.4,,6.5,7,3,4,3
+H028,1,1a,ask,18,True,6.5,Write a part of the text,7,0.556,,8.0,6,2,3,3
+H029,1,1a,think,16,False,8.0,Check or improve my text or plan,4,0.39,6,5.5,11,5,2,2
+H030,1,1a,think,16,False,5.5,Other,1,0.189,6,6.5,8,4,3,4
+H031,1,1b,ask,17,False,7.0,Write the whole text,10,0.927,,6.5,6,2,2,3
+H032,1,1b,think,17,True,6.5,Write a part of the text,6,0.294,7,7.0,8,3,2,4
+H033,1,1b,think,16,True,5.5,Write the whole text,7,0.41,1,6.0,6,3,2,3
+H034,1,1b,think,16,True,6.0,Write a part of the text,6,0.249,5,6.5,9,4,4,4
+H035,1,1b,think,17,True,7.5,Write a part of the text,5,0.301,5,8.0,10,4,4,5
+H036,1,1b,think,17,True,4.0,Write a part of the text,3,0.475,3,5.0,7,1,4,5
+H037,1,1b,think,17,True,5.5,Write the whole text,7,0.455,5,7.5,7,3,3,3
+H038,1,1b,think,16,True,4.0,Write a part of the text,7,0.344,2,6.0,,2,4,4
+H039,1,1b,think,17,True,6.5,Write a part of the text,2,0.386,8,7.0,10,4,3,5
+H040,1,1b,ask,17,False,8.0,Write the whole text,10,0.652,,6.0,5,3,4,1
+H041,1,1b,ask,17,False,8.0,Write a part of the text,8,0.476,,8.0,7,2,3,3
+H042,1,1b,think,16,False,7.5,Check or improve my text or plan,3,0.26,7,7.5,7,3,3,3
+H043,1,1b,ask,17,True,4.5,Explain or summarise the sources,7,0.742,,7.0,8,2,3,4
+H044,1,1b,think,18,False,7.0,Write a part of the text,5,0.416,5,5.5,6,3,1,4
+H045,1,1b,ask,16,True,7.0,Explain or summarise the sources,6,0.44,,7.5,8,3,3,2
+H046,1,1b,ask,17,True,6.5,Write a part of the text,7,0.523,,5.5,8,4,3,2
+H047,1,1b,think,16,False,8.0,Write the whole text,5,0.484,9,8.0,12,4,4,5
+H048,1,1b,ask,17,True,6.5,Check or improve my text or plan,9,0.735,,8.0,,1,4,3
+H049,1,1b,ask,18,True,7.0,Write a part of the text,10,0.402,,8.0,7,3,3,3
+H050,1,1b,think,17,True,8.0,Check or improve my text or plan,3,0.31,5,6.5,9,4,1,3
+H051,1,1b,think,18,True,5.0,Other,5,0.298,6,6.5,6,2,4,4
+H052,1,1b,ask,18,False,8.5,Write the whole text,9,0.852,,8.0,6,3,3,1
+H053,1,1b,ask,18,True,8.5,Write the whole text,9,0.916,,7.5,7,2,3,2
+H054,1,1b,ask,17,False,7.0,Explain or summarise the sources,10,0.658,,6.5,7,2,3,3
+H055,1,1b,think,16,False,5.5,Check or improve my text or plan,0,0.416,6,8.0,7,2,4,5
+H056,1,1b,ask,18,False,8.0,Write the whole text,11,0.745,,10.0,8,3,3,2
+H057,1,1b,think,16,True,6.5,Check or improve my text or plan,6,0.283,7,7.0,10,4,3,4
+H058,1,1b,ask,18,True,3.5,Write the whole text,12,0.536,,7.0,2,2,4,3
+H059,1,1b,ask,17,False,8.0,Write the whole text,11,0.885,,7.5,5,2,3,2
+H060,1,1b,ask,17,False,7.0,Write a part of the text,8,0.391,,8.0,5,3,4,3
+H061,2,2a,think,17,True,6.5,Check or improve my text or plan,4,0.348,5,7.0,9,4,3,4
+H062,2,2a,think,18,False,8.0,Write the whole text,4,0.188,6,6.0,9,5,5,5
+H063,2,2a,think,16,True,6.5,Check or improve my text or plan,5,0.168,5,6.5,8,2,4,4
+H064,2,2a,think,16,True,7.0,Check or improve my text or plan,4,0.234,5,6.0,8,5,4,5
+H065,2,2a,ask,16,True,7.0,Write the whole text,14,0.759,,7.0,5,2,3,3
+H066,2,2a,ask,16,False,5.5,Write a part of the text,6,0.539,,8.0,7,4,3,3
+H067,2,2a,ask,17,False,6.5,Check or improve my text or plan,13,0.543,,6.5,7,4,5,2
+H068,2,2a,think,18,False,7.5,Write a part of the text,2,0.232,9,9.0,10,3,4,5
+H069,2,2a,ask,17,True,6.0,Write the whole text,12,0.958,,7.0,4,3,4,2
+H070,2,2a,think,16,False,5.5,Check or improve my text or plan,4,0.448,5,6.5,6,3,3,4
+H071,2,2a,think,18,False,9.0,Explain or summarise the sources,3,0.298,8,8.5,8,4,5,4
+H072,2,2a,think,18,False,6.0,Other,3,0.307,6,8.5,9,3,1,3
+H073,2,2a,ask,17,False,7.0,Check or improve my text or plan,7,0.434,,7.0,9,1,3,3
+H074,2,2a,ask,16,True,5.5,Write the whole text,13,0.693,,6.5,4,2,5,1
+H075,2,2a,ask,17,False,9.0,Write a part of the text,4,0.462,,8.0,8,2,4,3
+H076,2,2a,think,17,True,10.0,Other,3,0.058,7,8.0,10,4,4,4
+H077,2,2a,think,17,False,6.5,Write the whole text,5,0.312,8,5.5,8,4,4,3
+H078,2,2a,think,18,False,6.5,Check or improve my text or plan,6,0.462,9,8.5,8,5,3,5
+H079,2,2a,ask,17,True,7.5,Explain or summarise the sources,7,0.425,,7.5,,4,4,2
+H080,2,2a,think,17,False,7.0,Other,4,0.138,6,6.0,8,3,3,5
+H081,2,2a,think,17,True,8.0,Other,3,0.358,9,8.0,11,3,4,3
+H082,2,2a,ask,17,False,6.5,Write the whole text,11,0.618,,6.0,5,2,5,3
+H083,2,2a,ask,17,False,6.0,Explain or summarise the sources,7,0.765,,7.5,6,2,3,3
+H084,2,2a,think,17,True,5.5,Check or improve my text or plan,1,0.232,3,6.5,6,3,5,4
+H085,2,2a,ask,17,True,4.5,Write a part of the text,7,0.658,,6.0,6,3,3,2
+H086,2,2a,ask,16,True,9.5,Write the whole text,13,0.895,,7.0,6,2,4,3
+H087,2,2a,ask,18,True,9.0,Write the whole text,8,0.856,,7.0,8,3,5,2
+H088,2,2a,ask,16,False,7.0,Write the whole text,12,0.754,,7.0,6,3,4,3
+H089,2,2a,think,17,True,6.5,Check or improve my text or plan,6,0.296,7,7.0,5,5,2,5
+H090,2,2a,ask,18,True,7.5,Check or improve my text or plan,5,0.526,,6.0,8,1,3,4
+H091,2,2b,ask,16,False,8.0,Write the whole text,11,0.623,,8.0,6,2,4,3
+H092,2,2b,think,17,True,8.0,Other,3,0.34,8,8.5,,4,5,4
+H093,2,2b,ask,17,True,4.5,Write the whole text,8,0.598,,4.5,3,4,2,2
+H094,2,2b,ask,18,True,6.0,Write the whole text,6,0.731,,7.0,5,4,4,3
+H095,2,2b,think,16,False,7.0,Write a part of the text,4,0.28,6,5.5,,3,3,5
+H096,2,2b,ask,17,True,5.0,Write the whole text,13,0.534,,6.5,3,2,5,4
+H097,2,2b,ask,17,True,5.0,Write the whole text,14,0.631,,5.5,6,1,4,4
+H098,2,2b,ask,18,False,6.0,Write the whole text,9,0.791,,7.0,4,2,3,3
+H099,2,2b,think,17,False,7.5,Explain or summarise the sources,2,0.499,4,6.0,6,2,2,5
+H100,2,2b,ask,17,False,6.0,Write the whole text,5,0.683,,5.5,6,3,5,2
+H101,2,2b,think,18,True,7.0,Check or improve my text or plan,6,0.0,4,8.5,9,3,3,5
+H102,2,2b,think,17,True,6.0,Write the whole text,7,0.717,8,7.5,8,4,2,5
+H103,2,2b,think,17,True,7.5,Check or improve my text or plan,6,0.258,7,6.5,10,3,3,4
+H104,2,2b,ask,17,False,6.0,Write a part of the text,7,0.492,,6.0,6,4,4,2
+H105,2,2b,ask,17,False,7.5,Write the whole text,7,0.593,,5.5,5,2,3,2
+H106,2,2b,think,16,False,7.5,Check or improve my text or plan,1,0.262,8,6.5,7,3,3,4
+H107,2,2b,think,16,True,5.5,Write the whole text,5,0.559,7,6.0,7,4,3,3
+H108,2,2b,think,17,True,7.0,Write a part of the text,3,0.334,5,6.0,11,2,3,5
+H109,2,2b,ask,16,False,5.5,Explain or summarise the sources,6,0.636,,6.0,6,2,3,2
+H110,2,2b,ask,17,False,6.0,Write the whole text,9,0.664,,5.5,,1,4,3
+H111,2,2b,think,16,True,5.0,Write a part of the text,1,0.46,3,7.5,6,5,3,4
+H112,2,2b,think,16,True,8.0,Check or improve my text or plan,5,0.428,7,7.5,10,4,3,4
+H113,2,2b,think,18,False,9.0,Check or improve my text or plan,4,0.512,9,6.5,9,3,4,2
+H114,2,2b,ask,17,True,5.0,Write a part of the text,8,0.541,,7.5,2,2,3,4
+H115,2,2b,ask,16,True,7.0,Other,5,0.541,,7.5,6,4,3,3
+H116,2,2b,ask,17,True,7.0,Write a part of the text,10,0.446,,6.5,8,4,4,4
+H117,2,2b,think,16,True,5.5,Other,5,0.384,3,6.0,4,3,3,5
+H118,2,2b,ask,16,False,8.0,Write the whole text,14,0.671,,6.5,5,3,3,1
+H119,2,2b,think,17,True,6.5,Check or improve my text or plan,3,0.1,3,6.5,6,3,2,4
+H120,2,2b,think,16,True,9.0,Write a part of the text,5,0.473,7,7.0,9,4,3,5
+H121,3,3a,think,17,False,5.5,Write a part of the text,2,0.386,4,6.5,7,4,3,3
+H122,3,3a,ask,17,False,4.5,Write the whole text,9,0.956,,5.0,7,2,4,3
+H123,3,3a,think,17,False,3.5,Write a part of the text,7,0.225,1,5.5,4,4,3,3
+H124,3,3a,think,16,True,7.0,Explain or summarise the sources,3,0.406,6,8.0,7,3,5,3
+H125,3,3a,think,18,True,8.5,Other,3,0.47,8,7.0,10,4,2,4
+H126,3,3a,think,17,True,6.5,Check or improve my text or plan,2,0.556,3,7.0,7,2,2,4
+H127,3,3a,think,16,True,5.5,Check or improve my text or plan,4,0.363,7,7.0,7,4,2,4
+H128,3,3a,ask,16,False,7.0,Write the whole text,5,0.783,,6.5,5,4,2,3
+H129,3,3a,think,18,False,5.0,Check or improve my text or plan,5,0.377,4,5.0,7,2,4,4
+H130,3,3a,ask,17,False,6.5,Write the whole text,8,0.76,,7.0,7,3,2,2
+H131,3,3a,ask,18,True,7.0,Explain or summarise the sources,6,0.761,,8.0,6,4,4,1
+H132,3,3a,think,18,True,7.5,Other,7,0.296,6,8.0,9,3,2,3
+H133,3,3a,ask,17,False,4.5,Write the whole text,13,0.874,,5.5,6,2,3,1
+H134,3,3a,think,18,False,6.0,Check or improve my text or plan,5,0.292,8,7.5,9,1,2,4
+H135,3,3a,think,17,False,6.5,Other,1,0.0,6,6.0,8,4,2,4
+H136,3,3a,think,17,True,8.0,Check or improve my text or plan,1,0.411,6,7.5,11,4,4,3
+H137,3,3a,ask,18,False,7.5,Write a part of the text,9,0.608,,8.0,7,2,3,2
+H138,3,3a,ask,16,True,7.0,Write the whole text,9,0.806,,7.5,8,3,2,3
+H139,3,3a,think,16,False,8.0,Check or improve my text or plan,7,0.278,7,6.5,,2,4,3
+H140,3,3a,think,16,False,8.5,Explain or summarise the sources,5,0.442,10,8.5,12,3,5,3
+H141,3,3a,think,18,True,5.0,Write a part of the text,6,0.272,2,4.5,7,4,4,4
+H142,3,3a,think,16,False,6.5,Write a part of the text,3,0.259,7,6.5,8,4,3,4
+H143,3,3a,ask,17,True,6.5,Write the whole text,10,0.874,,7.5,8,3,5,3
+H144,3,3a,ask,17,True,5.5,Write the whole text,11,0.781,,6.5,5,3,2,2
+H145,3,3a,ask,16,False,7.5,Explain or summarise the sources,7,0.29,,7.5,8,2,3,2
+H146,3,3a,ask,17,True,6.0,Write the whole text,11,0.777,,7.5,4,3,1,2
+H147,3,3a,ask,16,True,7.0,Other,7,0.452,,7.5,7,4,3,3
+H148,3,3a,ask,16,False,8.0,Explain or summarise the sources,12,0.594,,6.5,7,1,4,3
+H149,3,3a,ask,17,True,4.5,Write the whole text,3,0.775,,7.0,4,2,4,2
+H150,3,3a,ask,17,True,6.5,Write the whole text,9,0.941,,8.0,,2,4,1
+H151,3,3b,ask,16,True,8.0,Write the whole text,11,0.813,,8.5,4,3,3,4
+H152,3,3b,ask,18,False,7.5,Explain or summarise the sources,10,0.844,,7.5,7,2,4,2
+H153,3,3b,think,17,True,7.5,Explain or summarise the sources,5,0.227,6,8.0,8,4,1,3
+H154,3,3b,think,18,False,5.5,Write the whole text,6,0.4,3,6.5,6,5,3,4
+H155,3,3b,ask,17,True,7.5,Explain or summarise the sources,4,0.422,,7.0,5,3,2,1
+H156,3,3b,think,17,False,6.0,Other,2,0.056,6,7.0,11,2,3,5
+H157,3,3b,think,18,True,6.0,Check or improve my text or plan,1,0.258,8,7.5,8,3,3,4
+H158,3,3b,think,17,True,7.5,Check or improve my text or plan,6,0.321,7,7.0,10,2,3,3
+H159,3,3b,think,16,False,7.0,Check or improve my text or plan,4,0.195,8,7.0,9,2,2,5
+H160,3,3b,ask,18,True,7.5,Explain or summarise the sources,11,0.775,,7.0,5,4,4,1
+H161,3,3b,ask,17,True,8.0,Write the whole text,12,0.623,,8.0,7,3,5,2
+H162,3,3b,ask,17,True,7.5,Write the whole text,12,0.671,,6.5,5,2,4,3
+H163,3,3b,ask,16,True,6.0,Check or improve my text or plan,6,0.548,,7.5,6,2,3,3
+H164,3,3b,think,16,False,7.0,Explain or summarise the sources,4,0.217,7,7.0,8,4,4,4
+H165,3,3b,think,16,True,7.0,Write a part of the text,5,0.409,7,8.0,10,3,4,5
+H166,3,3b,ask,18,True,6.0,Write the whole text,11,0.934,,5.5,2,2,4,3
+H167,3,3b,think,18,True,8.0,Check or improve my text or plan,4,0.312,5,7.5,9,3,2,5
+H168,3,3b,ask,16,True,6.5,Write a part of the text,12,0.504,,7.5,8,1,4,4
+H169,3,3b,think,17,False,5.5,Check or improve my text or plan,4,0.236,5,6.5,5,3,3,5
+H170,3,3b,ask,16,True,5.5,Other,8,0.482,,7.5,6,2,3,3
+H171,3,3b,think,17,False,5.5,Write the whole text,3,0.517,4,8.0,7,4,3,3
+H172,3,3b,ask,16,False,6.5,Write the whole text,5,0.852,,7.5,5,1,4,2
+H173,3,3b,ask,18,True,8.0,Write the whole text,18,0.815,,8.5,7,2,3,2
+H174,3,3b,think,16,True,4.5,Check or improve my text or plan,5,0.165,3,6.0,5,2,4,3
+H175,3,3b,think,18,True,5.0,Check or improve my text or plan,1,0.459,3,6.0,6,4,5,4
+H176,3,3b,ask,17,True,8.0,Check or improve my text or plan,4,0.543,,9.5,6,2,5,2
+H177,3,3b,ask,18,False,8.0,Write the whole text,6,0.754,,8.5,,3,2,1
+H178,3,3b,think,17,False,5.5,Check or improve my text or plan,3,0.248,4,5.0,7,4,2,3
+H179,3,3b,ask,16,True,6.0,Write the whole text,8,0.843,,7.5,7,4,2,2
+H180,3,3b,think,17,True,7.0,Check or improve my text or plan,6,0.216,7,7.5,10,4,2,5
+H181,4,4a,ask,17,False,5.5,Check or improve my text or plan,4,0.57,,6.0,6,2,4,2
+H182,4,4a,ask,17,True,6.0,Write the whole text,8,0.795,,7.5,1,3,4,2
+H183,4,4a,ask,17,False,6.5,Write the whole text,9,0.886,,6.5,8,4,3,2
+H184,4,4a,think,17,True,6.0,Explain or summarise the sources,6,0.097,4,7.5,7,4,3,4
+H185,4,4a,think,17,False,6.5,Check or improve my text or plan,0,0.193,3,5.0,4,2,4,4
+H186,4,4a,ask,16,False,8.5,Write the whole text,10,0.797,,7.0,9,3,4,3
+H187,4,4a,ask,17,True,7.5,Write the whole text,9,0.876,,7.5,3,2,3,2
+H188,4,4a,think,18,True,7.0,Check or improve my text or plan,3,0.118,7,7.5,8,2,3,5
+H189,4,4a,ask,16,False,4.5,Write the whole text,11,0.8,,6.0,4,2,5,3
+H190,4,4a,think,18,True,5.0,Write a part of the text,3,0.602,4,8.0,8,4,3,4
+H191,4,4a,ask,16,True,7.0,Check or improve my text or plan,10,0.434,,6.0,4,3,3,3
+H192,4,4a,think,17,True,5.0,Other,4,0.474,6,8.0,7,4,5,4
+H193,4,4a,ask,18,True,6.5,Write the whole text,10,0.719,,7.0,4,3,4,3
+H194,4,4a,ask,16,True,7.0,Write a part of the text,7,0.432,,6.0,4,4,4,3
+H195,4,4a,think,17,True,6.5,Other,6,0.307,6,7.0,9,2,4,5
+H196,4,4a,think,18,False,8.5,Write a part of the text,5,0.246,10,8.0,,3,2,4
+H197,4,4a,ask,17,True,5.5,Explain or summarise the sources,8,0.809,,7.0,3,2,2,2
+H198,4,4a,think,16,True,6.5,Check or improve my text or plan,1,0.408,5,4.5,6,2,5,3
+H199,4,4a,think,17,False,6.0,Write a part of the text,0,0.366,7,6.5,5,3,3,4
+H200,4,4a,think,16,False,6.5,Explain or summarise the sources,3,0.383,5,7.0,,2,3,3
+H201,4,4a,ask,18,True,6.5,Write the whole text,4,0.868,,9.0,4,1,5,4
+H202,4,4a,ask,17,True,8.0,Write the whole text,8,0.603,,7.5,8,2,2,2
+H203,4,4a,ask,18,True,4.0,Write the whole text,14,0.818,,6.5,5,2,5,4
+H204,4,4a,ask,17,True,7.5,Check or improve my text or plan,14,0.511,,5.5,6,2,3,2
+H205,4,4a,ask,18,False,6.5,Write the whole text,9,0.956,,8.0,4,3,3,3
+H206,4,4a,think,16,False,5.5,Write the whole text,5,0.348,4,6.5,9,4,5,3
+H207,4,4a,think,18,False,8.0,Check or improve my text or plan,2,0.408,7,8.5,10,4,3,2
+H208,4,4a,think,17,False,7.5,Other,3,0.333,5,8.0,9,3,3,3
+H209,4,4a,think,16,False,6.0,Check or improve my text or plan,6,0.227,5,6.5,6,4,3,3
+H210,4,4a,think,16,True,7.0,Other,2,0.291,7,7.0,9,3,4,4
+H211,4,4b,ask,17,True,6.0,Write the whole text,14,1.0,,6.0,5,3,3,2
+H212,4,4b,ask,16,False,7.5,Write the whole text,7,0.716,,7.5,8,1,4,2
+H213,4,4b,ask,17,False,6.5,Write the whole text,10,0.877,,6.0,7,1,4,2
+H214,4,4b,think,17,False,6.5,Check or improve my text or plan,4,0.414,6,8.5,7,3,4,5
+H215,4,4b,think,18,False,7.5,Write a part of the text,6,0.452,8,7.5,10,4,3,4
+H216,4,4b,ask,17,False,5.0,Write the whole text,8,0.815,,7.5,5,4,3,2
+H217,4,4b,ask,17,False,8.0,Explain or summarise the sources,10,0.476,,8.0,9,2,3,4
+H218,4,4b,think,16,False,7.0,Check or improve my text or plan,5,0.416,5,8.0,9,3,5,4
+H219,4,4b,think,17,True,6.5,Check or improve my text or plan,7,0.193,3,7.5,8,2,2,5
+H220,4,4b,ask,17,False,7.0,Write the whole text,9,0.961,,7.5,6,3,3,3
+H221,4,4b,ask,17,False,7.5,Write a part of the text,4,0.419,,6.5,8,4,4,2
+H222,4,4b,ask,17,True,7.0,Write the whole text,16,0.835,,5.5,7,1,5,3
+H223,4,4b,think,17,False,7.0,Explain or summarise the sources,5,0.214,6,7.5,9,5,4,2
+H224,4,4b,think,18,True,6.0,Other,6,0.114,7,7.0,12,3,4,5
+H225,4,4b,think,17,True,6.0,Write a part of the text,6,0.447,8,6.0,8,3,2,4
+H226,4,4b,think,17,True,6.5,Check or improve my text or plan,0,0.339,9,6.5,8,3,4,4
+H227,4,4b,think,17,True,4.5,Check or improve my text or plan,2,0.266,2,6.0,7,4,3,4
+H228,4,4b,ask,16,True,7.5,Write the whole text,12,1.0,,6.5,6,3,3,1
+H229,4,4b,think,17,True,8.5,Check or improve my text or plan,3,0.386,7,7.0,7,4,3,4
+H230,4,4b,ask,17,True,6.0,Write the whole text,8,0.62,,7.5,5,3,3,3
+H231,4,4b,think,16,True,7.0,Check or improve my text or plan,4,0.37,7,7.0,8,4,2,3
+H232,4,4b,ask,16,True,5.5,Explain or summarise the sources,9,0.505,,7.0,6,3,4,3
+H233,4,4b,think,17,False,9.0,Write the whole text,7,0.556,10,7.0,11,5,4,3
+H234,4,4b,ask,16,False,4.5,Write the whole text,10,0.846,,7.0,5,2,4,2
+H235,4,4b,think,18,True,6.0,Explain or summarise the sources,0,0.375,7,6.5,10,2,3,4
+H236,4,4b,think,17,True,9.0,Check or improve my text or plan,3,0.51,9,6.5,11,1,3,5
+H237,4,4b,ask,17,True,6.0,Other,8,0.433,,6.0,8,1,3,2
+H238,4,4b,think,16,False,5.5,Other,3,0.297,4,6.5,5,3,3,4
+H239,4,4b,ask,16,False,5.5,Write the whole text,9,0.716,,7.5,5,2,3,2
+H240,4,4b,ask,16,False,5.5,Write the whole text,10,0.933,,7.5,6,3,4,2

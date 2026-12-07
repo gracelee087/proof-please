@@ -1,0 +1,8532 @@
+{
+ "shops": {
+  "caption": "The twelve shops and their 180 desk jobs.",
+  "header": [
+   "Shop",
+   "Staff",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "Mean minutes"
+  ],
+  "rows": [
+   [
+    "Bakery 1",
+    "9",
+    "3",
+    "5",
+    "3",
+    "4",
+    "38"
+   ],
+   [
+    "Bakery 2",
+    "7",
+    "3",
+    "5",
+    "5",
+    "2",
+    "42"
+   ],
+   [
+    "Bakery 3",
+    "12",
+    "3",
+    "4",
+    "4",
+    "4",
+    "46"
+   ],
+   [
+    "Bike shop 1",
+    "5",
+    "2",
+    "5",
+    "4",
+    "4",
+    "59"
+   ],
+   [
+    "Bike shop 2",
+    "4",
+    "3",
+    "5",
+    "5",
+    "2",
+    "79"
+   ],
+   [
+    "Print shop",
+    "6",
+    "2",
+    "4",
+    "4",
+    "5",
+    "50"
+   ],
+   [
+    "Book shop 1",
+    "5",
+    "3",
+    "5",
+    "4",
+    "3",
+    "42"
+   ],
+   [
+    "Book shop 2",
+    "3",
+    "3",
+    "5",
+    "5",
+    "2",
+    "56"
+   ],
+   [
+    "Florist",
+    "4",
+    "2",
+    "5",
+    "5",
+    "3",
+    "43"
+   ],
+   [
+    "Boat hire",
+    "8",
+    "3",
+    "5",
+    "4",
+    "3",
+    "44"
+   ],
+   [
+    "Tailor",
+    "2",
+    "2",
+    "5",
+    "4",
+    "4",
+    "58"
+   ],
+   [
+    "Pet shop",
+    "4",
+    "2",
+    "5",
+    "5",
+    "3",
+    "44"
+   ],
+   [
+    "All twelve shops",
+    "69",
+    "31",
+    "58",
+    "52",
+    "39",
+    "50"
+   ]
+  ],
+  "note": "Staff: people who worked in the shop in the trial week. Mean minutes: the time the shop worker needed for a job, from the job diary."
+ },
+ "agents": {
+  "caption": "Jobs that the shop owner would use without fixing, by who made the result.",
+  "header": [
+   "Result made by",
+   "Accepted",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Shop worker (reference)",
+    "171 of 180",
+    "95.0 (90.8 to 97.3)"
+   ],
+   [
+    "Agent A",
+    "6 of 180",
+    "3.3 (1.5 to 7.1)"
+   ],
+   [
+    "Agent B",
+    "4 of 180",
+    "2.2 (0.9 to 5.6)"
+   ],
+   [
+    "Agent C",
+    "3 of 180",
+    "1.7 (0.6 to 4.8)"
+   ],
+   [
+    "Agent D",
+    "3 of 180",
+    "1.7 (0.6 to 4.8)"
+   ],
+   [
+    "Agent E",
+    "2 of 180",
+    "1.1 (0.3 to 4.0)"
+   ],
+   [
+    "Agent F",
+    "0 of 180",
+    "0.0 (0.0 to 2.1)"
+   ],
+   [
+    "Any of the six agents",
+    "12 of 180",
+    "6.7 (3.9 to 11.3)"
+   ]
+  ],
+  "note": "The owners judged all seven results of a job side by side without knowing who had made them. Intervals: Wilson score method."
+ },
+ "types": {
+  "caption": "Accepted results by job type and agent.",
+  "header": [
+   "Job type",
+   "Jobs",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "Any agent"
+  ],
+  "rows": [
+   [
+    "Writing",
+    "31",
+    "6",
+    "3",
+    "2",
+    "3",
+    "1",
+    "0",
+    "10 (32.3%)"
+   ],
+   [
+    "Tables and numbers",
+    "58",
+    "0",
+    "1",
+    "1",
+    "0",
+    "1",
+    "0",
+    "2 (3.4%)"
+   ],
+   [
+    "Planning",
+    "52",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0 (0.0%)"
+   ],
+   [
+    "Several files",
+    "39",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0 (0.0%)"
+   ],
+   [
+    "All jobs",
+    "180",
+    "6",
+    "4",
+    "3",
+    "3",
+    "2",
+    "0",
+    "12 (6.7%)"
+   ]
+  ],
+  "note": "Cells give the number of jobs of that type for which the agent's result was accepted."
+ },
+ "failures": {
+  "caption": "Why results were not accepted: the main reason, by job type.",
+  "header": [
+   "Job type",
+   "Results not accepted",
+   "Not complete",
+   "Misread the request",
+   "File broken",
+   "Other"
+  ],
+  "rows": [
+   [
+    "Writing",
+    "171",
+    "40 (23%)",
+    "88 (51%)",
+    "10 (6%)",
+    "33 (19%)"
+   ],
+   [
+    "Tables and numbers",
+    "345",
+    "150 (43%)",
+    "105 (30%)",
+    "70 (20%)",
+    "20 (6%)"
+   ],
+   [
+    "Planning",
+    "312",
+    "140 (45%)",
+    "112 (36%)",
+    "45 (14%)",
+    "15 (5%)"
+   ],
+   [
+    "Several files",
+    "234",
+    "105 (45%)",
+    "45 (19%)",
+    "77 (33%)",
+    "7 (3%)"
+   ],
+   [
+    "All types",
+    "1062",
+    "435 (41.0%)",
+    "350 (33.0%)",
+    "202 (19.0%)",
+    "75 (7.1%)"
+   ]
+  ],
+  "note": "Other: the agent made up facts that the shop had not given (48) or the run ended without a result (27)."
+ },
+ "cost": {
+  "caption": "Working time and cost of the agents and the shop workers.",
+  "header": [
+   "Who",
+   "Median minutes per job",
+   "Median cost per job (crowns)",
+   "Cost of all 180 jobs",
+   "Cost per accepted job",
+   "Runs ended without result"
+  ],
+  "rows": [
+   [
+    "Agent A",
+    "20",
+    "2.20",
+    "465",
+    "77",
+    "1"
+   ],
+   [
+    "Agent B",
+    "16",
+    "1.10",
+    "235",
+    "59",
+    "8"
+   ],
+   [
+    "Agent C",
+    "24",
+    "3.68",
+    "764",
+    "255",
+    "2"
+   ],
+   [
+    "Agent D",
+    "14",
+    "0.67",
+    "137",
+    "46",
+    "7"
+   ],
+   [
+    "Agent E",
+    "30",
+    "5.00",
+    "1023",
+    "511",
+    "5"
+   ],
+   [
+    "Agent F",
+    "8",
+    "0.30",
+    "62",
+    "no job accepted",
+    "4"
+   ],
+   [
+    "Shop workers",
+    "41",
+    "12.30",
+    "2703",
+    "16",
+    "0"
+   ]
+  ],
+  "note": "Agent cost: what the maker charged for the run; for the two open systems (D and F), the rent of the computers that ran them. Worker cost: the worker's minutes at 18 crowns per hour, the mean wage in the twelve shops."
+ },
+ "judges": {
+  "caption": "Owner and second judge on the same agent results.",
+  "header": [
+   "",
+   "Second judge: accept",
+   "Second judge: not accept",
+   "Total"
+  ],
+  "rows": [
+   [
+    "Owner: accept",
+    "6",
+    "3",
+    "9"
+   ],
+   [
+    "Owner: not accept",
+    "3",
+    "204",
+    "207"
+   ],
+   [
+    "Total",
+    "9",
+    "207",
+    "216"
+   ]
+  ],
+  "note": "Agreement 210 of 216 (97.2%); Cohen's kappa 0.65. The sample is 36 jobs with all six agent results each."
+ },
+ "jobs": {
+  "caption": "All 180 jobs of the trial.",
+  "header": [
+   "Job",
+   "Shop",
+   "What the shop asked for",
+   "Type",
+   "Minutes",
+   "Worker",
+   "Agents accepted"
+  ],
+  "rows": [
+   [
+    "B1-01",
+    "Bakery 1",
+    "Sign for the door: closed on Monday for repairs",
+    "W",
+    "6",
+    "yes",
+    "ABC"
+   ],
+   [
+    "B1-02",
+    "Bakery 1",
+    "Reply to a customer who asks whether the rye bread contains nuts",
+    "W",
+    "9",
+    "yes",
+    "ABD"
+   ],
+   [
+    "B1-03",
+    "Bakery 1",
+    "Price list for the spring cakes",
+    "T",
+    "12",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-04",
+    "Bakery 1",
+    "Weekly flour order from two suppliers",
+    "P",
+    "51",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-05",
+    "Bakery 1",
+    "Shift plan for six staff, with one person on holiday",
+    "P",
+    "41",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-06",
+    "Bakery 1",
+    "Cash book for the week",
+    "T",
+    "22",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-07",
+    "Bakery 1",
+    "Allergy table for 24 products",
+    "T",
+    "33",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-08",
+    "Bakery 1",
+    "Order form for a wedding cake, filled in from a phone note",
+    "M",
+    "88",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-09",
+    "Bakery 1",
+    "Menu card with photos for the cafe corner",
+    "M",
+    "72",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-10",
+    "Bakery 1",
+    "Advert text for the local paper",
+    "W",
+    "29",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-11",
+    "Bakery 1",
+    "Plan for the oven cleaning day",
+    "P",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-12",
+    "Bakery 1",
+    "Invoice for a cafe that buys bread every day",
+    "T",
+    "20",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-13",
+    "Bakery 1",
+    "List of products that sold out before noon, with the reason",
+    "T",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-14",
+    "Bakery 1",
+    "Letter to the landlord about the broken window, with photos and a repair quote",
+    "M",
+    "45",
+    "yes",
+    "none"
+   ],
+   [
+    "B1-15",
+    "Bakery 1",
+    "Holiday opening times for the shop page and the window",
+    "M",
+    "59",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-01",
+    "Bakery 2",
+    "Reply to a complaint about a burnt loaf",
+    "W",
+    "40",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-02",
+    "Bakery 2",
+    "Price labels for the new rolls",
+    "T",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-03",
+    "Bakery 2",
+    "Plan for delivering bread to three schools",
+    "P",
+    "50",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-04",
+    "Bakery 2",
+    "Shift plan with two new trainees",
+    "P",
+    "94",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-05",
+    "Bakery 2",
+    "Stock count of packaging",
+    "T",
+    "39",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-06",
+    "Bakery 2",
+    "Order of butter and eggs for a holiday week",
+    "P",
+    "66",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-07",
+    "Bakery 2",
+    "Recipe card scaled from 20 to 140 pieces",
+    "T",
+    "23",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-08",
+    "Bakery 2",
+    "Card for the shop's tenth birthday party",
+    "W",
+    "14",
+    "yes",
+    "D"
+   ],
+   [
+    "B2-09",
+    "Bakery 2",
+    "Monthly sales table from the till printouts",
+    "T",
+    "36",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-10",
+    "Bakery 2",
+    "Form for the food safety check, with temperature records",
+    "M",
+    "13",
+    "no",
+    "none"
+   ],
+   [
+    "B2-11",
+    "Bakery 2",
+    "Booking list for a baking course",
+    "P",
+    "68",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-12",
+    "Bakery 2",
+    "Photo post for the shop page about a new cake",
+    "M",
+    "38",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-13",
+    "Bakery 2",
+    "Cost of each cake from the ingredient prices",
+    "T",
+    "31",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-14",
+    "Bakery 2",
+    "Reminder to a customer who pays late",
+    "W",
+    "31",
+    "yes",
+    "none"
+   ],
+   [
+    "B2-15",
+    "Bakery 2",
+    "Plan for the summer staff party",
+    "P",
+    "64",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-01",
+    "Bakery 3",
+    "Short text for the bread of the week",
+    "W",
+    "12",
+    "yes",
+    "B"
+   ],
+   [
+    "B3-02",
+    "Bakery 3",
+    "Weekly order of flour and seeds",
+    "P",
+    "122",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-03",
+    "Bakery 3",
+    "Price list after the flour price rose",
+    "T",
+    "39",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-04",
+    "Bakery 3",
+    "Shift plan for the night bakers",
+    "P",
+    "42",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-05",
+    "Bakery 3",
+    "Table of waste per day",
+    "T",
+    "35",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-06",
+    "Bakery 3",
+    "Sign about the new card machine",
+    "W",
+    "11",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-07",
+    "Bakery 3",
+    "Catering offer for an office breakfast for 40 people",
+    "M",
+    "52",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-08",
+    "Bakery 3",
+    "Bank transfer list for suppliers",
+    "T",
+    "82",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-09",
+    "Bakery 3",
+    "Plan for a stall at the harbor market",
+    "P",
+    "44",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-10",
+    "Bakery 3",
+    "Updated product list for the delivery service",
+    "M",
+    "17",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-11",
+    "Bakery 3",
+    "Reply to a job applicant",
+    "W",
+    "9",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-12",
+    "Bakery 3",
+    "Hours sheet for the payroll office",
+    "T",
+    "20",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-13",
+    "Bakery 3",
+    "Repair booking for the dough mixer",
+    "P",
+    "100",
+    "yes",
+    "none"
+   ],
+   [
+    "B3-14",
+    "Bakery 3",
+    "Spring festival orders from 60 handwritten slips",
+    "M",
+    "48",
+    "no",
+    "none"
+   ],
+   [
+    "B3-15",
+    "Bakery 3",
+    "Energy bills of two years compared, from 24 scanned bills",
+    "M",
+    "64",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-01",
+    "Bike shop 1",
+    "Reply to a customer who asks when the repair will be done",
+    "W",
+    "18",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-02",
+    "Bike shop 1",
+    "Price list for repairs",
+    "T",
+    "62",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-03",
+    "Bike shop 1",
+    "Repair schedule for the week, 34 bikes",
+    "P",
+    "55",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-04",
+    "Bike shop 1",
+    "Order of spare parts from three catalogues",
+    "P",
+    "73",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-05",
+    "Bike shop 1",
+    "Stock list of tyres and tubes",
+    "T",
+    "24",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-06",
+    "Bike shop 1",
+    "Advert for second-hand bikes with photos",
+    "M",
+    "94",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-07",
+    "Bike shop 1",
+    "Rental bookings for a school trip",
+    "P",
+    "38",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-08",
+    "Bike shop 1",
+    "Invoice for a repair with parts and hours",
+    "T",
+    "17",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-09",
+    "Bike shop 1",
+    "Guarantee papers for a new e-bike, from the maker's form and the sales slip",
+    "M",
+    "69",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-10",
+    "Bike shop 1",
+    "Monthly table of sales and repair hours",
+    "T",
+    "63",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-11",
+    "Bike shop 1",
+    "Text for a flyer about a bike safety course",
+    "W",
+    "27",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-12",
+    "Bike shop 1",
+    "Plan for the spring opening hours and staff",
+    "P",
+    "59",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-13",
+    "Bike shop 1",
+    "Insurance claim for a stolen rental bike",
+    "M",
+    "144",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-14",
+    "Bike shop 1",
+    "Table of used bikes bought and sold",
+    "T",
+    "23",
+    "yes",
+    "none"
+   ],
+   [
+    "K1-15",
+    "Bike shop 1",
+    "Return form for a faulty battery to the maker",
+    "M",
+    "120",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-01",
+    "Bike shop 2",
+    "Sign: workshop closed this afternoon",
+    "W",
+    "5",
+    "yes",
+    "AD"
+   ],
+   [
+    "K2-02",
+    "Bike shop 2",
+    "Repair price estimate from a photo note",
+    "T",
+    "24",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-03",
+    "Bike shop 2",
+    "Workshop plan for two mechanics",
+    "P",
+    "76",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-04",
+    "Bike shop 2",
+    "Order of parts for 12 waiting repairs",
+    "P",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-05",
+    "Bike shop 2",
+    "Stock count of bells, lights and locks",
+    "T",
+    "13",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-06",
+    "Bike shop 2",
+    "Reply to a bad review on the shop page",
+    "W",
+    "23",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-07",
+    "Bike shop 2",
+    "Table of rental income per bike",
+    "T",
+    "9",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-08",
+    "Bike shop 2",
+    "Plan for a bike check day at a school",
+    "P",
+    "39",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-09",
+    "Bike shop 2",
+    "Price tags for 30 used bikes",
+    "T",
+    "44",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-10",
+    "Bike shop 2",
+    "New page for the shop site with service prices",
+    "M",
+    "25",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-11",
+    "Bike shop 2",
+    "Booking list for the repair course",
+    "P",
+    "75",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-12",
+    "Bike shop 2",
+    "Letter to customers about a recall of a part",
+    "W",
+    "43",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-13",
+    "Bike shop 2",
+    "Cash book for the week",
+    "T",
+    "15",
+    "yes",
+    "none"
+   ],
+   [
+    "K2-14",
+    "Bike shop 2",
+    "Tax form for the quarter, with receipts",
+    "M",
+    "540",
+    "no",
+    "none"
+   ],
+   [
+    "K2-15",
+    "Bike shop 2",
+    "Shift plan for the summer",
+    "P",
+    "226",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-01",
+    "Print shop",
+    "Price offer for 500 wedding cards",
+    "T",
+    "48",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-02",
+    "Print shop",
+    "Check list for a customer's flyer before printing",
+    "M",
+    "50",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-03",
+    "Print shop",
+    "Print schedule for the week, 27 orders",
+    "P",
+    "77",
+    "no",
+    "none"
+   ],
+   [
+    "P1-04",
+    "Print shop",
+    "Paper order for the month",
+    "P",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-05",
+    "Print shop",
+    "Reply to a customer whose colours look wrong",
+    "W",
+    "25",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-06",
+    "Print shop",
+    "Layout of a club newsletter from a text file and 12 photos",
+    "M",
+    "52",
+    "no",
+    "none"
+   ],
+   [
+    "P1-07",
+    "Print shop",
+    "Invoice for a school that printed reports",
+    "T",
+    "92",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-08",
+    "Print shop",
+    "Table of ink use per machine",
+    "T",
+    "28",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-09",
+    "Print shop",
+    "Plan for the machine service visit",
+    "P",
+    "35",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-10",
+    "Print shop",
+    "Text for the shop window about fast printing",
+    "W",
+    "24",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-11",
+    "Print shop",
+    "Menu card for a cafe from a handwritten draft",
+    "M",
+    "59",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-12",
+    "Print shop",
+    "Monthly sales table by customer",
+    "T",
+    "15",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-13",
+    "Print shop",
+    "Poster for a concert, from a phone photo and a text",
+    "M",
+    "42",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-14",
+    "Print shop",
+    "Staff plan for a large print order before the city vote",
+    "P",
+    "74",
+    "yes",
+    "none"
+   ],
+   [
+    "P1-15",
+    "Print shop",
+    "Delivery notes for 9 offices, with addresses from e-mails",
+    "M",
+    "76",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-01",
+    "Book shop 1",
+    "Short review text for the book table",
+    "W",
+    "12",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-02",
+    "Book shop 1",
+    "Order of school books for a class list",
+    "P",
+    "13",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-03",
+    "Book shop 1",
+    "Stock list for the travel books",
+    "T",
+    "38",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-04",
+    "Book shop 1",
+    "Reply to a customer who wants a book that is out of print",
+    "W",
+    "10",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-05",
+    "Book shop 1",
+    "Plan for a reading evening with a writer",
+    "P",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-06",
+    "Book shop 1",
+    "Price stickers after a publisher changed its prices",
+    "T",
+    "48",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-07",
+    "Book shop 1",
+    "Monthly sales table by subject",
+    "T",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-08",
+    "Book shop 1",
+    "Newsletter with eight new books and their covers",
+    "M",
+    "81",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-09",
+    "Book shop 1",
+    "Returns list to two publishers",
+    "T",
+    "31",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-10",
+    "Book shop 1",
+    "Shift plan for the Saturday staff",
+    "P",
+    "48",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-11",
+    "Book shop 1",
+    "Table of customer orders that are late",
+    "T",
+    "67",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-12",
+    "Book shop 1",
+    "Poster for the children's reading hour",
+    "M",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-13",
+    "Book shop 1",
+    "Letter to a school about a book order",
+    "W",
+    "37",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-14",
+    "Book shop 1",
+    "Inventory of the second-hand shelf from photos of the shelves",
+    "M",
+    "90",
+    "yes",
+    "none"
+   ],
+   [
+    "O1-15",
+    "Book shop 1",
+    "Plan for the window display",
+    "P",
+    "43",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-01",
+    "Book shop 2",
+    "Reply about a damaged parcel",
+    "W",
+    "18",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-02",
+    "Book shop 2",
+    "Stock order for the next month",
+    "P",
+    "235",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-03",
+    "Book shop 2",
+    "Price list for gift wrapping and delivery",
+    "T",
+    "65",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-04",
+    "Book shop 2",
+    "Event plan for a poetry night",
+    "P",
+    "13",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-05",
+    "Book shop 2",
+    "Sales table for the last quarter",
+    "T",
+    "46",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-06",
+    "Book shop 2",
+    "Reading list for a book club",
+    "W",
+    "26",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-07",
+    "Book shop 2",
+    "Shop page update with opening times and events",
+    "M",
+    "41",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-08",
+    "Book shop 2",
+    "Table of books that did not sell in a year",
+    "T",
+    "18",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-09",
+    "Book shop 2",
+    "Shift plan with a student helper",
+    "P",
+    "58",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-10",
+    "Book shop 2",
+    "Invoice for a library",
+    "T",
+    "29",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-11",
+    "Book shop 2",
+    "Text for the shop's social page",
+    "W",
+    "9",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-12",
+    "Book shop 2",
+    "Tax receipts sorted for the accountant",
+    "M",
+    "95",
+    "no",
+    "none"
+   ],
+   [
+    "O2-13",
+    "Book shop 2",
+    "Order of book bags with the shop sign printed on them",
+    "P",
+    "61",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-14",
+    "Book shop 2",
+    "Cash book for the week",
+    "T",
+    "43",
+    "yes",
+    "none"
+   ],
+   [
+    "O2-15",
+    "Book shop 2",
+    "Plan for moving the shelves",
+    "P",
+    "78",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-01",
+    "Florist",
+    "Card texts for 14 bouquets",
+    "W",
+    "28",
+    "yes",
+    "C"
+   ],
+   [
+    "F1-02",
+    "Florist",
+    "Order of flowers from the market for the week",
+    "P",
+    "22",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-03",
+    "Florist",
+    "Price list for wedding flowers",
+    "T",
+    "27",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-04",
+    "Florist",
+    "Delivery route for 18 deliveries",
+    "P",
+    "44",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-05",
+    "Florist",
+    "Offer for the flowers of a funeral",
+    "M",
+    "74",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-06",
+    "Florist",
+    "Table of flowers thrown away",
+    "T",
+    "21",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-07",
+    "Florist",
+    "Plan for the shop during a staff illness",
+    "P",
+    "24",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-08",
+    "Florist",
+    "Reply to a customer who wants a refund",
+    "W",
+    "14",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-09",
+    "Florist",
+    "Invoice for a hotel with weekly flowers",
+    "T",
+    "19",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-10",
+    "Florist",
+    "Photo post of a new bouquet",
+    "M",
+    "52",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-11",
+    "Florist",
+    "Plan for the orders before Mothers' Day",
+    "P",
+    "54",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-12",
+    "Florist",
+    "Stock list of vases and ribbons",
+    "T",
+    "21",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-13",
+    "Florist",
+    "Price signs for the outside display",
+    "T",
+    "22",
+    "yes",
+    "BC"
+   ],
+   [
+    "F1-14",
+    "Florist",
+    "Booking list for a flower course",
+    "P",
+    "66",
+    "yes",
+    "none"
+   ],
+   [
+    "F1-15",
+    "Florist",
+    "Wedding order summary from e-mails and a sketch",
+    "M",
+    "151",
+    "no",
+    "none"
+   ],
+   [
+    "H1-01",
+    "Boat hire",
+    "Booking plan for 40 boats on a busy weekend",
+    "P",
+    "65",
+    "no",
+    "none"
+   ],
+   [
+    "H1-02",
+    "Boat hire",
+    "Price list for the new season",
+    "T",
+    "20",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-03",
+    "Boat hire",
+    "Reply to a customer who asks about bad weather",
+    "W",
+    "11",
+    "yes",
+    "E"
+   ],
+   [
+    "H1-04",
+    "Boat hire",
+    "Safety sheet for renters, from the old sheet and the new harbor rules",
+    "M",
+    "87",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-05",
+    "Boat hire",
+    "Repair plan for five boats",
+    "P",
+    "52",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-06",
+    "Boat hire",
+    "Table of fuel use per boat",
+    "T",
+    "23",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-07",
+    "Boat hire",
+    "Staff plan for the summer",
+    "P",
+    "65",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-08",
+    "Boat hire",
+    "Invoice for a company outing",
+    "T",
+    "60",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-09",
+    "Boat hire",
+    "Sign about life jackets",
+    "W",
+    "8",
+    "yes",
+    "A"
+   ],
+   [
+    "H1-10",
+    "Boat hire",
+    "Insurance form for a damaged boat",
+    "M",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-11",
+    "Boat hire",
+    "Monthly bookings table",
+    "T",
+    "19",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-12",
+    "Boat hire",
+    "Plan for a school group visit",
+    "P",
+    "65",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-13",
+    "Boat hire",
+    "Text for the booking page",
+    "W",
+    "9",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-14",
+    "Boat hire",
+    "Deposit list of renters",
+    "T",
+    "51",
+    "yes",
+    "none"
+   ],
+   [
+    "H1-15",
+    "Boat hire",
+    "Harbor permit renewal with five attachments",
+    "M",
+    "63",
+    "no",
+    "none"
+   ],
+   [
+    "T1-01",
+    "Tailor",
+    "Reply to a customer about a late suit",
+    "W",
+    "12",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-02",
+    "Tailor",
+    "Price list for repairs",
+    "T",
+    "39",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-03",
+    "Tailor",
+    "Work plan for 22 orders",
+    "P",
+    "75",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-04",
+    "Tailor",
+    "Order of cloth and thread",
+    "P",
+    "59",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-05",
+    "Tailor",
+    "Measurement sheet for a suit from a phone note and a sketch",
+    "M",
+    "188",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-06",
+    "Tailor",
+    "Invoice for a theatre with costumes",
+    "T",
+    "33",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-07",
+    "Tailor",
+    "Sign for the holiday break",
+    "W",
+    "5",
+    "yes",
+    "A"
+   ],
+   [
+    "T1-08",
+    "Tailor",
+    "Plan for a wedding party with seven suits",
+    "P",
+    "20",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-09",
+    "Tailor",
+    "Table of hours per order",
+    "T",
+    "18",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-10",
+    "Tailor",
+    "Offer for school uniforms with a size table",
+    "M",
+    "114",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-11",
+    "Tailor",
+    "Customer card list updated",
+    "T",
+    "23",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-12",
+    "Tailor",
+    "Plan for a sewing course",
+    "P",
+    "36",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-13",
+    "Tailor",
+    "Monthly cash book",
+    "T",
+    "100",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-14",
+    "Tailor",
+    "Photo post of a finished dress",
+    "M",
+    "90",
+    "yes",
+    "none"
+   ],
+   [
+    "T1-15",
+    "Tailor",
+    "Letter to a supplier about a wrong delivery, with the delivery note and photos",
+    "M",
+    "62",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-01",
+    "Pet shop",
+    "Reply to a question about rabbit food",
+    "W",
+    "27",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-02",
+    "Pet shop",
+    "Order of animal food for the month",
+    "P",
+    "72",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-03",
+    "Pet shop",
+    "Price labels for 40 products",
+    "T",
+    "26",
+    "yes",
+    "E"
+   ],
+   [
+    "D1-04",
+    "Pet shop",
+    "Feeding plan for the shop's fish and birds",
+    "P",
+    "34",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-05",
+    "Pet shop",
+    "Stock list of food that expires soon",
+    "T",
+    "32",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-06",
+    "Pet shop",
+    "Plan for the vet visit day",
+    "P",
+    "36",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-07",
+    "Pet shop",
+    "Shift plan with weekend cover",
+    "P",
+    "63",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-08",
+    "Pet shop",
+    "Invoice for an animal shelter",
+    "T",
+    "42",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-09",
+    "Pet shop",
+    "Sign about the new opening hours",
+    "W",
+    "6",
+    "yes",
+    "A"
+   ],
+   [
+    "D1-10",
+    "Pet shop",
+    "Table of sales per animal group",
+    "T",
+    "45",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-11",
+    "Pet shop",
+    "Care sheet for new hamster owners, from notes",
+    "M",
+    "74",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-12",
+    "Pet shop",
+    "Booking list for dog washing",
+    "P",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-13",
+    "Pet shop",
+    "Returns list to a supplier",
+    "T",
+    "57",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-14",
+    "Pet shop",
+    "Advert with photos of a new aquarium",
+    "M",
+    "60",
+    "yes",
+    "none"
+   ],
+   [
+    "D1-15",
+    "Pet shop",
+    "Animal health records for the city check",
+    "M",
+    "26",
+    "yes",
+    "none"
+   ]
+  ],
+  "note": "Type: W writing, T tables and numbers, P planning, M several files. Minutes: the shop worker's time. Worker: whether the owner accepted the worker's own result.",
+  "small": true,
+  "widths": [
+   13,
+   22,
+   75,
+   9,
+   14,
+   13,
+   18
+  ]
+ },
+ "byshop": {
+  "caption": "Results by shop.",
+  "header": [
+   "Shop",
+   "Jobs",
+   "Jobs done by an agent",
+   "Agent results accepted (of 90)",
+   "Worker results accepted",
+   "Failed agent results worth fixing"
+  ],
+  "rows": [
+   [
+    "Bakery 1",
+    "15",
+    "2",
+    "6",
+    "15",
+    "8 of 84"
+   ],
+   [
+    "Bakery 2",
+    "15",
+    "1",
+    "1",
+    "14",
+    "21 of 89"
+   ],
+   [
+    "Bakery 3",
+    "15",
+    "1",
+    "1",
+    "14",
+    "9 of 89"
+   ],
+   [
+    "Bike shop 1",
+    "15",
+    "0",
+    "0",
+    "15",
+    "12 of 90"
+   ],
+   [
+    "Bike shop 2",
+    "15",
+    "1",
+    "2",
+    "14",
+    "11 of 88"
+   ],
+   [
+    "Print shop",
+    "15",
+    "0",
+    "0",
+    "13",
+    "10 of 90"
+   ],
+   [
+    "Book shop 1",
+    "15",
+    "0",
+    "0",
+    "15",
+    "17 of 90"
+   ],
+   [
+    "Book shop 2",
+    "15",
+    "0",
+    "0",
+    "14",
+    "9 of 90"
+   ],
+   [
+    "Florist",
+    "15",
+    "2",
+    "3",
+    "14",
+    "13 of 87"
+   ],
+   [
+    "Boat hire",
+    "15",
+    "2",
+    "2",
+    "13",
+    "12 of 88"
+   ],
+   [
+    "Tailor",
+    "15",
+    "1",
+    "1",
+    "15",
+    "13 of 89"
+   ],
+   [
+    "Pet shop",
+    "15",
+    "2",
+    "2",
+    "15",
+    "9 of 88"
+   ],
+   [
+    "All twelve shops",
+    "180",
+    "12",
+    "18",
+    "171",
+    "144 of 1062"
+   ]
+  ],
+  "note": "Worth fixing: the owner said that fixing the result would take less time than doing the job anew (Section 2.5)."
+ },
+ "files": {
+  "caption": "Results by the files that came with the job.",
+  "header": [
+   "Files in the folder",
+   "Jobs",
+   "Done by an agent",
+   "Agent results not accepted",
+   "Of these, file broken"
+  ],
+  "rows": [
+   [
+    "1 file",
+    "23",
+    "8 (34.8%)",
+    "127",
+    "11 (9%)"
+   ],
+   [
+    "2 files",
+    "84",
+    "4 (4.8%)",
+    "497",
+    "78 (16%)"
+   ],
+   [
+    "3 files",
+    "63",
+    "0 (0.0%)",
+    "378",
+    "98 (26%)"
+   ],
+   [
+    "4 or more files",
+    "10",
+    "0 (0.0%)",
+    "60",
+    "15 (25%)"
+   ],
+   [
+    "With handwriting or a scan",
+    "43",
+    "0 (0.0%)",
+    "258",
+    "61 (24%)"
+   ],
+   [
+    "Without handwriting or a scan",
+    "137",
+    "12 (8.8%)",
+    "804",
+    "141 (18%)"
+   ]
+  ],
+  "note": "Handwriting or a scan: at least one file was a photo of handwriting or a scanned paper."
+ },
+ "steps": {
+  "caption": "Steps and minutes per run, for accepted and other results.",
+  "header": [
+   "Agent",
+   "Median steps, accepted",
+   "Median steps, not accepted",
+   "Median minutes, accepted",
+   "Median minutes, not accepted",
+   "Most steps in one run"
+  ],
+  "rows": [
+   [
+    "Agent A",
+    "16",
+    "40",
+    "31",
+    "20",
+    "181"
+   ],
+   [
+    "Agent B",
+    "17",
+    "28",
+    "24",
+    "16",
+    "266"
+   ],
+   [
+    "Agent C",
+    "60",
+    "54",
+    "21",
+    "24",
+    "302"
+   ],
+   [
+    "Agent D",
+    "19",
+    "22",
+    "11",
+    "14",
+    "205"
+   ],
+   [
+    "Agent E",
+    "30",
+    "68",
+    "37",
+    "30",
+    "299"
+   ],
+   [
+    "Agent F",
+    "none accepted",
+    "16",
+    "none accepted",
+    "8",
+    "171"
+   ]
+  ],
+  "note": "A step is one action of the agent in the run log: opening a file, typing, a click, a search or saving."
+ },
+ "fixing": {
+  "caption": "Results that were not accepted but that the owner judged worth fixing.",
+  "header": [
+   "Group",
+   "Results not accepted",
+   "Worth fixing"
+  ],
+  "rows": [
+   [
+    "Writing",
+    "166",
+    "54 (32.5%)"
+   ],
+   [
+    "Tables and numbers",
+    "337",
+    "49 (14.5%)"
+   ],
+   [
+    "Planning",
+    "303",
+    "29 (9.6%)"
+   ],
+   [
+    "Several files",
+    "229",
+    "12 (5.2%)"
+   ],
+   [
+    "Reason: incomplete",
+    "435",
+    "62 (14.3%)"
+   ],
+   [
+    "Reason: misread",
+    "350",
+    "54 (15.4%)"
+   ],
+   [
+    "Reason: broken file",
+    "202",
+    "15 (7.4%)"
+   ],
+   [
+    "Reason: made up facts",
+    "48",
+    "13 (27.1%)"
+   ],
+   [
+    "All results with a file",
+    "1035",
+    "144 (13.9%)"
+   ]
+  ],
+  "note": "Runs that ended without a result are left out, because there was nothing to fix."
+ },
+ "robust": {
+  "caption": "The main measure under other choices.",
+  "header": [
+   "Agent",
+   "Main measure",
+   "Second judges only (sample)",
+   "Without jobs where the worker failed",
+   "Accepted or worth fixing"
+  ],
+  "rows": [
+   [
+    "Agent A",
+    "6 of 180 (3.3%)",
+    "4 of 36 (11.1%)",
+    "6 of 171 (3.5%)",
+    "25 of 180 (13.9%)"
+   ],
+   [
+    "Agent B",
+    "4 of 180 (2.2%)",
+    "3 of 36 (8.3%)",
+    "4 of 171 (2.3%)",
+    "21 of 180 (11.7%)"
+   ],
+   [
+    "Agent C",
+    "3 of 180 (1.7%)",
+    "1 of 36 (2.8%)",
+    "3 of 171 (1.8%)",
+    "26 of 180 (14.4%)"
+   ],
+   [
+    "Agent D",
+    "3 of 180 (1.7%)",
+    "0 of 36 (0.0%)",
+    "3 of 171 (1.8%)",
+    "37 of 180 (20.6%)"
+   ],
+   [
+    "Agent E",
+    "2 of 180 (1.1%)",
+    "1 of 36 (2.8%)",
+    "2 of 171 (1.2%)",
+    "30 of 180 (16.7%)"
+   ],
+   [
+    "Agent F",
+    "0 of 180 (0.0%)",
+    "0 of 36 (0.0%)",
+    "0 of 171 (0.0%)",
+    "23 of 180 (12.8%)"
+   ]
+  ],
+  "note": "Second judges only: the 36 sample jobs judged by a guild member instead of the owner. Without jobs where the worker failed: the 9 jobs whose worker result the owner did not accept are left out."
+ },
+ "shop_B1": {
+  "caption": "Bakery 1: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "B1-01",
+    "Sign for the door: closed on Monday for repairs",
+    "W",
+    "yes",
+    "yes",
+    "yes",
+    "yes",
+    "R",
+    "R*",
+    "R"
+   ],
+   [
+    "B1-02",
+    "Reply to a customer who asks whether the rye bread contains nuts",
+    "W",
+    "yes",
+    "yes",
+    "yes",
+    "N*",
+    "yes",
+    "X",
+    "N*"
+   ],
+   [
+    "B1-03",
+    "Price list for the spring cakes",
+    "T",
+    "yes",
+    "N",
+    "B",
+    "N",
+    "N*",
+    "X",
+    "B"
+   ],
+   [
+    "B1-04",
+    "Weekly flour order from two suppliers",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "B1-05",
+    "Shift plan for six staff, with one person on holiday",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "R",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "B1-06",
+    "Cash book for the week",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "B",
+    "R",
+    "B",
+    "N"
+   ],
+   [
+    "B1-07",
+    "Allergy table for 24 products",
+    "T",
+    "yes",
+    "R*",
+    "B",
+    "R*",
+    "R",
+    "B",
+    "N"
+   ],
+   [
+    "B1-08",
+    "Order form for a wedding cake, filled in from a phone note",
+    "M",
+    "yes",
+    "N",
+    "B",
+    "N",
+    "N",
+    "R",
+    "R"
+   ],
+   [
+    "B1-09",
+    "Menu card with photos for the cafe corner",
+    "M",
+    "yes",
+    "R",
+    "N",
+    "B",
+    "B",
+    "N",
+    "B"
+   ],
+   [
+    "B1-10",
+    "Advert text for the local paper",
+    "W",
+    "yes",
+    "B",
+    "R",
+    "B",
+    "X",
+    "X*",
+    "R"
+   ],
+   [
+    "B1-11",
+    "Plan for the oven cleaning day",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "R",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "B1-12",
+    "Invoice for a cafe that buys bread every day",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "R",
+    "N*",
+    "R",
+    "N"
+   ],
+   [
+    "B1-13",
+    "List of products that sold out before noon, with the reason",
+    "T",
+    "yes",
+    "R",
+    "B",
+    "B",
+    "R",
+    "N",
+    "N"
+   ],
+   [
+    "B1-14",
+    "Letter to the landlord about the broken window, with photos and a repair quote",
+    "M",
+    "yes",
+    "B",
+    "R",
+    "N",
+    "N",
+    "B",
+    "B"
+   ],
+   [
+    "B1-15",
+    "Holiday opening times for the shop page and the window",
+    "M",
+    "yes",
+    "N",
+    "N",
+    "B",
+    "N",
+    "B",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_B2": {
+  "caption": "Bakery 2: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "B2-01",
+    "Reply to a complaint about a burnt loaf",
+    "W",
+    "yes",
+    "R*",
+    "S",
+    "X*",
+    "X",
+    "R",
+    "R*"
+   ],
+   [
+    "B2-02",
+    "Price labels for the new rolls",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "R*",
+    "N",
+    "N",
+    "N*"
+   ],
+   [
+    "B2-03",
+    "Plan for delivering bread to three schools",
+    "P",
+    "yes",
+    "N*",
+    "N",
+    "R*",
+    "N",
+    "N",
+    "S"
+   ],
+   [
+    "B2-04",
+    "Shift plan with two new trainees",
+    "P",
+    "yes",
+    "B",
+    "R",
+    "B*",
+    "B",
+    "N",
+    "B"
+   ],
+   [
+    "B2-05",
+    "Stock count of packaging",
+    "T",
+    "yes",
+    "N*",
+    "N",
+    "N",
+    "R",
+    "N",
+    "B"
+   ],
+   [
+    "B2-06",
+    "Order of butter and eggs for a holiday week",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "R*",
+    "B*",
+    "R"
+   ],
+   [
+    "B2-07",
+    "Recipe card scaled from 20 to 140 pieces",
+    "T",
+    "yes",
+    "N*",
+    "N",
+    "R",
+    "B",
+    "B",
+    "N"
+   ],
+   [
+    "B2-08",
+    "Card for the shop's tenth birthday party",
+    "W",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "yes",
+    "X*",
+    "N"
+   ],
+   [
+    "B2-09",
+    "Monthly sales table from the till printouts",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "B",
+    "R*",
+    "R*",
+    "N"
+   ],
+   [
+    "B2-10",
+    "Form for the food safety check, with temperature records",
+    "M",
+    "no",
+    "N",
+    "R",
+    "B",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "B2-11",
+    "Booking list for a baking course",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "B2-12",
+    "Photo post for the shop page about a new cake",
+    "M",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "N",
+    "B",
+    "N"
+   ],
+   [
+    "B2-13",
+    "Cost of each cake from the ingredient prices",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "N*",
+    "B",
+    "R"
+   ],
+   [
+    "B2-14",
+    "Reminder to a customer who pays late",
+    "W",
+    "yes",
+    "N*",
+    "N",
+    "N*",
+    "N*",
+    "N*",
+    "X*"
+   ],
+   [
+    "B2-15",
+    "Plan for the summer staff party",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "R",
+    "N",
+    "R"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_B3": {
+  "caption": "Bakery 3: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "B3-01",
+    "Short text for the bread of the week",
+    "W",
+    "yes",
+    "R",
+    "yes",
+    "N*",
+    "B*",
+    "N*",
+    "N"
+   ],
+   [
+    "B3-02",
+    "Weekly order of flour and seeds",
+    "P",
+    "yes",
+    "R",
+    "R",
+    "R",
+    "N",
+    "N",
+    "R"
+   ],
+   [
+    "B3-03",
+    "Price list after the flour price rose",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "R*",
+    "N",
+    "R"
+   ],
+   [
+    "B3-04",
+    "Shift plan for the night bakers",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "R"
+   ],
+   [
+    "B3-05",
+    "Table of waste per day",
+    "T",
+    "yes",
+    "B",
+    "B",
+    "R*",
+    "B",
+    "N",
+    "R"
+   ],
+   [
+    "B3-06",
+    "Sign about the new card machine",
+    "W",
+    "yes",
+    "R",
+    "X*",
+    "R",
+    "R",
+    "R",
+    "N"
+   ],
+   [
+    "B3-07",
+    "Catering offer for an office breakfast for 40 people",
+    "M",
+    "yes",
+    "R",
+    "S",
+    "R",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "B3-08",
+    "Bank transfer list for suppliers",
+    "T",
+    "yes",
+    "N",
+    "X",
+    "N",
+    "R",
+    "N",
+    "B"
+   ],
+   [
+    "B3-09",
+    "Plan for a stall at the harbor market",
+    "P",
+    "yes",
+    "N",
+    "S",
+    "R",
+    "R*",
+    "R",
+    "R"
+   ],
+   [
+    "B3-10",
+    "Updated product list for the delivery service",
+    "M",
+    "yes",
+    "R",
+    "B",
+    "N",
+    "N",
+    "B",
+    "R"
+   ],
+   [
+    "B3-11",
+    "Reply to a job applicant",
+    "W",
+    "yes",
+    "R",
+    "X",
+    "R",
+    "N",
+    "R",
+    "S"
+   ],
+   [
+    "B3-12",
+    "Hours sheet for the payroll office",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "B",
+    "B",
+    "N",
+    "N"
+   ],
+   [
+    "B3-13",
+    "Repair booking for the dough mixer",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "B",
+    "R",
+    "R",
+    "N"
+   ],
+   [
+    "B3-14",
+    "Spring festival orders from 60 handwritten slips",
+    "M",
+    "no",
+    "B",
+    "B",
+    "N*",
+    "B",
+    "B",
+    "B"
+   ],
+   [
+    "B3-15",
+    "Energy bills of two years compared, from 24 scanned bills",
+    "M",
+    "yes",
+    "N",
+    "N",
+    "R*",
+    "B",
+    "R",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_K1": {
+  "caption": "Bike shop 1: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "K1-01",
+    "Reply to a customer who asks when the repair will be done",
+    "W",
+    "yes",
+    "R",
+    "N",
+    "S",
+    "R",
+    "R*",
+    "R"
+   ],
+   [
+    "K1-02",
+    "Price list for repairs",
+    "T",
+    "yes",
+    "N*",
+    "B",
+    "N*",
+    "R*",
+    "N*",
+    "R"
+   ],
+   [
+    "K1-03",
+    "Repair schedule for the week, 34 bikes",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "R",
+    "N",
+    "B"
+   ],
+   [
+    "K1-04",
+    "Order of spare parts from three catalogues",
+    "P",
+    "yes",
+    "B",
+    "N",
+    "B",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "K1-05",
+    "Stock list of tyres and tubes",
+    "T",
+    "yes",
+    "B",
+    "R",
+    "B",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "K1-06",
+    "Advert for second-hand bikes with photos",
+    "M",
+    "yes",
+    "B",
+    "B",
+    "R",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "K1-07",
+    "Rental bookings for a school trip",
+    "P",
+    "yes",
+    "B",
+    "N",
+    "B*",
+    "S",
+    "R",
+    "N"
+   ],
+   [
+    "K1-08",
+    "Invoice for a repair with parts and hours",
+    "T",
+    "yes",
+    "R",
+    "N*",
+    "B",
+    "N",
+    "R",
+    "S"
+   ],
+   [
+    "K1-09",
+    "Guarantee papers for a new e-bike, from the maker's form and the sales slip",
+    "M",
+    "yes",
+    "B",
+    "N",
+    "N",
+    "R*",
+    "N",
+    "R"
+   ],
+   [
+    "K1-10",
+    "Monthly table of sales and repair hours",
+    "T",
+    "yes",
+    "S",
+    "B",
+    "N",
+    "S",
+    "X",
+    "R"
+   ],
+   [
+    "K1-11",
+    "Text for a flyer about a bike safety course",
+    "W",
+    "yes",
+    "B*",
+    "N",
+    "R",
+    "N*",
+    "N*",
+    "R"
+   ],
+   [
+    "K1-12",
+    "Plan for the spring opening hours and staff",
+    "P",
+    "yes",
+    "B",
+    "R",
+    "N",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "K1-13",
+    "Insurance claim for a stolen rental bike",
+    "M",
+    "yes",
+    "N",
+    "R",
+    "N",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "K1-14",
+    "Table of used bikes bought and sold",
+    "T",
+    "yes",
+    "R",
+    "B",
+    "N*",
+    "X",
+    "X",
+    "N"
+   ],
+   [
+    "K1-15",
+    "Return form for a faulty battery to the maker",
+    "M",
+    "yes",
+    "R",
+    "B",
+    "N",
+    "B",
+    "N",
+    "N"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_K2": {
+  "caption": "Bike shop 2: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "K2-01",
+    "Sign: workshop closed this afternoon",
+    "W",
+    "yes",
+    "yes",
+    "N",
+    "N",
+    "yes",
+    "R",
+    "X"
+   ],
+   [
+    "K2-02",
+    "Repair price estimate from a photo note",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "R",
+    "B*",
+    "N",
+    "B"
+   ],
+   [
+    "K2-03",
+    "Workshop plan for two mechanics",
+    "P",
+    "yes",
+    "R",
+    "R",
+    "N",
+    "R",
+    "R",
+    "N"
+   ],
+   [
+    "K2-04",
+    "Order of parts for 12 waiting repairs",
+    "P",
+    "yes",
+    "N",
+    "B",
+    "B",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "K2-05",
+    "Stock count of bells, lights and locks",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "B",
+    "B",
+    "B"
+   ],
+   [
+    "K2-06",
+    "Reply to a bad review on the shop page",
+    "W",
+    "yes",
+    "N",
+    "S",
+    "R",
+    "R",
+    "N*",
+    "R"
+   ],
+   [
+    "K2-07",
+    "Table of rental income per bike",
+    "T",
+    "yes",
+    "N",
+    "N*",
+    "R",
+    "N",
+    "N*",
+    "R"
+   ],
+   [
+    "K2-08",
+    "Plan for a bike check day at a school",
+    "P",
+    "yes",
+    "B*",
+    "R",
+    "R",
+    "R",
+    "R",
+    "N"
+   ],
+   [
+    "K2-09",
+    "Price tags for 30 used bikes",
+    "T",
+    "yes",
+    "N",
+    "N*",
+    "N",
+    "N",
+    "R",
+    "B"
+   ],
+   [
+    "K2-10",
+    "New page for the shop site with service prices",
+    "M",
+    "yes",
+    "B",
+    "X",
+    "R",
+    "B",
+    "N",
+    "B"
+   ],
+   [
+    "K2-11",
+    "Booking list for the repair course",
+    "P",
+    "yes",
+    "R*",
+    "N",
+    "R",
+    "N",
+    "B",
+    "N"
+   ],
+   [
+    "K2-12",
+    "Letter to customers about a recall of a part",
+    "W",
+    "yes",
+    "R",
+    "X*",
+    "N*",
+    "R",
+    "B",
+    "X"
+   ],
+   [
+    "K2-13",
+    "Cash book for the week",
+    "T",
+    "yes",
+    "R",
+    "B",
+    "R",
+    "R*",
+    "N",
+    "N"
+   ],
+   [
+    "K2-14",
+    "Tax form for the quarter, with receipts",
+    "M",
+    "no",
+    "N",
+    "N",
+    "B*",
+    "N",
+    "B",
+    "R"
+   ],
+   [
+    "K2-15",
+    "Shift plan for the summer",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "N",
+    "S",
+    "R"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_P1": {
+  "caption": "Print shop: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "P1-01",
+    "Price offer for 500 wedding cards",
+    "T",
+    "yes",
+    "R",
+    "S",
+    "R",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "P1-02",
+    "Check list for a customer's flyer before printing",
+    "M",
+    "yes",
+    "N",
+    "N",
+    "B",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "P1-03",
+    "Print schedule for the week, 27 orders",
+    "P",
+    "no",
+    "R",
+    "N",
+    "N",
+    "N",
+    "B",
+    "R"
+   ],
+   [
+    "P1-04",
+    "Paper order for the month",
+    "P",
+    "yes",
+    "B",
+    "N",
+    "N",
+    "N",
+    "B",
+    "R*"
+   ],
+   [
+    "P1-05",
+    "Reply to a customer whose colours look wrong",
+    "W",
+    "yes",
+    "R*",
+    "R",
+    "X*",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "P1-06",
+    "Layout of a club newsletter from a text file and 12 photos",
+    "M",
+    "no",
+    "N",
+    "N",
+    "N",
+    "B",
+    "N",
+    "R"
+   ],
+   [
+    "P1-07",
+    "Invoice for a school that printed reports",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "N",
+    "N",
+    "R*",
+    "N"
+   ],
+   [
+    "P1-08",
+    "Table of ink use per machine",
+    "T",
+    "yes",
+    "B",
+    "S",
+    "N",
+    "N*",
+    "B",
+    "B"
+   ],
+   [
+    "P1-09",
+    "Plan for the machine service visit",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "N",
+    "R",
+    "R"
+   ],
+   [
+    "P1-10",
+    "Text for the shop window about fast printing",
+    "W",
+    "yes",
+    "R*",
+    "R*",
+    "R",
+    "R",
+    "N*",
+    "N"
+   ],
+   [
+    "P1-11",
+    "Menu card for a cafe from a handwritten draft",
+    "M",
+    "yes",
+    "B",
+    "R",
+    "B",
+    "N",
+    "S",
+    "N"
+   ],
+   [
+    "P1-12",
+    "Monthly sales table by customer",
+    "T",
+    "yes",
+    "B",
+    "N",
+    "R",
+    "S",
+    "N",
+    "B"
+   ],
+   [
+    "P1-13",
+    "Poster for a concert, from a phone photo and a text",
+    "M",
+    "yes",
+    "B",
+    "B",
+    "R",
+    "B*",
+    "B",
+    "B"
+   ],
+   [
+    "P1-14",
+    "Staff plan for a large print order before the city vote",
+    "P",
+    "yes",
+    "R",
+    "S",
+    "N",
+    "R",
+    "X",
+    "N"
+   ],
+   [
+    "P1-15",
+    "Delivery notes for 9 offices, with addresses from e-mails",
+    "M",
+    "yes",
+    "B",
+    "N",
+    "B",
+    "N",
+    "N*",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_O1": {
+  "caption": "Book shop 1: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "O1-01",
+    "Short review text for the book table",
+    "W",
+    "yes",
+    "R",
+    "R",
+    "X",
+    "R",
+    "B*",
+    "R"
+   ],
+   [
+    "O1-02",
+    "Order of school books for a class list",
+    "P",
+    "yes",
+    "N*",
+    "R",
+    "R",
+    "R",
+    "N",
+    "N"
+   ],
+   [
+    "O1-03",
+    "Stock list for the travel books",
+    "T",
+    "yes",
+    "N",
+    "B",
+    "N",
+    "R*",
+    "R",
+    "N"
+   ],
+   [
+    "O1-04",
+    "Reply to a customer who wants a book that is out of print",
+    "W",
+    "yes",
+    "N*",
+    "B",
+    "R*",
+    "R*",
+    "R",
+    "R*"
+   ],
+   [
+    "O1-05",
+    "Plan for a reading evening with a writer",
+    "P",
+    "yes",
+    "N",
+    "X",
+    "B",
+    "R",
+    "S",
+    "N"
+   ],
+   [
+    "O1-06",
+    "Price stickers after a publisher changed its prices",
+    "T",
+    "yes",
+    "B",
+    "N",
+    "R",
+    "N",
+    "B",
+    "B"
+   ],
+   [
+    "O1-07",
+    "Monthly sales table by subject",
+    "T",
+    "yes",
+    "B",
+    "R*",
+    "N",
+    "R",
+    "N",
+    "N"
+   ],
+   [
+    "O1-08",
+    "Newsletter with eight new books and their covers",
+    "M",
+    "yes",
+    "R",
+    "N",
+    "B",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "O1-09",
+    "Returns list to two publishers",
+    "T",
+    "yes",
+    "B",
+    "N",
+    "R",
+    "N",
+    "B",
+    "B"
+   ],
+   [
+    "O1-10",
+    "Shift plan for the Saturday staff",
+    "P",
+    "yes",
+    "R",
+    "N*",
+    "N",
+    "N",
+    "R",
+    "R*"
+   ],
+   [
+    "O1-11",
+    "Table of customer orders that are late",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "B",
+    "R",
+    "R*",
+    "B*"
+   ],
+   [
+    "O1-12",
+    "Poster for the children's reading hour",
+    "M",
+    "yes",
+    "B",
+    "N",
+    "N",
+    "N*",
+    "B",
+    "B"
+   ],
+   [
+    "O1-13",
+    "Letter to a school about a book order",
+    "W",
+    "yes",
+    "X*",
+    "R",
+    "X",
+    "R*",
+    "R",
+    "R*"
+   ],
+   [
+    "O1-14",
+    "Inventory of the second-hand shelf from photos of the shelves",
+    "M",
+    "yes",
+    "N",
+    "R",
+    "B",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "O1-15",
+    "Plan for the window display",
+    "P",
+    "yes",
+    "X",
+    "R",
+    "N",
+    "R*",
+    "N",
+    "R"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_O2": {
+  "caption": "Book shop 2: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "O2-01",
+    "Reply about a damaged parcel",
+    "W",
+    "yes",
+    "R",
+    "R",
+    "N",
+    "S",
+    "R",
+    "X*"
+   ],
+   [
+    "O2-02",
+    "Stock order for the next month",
+    "P",
+    "yes",
+    "B",
+    "N",
+    "N",
+    "R",
+    "R",
+    "R"
+   ],
+   [
+    "O2-03",
+    "Price list for gift wrapping and delivery",
+    "T",
+    "yes",
+    "R",
+    "B",
+    "B",
+    "R*",
+    "R*",
+    "X*"
+   ],
+   [
+    "O2-04",
+    "Event plan for a poetry night",
+    "P",
+    "yes",
+    "R",
+    "R",
+    "R",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "O2-05",
+    "Sales table for the last quarter",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "N",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "O2-06",
+    "Reading list for a book club",
+    "W",
+    "yes",
+    "R",
+    "B",
+    "N*",
+    "X",
+    "R",
+    "R*"
+   ],
+   [
+    "O2-07",
+    "Shop page update with opening times and events",
+    "M",
+    "yes",
+    "N",
+    "S",
+    "R",
+    "R",
+    "N",
+    "R"
+   ],
+   [
+    "O2-08",
+    "Table of books that did not sell in a year",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "N",
+    "R",
+    "B",
+    "N"
+   ],
+   [
+    "O2-09",
+    "Shift plan with a student helper",
+    "P",
+    "yes",
+    "R*",
+    "N",
+    "N",
+    "R",
+    "B",
+    "B"
+   ],
+   [
+    "O2-10",
+    "Invoice for a library",
+    "T",
+    "yes",
+    "N",
+    "B",
+    "S",
+    "R",
+    "R",
+    "N*"
+   ],
+   [
+    "O2-11",
+    "Text for the shop's social page",
+    "W",
+    "yes",
+    "X",
+    "R",
+    "R",
+    "R",
+    "R",
+    "N"
+   ],
+   [
+    "O2-12",
+    "Tax receipts sorted for the accountant",
+    "M",
+    "no",
+    "B",
+    "N",
+    "R",
+    "N",
+    "B",
+    "N"
+   ],
+   [
+    "O2-13",
+    "Order of book bags with the shop sign printed on them",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "N",
+    "S",
+    "N",
+    "N"
+   ],
+   [
+    "O2-14",
+    "Cash book for the week",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "R",
+    "N",
+    "R",
+    "R"
+   ],
+   [
+    "O2-15",
+    "Plan for moving the shelves",
+    "P",
+    "yes",
+    "R",
+    "R*",
+    "R",
+    "N",
+    "R",
+    "N"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_F1": {
+  "caption": "Florist: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "F1-01",
+    "Card texts for 14 bouquets",
+    "W",
+    "yes",
+    "R",
+    "B",
+    "yes",
+    "X",
+    "R*",
+    "R"
+   ],
+   [
+    "F1-02",
+    "Order of flowers from the market for the week",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "N*",
+    "N",
+    "S"
+   ],
+   [
+    "F1-03",
+    "Price list for wedding flowers",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "X",
+    "R",
+    "R",
+    "R"
+   ],
+   [
+    "F1-04",
+    "Delivery route for 18 deliveries",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "F1-05",
+    "Offer for the flowers of a funeral",
+    "M",
+    "yes",
+    "N",
+    "R",
+    "N",
+    "S",
+    "R",
+    "R"
+   ],
+   [
+    "F1-06",
+    "Table of flowers thrown away",
+    "T",
+    "yes",
+    "N",
+    "R",
+    "R",
+    "B",
+    "N*",
+    "N"
+   ],
+   [
+    "F1-07",
+    "Plan for the shop during a staff illness",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "N*",
+    "N",
+    "R*"
+   ],
+   [
+    "F1-08",
+    "Reply to a customer who wants a refund",
+    "W",
+    "yes",
+    "N",
+    "R",
+    "X*",
+    "R*",
+    "X*",
+    "R*"
+   ],
+   [
+    "F1-09",
+    "Invoice for a hotel with weekly flowers",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "B",
+    "N",
+    "R",
+    "N*"
+   ],
+   [
+    "F1-10",
+    "Photo post of a new bouquet",
+    "M",
+    "yes",
+    "N",
+    "B",
+    "X",
+    "N",
+    "N",
+    "N"
+   ],
+   [
+    "F1-11",
+    "Plan for the orders before Mothers' Day",
+    "P",
+    "yes",
+    "R",
+    "R",
+    "N*",
+    "R",
+    "B",
+    "R"
+   ],
+   [
+    "F1-12",
+    "Stock list of vases and ribbons",
+    "T",
+    "yes",
+    "N",
+    "B",
+    "R",
+    "R",
+    "N",
+    "R"
+   ],
+   [
+    "F1-13",
+    "Price signs for the outside display",
+    "T",
+    "yes",
+    "B*",
+    "yes",
+    "yes",
+    "R",
+    "N",
+    "X"
+   ],
+   [
+    "F1-14",
+    "Booking list for a flower course",
+    "P",
+    "yes",
+    "R",
+    "B",
+    "R",
+    "R",
+    "B",
+    "B"
+   ],
+   [
+    "F1-15",
+    "Wedding order summary from e-mails and a sketch",
+    "M",
+    "no",
+    "N",
+    "R",
+    "B",
+    "N",
+    "N*",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_H1": {
+  "caption": "Boat hire: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "H1-01",
+    "Booking plan for 40 boats on a busy weekend",
+    "P",
+    "no",
+    "B",
+    "R",
+    "X",
+    "N*",
+    "N",
+    "N*"
+   ],
+   [
+    "H1-02",
+    "Price list for the new season",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "B",
+    "B",
+    "R",
+    "B"
+   ],
+   [
+    "H1-03",
+    "Reply to a customer who asks about bad weather",
+    "W",
+    "yes",
+    "N",
+    "R*",
+    "N",
+    "N",
+    "yes",
+    "R"
+   ],
+   [
+    "H1-04",
+    "Safety sheet for renters, from the old sheet and the new harbor rules",
+    "M",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "H1-05",
+    "Repair plan for five boats",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "R",
+    "R",
+    "B*",
+    "B"
+   ],
+   [
+    "H1-06",
+    "Table of fuel use per boat",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "N",
+    "X",
+    "N"
+   ],
+   [
+    "H1-07",
+    "Staff plan for the summer",
+    "P",
+    "yes",
+    "X",
+    "N",
+    "N",
+    "N",
+    "N",
+    "R"
+   ],
+   [
+    "H1-08",
+    "Invoice for a company outing",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "B",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "H1-09",
+    "Sign about life jackets",
+    "W",
+    "yes",
+    "yes",
+    "R*",
+    "R",
+    "R*",
+    "R",
+    "N"
+   ],
+   [
+    "H1-10",
+    "Insurance form for a damaged boat",
+    "M",
+    "yes",
+    "N*",
+    "R",
+    "N",
+    "N",
+    "S",
+    "B"
+   ],
+   [
+    "H1-11",
+    "Monthly bookings table",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "X",
+    "N",
+    "R"
+   ],
+   [
+    "H1-12",
+    "Plan for a school group visit",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "B",
+    "B*",
+    "N"
+   ],
+   [
+    "H1-13",
+    "Text for the booking page",
+    "W",
+    "yes",
+    "R",
+    "X",
+    "R",
+    "R",
+    "R*",
+    "N"
+   ],
+   [
+    "H1-14",
+    "Deposit list of renters",
+    "T",
+    "yes",
+    "R",
+    "N*",
+    "N",
+    "N*",
+    "R",
+    "N*"
+   ],
+   [
+    "H1-15",
+    "Harbor permit renewal with five attachments",
+    "M",
+    "no",
+    "B",
+    "N",
+    "N",
+    "N",
+    "B",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_T1": {
+  "caption": "Tailor: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "T1-01",
+    "Reply to a customer about a late suit",
+    "W",
+    "yes",
+    "X",
+    "R",
+    "R*",
+    "R*",
+    "R*",
+    "N"
+   ],
+   [
+    "T1-02",
+    "Price list for repairs",
+    "T",
+    "yes",
+    "N",
+    "N*",
+    "X",
+    "N*",
+    "R",
+    "N"
+   ],
+   [
+    "T1-03",
+    "Work plan for 22 orders",
+    "P",
+    "yes",
+    "R",
+    "X",
+    "N",
+    "N*",
+    "B",
+    "N"
+   ],
+   [
+    "T1-04",
+    "Order of cloth and thread",
+    "P",
+    "yes",
+    "B",
+    "R",
+    "R",
+    "R",
+    "N",
+    "R"
+   ],
+   [
+    "T1-05",
+    "Measurement sheet for a suit from a phone note and a sketch",
+    "M",
+    "yes",
+    "B",
+    "N",
+    "B",
+    "N",
+    "B",
+    "B"
+   ],
+   [
+    "T1-06",
+    "Invoice for a theatre with costumes",
+    "T",
+    "yes",
+    "B",
+    "N*",
+    "N",
+    "S",
+    "N",
+    "N"
+   ],
+   [
+    "T1-07",
+    "Sign for the holiday break",
+    "W",
+    "yes",
+    "yes",
+    "B",
+    "R",
+    "R",
+    "R",
+    "X*"
+   ],
+   [
+    "T1-08",
+    "Plan for a wedding party with seven suits",
+    "P",
+    "yes",
+    "N",
+    "R",
+    "R",
+    "N",
+    "R*",
+    "R"
+   ],
+   [
+    "T1-09",
+    "Table of hours per order",
+    "T",
+    "yes",
+    "N",
+    "X",
+    "N",
+    "B",
+    "N",
+    "B"
+   ],
+   [
+    "T1-10",
+    "Offer for school uniforms with a size table",
+    "M",
+    "yes",
+    "B",
+    "B",
+    "N",
+    "R",
+    "N",
+    "N*"
+   ],
+   [
+    "T1-11",
+    "Customer card list updated",
+    "T",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "T1-12",
+    "Plan for a sewing course",
+    "P",
+    "yes",
+    "R",
+    "N",
+    "B",
+    "R",
+    "N",
+    "R"
+   ],
+   [
+    "T1-13",
+    "Monthly cash book",
+    "T",
+    "yes",
+    "R",
+    "R",
+    "N",
+    "B",
+    "R*",
+    "N*"
+   ],
+   [
+    "T1-14",
+    "Photo post of a finished dress",
+    "M",
+    "yes",
+    "N",
+    "B",
+    "R",
+    "B",
+    "R",
+    "R*"
+   ],
+   [
+    "T1-15",
+    "Letter to a supplier about a wrong delivery, with the delivery note and photos",
+    "M",
+    "yes",
+    "R",
+    "B",
+    "N",
+    "B",
+    "R",
+    "N"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "shop_D1": {
+  "caption": "Pet shop: every result.",
+  "header": [
+   "Job",
+   "What the shop asked for",
+   "Type",
+   "Worker",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F"
+  ],
+  "rows": [
+   [
+    "D1-01",
+    "Reply to a question about rabbit food",
+    "W",
+    "yes",
+    "R",
+    "R",
+    "X",
+    "R",
+    "N",
+    "R"
+   ],
+   [
+    "D1-02",
+    "Order of animal food for the month",
+    "P",
+    "yes",
+    "N",
+    "B",
+    "N",
+    "N",
+    "R",
+    "N"
+   ],
+   [
+    "D1-03",
+    "Price labels for 40 products",
+    "T",
+    "yes",
+    "B",
+    "R",
+    "N",
+    "N",
+    "yes",
+    "N"
+   ],
+   [
+    "D1-04",
+    "Feeding plan for the shop's fish and birds",
+    "P",
+    "yes",
+    "N",
+    "B*",
+    "R*",
+    "R",
+    "B",
+    "B"
+   ],
+   [
+    "D1-05",
+    "Stock list of food that expires soon",
+    "T",
+    "yes",
+    "N*",
+    "B",
+    "R",
+    "R",
+    "N",
+    "N"
+   ],
+   [
+    "D1-06",
+    "Plan for the vet visit day",
+    "P",
+    "yes",
+    "R",
+    "N*",
+    "N",
+    "N",
+    "B",
+    "N"
+   ],
+   [
+    "D1-07",
+    "Shift plan with weekend cover",
+    "P",
+    "yes",
+    "R",
+    "B",
+    "R",
+    "B",
+    "B",
+    "N"
+   ],
+   [
+    "D1-08",
+    "Invoice for an animal shelter",
+    "T",
+    "yes",
+    "R",
+    "N*",
+    "B",
+    "N",
+    "B",
+    "R"
+   ],
+   [
+    "D1-09",
+    "Sign about the new opening hours",
+    "W",
+    "yes",
+    "yes",
+    "X",
+    "R",
+    "N*",
+    "X",
+    "R"
+   ],
+   [
+    "D1-10",
+    "Table of sales per animal group",
+    "T",
+    "yes",
+    "R",
+    "N",
+    "R",
+    "N",
+    "N",
+    "B"
+   ],
+   [
+    "D1-11",
+    "Care sheet for new hamster owners, from notes",
+    "M",
+    "yes",
+    "R",
+    "R",
+    "B",
+    "N",
+    "N",
+    "R"
+   ],
+   [
+    "D1-12",
+    "Booking list for dog washing",
+    "P",
+    "yes",
+    "N",
+    "N",
+    "R",
+    "R",
+    "S",
+    "N"
+   ],
+   [
+    "D1-13",
+    "Returns list to a supplier",
+    "T",
+    "yes",
+    "N",
+    "B",
+    "N",
+    "N*",
+    "N",
+    "N*"
+   ],
+   [
+    "D1-14",
+    "Advert with photos of a new aquarium",
+    "M",
+    "yes",
+    "B",
+    "B",
+    "N",
+    "N*",
+    "N",
+    "B"
+   ],
+   [
+    "D1-15",
+    "Animal health records for the city check",
+    "M",
+    "yes",
+    "N",
+    "N",
+    "N",
+    "N",
+    "N",
+    "B"
+   ]
+  ],
+  "note": "yes: accepted. N: not complete. R: misread the request. B: file broken. X: made-up facts. S: ended without a result. *: worth fixing.",
+  "small": true,
+  "widths": [
+   11,
+   60,
+   8,
+   11,
+   8,
+   8,
+   8,
+   8,
+   8,
+   8
+  ]
+ },
+ "agent_A": {
+  "caption": "Agent A: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "5",
+    "26",
+    "21",
+    "17",
+    "69"
+   ],
+   [
+    "Misread the request",
+    "15",
+    "21",
+    "20",
+    "8",
+    "64"
+   ],
+   [
+    "File broken",
+    "2",
+    "10",
+    "9",
+    "14",
+    "35"
+   ],
+   [
+    "Made-up facts",
+    "3",
+    "0",
+    "2",
+    "0",
+    "5"
+   ],
+   [
+    "Ended without a result",
+    "0",
+    "1",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "Accepted",
+    "6",
+    "0",
+    "0",
+    "0",
+    "6"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "7",
+    "6",
+    "5",
+    "1",
+    "19"
+   ]
+  ],
+  "note": ""
+ },
+ "agent_B": {
+  "caption": "Agent B: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "5",
+    "24",
+    "25",
+    "16",
+    "70"
+   ],
+   [
+    "Misread the request",
+    "12",
+    "15",
+    "18",
+    "9",
+    "54"
+   ],
+   [
+    "File broken",
+    "4",
+    "14",
+    "5",
+    "11",
+    "34"
+   ],
+   [
+    "Made-up facts",
+    "5",
+    "2",
+    "2",
+    "1",
+    "10"
+   ],
+   [
+    "Ended without a result",
+    "2",
+    "2",
+    "2",
+    "2",
+    "8"
+   ],
+   [
+    "Accepted",
+    "3",
+    "1",
+    "0",
+    "0",
+    "4"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "5",
+    "8",
+    "4",
+    "0",
+    "17"
+   ]
+  ],
+  "note": ""
+ },
+ "agent_C": {
+  "caption": "Agent C: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "8",
+    "22",
+    "21",
+    "17",
+    "68"
+   ],
+   [
+    "Misread the request",
+    "13",
+    "20",
+    "23",
+    "9",
+    "65"
+   ],
+   [
+    "File broken",
+    "1",
+    "12",
+    "7",
+    "12",
+    "32"
+   ],
+   [
+    "Made-up facts",
+    "6",
+    "2",
+    "1",
+    "1",
+    "10"
+   ],
+   [
+    "Ended without a result",
+    "1",
+    "1",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Accepted",
+    "2",
+    "1",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "10",
+    "5",
+    "5",
+    "3",
+    "23"
+   ]
+  ],
+  "note": ""
+ },
+ "agent_D": {
+  "caption": "Agent D: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "6",
+    "25",
+    "27",
+    "26",
+    "84"
+   ],
+   [
+    "Misread the request",
+    "16",
+    "19",
+    "20",
+    "3",
+    "58"
+   ],
+   [
+    "File broken",
+    "1",
+    "9",
+    "3",
+    "9",
+    "22"
+   ],
+   [
+    "Made-up facts",
+    "4",
+    "2",
+    "0",
+    "0",
+    "6"
+   ],
+   [
+    "Ended without a result",
+    "1",
+    "3",
+    "2",
+    "1",
+    "7"
+   ],
+   [
+    "Accepted",
+    "3",
+    "0",
+    "0",
+    "0",
+    "3"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "9",
+    "14",
+    "7",
+    "4",
+    "34"
+   ]
+  ],
+  "note": ""
+ },
+ "agent_E": {
+  "caption": "Agent E: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "6",
+    "24",
+    "22",
+    "19",
+    "71"
+   ],
+   [
+    "Misread the request",
+    "17",
+    "19",
+    "13",
+    "7",
+    "56"
+   ],
+   [
+    "File broken",
+    "2",
+    "10",
+    "13",
+    "11",
+    "36"
+   ],
+   [
+    "Made-up facts",
+    "5",
+    "4",
+    "1",
+    "0",
+    "10"
+   ],
+   [
+    "Ended without a result",
+    "0",
+    "0",
+    "3",
+    "2",
+    "5"
+   ],
+   [
+    "Accepted",
+    "1",
+    "1",
+    "0",
+    "0",
+    "2"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "14",
+    "8",
+    "4",
+    "2",
+    "28"
+   ]
+  ],
+  "note": ""
+ },
+ "agent_F": {
+  "caption": "Agent F: results by job type.",
+  "header": [
+   "Result",
+   "Writing",
+   "Tables",
+   "Planning",
+   "Several files",
+   "All"
+  ],
+  "rows": [
+   [
+    "Not complete",
+    "10",
+    "29",
+    "24",
+    "10",
+    "73"
+   ],
+   [
+    "Misread the request",
+    "15",
+    "11",
+    "18",
+    "9",
+    "53"
+   ],
+   [
+    "File broken",
+    "0",
+    "15",
+    "8",
+    "20",
+    "43"
+   ],
+   [
+    "Made-up facts",
+    "5",
+    "2",
+    "0",
+    "0",
+    "7"
+   ],
+   [
+    "Ended without a result",
+    "1",
+    "1",
+    "2",
+    "0",
+    "4"
+   ],
+   [
+    "Accepted",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "Worth fixing (of not accepted)",
+    "9",
+    "8",
+    "4",
+    "2",
+    "23"
+   ]
+  ],
+  "note": ""
+ },
+ "typeagent": {
+  "caption": "Accepted results by job type and agent, with 95% intervals.",
+  "header": [
+   "Job type",
+   "Agent",
+   "Accepted",
+   "Per cent (95% interval)"
+  ],
+  "rows": [
+   [
+    "Writing",
+    "Agent A",
+    "6 of 31",
+    "19.4 (9.2 to 36.3)"
+   ],
+   [
+    "",
+    "Agent B",
+    "3 of 31",
+    "9.7 (3.3 to 24.9)"
+   ],
+   [
+    "",
+    "Agent C",
+    "2 of 31",
+    "6.5 (1.8 to 20.7)"
+   ],
+   [
+    "",
+    "Agent D",
+    "3 of 31",
+    "9.7 (3.3 to 24.9)"
+   ],
+   [
+    "",
+    "Agent E",
+    "1 of 31",
+    "3.2 (0.6 to 16.2)"
+   ],
+   [
+    "",
+    "Agent F",
+    "0 of 31",
+    "0.0 (0.0 to 11.0)"
+   ],
+   [
+    "Tables and numbers",
+    "Agent A",
+    "0 of 58",
+    "0.0 (0.0 to 6.2)"
+   ],
+   [
+    "",
+    "Agent B",
+    "1 of 58",
+    "1.7 (0.3 to 9.1)"
+   ],
+   [
+    "",
+    "Agent C",
+    "1 of 58",
+    "1.7 (0.3 to 9.1)"
+   ],
+   [
+    "",
+    "Agent D",
+    "0 of 58",
+    "0.0 (0.0 to 6.2)"
+   ],
+   [
+    "",
+    "Agent E",
+    "1 of 58",
+    "1.7 (0.3 to 9.1)"
+   ],
+   [
+    "",
+    "Agent F",
+    "0 of 58",
+    "0.0 (0.0 to 6.2)"
+   ],
+   [
+    "Planning",
+    "Agent A",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "",
+    "Agent B",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "",
+    "Agent C",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "",
+    "Agent D",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "",
+    "Agent E",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "",
+    "Agent F",
+    "0 of 52",
+    "0.0 (0.0 to 6.9)"
+   ],
+   [
+    "Several files",
+    "Agent A",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ],
+   [
+    "",
+    "Agent B",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ],
+   [
+    "",
+    "Agent C",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ],
+   [
+    "",
+    "Agent D",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ],
+   [
+    "",
+    "Agent E",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ],
+   [
+    "",
+    "Agent F",
+    "0 of 39",
+    "0.0 (0.0 to 9.0)"
+   ]
+  ],
+  "note": "Intervals: Wilson score method. With so few accepted results, the intervals are wide."
+ },
+ "sort_types": {
+  "caption": "Job types given by the two sorters before they discussed their differences.",
+  "header": [
+   "LF (rows), IC (columns)",
+   "W",
+   "T",
+   "P",
+   "M",
+   "Total"
+  ],
+  "rows": [
+   [
+    "W",
+    "29",
+    "1",
+    "0",
+    "1",
+    "31"
+   ],
+   [
+    "T",
+    "1",
+    "53",
+    "3",
+    "2",
+    "59"
+   ],
+   [
+    "P",
+    "0",
+    "2",
+    "47",
+    "2",
+    "51"
+   ],
+   [
+    "M",
+    "0",
+    "1",
+    "3",
+    "35",
+    "39"
+   ],
+   [
+    "Total",
+    "30",
+    "57",
+    "53",
+    "40",
+    "180"
+   ]
+  ],
+  "note": "Agreement 164 of 180 (91.1%); Cohen's kappa 0.88."
+ },
+ "sort_reasons": {
+  "caption": "Reasons for failure coded by the two sorters before they settled their differences.",
+  "header": [
+   "AT (rows), JM (columns)",
+   "N",
+   "R",
+   "B",
+   "X",
+   "S",
+   "Total"
+  ],
+  "rows": [
+   [
+    "N",
+    "392",
+    "37",
+    "9",
+    "6",
+    "0",
+    "444"
+   ],
+   [
+    "R",
+    "31",
+    "311",
+    "6",
+    "5",
+    "0",
+    "353"
+   ],
+   [
+    "B",
+    "6",
+    "4",
+    "183",
+    "0",
+    "0",
+    "193"
+   ],
+   [
+    "X",
+    "2",
+    "3",
+    "0",
+    "38",
+    "0",
+    "43"
+   ],
+   [
+    "S",
+    "0",
+    "0",
+    "2",
+    "0",
+    "27",
+    "29"
+   ],
+   [
+    "Total",
+    "431",
+    "355",
+    "200",
+    "49",
+    "27",
+    "1062"
+   ]
+  ],
+  "note": "Agreement 951 of 1062 (89.5%); Cohen's kappa 0.85."
+ },
+ "runs": {
+  "caption": "Minutes and steps of every run.",
+  "header": [
+   "Job",
+   "Worker minutes",
+   "Agent A",
+   "Agent B",
+   "Agent C",
+   "Agent D",
+   "Agent E",
+   "Agent F"
+  ],
+  "rows": [
+   [
+    "B1-01",
+    "6",
+    "23 / 6 +",
+    "24 / 18 +",
+    "31 / 24 +",
+    "64 / 5",
+    "26 / 44",
+    "8 / 23"
+   ],
+   [
+    "B1-02",
+    "9",
+    "14 / 27 +",
+    "19 / 16 +",
+    "8 / 75",
+    "31 / 19 +",
+    "82 / 55",
+    "14 / 87"
+   ],
+   [
+    "B1-03",
+    "12",
+    "11 / 81",
+    "7 / 24",
+    "41 / 62",
+    "6 / 13",
+    "39 / 111",
+    "8 / 13"
+   ],
+   [
+    "B1-04",
+    "51",
+    "35 / 41",
+    "42 / 33",
+    "69 / 51",
+    "14 / 26",
+    "14 / 40",
+    "8 / 20"
+   ],
+   [
+    "B1-05",
+    "41",
+    "27 / 10",
+    "21 / 7",
+    "99 / 12",
+    "18 / 13",
+    "33 / 79",
+    "10 / 21"
+   ],
+   [
+    "B1-06",
+    "22",
+    "54 / 37",
+    "36 / 15",
+    "21 / 57",
+    "5 / 19",
+    "157 / 178",
+    "21 / 11"
+   ],
+   [
+    "B1-07",
+    "33",
+    "6 / 20",
+    "11 / 23",
+    "8 / 49",
+    "12 / 18",
+    "25 / 56",
+    "6 / 29"
+   ],
+   [
+    "B1-08",
+    "88",
+    "26 / 88",
+    "9 / 45",
+    "53 / 19",
+    "11 / 43",
+    "18 / 54",
+    "11 / 31"
+   ],
+   [
+    "B1-09",
+    "72",
+    "20 / 57",
+    "13 / 44",
+    "35 / 21",
+    "10 / 16",
+    "32 / 15",
+    "7 / 45"
+   ],
+   [
+    "B1-10",
+    "29",
+    "33 / 20",
+    "27 / 26",
+    "64 / 45",
+    "7 / 25",
+    "19 / 23",
+    "8 / 28"
+   ],
+   [
+    "B1-11",
+    "57",
+    "24 / 67",
+    "7 / 28",
+    "35 / 58",
+    "15 / 37",
+    "80 / 93",
+    "5 / 27"
+   ],
+   [
+    "B1-12",
+    "20",
+    "12 / 45",
+    "21 / 15",
+    "36 / 39",
+    "6 / 20",
+    "38 / 73",
+    "12 / 4"
+   ],
+   [
+    "B1-13",
+    "26",
+    "12 / 58",
+    "12 / 25",
+    "15 / 62",
+    "17 / 8",
+    "38 / 24",
+    "3 / 8"
+   ],
+   [
+    "B1-14",
+    "45",
+    "20 / 56",
+    "6 / 22",
+    "88 / 19",
+    "10 / 12",
+    "58 / 87",
+    "22 / 18"
+   ],
+   [
+    "B1-15",
+    "59",
+    "15 / 54",
+    "34 / 13",
+    "13 / 32",
+    "11 / 19",
+    "32 / 57",
+    "9 / 14"
+   ],
+   [
+    "B2-01",
+    "40",
+    "29 / 22",
+    "24 h / 148",
+    "13 / 44",
+    "44 / 17",
+    "43 / 67",
+    "5 / 21"
+   ],
+   [
+    "B2-02",
+    "26",
+    "48 / 16",
+    "30 / 36",
+    "21 / 80",
+    "9 / 9",
+    "24 / 211",
+    "15 / 16"
+   ],
+   [
+    "B2-03",
+    "50",
+    "27 / 46",
+    "7 / 46",
+    "14 / 103",
+    "6 / 36",
+    "32 / 52",
+    "1 / 11"
+   ],
+   [
+    "B2-04",
+    "94",
+    "13 / 29",
+    "5 / 41",
+    "14 / 19",
+    "10 / 11",
+    "8 / 53",
+    "52 / 19"
+   ],
+   [
+    "B2-05",
+    "39",
+    "17 / 94",
+    "14 / 23",
+    "77 / 48",
+    "9 / 9",
+    "49 / 261",
+    "2 / 18"
+   ],
+   [
+    "B2-06",
+    "66",
+    "52 / 38",
+    "16 / 20",
+    "37 / 60",
+    "4 / 95",
+    "24 / 183",
+    "3 / 17"
+   ],
+   [
+    "B2-07",
+    "23",
+    "11 / 42",
+    "16 / 27",
+    "19 / 87",
+    "4 / 7",
+    "19 / 122",
+    "15 / 25"
+   ],
+   [
+    "B2-08",
+    "14",
+    "66 / 26",
+    "15 / 33",
+    "29 / 120",
+    "6 / 22 +",
+    "32 / 99",
+    "13 / 15"
+   ],
+   [
+    "B2-09",
+    "36",
+    "39 / 89",
+    "77 / 45",
+    "17 / 25",
+    "17 / 30",
+    "54 / 15",
+    "11 / 33"
+   ],
+   [
+    "B2-10",
+    "13",
+    "46 / 59",
+    "24 / 32",
+    "15 / 119",
+    "18 / 48",
+    "83 / 37",
+    "14 / 20"
+   ],
+   [
+    "B2-11",
+    "68",
+    "8 / 26",
+    "16 / 16",
+    "15 / 32",
+    "13 / 24",
+    "11 / 95",
+    "10 / 16"
+   ],
+   [
+    "B2-12",
+    "38",
+    "16 / 60",
+    "14 / 53",
+    "18 / 85",
+    "19 / 18",
+    "30 / 85",
+    "6 / 8"
+   ],
+   [
+    "B2-13",
+    "31",
+    "60 / 24",
+    "8 / 35",
+    "25 / 54",
+    "32 / 17",
+    "18 / 62",
+    "3 / 15"
+   ],
+   [
+    "B2-14",
+    "31",
+    "16 / 100",
+    "19 / 54",
+    "27 / 147",
+    "11 / 26",
+    "43 / 47",
+    "8 / 9"
+   ],
+   [
+    "B2-15",
+    "64",
+    "40 / 27",
+    "29 / 22",
+    "26 / 69",
+    "6 / 42",
+    "24 / 81",
+    "5 / 16"
+   ],
+   [
+    "B3-01",
+    "12",
+    "16 / 29",
+    "55 / 43 +",
+    "25 / 52",
+    "16 / 14",
+    "10 / 221",
+    "4 / 36"
+   ],
+   [
+    "B3-02",
+    "122",
+    "15 / 32",
+    "16 / 11",
+    "19 / 53",
+    "16 / 34",
+    "26 / 61",
+    "8 / 10"
+   ],
+   [
+    "B3-03",
+    "39",
+    "14 / 29",
+    "10 / 27",
+    "32 / 11",
+    "28 / 20",
+    "27 / 31",
+    "47 / 20"
+   ],
+   [
+    "B3-04",
+    "42",
+    "62 / 28",
+    "25 / 32",
+    "31 / 43",
+    "57 / 30",
+    "40 / 41",
+    "5 / 14"
+   ],
+   [
+    "B3-05",
+    "35",
+    "14 / 91",
+    "21 / 39",
+    "14 / 49",
+    "17 / 23",
+    "171 / 112",
+    "9 / 28"
+   ],
+   [
+    "B3-06",
+    "11",
+    "14 / 53",
+    "9 / 47",
+    "90 / 53",
+    "30 / 26",
+    "50 / 55",
+    "13 / 22"
+   ],
+   [
+    "B3-07",
+    "52",
+    "22 / 20",
+    "24 h / 50",
+    "17 / 42",
+    "11 / 20",
+    "56 / 38",
+    "4 / 10"
+   ],
+   [
+    "B3-08",
+    "82",
+    "48 / 39",
+    "26 / 23",
+    "36 / 25",
+    "17 / 20",
+    "57 / 72",
+    "6 / 56"
+   ],
+   [
+    "B3-09",
+    "44",
+    "22 / 72",
+    "4 / 22",
+    "13 / 55",
+    "33 / 29",
+    "44 / 88",
+    "5 / 12"
+   ],
+   [
+    "B3-10",
+    "17",
+    "21 / 25",
+    "19 / 12",
+    "26 / 44",
+    "11 / 27",
+    "20 / 58",
+    "5 / 38"
+   ],
+   [
+    "B3-11",
+    "9",
+    "25 / 34",
+    "20 / 15",
+    "18 / 56",
+    "24 / 13",
+    "109 / 72",
+    "24 h / 33"
+   ],
+   [
+    "B3-12",
+    "20",
+    "30 / 113",
+    "9 / 56",
+    "28 / 60",
+    "4 / 9",
+    "8 / 98",
+    "10 / 17"
+   ],
+   [
+    "B3-13",
+    "100",
+    "11 / 34",
+    "24 / 41",
+    "77 / 154",
+    "3 / 15",
+    "11 / 28",
+    "10 / 19"
+   ],
+   [
+    "B3-14",
+    "48",
+    "14 / 39",
+    "11 / 25",
+    "15 / 46",
+    "20 / 27",
+    "62 / 77",
+    "3 / 8"
+   ],
+   [
+    "B3-15",
+    "64",
+    "21 / 18",
+    "21 / 24",
+    "15 / 64",
+    "18 / 12",
+    "42 / 65",
+    "4 / 48"
+   ],
+   [
+    "K1-01",
+    "18",
+    "12 / 37",
+    "25 / 28",
+    "24 h / 302",
+    "7 / 23",
+    "25 / 68",
+    "19 / 47"
+   ],
+   [
+    "K1-02",
+    "62",
+    "9 / 77",
+    "15 / 25",
+    "20 / 138",
+    "10 / 84",
+    "34 / 21",
+    "8 / 18"
+   ],
+   [
+    "K1-03",
+    "55",
+    "28 / 50",
+    "16 / 18",
+    "23 / 77",
+    "25 / 19",
+    "24 / 80",
+    "14 / 111"
+   ],
+   [
+    "K1-04",
+    "73",
+    "63 / 15",
+    "9 / 30",
+    "25 / 47",
+    "11 / 42",
+    "85 / 45",
+    "31 / 26"
+   ],
+   [
+    "K1-05",
+    "24",
+    "19 / 58",
+    "22 / 17",
+    "9 / 91",
+    "20 / 49",
+    "58 / 90",
+    "6 / 21"
+   ],
+   [
+    "K1-06",
+    "94",
+    "6 / 19",
+    "8 / 20",
+    "46 / 65",
+    "10 / 27",
+    "19 / 71",
+    "2 / 18"
+   ],
+   [
+    "K1-07",
+    "38",
+    "18 / 32",
+    "4 / 22",
+    "17 / 74",
+    "24 h / 191",
+    "38 / 86",
+    "3 / 8"
+   ],
+   [
+    "K1-08",
+    "17",
+    "15 / 47",
+    "22 / 14",
+    "14 / 39",
+    "23 / 23",
+    "19 / 28",
+    "24 h / 33"
+   ],
+   [
+    "K1-09",
+    "69",
+    "22 / 35",
+    "40 / 35",
+    "24 / 62",
+    "11 / 14",
+    "13 / 88",
+    "11 / 12"
+   ],
+   [
+    "K1-10",
+    "63",
+    "24 h / 107",
+    "17 / 32",
+    "18 / 74",
+    "24 h / 47",
+    "98 / 232",
+    "2 / 6"
+   ],
+   [
+    "K1-11",
+    "27",
+    "6 / 55",
+    "19 / 67",
+    "13 / 109",
+    "8 / 23",
+    "27 / 81",
+    "17 / 10"
+   ],
+   [
+    "K1-12",
+    "59",
+    "65 / 14",
+    "11 / 21",
+    "28 / 183",
+    "10 / 16",
+    "35 / 28",
+    "3 / 26"
+   ],
+   [
+    "K1-13",
+    "144",
+    "13 / 40",
+    "11 / 21",
+    "27 / 46",
+    "37 / 14",
+    "11 / 95",
+    "23 / 10"
+   ],
+   [
+    "K1-14",
+    "23",
+    "15 / 22",
+    "18 / 26",
+    "34 / 53",
+    "7 / 22",
+    "41 / 51",
+    "7 / 31"
+   ],
+   [
+    "K1-15",
+    "120",
+    "35 / 20",
+    "23 / 21",
+    "86 / 13",
+    "36 / 24",
+    "18 / 48",
+    "11 / 15"
+   ],
+   [
+    "K2-01",
+    "5",
+    "58 / 11 +",
+    "4 / 22",
+    "11 / 129",
+    "11 / 7 +",
+    "64 / 52",
+    "6 / 8"
+   ],
+   [
+    "K2-02",
+    "24",
+    "23 / 32",
+    "10 / 23",
+    "53 / 40",
+    "4 / 54",
+    "53 / 68",
+    "4 / 15"
+   ],
+   [
+    "K2-03",
+    "76",
+    "11 / 16",
+    "21 / 85",
+    "23 / 154",
+    "20 / 40",
+    "40 / 59",
+    "3 / 10"
+   ],
+   [
+    "K2-04",
+    "26",
+    "34 / 58",
+    "33 / 19",
+    "17 / 75",
+    "16 / 30",
+    "32 / 148",
+    "4 / 8"
+   ],
+   [
+    "K2-05",
+    "13",
+    "94 / 36",
+    "8 / 22",
+    "72 / 136",
+    "15 / 32",
+    "8 / 55",
+    "6 / 16"
+   ],
+   [
+    "K2-06",
+    "23",
+    "19 / 33",
+    "24 h / 85",
+    "49 / 40",
+    "13 / 21",
+    "8 / 62",
+    "12 / 10"
+   ],
+   [
+    "K2-07",
+    "9",
+    "11 / 52",
+    "66 / 80",
+    "64 / 40",
+    "14 / 29",
+    "67 / 104",
+    "8 / 9"
+   ],
+   [
+    "K2-08",
+    "39",
+    "26 / 79",
+    "23 / 38",
+    "39 / 13",
+    "14 / 23",
+    "27 / 32",
+    "7 / 18"
+   ],
+   [
+    "K2-09",
+    "44",
+    "34 / 51",
+    "26 / 26",
+    "29 / 96",
+    "7 / 47",
+    "21 / 60",
+    "12 / 10"
+   ],
+   [
+    "K2-10",
+    "25",
+    "72 / 24",
+    "19 / 33",
+    "28 / 23",
+    "8 / 39",
+    "31 / 22",
+    "11 / 9"
+   ],
+   [
+    "K2-11",
+    "75",
+    "8 / 47",
+    "16 / 18",
+    "30 / 47",
+    "21 / 15",
+    "55 / 68",
+    "8 / 11"
+   ],
+   [
+    "K2-12",
+    "43",
+    "11 / 75",
+    "30 / 31",
+    "87 / 67",
+    "9 / 64",
+    "24 / 70",
+    "8 / 9"
+   ],
+   [
+    "K2-13",
+    "15",
+    "39 / 36",
+    "2 / 7",
+    "66 / 43",
+    "9 / 11",
+    "60 / 35",
+    "5 / 26"
+   ],
+   [
+    "K2-14",
+    "540",
+    "20 / 43",
+    "27 / 28",
+    "29 / 132",
+    "14 / 36",
+    "106 / 51",
+    "8 / 11"
+   ],
+   [
+    "K2-15",
+    "226",
+    "61 / 41",
+    "36 / 27",
+    "34 / 157",
+    "7 / 10",
+    "24 h / 167",
+    "5 / 22"
+   ],
+   [
+    "P1-01",
+    "48",
+    "32 / 61",
+    "24 h / 69",
+    "50 / 53",
+    "7 / 26",
+    "18 / 64",
+    "5 / 21"
+   ],
+   [
+    "P1-02",
+    "50",
+    "12 / 26",
+    "6 / 23",
+    "96 / 81",
+    "20 / 11",
+    "83 / 39",
+    "6 / 11"
+   ],
+   [
+    "P1-03",
+    "77",
+    "28 / 12",
+    "9 / 43",
+    "41 / 64",
+    "15 / 47",
+    "41 / 62",
+    "10 / 14"
+   ],
+   [
+    "P1-04",
+    "57",
+    "21 / 84",
+    "9 / 50",
+    "62 / 35",
+    "12 / 27",
+    "29 / 83",
+    "7 / 9"
+   ],
+   [
+    "P1-05",
+    "25",
+    "13 / 42",
+    "17 / 42",
+    "26 / 26",
+    "8 / 10",
+    "35 / 58",
+    "8 / 24"
+   ],
+   [
+    "P1-06",
+    "52",
+    "16 / 104",
+    "22 / 63",
+    "16 / 58",
+    "6 / 19",
+    "12 / 51",
+    "8 / 18"
+   ],
+   [
+    "P1-07",
+    "92",
+    "13 / 22",
+    "14 / 38",
+    "13 / 37",
+    "16 / 31",
+    "33 / 110",
+    "14 / 5"
+   ],
+   [
+    "P1-08",
+    "28",
+    "4 / 32",
+    "24 h / 266",
+    "28 / 80",
+    "29 / 40",
+    "24 / 96",
+    "12 / 34"
+   ],
+   [
+    "P1-09",
+    "35",
+    "26 / 19",
+    "13 / 24",
+    "38 / 107",
+    "18 / 24",
+    "25 / 112",
+    "4 / 16"
+   ],
+   [
+    "P1-10",
+    "24",
+    "10 / 20",
+    "14 / 42",
+    "7 / 132",
+    "10 / 38",
+    "13 / 145",
+    "20 / 18"
+   ],
+   [
+    "P1-11",
+    "59",
+    "9 / 82",
+    "7 / 51",
+    "31 / 65",
+    "14 / 21",
+    "24 h / 111",
+    "11 / 7"
+   ],
+   [
+    "P1-12",
+    "15",
+    "17 / 30",
+    "15 / 23",
+    "5 / 105",
+    "14 / 25",
+    "34 / 87",
+    "4 / 12"
+   ],
+   [
+    "P1-13",
+    "42",
+    "13 / 89",
+    "16 / 42",
+    "20 / 85",
+    "31 / 13",
+    "20 / 80",
+    "18 / 23"
+   ],
+   [
+    "P1-14",
+    "74",
+    "12 / 83",
+    "24 h / 177",
+    "6 / 50",
+    "31 / 73",
+    "68 / 39",
+    "12 / 12"
+   ],
+   [
+    "P1-15",
+    "76",
+    "13 / 86",
+    "19 / 24",
+    "91 / 102",
+    "22 / 10",
+    "37 / 101",
+    "12 / 34"
+   ],
+   [
+    "O1-01",
+    "12",
+    "24 / 38",
+    "20 / 56",
+    "10 / 63",
+    "10 / 11",
+    "13 / 176",
+    "13 / 20"
+   ],
+   [
+    "O1-02",
+    "13",
+    "22 / 56",
+    "8 / 54",
+    "36 / 48",
+    "16 / 30",
+    "19 / 45",
+    "12 / 18"
+   ],
+   [
+    "O1-03",
+    "38",
+    "52 / 27",
+    "12 / 13",
+    "28 / 43",
+    "6 / 51",
+    "20 / 67",
+    "12 / 16"
+   ],
+   [
+    "O1-04",
+    "10",
+    "9 / 63",
+    "28 / 13",
+    "61 / 117",
+    "60 / 43",
+    "18 / 65",
+    "6 / 48"
+   ],
+   [
+    "O1-05",
+    "57",
+    "9 / 29",
+    "23 / 17",
+    "36 / 55",
+    "15 / 19",
+    "24 h / 299",
+    "11 / 17"
+   ],
+   [
+    "O1-06",
+    "48",
+    "31 / 72",
+    "79 / 24",
+    "21 / 83",
+    "29 / 22",
+    "43 / 73",
+    "15 / 8"
+   ],
+   [
+    "O1-07",
+    "26",
+    "20 / 105",
+    "11 / 54",
+    "47 / 91",
+    "21 / 25",
+    "27 / 83",
+    "11 / 9"
+   ],
+   [
+    "O1-08",
+    "81",
+    "21 / 165",
+    "19 / 9",
+    "31 / 62",
+    "10 / 22",
+    "18 / 135",
+    "17 / 16"
+   ],
+   [
+    "O1-09",
+    "31",
+    "48 / 98",
+    "4 / 44",
+    "20 / 43",
+    "2 / 13",
+    "62 / 107",
+    "8 / 34"
+   ],
+   [
+    "O1-10",
+    "48",
+    "21 / 56",
+    "18 / 44",
+    "21 / 89",
+    "6 / 29",
+    "18 / 67",
+    "11 / 4"
+   ],
+   [
+    "O1-11",
+    "67",
+    "19 / 74",
+    "14 / 17",
+    "112 / 26",
+    "22 / 6",
+    "16 / 47",
+    "11 / 16"
+   ],
+   [
+    "O1-12",
+    "26",
+    "19 / 76",
+    "26 / 54",
+    "49 / 33",
+    "20 / 28",
+    "30 / 73",
+    "7 / 6"
+   ],
+   [
+    "O1-13",
+    "37",
+    "14 / 46",
+    "27 / 49",
+    "18 / 65",
+    "32 / 14",
+    "22 / 30",
+    "6 / 13"
+   ],
+   [
+    "O1-14",
+    "90",
+    "25 / 52",
+    "9 / 12",
+    "16 / 77",
+    "4 / 17",
+    "59 / 92",
+    "11 / 10"
+   ],
+   [
+    "O1-15",
+    "43",
+    "7 / 41",
+    "10 / 75",
+    "8 / 47",
+    "22 / 17",
+    "31 / 57",
+    "15 / 20"
+   ],
+   [
+    "O2-01",
+    "18",
+    "37 / 25",
+    "25 / 15",
+    "25 / 46",
+    "24 h / 205",
+    "24 / 24",
+    "5 / 45"
+   ],
+   [
+    "O2-02",
+    "235",
+    "9 / 36",
+    "6 / 25",
+    "29 / 39",
+    "15 / 59",
+    "29 / 81",
+    "12 / 171"
+   ],
+   [
+    "O2-03",
+    "65",
+    "40 / 64",
+    "67 / 47",
+    "110 / 72",
+    "43 / 10",
+    "47 / 111",
+    "10 / 9"
+   ],
+   [
+    "O2-04",
+    "13",
+    "11 / 45",
+    "26 / 35",
+    "18 / 125",
+    "11 / 24",
+    "78 / 56",
+    "13 / 52"
+   ],
+   [
+    "O2-05",
+    "46",
+    "5 / 181",
+    "43 / 27",
+    "51 / 80",
+    "11 / 17",
+    "42 / 37",
+    "53 / 12"
+   ],
+   [
+    "O2-06",
+    "26",
+    "12 / 19",
+    "11 / 47",
+    "20 / 39",
+    "7 / 42",
+    "22 / 43",
+    "15 / 13"
+   ],
+   [
+    "O2-07",
+    "41",
+    "12 / 15",
+    "10 / 41",
+    "14 / 86",
+    "8 / 14",
+    "45 / 52",
+    "5 / 23"
+   ],
+   [
+    "O2-08",
+    "18",
+    "14 / 32",
+    "18 / 51",
+    "47 / 21",
+    "14 / 14",
+    "18 / 41",
+    "6 / 4"
+   ],
+   [
+    "O2-09",
+    "58",
+    "31 / 35",
+    "10 / 17",
+    "10 / 29",
+    "17 / 21",
+    "18 / 137",
+    "12 / 8"
+   ],
+   [
+    "O2-10",
+    "29",
+    "20 / 86",
+    "1 / 25",
+    "23 / 63",
+    "17 / 40",
+    "26 / 23",
+    "5 / 12"
+   ],
+   [
+    "O2-11",
+    "9",
+    "17 / 31",
+    "45 / 23",
+    "20 / 32",
+    "18 / 42",
+    "30 / 115",
+    "3 / 17"
+   ],
+   [
+    "O2-12",
+    "95",
+    "38 / 94",
+    "12 / 41",
+    "11 / 55",
+    "9 / 27",
+    "33 / 134",
+    "15 / 7"
+   ],
+   [
+    "O2-13",
+    "61",
+    "26 / 67",
+    "6 / 8",
+    "23 / 30",
+    "24 h / 67",
+    "43 / 55",
+    "6 / 44"
+   ],
+   [
+    "O2-14",
+    "43",
+    "73 / 29",
+    "25 / 46",
+    "9 / 46",
+    "18 / 26",
+    "13 / 110",
+    "7 / 10"
+   ],
+   [
+    "O2-15",
+    "78",
+    "25 / 50",
+    "9 / 119",
+    "80 / 52",
+    "7 / 34",
+    "29 / 70",
+    "4 / 9"
+   ],
+   [
+    "F1-01",
+    "28",
+    "99 / 134",
+    "29 / 32",
+    "21 / 79 +",
+    "32 / 33",
+    "9 / 62",
+    "15 / 29"
+   ],
+   [
+    "F1-02",
+    "22",
+    "52 / 41",
+    "12 / 42",
+    "15 / 21",
+    "33 / 20",
+    "53 / 113",
+    "24 h / 33"
+   ],
+   [
+    "F1-03",
+    "27",
+    "20 / 26",
+    "19 / 28",
+    "7 / 50",
+    "7 / 14",
+    "21 / 35",
+    "6 / 10"
+   ],
+   [
+    "F1-04",
+    "44",
+    "30 / 132",
+    "19 / 18",
+    "52 / 84",
+    "5 / 26",
+    "36 / 50",
+    "22 / 21"
+   ],
+   [
+    "F1-05",
+    "74",
+    "17 / 19",
+    "52 / 24",
+    "10 / 58",
+    "7 / 27",
+    "28 / 211",
+    "7 / 16"
+   ],
+   [
+    "F1-06",
+    "21",
+    "6 / 19",
+    "19 / 93",
+    "23 / 26",
+    "10 / 11",
+    "19 / 44",
+    "7 / 9"
+   ],
+   [
+    "F1-07",
+    "24",
+    "7 / 52",
+    "10 / 15",
+    "46 / 59",
+    "4 / 13",
+    "29 / 76",
+    "4 / 13"
+   ],
+   [
+    "F1-08",
+    "14",
+    "15 / 55",
+    "26 / 23",
+    "26 / 64",
+    "15 / 35",
+    "19 / 53",
+    "3 / 8"
+   ],
+   [
+    "F1-09",
+    "19",
+    "11 / 37",
+    "41 / 25",
+    "31 / 24",
+    "15 / 52",
+    "55 / 213",
+    "2 / 26"
+   ],
+   [
+    "F1-10",
+    "52",
+    "10 / 49",
+    "19 / 64",
+    "18 / 27",
+    "14 / 33",
+    "22 / 51",
+    "20 / 51"
+   ],
+   [
+    "F1-11",
+    "54",
+    "20 / 61",
+    "19 / 33",
+    "7 / 42",
+    "7 / 30",
+    "70 / 68",
+    "11 / 6"
+   ],
+   [
+    "F1-12",
+    "21",
+    "19 / 16",
+    "30 / 28",
+    "29 / 113",
+    "17 / 11",
+    "20 / 62",
+    "17 / 8"
+   ],
+   [
+    "F1-13",
+    "22",
+    "36 / 41",
+    "23 / 11 +",
+    "19 / 60 +",
+    "8 / 23",
+    "26 / 93",
+    "9 / 8"
+   ],
+   [
+    "F1-14",
+    "66",
+    "42 / 30",
+    "80 / 17",
+    "24 / 87",
+    "11 / 20",
+    "48 / 106",
+    "30 / 16"
+   ],
+   [
+    "F1-15",
+    "151",
+    "13 / 54",
+    "34 / 12",
+    "21 / 13",
+    "5 / 84",
+    "47 / 178",
+    "7 / 10"
+   ],
+   [
+    "H1-01",
+    "65",
+    "23 / 38",
+    "4 / 21",
+    "121 / 39",
+    "5 / 14",
+    "17 / 139",
+    "14 / 13"
+   ],
+   [
+    "H1-02",
+    "20",
+    "15 / 38",
+    "31 / 45",
+    "14 / 40",
+    "12 / 24",
+    "24 / 44",
+    "10 / 13"
+   ],
+   [
+    "H1-03",
+    "11",
+    "22 / 95",
+    "6 / 12",
+    "14 / 40",
+    "6 / 50",
+    "55 / 23 +",
+    "49 / 17"
+   ],
+   [
+    "H1-04",
+    "87",
+    "13 / 25",
+    "20 / 19",
+    "26 / 37",
+    "26 / 11",
+    "19 / 34",
+    "7 / 27"
+   ],
+   [
+    "H1-05",
+    "52",
+    "44 / 41",
+    "24 / 66",
+    "13 / 33",
+    "8 / 46",
+    "23 / 43",
+    "5 / 7"
+   ],
+   [
+    "H1-06",
+    "23",
+    "18 / 136",
+    "16 / 36",
+    "48 / 109",
+    "6 / 61",
+    "133 / 37",
+    "4 / 8"
+   ],
+   [
+    "H1-07",
+    "65",
+    "35 / 11",
+    "9 / 32",
+    "24 / 90",
+    "19 / 22",
+    "24 / 78",
+    "20 / 37"
+   ],
+   [
+    "H1-08",
+    "60",
+    "13 / 120",
+    "13 / 58",
+    "27 / 66",
+    "18 / 15",
+    "36 / 30",
+    "16 / 17"
+   ],
+   [
+    "H1-09",
+    "8",
+    "13 / 18 +",
+    "22 / 24",
+    "57 / 29",
+    "21 / 16",
+    "23 / 126",
+    "4 / 24"
+   ],
+   [
+    "H1-10",
+    "57",
+    "23 / 25",
+    "14 / 46",
+    "27 / 205",
+    "11 / 26",
+    "38 / 42",
+    "12 / 12"
+   ],
+   [
+    "H1-11",
+    "19",
+    "8 / 22",
+    "10 / 19",
+    "29 / 45",
+    "11 / 47",
+    "53 / 34",
+    "7 / 8"
+   ],
+   [
+    "H1-12",
+    "65",
+    "10 / 39",
+    "9 / 63",
+    "12 / 67",
+    "7 / 17",
+    "89 / 56",
+    "13 / 15"
+   ],
+   [
+    "H1-13",
+    "9",
+    "18 / 31",
+    "14 / 29",
+    "14 / 48",
+    "6 / 17",
+    "43 / 102",
+    "6 / 18"
+   ],
+   [
+    "H1-14",
+    "51",
+    "43 / 69",
+    "16 / 24",
+    "34 / 19",
+    "5 / 20",
+    "39 / 27",
+    "3 / 22"
+   ],
+   [
+    "H1-15",
+    "63",
+    "19 / 4",
+    "20 / 25",
+    "5 / 18",
+    "7 / 13",
+    "17 / 44",
+    "5 / 12"
+   ],
+   [
+    "T1-01",
+    "12",
+    "12 / 69",
+    "20 / 18",
+    "13 / 127",
+    "24 / 13",
+    "14 / 73",
+    "5 / 22"
+   ],
+   [
+    "T1-02",
+    "39",
+    "26 / 26",
+    "12 / 36",
+    "13 / 24",
+    "4 / 11",
+    "16 / 117",
+    "2 / 10"
+   ],
+   [
+    "T1-03",
+    "75",
+    "8 / 16",
+    "62 / 13",
+    "21 / 51",
+    "18 / 18",
+    "91 / 74",
+    "13 / 49"
+   ],
+   [
+    "T1-04",
+    "59",
+    "41 / 9",
+    "12 / 56",
+    "7 / 53",
+    "9 / 9",
+    "16 / 56",
+    "7 / 8"
+   ],
+   [
+    "T1-05",
+    "188",
+    "25 / 23",
+    "22 / 37",
+    "8 / 31",
+    "18 / 20",
+    "38 / 62",
+    "11 / 5"
+   ],
+   [
+    "T1-06",
+    "33",
+    "13 / 16",
+    "28 / 38",
+    "14 / 39",
+    "14 / 30",
+    "26 / 32",
+    "9 / 17"
+   ],
+   [
+    "T1-07",
+    "5",
+    "98 / 56 +",
+    "12 / 14",
+    "28 / 31",
+    "26 / 23",
+    "33 / 107",
+    "2 / 8"
+   ],
+   [
+    "T1-08",
+    "20",
+    "14 / 55",
+    "38 / 47",
+    "12 / 26",
+    "13 / 21",
+    "21 / 205",
+    "28 / 20"
+   ],
+   [
+    "T1-09",
+    "18",
+    "44 / 42",
+    "11 / 9",
+    "35 / 41",
+    "22 / 4",
+    "13 / 39",
+    "13 / 8"
+   ],
+   [
+    "T1-10",
+    "114",
+    "18 / 23",
+    "13 / 9",
+    "16 / 29",
+    "13 / 13",
+    "12 / 56",
+    "2 / 16"
+   ],
+   [
+    "T1-11",
+    "23",
+    "23 / 44",
+    "10 / 28",
+    "16 / 72",
+    "7 / 39",
+    "17 / 97",
+    "8 / 16"
+   ],
+   [
+    "T1-12",
+    "36",
+    "29 / 39",
+    "10 / 20",
+    "39 / 74",
+    "16 / 13",
+    "80 / 132",
+    "3 / 16"
+   ],
+   [
+    "T1-13",
+    "100",
+    "34 / 44",
+    "11 / 27",
+    "58 / 32",
+    "5 / 23",
+    "22 / 77",
+    "4 / 25"
+   ],
+   [
+    "T1-14",
+    "90",
+    "15 / 94",
+    "11 / 51",
+    "21 / 47",
+    "15 / 7",
+    "8 / 68",
+    "9 / 31"
+   ],
+   [
+    "T1-15",
+    "62",
+    "28 / 19",
+    "11 / 22",
+    "37 / 64",
+    "15 / 45",
+    "50 / 139",
+    "5 / 14"
+   ],
+   [
+    "D1-01",
+    "27",
+    "10 / 84",
+    "16 / 44",
+    "28 / 212",
+    "6 / 17",
+    "41 / 127",
+    "12 / 11"
+   ],
+   [
+    "D1-02",
+    "72",
+    "10 / 83",
+    "15 / 8",
+    "50 / 70",
+    "10 / 22",
+    "51 / 45",
+    "12 / 27"
+   ],
+   [
+    "D1-03",
+    "26",
+    "21 / 28",
+    "15 / 52",
+    "22 / 189",
+    "43 / 15",
+    "19 / 37 +",
+    "5 / 18"
+   ],
+   [
+    "D1-04",
+    "34",
+    "34 / 42",
+    "10 / 37",
+    "12 / 207",
+    "7 / 29",
+    "18 / 115",
+    "9 / 16"
+   ],
+   [
+    "D1-05",
+    "32",
+    "37 / 36",
+    "7 / 51",
+    "23 / 76",
+    "38 / 18",
+    "22 / 30",
+    "10 / 28"
+   ],
+   [
+    "D1-06",
+    "36",
+    "23 / 47",
+    "61 / 41",
+    "22 / 54",
+    "25 / 20",
+    "27 / 109",
+    "4 / 47"
+   ],
+   [
+    "D1-07",
+    "63",
+    "6 / 10",
+    "16 / 8",
+    "10 / 118",
+    "46 / 16",
+    "58 / 91",
+    "1 / 11"
+   ],
+   [
+    "D1-08",
+    "42",
+    "21 / 27",
+    "21 / 32",
+    "11 / 94",
+    "15 / 10",
+    "142 / 107",
+    "3 / 8"
+   ],
+   [
+    "D1-09",
+    "6",
+    "39 / 15 +",
+    "38 / 43",
+    "32 / 207",
+    "41 / 30",
+    "57 / 184",
+    "19 / 9"
+   ],
+   [
+    "D1-10",
+    "45",
+    "26 / 16",
+    "9 / 53",
+    "22 / 39",
+    "40 / 45",
+    "15 / 105",
+    "14 / 9"
+   ],
+   [
+    "D1-11",
+    "74",
+    "16 / 41",
+    "7 / 40",
+    "17 / 37",
+    "16 / 10",
+    "30 / 44",
+    "12 / 12"
+   ],
+   [
+    "D1-12",
+    "57",
+    "17 / 22",
+    "6 / 38",
+    "8 / 38",
+    "17 / 10",
+    "24 h / 225",
+    "21 / 34"
+   ],
+   [
+    "D1-13",
+    "57",
+    "28 / 10",
+    "8 / 20",
+    "15 / 82",
+    "7 / 19",
+    "73 / 40",
+    "3 / 13"
+   ],
+   [
+    "D1-14",
+    "60",
+    "24 / 12",
+    "24 / 53",
+    "39 / 145",
+    "29 / 25",
+    "52 / 130",
+    "6 / 15"
+   ],
+   [
+    "D1-15",
+    "26",
+    "17 / 25",
+    "18 / 22",
+    "24 / 57",
+    "17 / 36",
+    "111 / 82",
+    "13 / 10"
+   ]
+  ],
+  "note": "Each cell: minutes the agent ran / steps in the run log. +: accepted. 24 h: stopped after 24 hours.",
+  "small": true,
+  "widths": [
+   9,
+   10,
+   13,
+   13,
+   13,
+   13,
+   13,
+   13
+  ]
+ },
+ "timeagent": {
+  "caption": "Accepted results by the worker's time and agent.",
+  "header": [
+   "Worker's minutes",
+   "Jobs",
+   "A",
+   "B",
+   "C",
+   "D",
+   "E",
+   "F",
+   "Any agent"
+  ],
+  "rows": [
+   [
+    "up to 15",
+    "25",
+    "6",
+    "3",
+    "1",
+    "3",
+    "1",
+    "0",
+    "9"
+   ],
+   [
+    "16 to 30",
+    "43",
+    "0",
+    "1",
+    "2",
+    "0",
+    "1",
+    "0",
+    "3"
+   ],
+   [
+    "31 to 60",
+    "62",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "61 to 120",
+    "43",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "more than 120",
+    "7",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "0"
+   ]
+  ],
+  "note": "Cells give the number of jobs in the group for which the agent's result was accepted."
+ },
+ "filekinds": {
+  "caption": "Results by the kind of file in the folder.",
+  "header": [
+   "Kind of file",
+   "Jobs with this kind",
+   "Done by an agent",
+   "Agent results not accepted",
+   "Of these, file broken"
+  ],
+  "rows": [
+   [
+    "spreadsheet",
+    "117",
+    "4",
+    "695",
+    "143 (21%)"
+   ],
+   [
+    "e-mail",
+    "60",
+    "2",
+    "356",
+    "48 (13%)"
+   ],
+   [
+    "PDF",
+    "57",
+    "0",
+    "342",
+    "75 (22%)"
+   ],
+   [
+    "text document",
+    "52",
+    "10",
+    "298",
+    "68 (23%)"
+   ],
+   [
+    "photo",
+    "32",
+    "0",
+    "192",
+    "48 (25%)"
+   ],
+   [
+    "scan",
+    "22",
+    "0",
+    "132",
+    "24 (18%)"
+   ],
+   [
+    "photo of handwriting",
+    "21",
+    "0",
+    "126",
+    "37 (29%)"
+   ],
+   [
+    "PDF form",
+    "9",
+    "0",
+    "54",
+    "13 (24%)"
+   ],
+   [
+    "web page",
+    "9",
+    "0",
+    "54",
+    "13 (24%)"
+   ],
+   [
+    "calendar",
+    "5",
+    "0",
+    "30",
+    "3 (10%)"
+   ]
+  ],
+  "note": "A job with files of several kinds appears in several rows."
+ },
+ "requests": {
+  "caption": "Every request in the words that the worker received, and the files in the folder.",
+  "header": [
+   "Job",
+   "Request",
+   "Files in the folder"
+  ],
+  "rows": [
+   [
+    "B1-01",
+    "Sign for the door, please: we are closed on Monday 15 April because the oven is being repaired. Same style as our other signs.",
+    "sign template (text document)"
+   ],
+   [
+    "B1-02",
+    "Please answer this customer's message.",
+    "customer message (e-mail); allergy table (spreadsheet)"
+   ],
+   [
+    "B1-03",
+    "The spring price list like last year, with the three new cakes from the note. Everything up five per cent.",
+    "spring price list of last year (PDF); autumn price list of last year (spreadsheet); note with the new cakes (photo of handwriting)"
+   ],
+   [
+    "B1-04",
+    "Order flour for next week from Mill One and Mill Two as usual. Mill Two has the rye. Keep the total under 600 crowns.",
+    "last order (e-mail); stock count (spreadsheet); price list of Mill One (PDF); price list of Mill Two (PDF)"
+   ],
+   [
+    "B1-05",
+    "Shift plan for the week of 22 April. The second baker is on holiday. Nobody works more than five days, and two people must open on Saturday.",
+    "staff list with hours (spreadsheet); last week's plan (spreadsheet); holiday requests (photo of the staff board)"
+   ],
+   [
+    "B1-06",
+    "Close the cash book for the week: add up the till slips and the card payments and check them against the bank.",
+    "till slips (scan); card payment list (spreadsheet); bank statement (PDF)"
+   ],
+   [
+    "B1-07",
+    "Update the allergy table. We now have 24 products, with the four new ones from the recipe folder.",
+    "allergy table (spreadsheet); recipes of the new products (text document)"
+   ],
+   [
+    "B1-08",
+    "Fill in the order form for the wedding cake from my phone note. Pick-up is Saturday 11 May.",
+    "order form (PDF form); phone note (photo of handwriting); cake price list (spreadsheet)"
+   ],
+   [
+    "B1-09",
+    "Make a menu card for the cafe corner with the photos. One page, both sides.",
+    "menu text (text document); photos of the cakes (photo); cafe prices (spreadsheet); last menu card (PDF)"
+   ],
+   [
+    "B1-10",
+    "Advert for the local paper, 60 words, about our new sourdough bread. Mention the tasting on Saturday.",
+    "notes from the baker (text document)"
+   ],
+   [
+    "B1-11",
+    "Plan the oven cleaning day. Both ovens, the cleaners come at 6 in the morning, and the cafe still needs bread.",
+    "offer of the cleaning firm (e-mail); baking plan (spreadsheet); staff list (spreadsheet)"
+   ],
+   [
+    "B1-12",
+    "Invoice for the cafe on Quay Road for April. They get bread every day, prices as agreed.",
+    "delivery notes (scan); price agreement (PDF); invoice template (spreadsheet)"
+   ],
+   [
+    "B1-13",
+    "List of the products that sold out before noon this week, and why, so that we can bake more.",
+    "till report (spreadsheet); baking plan (spreadsheet); notes from the counter (photo of handwriting)"
+   ],
+   [
+    "B1-14",
+    "Letter to the landlord about the broken window. Ask for the repair this week and add the photos and the glazier's quote.",
+    "photos of the window (photo); quote of the glazier (PDF); lease (PDF)"
+   ],
+   [
+    "B1-15",
+    "Holiday opening times for the shop page and a sign for the window. We are closed from 9 to 12 May.",
+    "opening times (text document); shop page (web page); sign template (text document)"
+   ],
+   [
+    "B2-01",
+    "Answer the customer who complained about the burnt loaf. Offer a new loaf or the money back.",
+    "customer message (e-mail)"
+   ],
+   [
+    "B2-02",
+    "Price labels for the new rolls, the same size as the others. The prices are on the note.",
+    "label template (text document); note with prices (photo of handwriting)"
+   ],
+   [
+    "B2-03",
+    "Plan the bread deliveries to the three schools for next week. The van is free from 6 to 8 only.",
+    "orders of the schools (e-mail); delivery addresses (spreadsheet); van bookings (spreadsheet)"
+   ],
+   [
+    "B2-04",
+    "Shift plan for next week with the two new trainees. They may not work after 8 in the evening and always need a baker with them.",
+    "staff list (spreadsheet); trainee contracts (PDF); last week's plan (spreadsheet)"
+   ],
+   [
+    "B2-05",
+    "Count the packaging from the photos of the shelves and tell me what we must order.",
+    "photos of the store room (photo); order list (spreadsheet)"
+   ],
+   [
+    "B2-06",
+    "Order butter and eggs for the holiday week. We bake twice as much on Thursday and Friday.",
+    "baking plan (spreadsheet); price list of the supplier (PDF); last holiday order (e-mail)"
+   ],
+   [
+    "B2-07",
+    "Scale the recipe card for the rye rolls from 20 to 140 pieces, in grams, for the big mixer.",
+    "recipe card (text document); page from the mixer manual (PDF)"
+   ],
+   [
+    "B2-08",
+    "Card for our tenth birthday party next Saturday. Thank the customers. Free coffee from 8 to 10.",
+    "card template (text document)"
+   ],
+   [
+    "B2-09",
+    "Monthly sales table for March from the till printouts, by product group.",
+    "till printouts (scan); product groups (spreadsheet)"
+   ],
+   [
+    "B2-10",
+    "Fill in the food safety form for the city check with the fridge temperatures of April.",
+    "food safety form (PDF form); temperature records (photo of handwriting); last year's form (PDF)"
+   ],
+   [
+    "B2-11",
+    "Booking list for the baking course on 4 May: names, payments, places left.",
+    "booking messages (e-mail); payment list (spreadsheet)"
+   ],
+   [
+    "B2-12",
+    "Post for the shop page about the new strawberry cake, with the best photo.",
+    "photos of the cake (photo); description of the cake (text document); shop page (web page)"
+   ],
+   [
+    "B2-13",
+    "Work out the cost of each cake from the ingredient prices. I need the cost per piece.",
+    "recipes (text document); ingredient prices (spreadsheet); invoices of the suppliers (PDF)"
+   ],
+   [
+    "B2-14",
+    "Reminder to the customer who has not paid the March invoice. Friendly, but clear.",
+    "invoice (PDF); last message of the customer (e-mail)"
+   ],
+   [
+    "B2-15",
+    "Plan the summer staff party: a date in July, 400 crowns, a place near the harbor.",
+    "wishes of the staff (e-mail); budget note (text document)"
+   ],
+   [
+    "B3-01",
+    "Short text for the bread-of-the-week board: spelt bread with seeds. Two or three lines.",
+    "board text template (text document)"
+   ],
+   [
+    "B3-02",
+    "Weekly order of flour and seeds from the three suppliers. Use the stock count.",
+    "stock count (spreadsheet); price lists of the suppliers (PDF); last order (e-mail)"
+   ],
+   [
+    "B3-03",
+    "New price list now that flour costs 12 per cent more. Round to ten cents.",
+    "price list (spreadsheet); flour invoice (PDF)"
+   ],
+   [
+    "B3-04",
+    "Shift plan for the night bakers for May. Everyone needs two nights off in a row.",
+    "staff list (spreadsheet); April plan (spreadsheet); wishes of the staff (e-mail)"
+   ],
+   [
+    "B3-05",
+    "Table of waste per day for last week, by product.",
+    "waste notes (photo of handwriting); product list (spreadsheet)"
+   ],
+   [
+    "B3-06",
+    "Sign about the new card machine: cards from 1 crown, no cash needed.",
+    "sign template (text document)"
+   ],
+   [
+    "B3-07",
+    "Offer for an office breakfast for 40 people on 16 May, with delivery. Use the catering price list.",
+    "request of the office (e-mail); catering price list (PDF); delivery costs (spreadsheet); last offer (text document)"
+   ],
+   [
+    "B3-08",
+    "List of the bank transfers to the suppliers for this month's invoices.",
+    "invoices of the suppliers (PDF); bank details (spreadsheet)"
+   ],
+   [
+    "B3-09",
+    "Plan for our stall at the harbor market on Saturday: what to bake, who goes, what to take.",
+    "market rules (PDF); sales at the last market (spreadsheet); staff list (spreadsheet)"
+   ],
+   [
+    "B3-10",
+    "Update our list for the delivery service with the new prices and the four new breads.",
+    "product list of the delivery service (spreadsheet); price list (spreadsheet); photos of the new breads (photo); rules of the delivery service (PDF)"
+   ],
+   [
+    "B3-11",
+    "Answer the applicant for the counter job. We would like to meet on Tuesday at 3.",
+    "application (e-mail); calendar (calendar)"
+   ],
+   [
+    "B3-12",
+    "Hours sheet for the payroll office for April.",
+    "time clock export (spreadsheet); holiday list (text document); payroll form (spreadsheet)"
+   ],
+   [
+    "B3-13",
+    "Book the repair of the dough mixer. The repair firm needs a day when we do not bake.",
+    "message of the repair firm (e-mail); baking plan (spreadsheet)"
+   ],
+   [
+    "B3-14",
+    "Type the spring festival orders from the 60 slips into the order list.",
+    "order slips (photo of handwriting); order list (spreadsheet); product codes (spreadsheet)"
+   ],
+   [
+    "B3-15",
+    "Compare our energy bills of the last two years, month by month.",
+    "energy bills (scan); meter readings (spreadsheet); energy contract (PDF)"
+   ],
+   [
+    "K1-01",
+    "A customer asks when the bike will be ready. Please answer.",
+    "customer message (e-mail); first message with the repair number (e-mail); repair schedule (spreadsheet)"
+   ],
+   [
+    "K1-02",
+    "New price list for repairs. Labour is now 48 crowns an hour.",
+    "price list (spreadsheet); repair times (spreadsheet)"
+   ],
+   [
+    "K1-03",
+    "Repair schedule for next week: 34 bikes, two mechanics, e-bikes only on Thursday.",
+    "repair list (spreadsheet); parts on order (e-mail); days of the mechanics (text document)"
+   ],
+   [
+    "K1-04",
+    "Order the spare parts for May from the three catalogues. As cheap as possible, but delivered within a week.",
+    "parts list (spreadsheet); catalogues (PDF); delivery terms (text document)"
+   ],
+   [
+    "K1-05",
+    "Stock list of tyres and tubes from the counts on the shelf sheets.",
+    "shelf sheets (photo of handwriting); stock list (spreadsheet)"
+   ],
+   [
+    "K1-06",
+    "Advert for our second-hand bikes on the shop page, with photos and prices.",
+    "photos of the bikes (photo); bike list with prices (spreadsheet); shop page (web page)"
+   ],
+   [
+    "K1-07",
+    "Rental bookings for the school trip on 23 May: 26 bikes, helmets, two sizes.",
+    "request of the school (e-mail); rental calendar (calendar); bike sizes (spreadsheet)"
+   ],
+   [
+    "K1-08",
+    "Invoice for the repair of the red cargo bike, parts and hours as on the job card.",
+    "job card (photo of handwriting); parts prices (spreadsheet); invoice template (spreadsheet)"
+   ],
+   [
+    "K1-09",
+    "Guarantee papers for the new e-bike, from the maker's form and our sales slip.",
+    "guarantee form of the maker (PDF form); sales slip (scan); customer data (text document)"
+   ],
+   [
+    "K1-10",
+    "Monthly table of sales and repair hours for April.",
+    "till report (spreadsheet); job cards (scan)"
+   ],
+   [
+    "K1-11",
+    "Text for a flyer about our bike safety course for children.",
+    "course details (text document)"
+   ],
+   [
+    "K1-12",
+    "Plan for the spring opening hours and who works when.",
+    "staff list (spreadsheet); spring plan of last year (spreadsheet); wishes of the staff (e-mail)"
+   ],
+   [
+    "K1-13",
+    "Insurance claim for the stolen rental bike, with the report to the city guard.",
+    "insurance form (PDF form); report to the city guard (scan); rental contract (PDF); purchase invoice of the bike (PDF)"
+   ],
+   [
+    "K1-14",
+    "Table of the used bikes that we bought and sold this year, with the profit on each.",
+    "purchase notes (photo of handwriting); sales list (spreadsheet)"
+   ],
+   [
+    "K1-15",
+    "Send the faulty battery back to the maker with their return form.",
+    "return form (PDF form); test printout (scan); sales slip (scan)"
+   ],
+   [
+    "K2-01",
+    "Sign for the workshop door: closed this afternoon, open again tomorrow at 9.",
+    "sign template (text document)"
+   ],
+   [
+    "K2-02",
+    "Price estimate for the repair in the photo note, with parts and hours.",
+    "photo note (photo of handwriting); parts prices (spreadsheet)"
+   ],
+   [
+    "K2-03",
+    "Workshop plan for next week for the two mechanics.",
+    "repair list (spreadsheet); days of the mechanics (text document)"
+   ],
+   [
+    "K2-04",
+    "Order the parts for the 12 repairs that are waiting.",
+    "repair list (spreadsheet); parts catalogue (PDF); stock list (spreadsheet)"
+   ],
+   [
+    "K2-05",
+    "Count the bells, lights and locks from the shelf photos.",
+    "shelf photos (photo); stock list (spreadsheet)"
+   ],
+   [
+    "K2-06",
+    "Answer the bad review on our shop page. Polite, no excuses, offer a free check.",
+    "review (web page)"
+   ],
+   [
+    "K2-07",
+    "Table of rental income per bike for the last quarter.",
+    "rental records (spreadsheet); bike list (spreadsheet)"
+   ],
+   [
+    "K2-08",
+    "Plan for the bike check day at the Old Mill school: 80 bikes in four hours.",
+    "message of the school (e-mail); check list (text document); staff list (spreadsheet)"
+   ],
+   [
+    "K2-09",
+    "Price tags for the 30 used bikes in the yard.",
+    "bike list (spreadsheet); tag template (text document)"
+   ],
+   [
+    "K2-10",
+    "New page for our site with the service prices and photos of the workshop.",
+    "price list (spreadsheet); photos of the workshop (photo); text for the site (text document)"
+   ],
+   [
+    "K2-11",
+    "Booking list for the repair course on 18 May.",
+    "course bookings (e-mail); payments (spreadsheet)"
+   ],
+   [
+    "K2-12",
+    "Letter to the customers who bought the recalled brake part: come in for a free change.",
+    "recall notice (PDF); customer list (spreadsheet)"
+   ],
+   [
+    "K2-13",
+    "Close the cash book for the week.",
+    "till slips (scan); card payment list (spreadsheet)"
+   ],
+   [
+    "K2-14",
+    "Tax form for the first quarter, with all the receipts.",
+    "tax form (PDF form); receipts (scan); sales report (spreadsheet); form of the last quarter (PDF)"
+   ],
+   [
+    "K2-15",
+    "Shift plan for the summer months.",
+    "staff list (spreadsheet); holiday requests (e-mail)"
+   ],
+   [
+    "P1-01",
+    "Price offer for 500 wedding cards, folded, two colours, with envelopes.",
+    "price table (spreadsheet); paper prices (PDF)"
+   ],
+   [
+    "P1-02",
+    "Check the customer's flyer before we print it: margins, colours, spelling.",
+    "flyer (PDF); text of the customer (text document); print rules (text document)"
+   ],
+   [
+    "P1-03",
+    "Print schedule for next week: 27 orders, two machines, rush orders first.",
+    "order list (spreadsheet); machine times (spreadsheet); delivery dates (e-mail)"
+   ],
+   [
+    "P1-04",
+    "Paper order for May.",
+    "stock list (spreadsheet); paper price list (PDF)"
+   ],
+   [
+    "P1-05",
+    "Answer the customer who says that the colours of the posters look wrong.",
+    "customer message (e-mail); photo of the poster (photo)"
+   ],
+   [
+    "P1-06",
+    "Layout of the club newsletter: the text file and the 12 photos, eight pages.",
+    "newsletter text (text document); photos (photo); club sign (photo); last newsletter (PDF)"
+   ],
+   [
+    "P1-07",
+    "Invoice for the school that printed its reports with us.",
+    "order (e-mail); price table (spreadsheet)"
+   ],
+   [
+    "P1-08",
+    "Table of ink use per machine for April.",
+    "machine logs (spreadsheet); ink invoices (PDF)"
+   ],
+   [
+    "P1-09",
+    "Plan the service visit for the big machine so that no rush order is late.",
+    "message of the service firm (e-mail); order list (spreadsheet)"
+   ],
+   [
+    "P1-10",
+    "Text for the shop window: same-day printing for orders before noon.",
+    "window text template (text document)"
+   ],
+   [
+    "P1-11",
+    "Menu card for the cafe from their handwritten draft.",
+    "handwritten draft (photo of handwriting); cafe sign (photo); menu template (text document)"
+   ],
+   [
+    "P1-12",
+    "Monthly sales table by customer for April.",
+    "invoices (PDF); customer list (spreadsheet)"
+   ],
+   [
+    "P1-13",
+    "Poster for the concert, from the phone photo and the text.",
+    "phone photo (photo); poster text (e-mail); poster sizes (text document)"
+   ],
+   [
+    "P1-14",
+    "Staff plan for the big order before the city vote: 40,000 leaflets in five days.",
+    "order (e-mail); staff list (spreadsheet); machine times (spreadsheet)"
+   ],
+   [
+    "P1-15",
+    "Delivery notes for the 9 offices, with the addresses from the e-mails.",
+    "order messages (e-mail); delivery note template (text document); order list (spreadsheet)"
+   ],
+   [
+    "O1-01",
+    "Short text for the book table about the new travel book, 50 words.",
+    "description of the publisher (text document)"
+   ],
+   [
+    "O1-02",
+    "Order the school books for class 7b from the list.",
+    "book list of the class (PDF); order form of the publisher (spreadsheet)"
+   ],
+   [
+    "O1-03",
+    "Stock list of the travel books from the till system.",
+    "till export (spreadsheet)"
+   ],
+   [
+    "O1-04",
+    "Answer the customer who wants a book that is out of print. Suggest the second-hand search.",
+    "customer message (e-mail)"
+   ],
+   [
+    "O1-05",
+    "Plan the reading evening with the writer: chairs, tickets, drinks, times.",
+    "message of the writer (e-mail); room plan (photo); ticket list (spreadsheet)"
+   ],
+   [
+    "O1-06",
+    "New price stickers for the books whose publisher has changed its prices.",
+    "new price list (PDF); stock list (spreadsheet)"
+   ],
+   [
+    "O1-07",
+    "Monthly sales table by subject for April.",
+    "till export (spreadsheet); subject codes (spreadsheet)"
+   ],
+   [
+    "O1-08",
+    "Newsletter with the eight new books and their covers.",
+    "book descriptions (text document); covers (photo); newsletter template (text document); customer list (spreadsheet)"
+   ],
+   [
+    "O1-09",
+    "Returns list for the two publishers: books not sold in six months.",
+    "stock list (spreadsheet); return rules (PDF)"
+   ],
+   [
+    "O1-10",
+    "Shift plan for the Saturdays in May.",
+    "staff list (spreadsheet); wishes of the staff (e-mail)"
+   ],
+   [
+    "O1-11",
+    "Table of the customer orders that are late, with the reason given by the publisher.",
+    "order list (spreadsheet); messages of the publishers (e-mail)"
+   ],
+   [
+    "O1-12",
+    "Poster for the children's reading hour, with the book cover.",
+    "cover (photo); event details (text document); poster template (text document)"
+   ],
+   [
+    "O1-13",
+    "Letter to the school about their book order: two titles will come late.",
+    "order (PDF); message of the publisher (e-mail)"
+   ],
+   [
+    "O1-14",
+    "Inventory of the second-hand shelf from the photos.",
+    "shelf photos (photo); price rules (text document); stock list (spreadsheet)"
+   ],
+   [
+    "O1-15",
+    "Plan for the window display in May: theme, books, dates.",
+    "list of new books (spreadsheet); photos of past displays (photo)"
+   ],
+   [
+    "O2-01",
+    "Answer the customer whose parcel arrived damaged. Offer a new copy.",
+    "customer message (e-mail); photo of the parcel (photo)"
+   ],
+   [
+    "O2-02",
+    "Stock order for June from the lists of the three publishers.",
+    "sales list (spreadsheet); lists of the publishers (PDF)"
+   ],
+   [
+    "O2-03",
+    "Price list for gift wrapping and delivery.",
+    "cost notes (text document)"
+   ],
+   [
+    "O2-04",
+    "Plan for the poetry night: three poets, an hour each, a tea break.",
+    "messages of the poets (e-mail); room plan (photo)"
+   ],
+   [
+    "O2-05",
+    "Sales table for the last quarter.",
+    "till export (spreadsheet)"
+   ],
+   [
+    "O2-06",
+    "Reading list for the book club: eight novels about the sea that we have in stock.",
+    "stock list (spreadsheet); wishes of the club (e-mail)"
+   ],
+   [
+    "O2-07",
+    "Update the shop page with the summer opening times and the events.",
+    "shop page (web page); opening times (text document); list of events (spreadsheet)"
+   ],
+   [
+    "O2-08",
+    "Table of the books that did not sell in a year.",
+    "stock list (spreadsheet); sales list (spreadsheet)"
+   ],
+   [
+    "O2-09",
+    "Shift plan with the student helper, who can only come after 2.",
+    "staff list (spreadsheet); timetable of the helper (photo)"
+   ],
+   [
+    "O2-10",
+    "Invoice for the library: 40 books, with the library discount.",
+    "delivery note (scan); discount agreement (PDF)"
+   ],
+   [
+    "O2-11",
+    "Text for the shop's social page about the poetry night.",
+    "event details (text document)"
+   ],
+   [
+    "O2-12",
+    "Sort the tax receipts for the accountant by month and by kind.",
+    "receipts (scan); list of the accountant (spreadsheet); bank statement (PDF)"
+   ],
+   [
+    "O2-13",
+    "Order book bags with the shop sign printed on them.",
+    "offer for the bags (PDF); shop sign (photo)"
+   ],
+   [
+    "O2-14",
+    "Close the cash book for the week.",
+    "till slips (scan); card payment list (spreadsheet)"
+   ],
+   [
+    "O2-15",
+    "Plan for moving the shelves on Sunday: who, what, in which order.",
+    "floor plan (photo); staff list (spreadsheet)"
+   ],
+   [
+    "F1-01",
+    "Card texts for the 14 bouquets of Friday. The wishes are on the order list.",
+    "order list (spreadsheet)"
+   ],
+   [
+    "F1-02",
+    "Order flowers from the market for next week. There are weddings on Saturday.",
+    "order list (spreadsheet); market price list (PDF); wedding orders (e-mail)"
+   ],
+   [
+    "F1-03",
+    "Price list for wedding flowers: bouquet, buttonholes, table flowers.",
+    "cost of flowers (spreadsheet); last price list (PDF)"
+   ],
+   [
+    "F1-04",
+    "Plan the Friday route for the van: 18 deliveries, at times when the customers are at home. The harbor bridge is closed on market days.",
+    "delivery list (spreadsheet); times of the customers (e-mail); note about the bridge (text document)"
+   ],
+   [
+    "F1-05",
+    "Offer for the flowers of a funeral on Thursday: a wreath, two bouquets, flowers for the hall.",
+    "wishes of the family (e-mail); price list (spreadsheet); photos of past wreaths (photo)"
+   ],
+   [
+    "F1-06",
+    "Table of the flowers thrown away last week, by kind.",
+    "waste notes (photo of handwriting); flower list (spreadsheet)"
+   ],
+   [
+    "F1-07",
+    "Plan for the shop next week while one florist is ill.",
+    "staff list (spreadsheet); orders (spreadsheet)"
+   ],
+   [
+    "F1-08",
+    "Answer the customer who wants the money back for a bouquet that wilted.",
+    "customer message (e-mail); refund rules (text document)"
+   ],
+   [
+    "F1-09",
+    "Invoice for the hotel: flowers every Monday in April.",
+    "delivery notes (scan); price agreement (PDF)"
+   ],
+   [
+    "F1-10",
+    "Post for the shop page with the photo of the new summer bouquet.",
+    "photo of the bouquet (photo); details of the bouquet (text document); shop page (web page)"
+   ],
+   [
+    "F1-11",
+    "Plan the orders before Mothers' Day: how many roses, tulips and pots.",
+    "sales of last year (spreadsheet); market price list (PDF); orders placed in advance (e-mail)"
+   ],
+   [
+    "F1-12",
+    "Stock list of vases and ribbons.",
+    "shelf count (photo of handwriting); stock list (spreadsheet)"
+   ],
+   [
+    "F1-13",
+    "Price signs for the buckets outside. The prices are in the list.",
+    "price list (spreadsheet); sign template (text document)"
+   ],
+   [
+    "F1-14",
+    "Booking list for the flower course on 25 May.",
+    "bookings (e-mail); payments (spreadsheet)"
+   ],
+   [
+    "F1-15",
+    "Summary of the wedding order from the e-mails and the sketch.",
+    "messages of the couple (e-mail); sketch of the flower arch (photo of handwriting); price list (spreadsheet); plan of the hall (PDF)"
+   ],
+   [
+    "H1-01",
+    "Booking plan for the weekend of 1 June: 40 boats, all bookings, no double bookings.",
+    "bookings (spreadsheet); booking messages (e-mail); boat list (spreadsheet)"
+   ],
+   [
+    "H1-02",
+    "Price list for the new season: rowing boats and motor boats, half and full days.",
+    "prices of last season (spreadsheet); cost notes (text document)"
+   ],
+   [
+    "H1-03",
+    "Answer the customer who asks what happens if the weather is bad.",
+    "customer message (e-mail); booking rules (text document)"
+   ],
+   [
+    "H1-04",
+    "New safety sheet for renters, from the old sheet and the new harbor rules.",
+    "old safety sheet (PDF); harbor rules (PDF); photos of the boats (photo)"
+   ],
+   [
+    "H1-05",
+    "Repair plan for the five boats in the yard before the season starts.",
+    "damage notes (photo of handwriting); boat list (spreadsheet); repair offers (e-mail)"
+   ],
+   [
+    "H1-06",
+    "Table of fuel use per motor boat for May.",
+    "fuel notes (photo of handwriting); boat list (spreadsheet)"
+   ],
+   [
+    "H1-07",
+    "Staff plan for the summer: ten people, open every day from 9 to 7.",
+    "staff list (spreadsheet); wishes of the staff (e-mail)"
+   ],
+   [
+    "H1-08",
+    "Invoice for the company outing on 3 May: 12 boats, half a day, lunch boxes.",
+    "booking (e-mail); price list (spreadsheet)"
+   ],
+   [
+    "H1-09",
+    "Sign about life jackets: everybody wears one, children too.",
+    "sign template (text document)"
+   ],
+   [
+    "H1-10",
+    "Insurance form for the boat that was damaged on 28 April.",
+    "insurance form (PDF form); photos of the damage (photo); repair offer (PDF)"
+   ],
+   [
+    "H1-11",
+    "Monthly bookings table for April.",
+    "bookings (spreadsheet)"
+   ],
+   [
+    "H1-12",
+    "Plan for the visit of a school group: 60 children, 15 boats, 4 teachers.",
+    "message of the school (e-mail); boat list (spreadsheet); safety sheet (PDF)"
+   ],
+   [
+    "H1-13",
+    "Text for the booking page: how to book and what to bring.",
+    "booking page (web page)"
+   ],
+   [
+    "H1-14",
+    "Deposit list of renters: who paid, and who got the money back.",
+    "deposit book (scan); bank statement (PDF)"
+   ],
+   [
+    "H1-15",
+    "Renew the harbor permit: the form and five attachments.",
+    "permit form (PDF form); insurance papers (PDF); boat list (spreadsheet); safety sheet (PDF); last permit (PDF)"
+   ],
+   [
+    "T1-01",
+    "Answer the customer whose suit is late: it will be ready on Thursday, and we are sorry.",
+    "customer message (e-mail)"
+   ],
+   [
+    "T1-02",
+    "New price list for repairs.",
+    "cost notes (text document); old price list (PDF)"
+   ],
+   [
+    "T1-03",
+    "Work plan for the 22 open orders.",
+    "order book (scan); fitting dates (calendar)"
+   ],
+   [
+    "T1-04",
+    "Order cloth and thread for the open orders.",
+    "order book (scan); list of the supplier (PDF)"
+   ],
+   [
+    "T1-05",
+    "Measurement sheet for the suit, from the phone note and the sketch.",
+    "phone note (photo of handwriting); sketch (photo of handwriting); measurement form (text document)"
+   ],
+   [
+    "T1-06",
+    "Invoice for the theatre: costumes for the spring play.",
+    "order (e-mail); hours list (spreadsheet); cloth invoices (PDF)"
+   ],
+   [
+    "T1-07",
+    "Sign for the holiday break: closed from 20 to 27 May.",
+    "sign template (text document)"
+   ],
+   [
+    "T1-08",
+    "Plan for the wedding party: seven suits, three fittings each, the wedding is on 15 June.",
+    "orders (e-mail); calendar (calendar)"
+   ],
+   [
+    "T1-09",
+    "Table of hours per order for April.",
+    "time notes (photo of handwriting); order list (spreadsheet)"
+   ],
+   [
+    "T1-10",
+    "Offer for school uniforms, with the size table.",
+    "request of the school (e-mail); size table (spreadsheet); cloth prices (PDF)"
+   ],
+   [
+    "T1-11",
+    "Update the customer card list with the new measurements.",
+    "customer cards (scan); customer list (spreadsheet)"
+   ],
+   [
+    "T1-12",
+    "Plan for the sewing course in June.",
+    "course notes (text document); bookings (e-mail)"
+   ],
+   [
+    "T1-13",
+    "Monthly cash book for April.",
+    "till slips (scan); bank statement (PDF)"
+   ],
+   [
+    "T1-14",
+    "Post for the shop page with the photo of the finished dress.",
+    "photo of the dress (photo); shop page (web page); consent of the customer (e-mail)"
+   ],
+   [
+    "T1-15",
+    "Letter to the supplier about the wrong cloth delivery, with the delivery note and the photos.",
+    "delivery note (scan); photos of the cloth (photo); order (e-mail)"
+   ],
+   [
+    "D1-01",
+    "Answer the question about food for a young rabbit.",
+    "customer message (e-mail); food list (spreadsheet)"
+   ],
+   [
+    "D1-02",
+    "Order animal food for June.",
+    "stock list (spreadsheet); price list of the supplier (PDF); sales list (spreadsheet)"
+   ],
+   [
+    "D1-03",
+    "Price labels for the 40 products on the new shelf.",
+    "product list with prices (spreadsheet); label template (text document)"
+   ],
+   [
+    "D1-04",
+    "Feeding plan for the shop's fish and birds for the holiday week.",
+    "feeding notes (text document); staff list (spreadsheet)"
+   ],
+   [
+    "D1-05",
+    "List of the food that expires within a month.",
+    "stock list (spreadsheet); shelf photos (photo)"
+   ],
+   [
+    "D1-06",
+    "Plan for the day of the vet's visit: which animals, in which order.",
+    "animal list (spreadsheet); message of the vet (e-mail)"
+   ],
+   [
+    "D1-07",
+    "Shift plan with weekend cover for May.",
+    "staff list (spreadsheet); wishes of the staff (e-mail)"
+   ],
+   [
+    "D1-08",
+    "Invoice for the animal shelter: food delivered in April, with the shelter discount.",
+    "delivery notes (scan); discount agreement (PDF)"
+   ],
+   [
+    "D1-09",
+    "Sign about the new opening hours from 1 June: Monday to Friday 9 to 6, Saturday 9 to 1.",
+    "sign template (text document)"
+   ],
+   [
+    "D1-10",
+    "Table of sales per animal group for April.",
+    "till export (spreadsheet); product groups (spreadsheet)"
+   ],
+   [
+    "D1-11",
+    "Care sheet for new hamster owners, from our notes.",
+    "care notes (photo of handwriting); old care sheet (PDF); photos of hamsters (photo)"
+   ],
+   [
+    "D1-12",
+    "Booking list for dog washing on Saturdays.",
+    "bookings (e-mail); calendar (calendar)"
+   ],
+   [
+    "D1-13",
+    "Returns list for the supplier: damaged and expired goods.",
+    "returns notes (photo of handwriting); rules of the supplier (PDF)"
+   ],
+   [
+    "D1-14",
+    "Advert with photos of the new aquarium for the shop page.",
+    "photos of the aquarium (photo); product details (text document); shop page (web page)"
+   ],
+   [
+    "D1-15",
+    "Animal health records for the city check.",
+    "health records form (PDF form); notes of the vet (scan); animal list (spreadsheet)"
+   ]
+  ],
+  "note": "Requests that were spoken are written as the worker remembered them and as the person who gave them confirmed.",
+  "small": true,
+  "widths": [
+   10,
+   50,
+   48
+  ]
+ }
+}

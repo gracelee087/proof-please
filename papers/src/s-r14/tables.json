@@ -1,0 +1,989 @@
+{
+ "pictures": {
+  "caption": "The 12,000 chest pictures by known answer.",
+  "header": [
+   "Known answer",
+   "Pictures",
+   "Share",
+   "Kind"
+  ],
+  "rows": [
+   [
+    "No finding (normal)",
+    "8,300",
+    "69.2%",
+    ""
+   ],
+   [
+    "Patchy shadow in the lung",
+    "1,300",
+    "10.8%",
+    "common"
+   ],
+   [
+    "Fluid around the lung",
+    "820",
+    "6.8%",
+    "common"
+   ],
+   [
+    "Enlarged heart shadow",
+    "760",
+    "6.3%",
+    "common"
+   ],
+   [
+    "Collapsed part of a lung",
+    "520",
+    "4.3%",
+    "common"
+   ],
+   [
+    "Small round spot behind the heart",
+    "44",
+    "0.37%",
+    "rare"
+   ],
+   [
+    "Air under the diaphragm",
+    "38",
+    "0.32%",
+    "rare"
+   ],
+   [
+    "Widened middle of the chest",
+    "34",
+    "0.28%",
+    "rare"
+   ],
+   [
+    "Broken rib at the back",
+    "36",
+    "0.30%",
+    "rare"
+   ],
+   [
+    "Small air pocket at the lung tip",
+    "32",
+    "0.27%",
+    "rare"
+   ],
+   [
+    "Tube in the wrong place",
+    "30",
+    "0.25%",
+    "rare"
+   ],
+   [
+    "Spot in a bone",
+    "26",
+    "0.22%",
+    "rare"
+   ],
+   [
+    "Swallowed object",
+    "22",
+    "0.18%",
+    "rare"
+   ],
+   [
+    "Air in the chest wall",
+    "20",
+    "0.17%",
+    "rare"
+   ],
+   [
+    "Thin line of fluid at the lung base",
+    "18",
+    "0.15%",
+    "rare"
+   ],
+   [
+    "All pictures",
+    "12,000",
+    "100%",
+    ""
+   ]
+  ],
+  "note": "Rare: seen in fewer than one in 500 chest pictures in the hospital's ordinary work. Rare findings were added to the test on purpose.",
+  "widths": [
+   50,
+   16,
+   16,
+   18
+  ]
+ },
+ "doctors": {
+  "caption": "The 26 doctors and their readings.",
+  "header": [
+   "Experience in reading chest pictures",
+   "Doctors",
+   "Read alone",
+   "Read with the AI",
+   "Pictures per doctor"
+  ],
+  "rows": [
+   [
+    "In training",
+    "8",
+    "3,694",
+    "3,694",
+    "924"
+   ],
+   [
+    "5 to 15 years",
+    "11",
+    "5,077",
+    "5,076",
+    "923"
+   ],
+   [
+    "More than 15 years",
+    "7",
+    "3,229",
+    "3,230",
+    "923"
+   ],
+   [
+    "All doctors",
+    "26",
+    "12,000",
+    "12,000",
+    "923"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   34,
+   12,
+   16,
+   20,
+   18
+  ]
+ },
+ "main": {
+  "caption": "Main results: the AI alone, doctors alone and doctors with the AI.",
+  "header": [
+   "",
+   "Pictures",
+   "AI alone",
+   "Doctors alone",
+   "Doctors with the AI"
+  ],
+  "rows": [
+   [
+    "Common findings found",
+    "3,400",
+    "3,196 (94%)",
+    "3,162 (93%)",
+    "3,230 (95%)"
+   ],
+   [
+    "Rare findings found",
+    "300",
+    "237 (79%)",
+    "273 (91%)",
+    "282 (94%)"
+   ],
+   [
+    "False alarms in normal pictures",
+    "8,300",
+    "712 (8.6%)",
+    "623 (7.5%)",
+    "544 (6.6%)"
+   ],
+   [
+    "Mistakes per 100 pictures",
+    "12,000",
+    "8.2",
+    "7.4",
+    "6.1"
+   ],
+   [
+    "Mean seconds per picture",
+    "",
+    "",
+    "96",
+    "85"
+   ]
+  ],
+  "note": "Mistakes: findings missed plus false alarms. A finding counted as found if it was marked in the right place.",
+  "widths": [
+   32,
+   12,
+   18,
+   18,
+   20
+  ]
+ },
+ "rare": {
+  "caption": "Rare findings missed, by kind.",
+  "header": [
+   "Kind of rare finding",
+   "Pictures",
+   "Missed by the AI",
+   "Missed by doctors alone",
+   "Missed by doctors with the AI"
+  ],
+  "rows": [
+   [
+    "Small round spot behind the heart",
+    "44",
+    "14",
+    "6",
+    "4"
+   ],
+   [
+    "Air under the diaphragm",
+    "38",
+    "3",
+    "2",
+    "1"
+   ],
+   [
+    "Widened middle of the chest",
+    "34",
+    "5",
+    "3",
+    "2"
+   ],
+   [
+    "Broken rib at the back",
+    "36",
+    "11",
+    "5",
+    "3"
+   ],
+   [
+    "Small air pocket at the lung tip",
+    "32",
+    "6",
+    "3",
+    "2"
+   ],
+   [
+    "Tube in the wrong place",
+    "30",
+    "2",
+    "1",
+    "1"
+   ],
+   [
+    "Spot in a bone",
+    "26",
+    "12",
+    "3",
+    "2"
+   ],
+   [
+    "Swallowed object",
+    "22",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "Air in the chest wall",
+    "20",
+    "4",
+    "2",
+    "1"
+   ],
+   [
+    "Thin line of fluid at the lung base",
+    "18",
+    "5",
+    "2",
+    "2"
+   ],
+   [
+    "All rare findings",
+    "300",
+    "63 (21%)",
+    "27 (9%)",
+    "18 (6%)"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   38,
+   12,
+   16,
+   17,
+   17
+  ]
+ },
+ "common": {
+  "caption": "Common findings found, by kind.",
+  "header": [
+   "Kind of common finding",
+   "Pictures",
+   "AI alone",
+   "Doctors alone",
+   "Doctors with the AI"
+  ],
+  "rows": [
+   [
+    "Patchy shadow in the lung",
+    "1,300",
+    "94.0%",
+    "93.0%",
+    "95.1%"
+   ],
+   [
+    "Fluid around the lung",
+    "820",
+    "95.0%",
+    "93.7%",
+    "95.4%"
+   ],
+   [
+    "Enlarged heart shadow",
+    "760",
+    "96.1%",
+    "93.6%",
+    "95.7%"
+   ],
+   [
+    "Collapsed part of a lung",
+    "520",
+    "89.4%",
+    "91.2%",
+    "93.3%"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   36,
+   14,
+   16,
+   16,
+   18
+  ]
+ },
+ "use": {
+  "caption": "Readings with the AI: how often the doctor's answer was right when the AI was right or wrong.",
+  "header": [
+   "The AI's answer",
+   "Pictures",
+   "Doctor with the AI right",
+   "Doctor with the AI wrong"
+  ],
+  "rows": [
+   [
+    "The AI was right",
+    "11,021",
+    "10,381",
+    "640"
+   ],
+   [
+    "The AI was wrong",
+    "979",
+    "887",
+    "92"
+   ],
+   [
+    "  of these: the doctor alone had been right",
+    "861",
+    "820",
+    "41"
+   ]
+  ],
+  "note": "The doctor alone is the other doctor who read the same picture without the AI.",
+  "widths": [
+   44,
+   16,
+   20,
+   20
+  ]
+ },
+ "overlap": {
+  "caption": "Did the AI and the doctors alone make the same mistakes?",
+  "header": [
+   "Pictures",
+   "Both wrong",
+   "Only the AI wrong",
+   "Only the doctor alone wrong",
+   "At least one wrong"
+  ],
+  "rows": [
+   [
+    "Common findings",
+    "29",
+    "175",
+    "209",
+    "413"
+   ],
+   [
+    "Rare findings",
+    "9",
+    "54",
+    "18",
+    "81"
+   ],
+   [
+    "Normal pictures (false alarms)",
+    "80",
+    "632",
+    "543",
+    "1,255"
+   ],
+   [
+    "All pictures",
+    "118",
+    "861",
+    "770",
+    "1,749"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   32,
+   15,
+   17,
+   20,
+   16
+  ]
+ },
+ "exp": {
+  "caption": "Mistakes and time by the doctors' experience.",
+  "header": [
+   "Experience",
+   "Mistakes per 100, alone",
+   "Mistakes per 100, with the AI",
+   "Fewer mistakes",
+   "Seconds alone",
+   "Seconds with the AI"
+  ],
+  "rows": [
+   [
+    "In training",
+    "10.1",
+    "8.0",
+    "21%",
+    "109",
+    "99"
+   ],
+   [
+    "5 to 15 years",
+    "6.8",
+    "6.0",
+    "13%",
+    "93",
+    "81"
+   ],
+   [
+    "More than 15 years",
+    "5.2",
+    "4.2",
+    "20%",
+    "85",
+    "75"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   24,
+   16,
+   18,
+   14,
+   14,
+   14
+  ]
+ },
+ "checks": {
+  "caption": "Mistakes per 100 pictures and seconds per picture in parts of the test.",
+  "header": [
+   "Part",
+   "Mistakes, alone",
+   "Mistakes, with the AI",
+   "Seconds, alone",
+   "Seconds, with the AI"
+  ],
+  "rows": [
+   [
+    "First half of each doctor's readings",
+    "7.5",
+    "6.0",
+    "96",
+    "85"
+   ],
+   [
+    "Second half of each doctor's readings",
+    "7.3",
+    "6.2",
+    "96",
+    "85"
+   ],
+   [
+    "Pictures taken in 2019",
+    "7.3",
+    "6.2",
+    "96",
+    "85"
+   ],
+   [
+    "Pictures taken in 2020",
+    "7.1",
+    "6.0",
+    "96",
+    "85"
+   ],
+   [
+    "Pictures taken in 2021",
+    "6.9",
+    "6.0",
+    "96",
+    "84"
+   ],
+   [
+    "Pictures taken in 2022",
+    "8.3",
+    "6.2",
+    "96",
+    "85"
+   ],
+   [
+    "Patients aged 70 or more",
+    "7.5",
+    "5.9",
+    "96",
+    "85"
+   ],
+   [
+    "Patients under 70",
+    "7.4",
+    "6.2",
+    "96",
+    "85"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   40,
+   15,
+   17,
+   14,
+   14
+  ]
+ },
+ "ordinary": {
+  "caption": "Mistakes per 1,000 pictures that the test's rates would give in ordinary work.",
+  "header": [
+   "Reader",
+   "Common findings missed",
+   "Rare findings missed",
+   "False alarms",
+   "All mistakes",
+   "Rare findings missed per 50,000 pictures"
+  ],
+  "rows": [
+   [
+    "AI alone",
+    "11.2",
+    "1.05",
+    "68.6",
+    "80.9",
+    "52"
+   ],
+   [
+    "Doctors alone",
+    "13.4",
+    "0.45",
+    "60.0",
+    "73.9",
+    "22"
+   ],
+   [
+    "Doctors with the AI",
+    "9.6",
+    "0.30",
+    "52.4",
+    "62.3",
+    "15"
+   ]
+  ],
+  "note": "Shares in ordinary work, from the hospital's reports of 2022: 80% normal, 19.5% with one of the four common findings, 0.5% with one of the ten rare findings.",
+  "widths": [
+   22,
+   16,
+   15,
+   14,
+   14,
+   19
+  ]
+ },
+ "thr": {
+  "caption": "The AI alone with lower thresholds for showing a finding.",
+  "header": [
+   "Threshold",
+   "Common findings missed",
+   "Rare findings missed",
+   "False alarms",
+   "Mistakes per 100"
+  ],
+  "rows": [
+   [
+    "50 (standard)",
+    "204",
+    "63 (21%)",
+    "712",
+    "8.2"
+   ],
+   [
+    "40",
+    "163",
+    "63 (21%)",
+    "714",
+    "7.8"
+   ],
+   [
+    "30",
+    "98",
+    "61 (20%)",
+    "784",
+    "7.9"
+   ],
+   [
+    "20",
+    "44",
+    "53 (18%)",
+    "1,327",
+    "11.9"
+   ]
+  ],
+  "note": "The AI shows a finding if its score is at or above the threshold.",
+  "widths": [
+   20,
+   20,
+   22,
+   18,
+   20
+  ]
+ },
+ "times": {
+  "caption": "Mean seconds per picture by known answer.",
+  "header": [
+   "Known answer",
+   "Alone",
+   "With the AI",
+   "Seconds saved"
+  ],
+  "rows": [
+   [
+    "Normal pictures",
+    "96",
+    "85",
+    "10"
+   ],
+   [
+    "Common findings",
+    "97",
+    "84",
+    "13"
+   ],
+   [
+    "Rare findings",
+    "97",
+    "86",
+    "11"
+   ]
+  ],
+  "note": "",
+  "widths": [
+   40,
+   20,
+   20,
+   20
+  ]
+ },
+ "opinion": {
+  "caption": "What the 26 doctors said after the test about the use of the AI in ordinary work.",
+  "header": [
+   "Answer",
+   "Doctors"
+  ],
+  "rows": [
+   [
+    "Use the AI as a second reader next to the doctor",
+    "19"
+   ],
+   [
+    "Let the AI sort out normal pictures, with a doctor reading the rest",
+    "2"
+   ],
+   [
+    "Do not use the AI",
+    "4"
+   ],
+   [
+    "No opinion",
+    "1"
+   ]
+  ],
+  "note": "Asked in a short questionnaire after the last session, before the doctors saw any results.",
+  "widths": [
+   80,
+   20
+  ]
+ },
+ "perdoc": {
+  "caption": "Results of each of the 26 doctors.",
+  "header": [
+   "Doctor",
+   "Experience",
+   "Pictures",
+   "Mistakes per 100, alone",
+   "Mistakes per 100, with the AI",
+   "Seconds alone",
+   "Seconds with the AI"
+  ],
+  "rows": [
+   [
+    "D01",
+    "In training",
+    "924",
+    "10.6",
+    "7.1",
+    "121",
+    "109"
+   ],
+   [
+    "D02",
+    "In training",
+    "924",
+    "9.3",
+    "7.1",
+    "107",
+    "95"
+   ],
+   [
+    "D03",
+    "In training",
+    "923",
+    "10.0",
+    "8.0",
+    "91",
+    "84"
+   ],
+   [
+    "D04",
+    "In training",
+    "924",
+    "12.6",
+    "10.6",
+    "115",
+    "101"
+   ],
+   [
+    "D05",
+    "In training",
+    "923",
+    "9.1",
+    "7.6",
+    "120",
+    "104"
+   ],
+   [
+    "D06",
+    "In training",
+    "924",
+    "11.0",
+    "8.0",
+    "103",
+    "92"
+   ],
+   [
+    "D07",
+    "In training",
+    "923",
+    "8.7",
+    "9.7",
+    "109",
+    "100"
+   ],
+   [
+    "D08",
+    "In training",
+    "923",
+    "9.5",
+    "5.4",
+    "110",
+    "103"
+   ],
+   [
+    "D09",
+    "5 to 15 years",
+    "923",
+    "5.2",
+    "9.5",
+    "98",
+    "86"
+   ],
+   [
+    "D10",
+    "5 to 15 years",
+    "923",
+    "8.9",
+    "5.2",
+    "89",
+    "77"
+   ],
+   [
+    "D11",
+    "5 to 15 years",
+    "923",
+    "8.9",
+    "7.8",
+    "87",
+    "75"
+   ],
+   [
+    "D12",
+    "5 to 15 years",
+    "922",
+    "8.9",
+    "6.5",
+    "99",
+    "90"
+   ],
+   [
+    "D13",
+    "5 to 15 years",
+    "924",
+    "6.9",
+    "6.1",
+    "93",
+    "80"
+   ],
+   [
+    "D14",
+    "5 to 15 years",
+    "923",
+    "6.7",
+    "7.4",
+    "91",
+    "79"
+   ],
+   [
+    "D15",
+    "5 to 15 years",
+    "923",
+    "6.3",
+    "6.1",
+    "101",
+    "86"
+   ],
+   [
+    "D16",
+    "5 to 15 years",
+    "923",
+    "5.6",
+    "3.9",
+    "91",
+    "80"
+   ],
+   [
+    "D17",
+    "5 to 15 years",
+    "923",
+    "5.9",
+    "4.5",
+    "93",
+    "85"
+   ],
+   [
+    "D18",
+    "5 to 15 years",
+    "924",
+    "6.1",
+    "3.0",
+    "88",
+    "79"
+   ],
+   [
+    "D19",
+    "5 to 15 years",
+    "922",
+    "5.9",
+    "5.6",
+    "93",
+    "78"
+   ],
+   [
+    "D20",
+    "More than 15 years",
+    "922",
+    "3.5",
+    "3.9",
+    "82",
+    "73"
+   ],
+   [
+    "D21",
+    "More than 15 years",
+    "923",
+    "5.0",
+    "5.0",
+    "89",
+    "77"
+   ],
+   [
+    "D22",
+    "More than 15 years",
+    "922",
+    "4.1",
+    "3.5",
+    "100",
+    "84"
+   ],
+   [
+    "D23",
+    "More than 15 years",
+    "923",
+    "5.9",
+    "3.9",
+    "85",
+    "79"
+   ],
+   [
+    "D24",
+    "More than 15 years",
+    "923",
+    "7.1",
+    "3.3",
+    "83",
+    "72"
+   ],
+   [
+    "D25",
+    "More than 15 years",
+    "924",
+    "6.3",
+    "3.2",
+    "83",
+    "73"
+   ],
+   [
+    "D26",
+    "More than 15 years",
+    "922",
+    "4.6",
+    "6.5",
+    "75",
+    "67"
+   ]
+  ],
+  "note": "Doctors are sorted by experience and numbered by lot within each group; the numbers do not follow any list of staff.",
+  "small": true,
+  "widths": [
+   9,
+   20,
+   11,
+   16,
+   18,
+   13,
+   13
+  ]
+ }
+}
