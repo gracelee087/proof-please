@@ -2,6 +2,8 @@
 
 A pixel action game where students aged about 12 to 18 practise checking a source: they trace a rumor back to where it started, find the study behind it, check who made it, read it and cite it.
 
+**Demo video (2 minutes):** https://youtu.be/0MurTR7g1YA
+
 **Everything in the game is made up for it.** The 30 studies, the 12 news articles, their authors, newspapers, journals, universities, data and numbers are invented and set in a made-up country, the Harbor Lands. Claude wrote them for this game, so that the game uses nobody else's writing. They are not evidence about the real world, and the game says so on every source card and every study panel, and so does every page of every PDF. The skills are real.
 
 **For judges:** [Set up and start the game](#setup-and-run), then follow the first rumor to its source and use a study card against the boss. To inspect the relationships yourself, [open the included graph](#where-the-data-lives). The game needs no API key; Ask the Lab is optional and needs an Anthropic key.
