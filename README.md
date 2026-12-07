@@ -2,7 +2,7 @@
 
 A pixel action game where students aged about 12 to 18 practise checking a source: they trace a rumor back to where it started, find the study behind it, check who made it, read it and cite it.
 
-**Demo video (2 minutes):** https://youtu.be/0MurTR7g1YA
+**Demo video (2 minutes):** https://youtu.be/hqs2i6VcNHo
 
 **Play it in the browser, nothing to install:** https://gracelee087.github.io/proof-please/ (Relate runs in the page as WebAssembly. Ask the Lab there shows 16 saved answers; other questions need your own Anthropic API key.)
 
