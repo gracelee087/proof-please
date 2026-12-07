@@ -1,0 +1,367 @@
+{
+ "asked": "7 December 2026",
+ "model": "claude-opus-5-5",
+ "answers": [
+  {
+   "question": "From 3% to 34% in one year: do the math on AI agents",
+   "found": true,
+   "answer": "A study in the game found the best AI agent did 6 of 180 desk jobs well; one year later, 61.\nThat is roughly 3% rising to 34% on the same jobs, a fast change, but two thirds were still not done.\nThe authors say two measurements are too few to tell what comes next.",
+   "sources": [
+    "s-r01",
+    "s-r02",
+    "r-study",
+    "r-update"
+   ],
+   "ideas": [],
+   "ask_next": [
+    "Which jobs did the agents still fail at?",
+    "Was hands-on work tested at all?"
+   ],
+   "steps": [
+    {
+     "tool": "GraphRAG",
+     "cypher": "MATCH (hit:Source)-[:COPIED_FROM|CHECKS*0..9]->(origin:Source) WHERE hit.id IN $hits\nMATCH (s:Source)-[:CHECKS*0..1]->(origin)\nWITH DISTINCT s MATCH (s)-[:IN_CASE]->(c:Case)\nRETURN s.id AS id, s.kind AS kind, s.year AS year, s.who AS who, s.text AS text, s.invented AS invented, c.title AS rumor,\n  COLLECT { MATCH (s)-[:COPIED_FROM]->(o) RETURN o.id } AS copied_from,\n  COLLECT { MATCH (o)-[:COPIED_FROM]->(s) RETURN o.id } AS copied_by,\n  COLLECT { MATCH (s)-[:CHECKS]->(o) RETURN o.id } AS checks,\n  COLLECT { MATCH (s)-[:REFUTES]->(k) RETURN k.text + ' -> ' + k.why } AS refutes ORDER BY id\n\nMATCH (hit)-[:REPORTS*0..1]->(:Paper)-[:SUPPORTS|REFUTES|UNSURE]->(i:Idea) WHERE hit.id IN $hits\nWITH DISTINCT i MATCH (p:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\nRETURN i.text AS idea, collect({id: p.id, side: type(r), year: p.year, found: r.found, quote: r.quote}) AS studies"
+    }
+   ]
+  },
+  {
+   "question": "What did the game's studies find about young workers?",
+   "found": true,
+   "answer": "One study in the game found 11% fewer new trainee contracts in office trades, while hands-on trades rose.\nA second study, using the same kind of data, found the fall began before chat assistants were common.\nSo the game's studies do not settle whether AI caused the drop for beginners.",
+   "sources": [
+    "s-r05",
+    "s-r06"
+   ],
+   "ideas": [
+    "robots-young"
+   ],
+   "ask_next": [
+    "Where does the 11% number come from?",
+    "Did the drop in trainee contracts start before or after AI arrived?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "In the game, will AI replace doctors who read X-rays?",
+   "found": true,
+   "answer": "Two of the game's studies found no sign that AI is replacing X-ray doctors.\nIn a test, the AI alone missed 21% of rare findings, so it could not replace doctors.\nOne year later, a study of observational data found hospitals advertised 28% more posts for X-ray doctors.",
+   "sources": [
+    "s-r14",
+    "s-r15",
+    "n-r5"
+   ],
+   "ideas": [
+    "robots-xray"
+   ],
+   "ask_next": [
+    "Did doctors work better when they used the AI?",
+    "Do job adverts show what will happen in the future?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "How many posts about the breath test lead back to the same message?",
+   "found": true,
+   "answer": "Three rumor posts about the breath test lead back to the same message.\nThat message is one chat message, and nobody knows who wrote it.",
+   "sources": [
+    "b-msg",
+    "b-post1",
+    "b-post2",
+    "b-post3"
+   ],
+   "ideas": [],
+   "ask_next": [],
+   "steps": [
+    {
+     "tool": "text2cypher",
+     "cypher": "MATCH (p:Source {kind:'post'})-[:IN_CASE]->(:Case {id:'breath'}) MATCH (p)-[:COPIED_FROM*0..9]->(r:Source) WHERE NOT (r)-[:COPIED_FROM]->() RETURN r.id, r.kind, r.who, collect(DISTINCT p.id) AS posts, count(DISTINCT p) AS n"
+    }
+   ]
+  },
+  {
+   "question": "Did the head-band study show that chat assistants damage the brain?",
+   "found": true,
+   "answer": "No. In the game, the head-band study found weaker brain effort signals with the assistant, but it did not measure damage.\nIts own authors write that they did not measure damage, and other scientists say groups of 20 students are too few.\nThe study ran for 16 weeks, so nobody knows yet what happens after longer use.",
+   "sources": [
+    "s-c01",
+    "s-c02",
+    "n-c2",
+    "n-c1"
+   ],
+   "ideas": [
+    "brain-damage"
+   ],
+   "ask_next": [
+    "What did the head-band actually measure?",
+    "Why do the other scientists say 20 students are too few?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "The 10-second breath test: what the studies say",
+   "found": true,
+   "answer": "This headline rests on a hospital study in the game: 57 of 62 patients with the virus held their breath longer than 10 seconds.\nThat study was a test, and a review one year later said 62 patients is not much.\nThe review's authors want the test repeated, so a bigger check has not been done yet.",
+   "sources": [
+    "n-b2",
+    "s-b01",
+    "s-b02"
+   ],
+   "ideas": [
+    "breath-test"
+   ],
+   "ask_next": [
+    "How many people were in the study behind this headline?",
+    "Has anyone repeated the breath test with more patients?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "Chat bots are shrinking your kid's brain",
+   "found": true,
+   "answer": "This headline rests on one game study that found weaker brain effort signals while students used an assistant.\nThe study's authors say they did not measure damage, and other scientists say groups of 20 are too few.\nNobody knows yet what happens after a month or a year.",
+   "sources": [
+    "n-c1",
+    "s-c01",
+    "s-c02",
+    "n-c2"
+   ],
+   "ideas": [
+    "brain-damage"
+   ],
+   "ask_next": [
+    "Did the study measure brain damage or only effort while working?",
+    "How many students were in the study, and is that enough?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "The homework helper that would not give the answer",
+   "found": true,
+   "answer": "In a game study with 600 students, a helper that never gave the answer raised final test scores by 8 points.\nA helper that wrote out the answers lowered scores by 5 points, even though its homework looked better.\nStudents who kept trying to get the full answer from the question helper scored lower.",
+   "sources": [
+    "s-c03",
+    "c-learn"
+   ],
+   "ideas": [],
+   "ask_next": [],
+   "steps": [
+    {
+     "tool": "GraphRAG",
+     "cypher": "MATCH (hit:Source)-[:COPIED_FROM|CHECKS*0..9]->(origin:Source) WHERE hit.id IN $hits\nMATCH (s:Source)-[:CHECKS*0..1]->(origin)\nWITH DISTINCT s MATCH (s)-[:IN_CASE]->(c:Case)\nRETURN s.id AS id, s.kind AS kind, s.year AS year, s.who AS who, s.text AS text, s.invented AS invented, c.title AS rumor,\n  COLLECT { MATCH (s)-[:COPIED_FROM]->(o) RETURN o.id } AS copied_from,\n  COLLECT { MATCH (o)-[:COPIED_FROM]->(s) RETURN o.id } AS copied_by,\n  COLLECT { MATCH (s)-[:CHECKS]->(o) RETURN o.id } AS checks,\n  COLLECT { MATCH (s)-[:REFUTES]->(k) RETURN k.text + ' -> ' + k.why } AS refutes ORDER BY id\n\nMATCH (hit)-[:REPORTS*0..1]->(:Paper)-[:SUPPORTS|REFUTES|UNSURE]->(i:Idea) WHERE hit.id IN $hits\nWITH DISTINCT i MATCH (p:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\nRETURN i.text AS idea, collect({id: p.id, side: type(r), year: p.year, found: r.found, quote: r.quote}) AS studies"
+    }
+   ]
+  },
+  {
+   "question": "Students have spoken: AI explains it better than the textbook",
+   "found": true,
+   "answer": "This headline rests on a survey in the game where 44% of students said AI explains better than their textbook.\nThat survey only asked opinions; it did not measure learning, while tests in other game studies found gains with hints or teacher-checked AI, and an earlier test found no gain.\nAn overview of classroom studies says the result depended on how AI was used.",
+   "sources": [
+    "n-c4",
+    "s-c07",
+    "s-c03",
+    "s-c04",
+    "s-c05",
+    "s-c08"
+   ],
+   "ideas": [
+    "brain-helps"
+   ],
+   "ask_next": [
+    "Does saying AI explains better mean students actually learned more?",
+    "What did the tests find when students used AI only for hints?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "Best AI agent finished 6 of 180 real shop jobs, trial finds",
+   "found": true,
+   "answer": "This headline rests on a test in the game: the best AI agent did 6 of 180 real desk jobs well enough for shop owners.\nThe same test one year later found the best agent did 61 of 180, and a robot test managed 2 of 40 hands-on tasks.\nThe small print says some work was never tested, like jobs with your hands or with customers present.",
+   "sources": [
+    "n-r2",
+    "s-r01",
+    "s-r02",
+    "s-r03"
+   ],
+   "ideas": [
+    "robots-all"
+   ],
+   "ask_next": [
+    "Is the 6 of 180 result still the newest one?",
+    "Which kinds of jobs did the trial leave out?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "Robots already running shop paperwork!",
+   "found": true,
+   "answer": "This headline rests on a study in the game where the best AI agent finished 6 of 180 real shop desk jobs.\nThat study was a test with real shop owners, and another paper reported the same numbers a few days later.\nThe game's studies did not measure whether robots are running shop paperwork everywhere.",
+   "sources": [
+    "n-r1",
+    "s-r01",
+    "n-r2"
+   ],
+   "ideas": [
+    "robots-all",
+    "robots-office"
+   ],
+   "ask_next": [
+    "What counted as finishing a job well enough?",
+    "Why did two outlets give the same study such different headlines?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "AI reads chest pictures, but hospitals are hiring more X-ray doctors, not fewer",
+   "found": true,
+   "answer": "This headline rests on two of the game's studies, and both say AI did not replace X-ray doctors.\nOne was a test where AI alone missed 21% of rare findings; the other used job data showing 28% more open posts.\nThe test came out one year before the job-data study.",
+   "sources": [
+    "n-r5",
+    "s-r14",
+    "s-r15"
+   ],
+   "ideas": [
+    "robots-xray"
+   ],
+   "ask_next": [
+    "Where does the 28% more X-ray doctor posts number come from?",
+    "Did doctors working with the AI do better than doctors alone?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "AI is stealing our kids' first jobs",
+   "found": true,
+   "answer": "This headline rests on a game study that found 11% fewer new trainee contracts in office trades.\nThat study used observational data and called the drop an early sign, not proof.\nAnother study found the drop began before chat assistants were common, so the cause is unclear.",
+   "sources": [
+    "n-r4",
+    "s-r05",
+    "s-r06"
+   ],
+   "ideas": [
+    "robots-young"
+   ],
+   "ask_next": [
+    "When did the drop in trainee contracts start?",
+    "Did the study measure the cause, or only a change in numbers?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "The head-band study, read again: what it shows about chat assistants and what it does not",
+   "found": true,
+   "answer": "In the game's head-band study, 40 students had a 30% weaker effort signal when they used a chat assistant.\nA week later, they solved 9 of 20 problems alone, while the others solved 14.\nIt does not show brain damage, because its authors say they did not measure damage.\nOther scientists checked the numbers and found they held, but say 20 per group is too few.\nNobody knows yet what happens after a month or a year.",
+   "sources": [
+    "s-c01",
+    "c-study",
+    "c-faq",
+    "s-c02",
+    "c-comment",
+    "c-unsure"
+   ],
+   "ideas": [],
+   "ask_next": [],
+   "steps": [
+    {
+     "tool": "GraphRAG",
+     "cypher": "MATCH (hit:Source)-[:COPIED_FROM|CHECKS*0..9]->(origin:Source) WHERE hit.id IN $hits\nMATCH (s:Source)-[:CHECKS*0..1]->(origin)\nWITH DISTINCT s MATCH (s)-[:IN_CASE]->(c:Case)\nRETURN s.id AS id, s.kind AS kind, s.year AS year, s.who AS who, s.text AS text, s.invented AS invented, c.title AS rumor,\n  COLLECT { MATCH (s)-[:COPIED_FROM]->(o) RETURN o.id } AS copied_from,\n  COLLECT { MATCH (o)-[:COPIED_FROM]->(s) RETURN o.id } AS copied_by,\n  COLLECT { MATCH (s)-[:CHECKS]->(o) RETURN o.id } AS checks,\n  COLLECT { MATCH (s)-[:REFUTES]->(k) RETURN k.text + ' -> ' + k.why } AS refutes ORDER BY id\n\nMATCH (hit)-[:REPORTS*0..1]->(:Paper)-[:SUPPORTS|REFUTES|UNSURE]->(i:Idea) WHERE hit.id IN $hits\nWITH DISTINCT i MATCH (p:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\nRETURN i.text AS idea, collect({id: p.id, side: type(r), year: p.year, found: r.found, quote: r.quote}) AS studies"
+    }
+   ]
+  },
+  {
+   "question": "Your breath gives harbor flu away, scientists confirm",
+   "found": true,
+   "answer": "This headline rests on a game study where a lab breath machine found 88 of 100 virus samples.\nThat was a lab test; a later overview found such machines worked clearly worse in ordinary clinics.\nIn clinics, the machines found only 62% to 74% of the cases.",
+   "sources": [
+    "n-b1",
+    "s-b03",
+    "s-b04"
+   ],
+   "ideas": [
+    "breath-lab"
+   ],
+   "ask_next": [
+    "Was the 88 out of 100 measured in a lab or in a clinic?",
+    "What did the later overview find about breath machines in clinics?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  },
+  {
+   "question": "Two minutes, one breath: AI noses take aim at the harbor flu lab test",
+   "found": true,
+   "answer": "This headline rests on a lab test where an AI breath machine found 88 of 100 virus samples.\nOne year later, an overview found such machines found 85% to 91% in labs, but only 62% to 74% in ordinary clinics.\nThe article does not mention that later overview.",
+   "sources": [
+    "n-b3",
+    "s-b03",
+    "s-b04"
+   ],
+   "ideas": [
+    "breath-lab"
+   ],
+   "ask_next": [
+    "Was the 88% measured in a lab or in a real clinic?",
+    "What did later studies find when the machines were used in clinics?"
+   ],
+   "steps": [
+    {
+     "tool": "weigh",
+     "cypher": "MATCH (i:Idea) WHERE i.id IN $ideas\nRETURN i.id AS id, i.text AS idea,\n  COLLECT { MATCH (s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i)\n    RETURN {id: s.id, side: type(r), found: r.found, quote: r.quote, year: s.year, title: s.title, who: s.author, authors: s.authors, pdf: s.pdf, cited_as: s.cited_as,\n            how: COLLECT { MATCH (s)-[:FOUND_BY]->(m:Method) RETURN m.name }[0], journal: COLLECT { MATCH (s)-[:PUBLISHED_IN]->(j:Journal) RETURN j.name }[0],\n            used_by: COUNT { (:Paper)-[:CITES]->(s) }, news: COLLECT { MATCH (n:News)-[:REPORTS]->(s) RETURN n.outlet },\n            checked_by: COLLECT { MATCH (c:Source)-[:CHECKS]->(:Source)-[:REPORTS]->(s) RETURN c.who + ', ' + toString(c.year) + ': ' + c.text ORDER BY c.id }} ORDER BY s.year DESC, s.id } AS studies,\n  COLLECT { MATCH (n:News)-[says:CLAIMS|DENIES|UNSURE]->(i)\n    RETURN {id: n.id, says: type(says), found: says.found, headline: n.headline, outlet: n.outlet, date: n.date, year: n.year, pdf: n.pdf,\n            studies: COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id }} ORDER BY n.year DESC, n.id } AS news ORDER BY id\n\nMATCH (n:News) SEARCH n IN (VECTOR INDEX news_vector FOR vector($vector, 384, FLOAT32) LIMIT 3) SCORE AS score\nRETURN n.id AS id, n.headline AS headline, n.outlet AS outlet, n.date AS date, round(score * 100) / 100.0 AS match,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper) RETURN s.id ORDER BY s.id } AS rests_on,\n  COLLECT { MATCH (n)-[says:CLAIMS|DENIES|UNSURE]->(i:Idea) RETURN {idea: i.id, article: type(says)} } AS our_reading,\n  COLLECT { MATCH (n)-[:REPORTS]->(s:Paper)-[r:SUPPORTS|REFUTES|UNSURE]->(i:Idea) RETURN {study: s.id, year: s.year, about: i.text, side: type(r), found: r.found, quote: r.quote} } AS its_study_found\nORDER BY score DESC"
+    }
+   ]
+  }
+ ]
+}

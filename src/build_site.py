@@ -103,6 +103,10 @@ def graph() -> dict:
 if __name__ == "__main__":
     shutil.rmtree(SITE, ignore_errors=True)
     shutil.copytree(ROOT / "web", SITE)
+    for folder in ("papers", "news"):   # the made-up studies and articles, which the game opens as PDFs
+        (SITE / folder).mkdir()
+        for pdf in (ROOT / folder).glob("*.pdf"):
+            shutil.copy(pdf, SITE / folder)
     for name in ("site.js", "site_graph.js", "site_worker.js", "site_lab.js", "anthropic.mjs", "anthropic.LICENSE"):
         shutil.copy(ROOT / "src" / name, SITE)
     with tarfile.open(fileobj=io.BytesIO(urlopen(ENGINE).read())) as engine:
